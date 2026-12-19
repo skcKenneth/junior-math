@@ -1,0 +1,1159 @@
+{
+ "id": "g7-rational-operations",
+ "chapter": "g7-1",
+ "kind": "pack",
+ "title": {
+  "zh": "有理數：運算、乘方與大數表示",
+  "en": "Rational numbers: operations, powers and large numbers"
+ },
+ "path": "teaching/classroom-packs/g7-rational-operations/",
+ "count": 16,
+ "summary": {
+  "zh": "在相關教材課時後，選練有理數運算、分數、乘方、科學記數法及近似數。",
+  "en": "Select core signed arithmetic, fractions, powers, scientific notation and rounding after the relevant textbook periods."
+ },
+ "questions": [
+  {
+   "id": "g7-rational-operations:worked:subtract-negative",
+   "number": 1,
+   "lessonId": "g7-rational-operations",
+   "chapter": "g7-1",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "計算下式，並解釋為何減去負數等於加上它的相反數。\n$(-4)+7-(-2)$",
+    "en": "Evaluate the expression and explain why subtracting a negative becomes addition.\n$(-4)+7-(-2)$"
+   },
+   "answer": {
+    "zh": "結果是 5。",
+    "en": "The value is 5."
+   },
+   "steps": [
+    {
+     "zh": "−4＋7＝3。",
+     "en": "−4 + 7 = 3."
+    },
+    {
+     "zh": "減去 −2 等於加 2，所以 3＋2＝5。",
+     "en": "Subtracting −2 means adding 2, giving 3 + 2 = 5."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先計算 −4＋7。",
+     "en": "First add −4 and 7."
+    },
+    {
+     "zh": "使用 a−b＝a＋（−b）。",
+     "en": "Use a − b = a + (−b)."
+    },
+    {
+     "zh": "最後一步是 3＋2。",
+     "en": "The final operation is 3 + 2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-operations:guided:power-before-product",
+   "number": 2,
+   "lessonId": "g7-rational-operations",
+   "chapter": "g7-1",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "先算乘方和乘法，再作減法，計算下式。\n$(-3)^2-2\\times4$\n（−3）²＝____。\n2×4＝____。\n____−____＝____。",
+    "en": "Evaluate, completing the power and product before the subtraction.\n$(-3)^2-2\\times4$\n(−3)² = ____.\n2 × 4 = ____.\n____ − ____ = ____."
+   },
+   "answer": {
+    "zh": "結果是 1。",
+    "en": "The value is 1."
+   },
+   "steps": [
+    {
+     "zh": "底數是 −3，所以（−3）²＝9。",
+     "en": "The base is −3, so (−3)² = 9."
+    },
+    {
+     "zh": "2×4＝8，再算 9−8＝1。",
+     "en": "2 × 4 = 8; then 9 − 8 = 1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "括號內整個數是乘方的底數。",
+     "en": "The brackets belong to the base of the power."
+    },
+    {
+     "zh": "先算出 9 和 8，再相減。",
+     "en": "Calculate 9 and 8 before subtracting."
+    },
+    {
+     "zh": "最後一行是 9−8。",
+     "en": "The final line is 9 − 8."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-operations:prior:same-negative-signs",
+   "number": 3,
+   "lessonId": "g7-rational-operations",
+   "chapter": "g7-1",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "計算兩個負數相加。\n$-6+(-3)$",
+    "en": "Add the two negative numbers.\n$-6+(-3)$"
+   },
+   "answer": {
+    "zh": "結果是 −9。",
+    "en": "The value is −9."
+   },
+   "steps": [
+    {
+     "zh": "絕對值相加：6＋3＝9。",
+     "en": "Add the absolute values: 6 + 3 = 9."
+    },
+    {
+     "zh": "保留共同負號，得 −9。",
+     "en": "Keep the common negative sign: −9."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩個加數同號。",
+     "en": "The two addends have the same sign."
+    },
+    {
+     "zh": "把到零的距離相加。",
+     "en": "Add their distances from zero."
+    },
+    {
+     "zh": "保留負號。",
+     "en": "Keep the negative sign."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-operations:prior:divide-by-negative",
+   "number": 4,
+   "lessonId": "g7-rational-operations",
+   "chapter": "g7-1",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "計算商，並說明正負號。\n$18\\div(-3)$",
+    "en": "Calculate the quotient and explain its sign.\n$18\\div(-3)$"
+   },
+   "answer": {
+    "zh": "結果是 −6。",
+    "en": "The value is −6."
+   },
+   "steps": [
+    {
+     "zh": "兩數異號，所以商為負數。",
+     "en": "The operands have different signs, so the quotient is negative."
+    },
+    {
+     "zh": "18÷3＝6，所以商是 −6。",
+     "en": "18 ÷ 3 = 6, hence the quotient is −6."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先判斷符號，再算數值。",
+     "en": "Determine the sign before the magnitude."
+    },
+    {
+     "zh": "正數除以負數，商是負數。",
+     "en": "A positive divided by a negative is negative."
+    },
+    {
+     "zh": "計算 18÷3。",
+     "en": "Calculate 18 ÷ 3."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-operations:independent:negative-subtraction",
+   "number": 5,
+   "lessonId": "g7-rational-operations",
+   "chapter": "g7-1",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "計算下式，保留各項符號。\n$-12-(-5)$",
+    "en": "Evaluate and retain the sign of each term.\n$-12-(-5)$"
+   },
+   "answer": {
+    "zh": "結果是 −7。",
+    "en": "The value is −7."
+   },
+   "steps": [
+    {
+     "zh": "把減法改為加法：−12＋5。",
+     "en": "Change subtraction to addition: −12 + 5."
+    },
+    {
+     "zh": "負數的絕對值較大，所以得 −7。",
+     "en": "The negative magnitude is larger, giving −7."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出被減去數的相反數。",
+     "en": "Find the opposite of the subtracted number."
+    },
+    {
+     "zh": "−5 的相反數是 5。",
+     "en": "The opposite of −5 is 5."
+    },
+    {
+     "zh": "計算 −12＋5。",
+     "en": "Calculate −12 + 5."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-operations:independent:three-negative-factors",
+   "number": 6,
+   "lessonId": "g7-rational-operations",
+   "chapter": "g7-1",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "求乘積，說明負因數個數怎樣決定符號。\n$(-2)\\times(-3)\\times(-4)$",
+    "en": "Find the product. Explain how many negative factors determine its sign.\n$(-2)\\times(-3)\\times(-4)$"
+   },
+   "answer": {
+    "zh": "結果是 −24。",
+    "en": "The value is −24."
+   },
+   "steps": [
+    {
+     "zh": "有三個負因數，乘積為負。",
+     "en": "Three negative factors give a negative product."
+    },
+    {
+     "zh": "2×3×4＝24，所以乘積是 −24。",
+     "en": "2 × 3 × 4 = 24, so the product is −24."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "數清楚負因數的個數。",
+     "en": "Count the negative factors, not the written minus characters elsewhere."
+    },
+    {
+     "zh": "奇數個負因數的乘積為負。",
+     "en": "An odd number of negative factors gives a negative product."
+    },
+    {
+     "zh": "把絕對值 2、3、4 相乘。",
+     "en": "Multiply the magnitudes 2, 3 and 4."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-operations:independent:fraction-subtraction",
+   "number": 7,
+   "lessonId": "g7-rational-operations",
+   "chapter": "g7-1",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "求精確分數值。\n$\\frac{3}{4}-\\frac{5}{6}$",
+    "en": "Give the exact fraction value.\n$\\frac{3}{4}-\\frac{5}{6}$"
+   },
+   "answer": {
+    "zh": "結果是 −1/12。",
+    "en": "The value is −1/12."
+   },
+   "steps": [
+    {
+     "zh": "通分為 12：3/4＝9/12，5/6＝10/12。",
+     "en": "Use denominator 12: 3/4 = 9/12 and 5/6 = 10/12."
+    },
+    {
+     "zh": "9/12−10/12＝−1/12。",
+     "en": "9/12 − 10/12 = −1/12."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "相減前先統一分母。",
+     "en": "The denominators must match before subtraction."
+    },
+    {
+     "zh": "4 和 6 的最小公倍數是 12。",
+     "en": "The least common multiple of 4 and 6 is 12."
+    },
+    {
+     "zh": "分子計算 9−10。",
+     "en": "Subtract 10 from 9 in the numerator."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-operations:independent:scientific-six-digits",
+   "number": 8,
+   "lessonId": "g7-rational-operations",
+   "chapter": "g7-1",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "把 450000 寫成科學記數法，並指出係數的範圍。",
+    "en": "Write 450000 in scientific notation. State the allowed range of the coefficient."
+   },
+   "answer": {
+    "zh": "4.5×10⁵；本題係數大於或等於 1、小於 10。",
+    "en": "4.5 × 10⁵; the coefficient is at least 1 and less than 10."
+   },
+   "steps": [
+    {
+     "zh": "把小數點向左移 5 位，得到 4.5。",
+     "en": "Move the decimal point 5 places left to obtain 4.5."
+    },
+    {
+     "zh": "乘回 10⁵ 補償，再核對原數。",
+     "en": "Compensate by multiplying by 10⁵; check the original value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把小數點放在第一個非零數字後。",
+     "en": "Put the decimal point after the first nonzero digit."
+    },
+    {
+     "zh": "數清楚小數點移動的位數。",
+     "en": "Count how many places the decimal point moves."
+    },
+    {
+     "zh": "本題是正的大數，使用正整數指數。",
+     "en": "For these positive large numbers, use a positive whole-number exponent."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "係數大於或等於 1、小於 10。",
+     "en": "Use a coefficient from 1 inclusive to 10 exclusive."
+    },
+    {
+     "zh": "指數能把式子還原成原來的數。",
+     "en": "Give an exponent that restores the original number exactly."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-operations:exit:leading-minus-vs-base",
+   "number": 9,
+   "lessonId": "g7-rational-operations",
+   "chapter": "g7-1",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "計算下式，說明兩個平方項在相加前為何符號不同。\n$-3^2+(-3)^2$",
+    "en": "Evaluate. Explain why the two squared terms have different signs before addition.\n$-3^2+(-3)^2$"
+   },
+   "answer": {
+    "zh": "結果是 0。",
+    "en": "The value is 0."
+   },
+   "steps": [
+    {
+     "zh": "−3²＝−（3²）＝−9，而（−3）²＝9。",
+     "en": "−3² = −(3²) = −9, whereas (−3)² = 9."
+    },
+    {
+     "zh": "和是 −9＋9＝0。",
+     "en": "The sum is −9 + 9 = 0."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "乘方先於前置負號計算。",
+     "en": "An exponent acts before a leading minus."
+    },
+    {
+     "zh": "比較兩個乘方的底數 3 與 −3。",
+     "en": "Compare the bases 3 and −3."
+    },
+    {
+     "zh": "把 −9 與 9 相加。",
+     "en": "Add −9 and 9."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-operations:exit:mixed-order",
+   "number": 10,
+   "lessonId": "g7-rational-operations",
+   "chapter": "g7-1",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "按正確運算次序計算。\n$(8-14)\\div3+2^3$",
+    "en": "Evaluate in the correct order.\n$(8-14)\\div3+2^3$"
+   },
+   "answer": {
+    "zh": "結果是 6。",
+    "en": "The value is 6."
+   },
+   "steps": [
+    {
+     "zh": "先算 8−14＝−6 及 2³＝8。",
+     "en": "First 8 − 14 = −6 and 2³ = 8."
+    },
+    {
+     "zh": "再算 −6÷3＝−2，最後 −2＋8＝6。",
+     "en": "Then −6 ÷ 3 = −2; finally −2 + 8 = 6."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先處理括號及乘方。",
+     "en": "Start with the bracket and the power."
+    },
+    {
+     "zh": "先除法，後加法。",
+     "en": "Do division before addition."
+    },
+    {
+     "zh": "最後一行是 −2＋8。",
+     "en": "The last line is −2 + 8."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-operations:supplement:zero-product",
+   "number": 11,
+   "lessonId": "g7-rational-operations",
+   "chapter": "g7-1",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "計算下式，注意並非整個式子都是零。\n$(-5)\\times0+4$",
+    "en": "Evaluate without treating the whole expression as zero.\n$(-5)\\times0+4$"
+   },
+   "answer": {
+    "zh": "結果是 4。",
+    "en": "The value is 4."
+   },
+   "steps": [
+    {
+     "zh": "乘積（−5）×0＝0。",
+     "en": "The product (−5) × 0 is 0."
+    },
+    {
+     "zh": "餘下是 0＋4＝4。",
+     "en": "The remaining addition is 0 + 4 = 4."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只有乘積有零因數。",
+     "en": "Only the product has a zero factor."
+    },
+    {
+     "zh": "先計算乘法。",
+     "en": "Calculate multiplication first."
+    },
+    {
+     "zh": "不要漏掉最後的 ＋4。",
+     "en": "Do not forget the final +4."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-operations:supplement:division-then-subtract",
+   "number": 12,
+   "lessonId": "g7-rational-operations",
+   "chapter": "g7-1",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "先計算商，再作減法。\n$(-24)\\div(-6)-5$",
+    "en": "Evaluate the quotient before the subtraction.\n$(-24)\\div(-6)-5$"
+   },
+   "answer": {
+    "zh": "結果是 −1。",
+    "en": "The value is −1."
+   },
+   "steps": [
+    {
+     "zh": "兩個負數相除得正數：24÷6＝4。",
+     "en": "The quotient of two negatives is positive: 24 ÷ 6 = 4."
+    },
+    {
+     "zh": "4−5＝−1。",
+     "en": "4 − 5 = −1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "相除的兩個數同號。",
+     "en": "The two division operands have the same sign."
+    },
+    {
+     "zh": "商是 4。",
+     "en": "Their quotient is 4."
+    },
+    {
+     "zh": "然後減 5。",
+     "en": "Then subtract 5."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-operations:supplement:scientific-seven-digits",
+   "number": 13,
+   "lessonId": "g7-rational-operations",
+   "chapter": "g7-1",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "把 7200000 寫成科學記數法，並指出係數的範圍。",
+    "en": "Write 7200000 in scientific notation. State the allowed range of the coefficient."
+   },
+   "answer": {
+    "zh": "7.2×10⁶；本題係數大於或等於 1、小於 10。",
+    "en": "7.2 × 10⁶; the coefficient is at least 1 and less than 10."
+   },
+   "steps": [
+    {
+     "zh": "把小數點向左移 6 位，得到 7.2。",
+     "en": "Move the decimal point 6 places left to obtain 7.2."
+    },
+    {
+     "zh": "乘回 10⁶ 補償，再核對原數。",
+     "en": "Compensate by multiplying by 10⁶; check the original value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把小數點放在第一個非零數字後。",
+     "en": "Put the decimal point after the first nonzero digit."
+    },
+    {
+     "zh": "數清楚小數點移動的位數。",
+     "en": "Count how many places the decimal point moves."
+    },
+    {
+     "zh": "本題是正的大數，使用正整數指數。",
+     "en": "For these positive large numbers, use a positive whole-number exponent."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "係數大於或等於 1、小於 10。",
+     "en": "Use a coefficient from 1 inclusive to 10 exclusive."
+    },
+    {
+     "zh": "指數能把式子還原成原來的數。",
+     "en": "Give an exponent that restores the original number exactly."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-operations:supplement:round-hundredth",
+   "number": 14,
+   "lessonId": "g7-rational-operations",
+   "chapter": "g7-1",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "把 3.146 精確至小數點後兩位，指出決定取捨的數字。",
+    "en": "Round 3.146 to two decimal places. Identify the digit that decides the rounding."
+   },
+   "answer": {
+    "zh": "3.15；小數點後第三位是 6，所以百分位加 1。",
+    "en": "3.15; the third decimal digit is 6, so the hundredths digit increases by 1."
+   },
+   "steps": [
+    {
+     "zh": "保留百分位，觀察後一位數字 6。",
+     "en": "Keep the hundredths place and inspect the next digit, 6."
+    },
+    {
+     "zh": "6 大於或等於 5，所以 3.14 進一成為 3.15。",
+     "en": "Since 6 is at least 5, 3.14 rounds up to 3.15."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "小數點後兩位即百分位。",
+     "en": "Two decimal places means the hundredths place."
+    },
+    {
+     "zh": "看小數點後第三位決定取捨。",
+     "en": "Use the third decimal digit to decide."
+    },
+    {
+     "zh": "該數字是 6。",
+     "en": "That digit is 6."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-operations:extension:fraction-product-sign",
+   "number": 15,
+   "lessonId": "g7-rational-operations",
+   "chapter": "g7-1",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "求精確值，並說明被減去乘積的符號。\n$\\frac{1}{2}-\\frac{3}{4}\\times(-2)$",
+    "en": "Evaluate exactly and explain the sign of the product being subtracted.\n$\\frac{1}{2}-\\frac{3}{4}\\times(-2)$"
+   },
+   "answer": {
+    "zh": "結果是 2。",
+    "en": "The value is 2."
+   },
+   "steps": [
+    {
+     "zh": "乘積是（3/4）×（−2）＝−3/2。",
+     "en": "The product is (3/4) × (−2) = −3/2."
+    },
+    {
+     "zh": "1/2−（−3/2）＝1/2＋3/2＝2。",
+     "en": "1/2 − (−3/2) = 1/2 + 3/2 = 2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先乘後減。",
+     "en": "Multiply before subtracting."
+    },
+    {
+     "zh": "乘積為負數。",
+     "en": "The product is negative."
+    },
+    {
+     "zh": "減去該乘積等於加上 3/2。",
+     "en": "Subtracting that product adds 3/2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-operations:extension:division-by-zero",
+   "number": 16,
+   "lessonId": "g7-rational-operations",
+   "chapter": "g7-1",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "學生寫 8÷0＝0。這個除法有定義嗎？用除法所要求的乘法關係解釋。",
+    "en": "A learner writes 8 ÷ 0 = 0. Is this defined? Explain using the multiplication that division would require."
+   },
+   "answer": {
+    "zh": "沒有定義。若商為 q，就要有 0×q＝8；但任何數 q 都有 0×q＝0。",
+    "en": "It is undefined. A quotient q would require 0 × q = 8, but 0 × q = 0 for every number q."
+   },
+   "steps": [
+    {
+     "zh": "A÷B＝q 要求 B×q＝A。",
+     "en": "A ÷ B = q requires B × q = A."
+    },
+    {
+     "zh": "沒有任何數乘 0 能得到 8。",
+     "en": "No number multiplied by 0 gives 8."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先檢查除數是否容許。",
+     "en": "Check whether the divisor is allowed."
+    },
+    {
+     "zh": "把除法轉為乘法關係。",
+     "en": "Translate division into multiplication."
+    },
+    {
+     "zh": "0×q 有可能等於 8 嗎？",
+     "en": "Can 0 × q ever equal 8?"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "有理數：運算、乘方與大數表示",
+    "en": "Rational numbers: operations, powers and large numbers"
+   },
+   "body": {
+    "zh": "在相關教材課時後，選練有理數運算、分數、乘方、科學記數法及近似數。",
+    "en": "Select core signed arithmetic, fractions, powers, scientific notation and rounding after the relevant textbook periods."
+   },
+   "steps": [
+    {
+     "zh": "相反數、絕對值及正數四則運算。",
+     "en": "Opposite numbers, absolute value and the four operations on positive numbers."
+    }
+   ],
+   "notes": {
+    "zh": "七上・第一章 有理數\n以先備題判斷支援需要，投影示範及帶做，再讓學生紙筆練習。按需要選補練或延伸；此展示不保存學生答案。",
+    "en": "Year 7, upper volume · Chapter 1 · Rational numbers\nUse the prerequisite checks to choose support, project the worked and guided items, then let learners work on paper. Select supplements or extensions as needed. No learner answers are saved by this presentation."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩個加數同號。",
+    "en": "The two addends have the same sign."
+   },
+   "questionId": "g7-rational-operations:prior:same-negative-signs"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先判斷符號，再算數值。",
+    "en": "Determine the sign before the magnitude."
+   },
+   "questionId": "g7-rational-operations:prior:divide-by-negative"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "比較 $-3^2$ 和 $(-3)^2$。指數各作用在哪裏？",
+    "en": "Compare $-3^2$ and $(-3)^2$. What is being squared?"
+   },
+   "steps": [
+    {
+     "zh": "前者先平方 3 再取相反數，得 −9。後者把 −3 平方，得 9。",
+     "en": "The first negates the square of 3 and gives −9. The second squares −3 and gives 9."
+    }
+   ],
+   "notes": {
+    "zh": "比較 −3² 與（−3）²：先預測符號，再計算，說明指數作用於哪一部分。",
+    "en": "Compare −3² and (−3)². Predict each sign, calculate, then explain which part the exponent acts on."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先計算 −4＋7。",
+    "en": "First add −4 and 7."
+   },
+   "questionId": "g7-rational-operations:worked:subtract-negative"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "括號內整個數是乘方的底數。",
+    "en": "The brackets belong to the base of the power."
+   },
+   "questionId": "g7-rational-operations:guided:power-before-product"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出被減去數的相反數。",
+    "en": "Find the opposite of the subtracted number."
+   },
+   "questionId": "g7-rational-operations:independent:negative-subtraction"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "數清楚負因數的個數。",
+    "en": "Count the negative factors, not the written minus characters elsewhere."
+   },
+   "questionId": "g7-rational-operations:independent:three-negative-factors"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "相減前先統一分母。",
+    "en": "The denominators must match before subtraction."
+   },
+   "questionId": "g7-rational-operations:independent:fraction-subtraction"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把小數點放在第一個非零數字後。",
+    "en": "Put the decimal point after the first nonzero digit."
+   },
+   "questionId": "g7-rational-operations:independent:scientific-six-digits"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "把兩個指數都改成 3，兩個結果相同。",
+    "en": "With both exponents changed to 3, the values match."
+   },
+   "steps": [
+    {
+     "zh": "三個負因數相乘仍為負，兩式都得 −27。",
+     "en": "Three negative factors give a negative product. Both values are −27."
+    }
+   ],
+   "notes": {
+    "zh": "成立 · 三個負因數相乘仍為負，兩式都得 −27。\n只有乘積有零因數。",
+    "en": "True · Three negative factors give a negative product. Both values are −27.\nOnly the product has a zero factor."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "判斷正確。 三個負因數相乘仍為負，兩式都得 −27。",
+      "en": "Correct. Three negative factors give a negative product. Both values are −27."
+     },
+     {
+      "zh": "再檢查條件。 三個負因數相乘仍為負，兩式都得 −27。",
+      "en": "Check the conditions again. Three negative factors give a negative product. Both values are −27."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "乘方先於前置負號計算。",
+    "en": "An exponent acts before a leading minus."
+   },
+   "questionId": "g7-rational-operations:exit:leading-minus-vs-base"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先處理括號及乘方。",
+    "en": "Start with the bracket and the power."
+   },
+   "questionId": "g7-rational-operations:exit:mixed-order"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只有乘積有零因數。",
+    "en": "Only the product has a zero factor."
+   },
+   "questionId": "g7-rational-operations:supplement:zero-product"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "相除的兩個數同號。",
+    "en": "The two division operands have the same sign."
+   },
+   "questionId": "g7-rational-operations:supplement:division-then-subtract"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把小數點放在第一個非零數字後。",
+    "en": "Put the decimal point after the first nonzero digit."
+   },
+   "questionId": "g7-rational-operations:supplement:scientific-seven-digits"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "小數點後兩位即百分位。",
+    "en": "Two decimal places means the hundredths place."
+   },
+   "questionId": "g7-rational-operations:supplement:round-hundredth"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先乘後減。",
+    "en": "Multiply before subtracting."
+   },
+   "questionId": "g7-rational-operations:extension:fraction-product-sign"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先檢查除數是否容許。",
+    "en": "Check whether the divisor is allowed."
+   },
+   "questionId": "g7-rational-operations:extension:division-by-zero"
+  }
+ ]
+}

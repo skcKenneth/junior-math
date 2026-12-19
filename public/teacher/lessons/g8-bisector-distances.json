@@ -1,0 +1,1279 @@
+{
+ "id": "g8-bisector-distances",
+ "chapter": "g8-12",
+ "kind": "pack",
+ "title": {
+  "zh": "角平分線：垂直距離與正向證明",
+  "en": "Angle bisectors: perpendicular distances and the forward proof"
+ },
+ "path": "teaching/classroom-packs/g8-bisector-distances/",
+ "count": 16,
+ "summary": {
+  "zh": "分清垂直距離與斜線段，練習等距計算，再逐步減少 AAS 證明支架。",
+  "en": "Distinguish distance from an oblique segment, practise equal lengths, and fade an AAS proof scaffold."
+ },
+ "questions": [
+  {
+   "id": "g8-bisector-distances:worked:forward-model",
+   "number": 1,
+   "lessonId": "g8-bisector-distances",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "OP 平分 ∠AOB，P 在角內，PM⊥OA、PN⊥OB。用全等三角形證明 PM=PN。",
+    "en": "OP bisects ∠AOB. P is inside the angle, PM⊥OA and PN⊥OB. Prove PM=PN using congruent triangles."
+   },
+   "answer": {
+    "zh": "△OPM≅△OPN（AAS），所以 PM=PN。",
+    "en": "△OPM≅△OPN by AAS, so PM=PN."
+   },
+   "steps": [
+    {
+     "zh": "∠OMP=∠ONP=90°，因為兩線段分別垂直於角的兩邊。",
+     "en": "∠OMP=∠ONP=90° because the two segments are perpendicular to the sides."
+    },
+    {
+     "zh": "∠MOP=∠PON，由角平分線的定義。",
+     "en": "∠MOP=∠PON by the definition of an angle bisector."
+    },
+    {
+     "zh": "OP=OP，為公共邊，且在兩個三角形中均為直角的對邊。",
+     "en": "OP=OP, the common side. It is opposite the right angle in each triangle."
+    },
+    {
+     "zh": "所以 △OPM≅△OPN（AAS）。",
+     "en": "Therefore △OPM≅△OPN by AAS."
+    },
+    {
+     "zh": "因此 PM=PN，因為全等三角形的對應邊相等。",
+     "en": "Hence PM=PN, since corresponding sides of congruent triangles are equal."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較 △OPM 和 △OPN，先標出兩個直角。",
+     "en": "Compare △OPM and △OPN; mark the two right angles."
+    },
+    {
+     "zh": "找出 O 點的一組等角及公共邊 OP。",
+     "en": "Find the equal angles at O and the common side OP."
+    },
+    {
+     "zh": "用兩組等角及 OP 判定 AAS 全等，再找對應邊。",
+     "en": "Use the two angle pairs and OP for AAS, then identify the corresponding sides."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出兩個直角及垂直的理由。",
+     "en": "State the right angles and their perpendicular-line reason."
+    },
+    {
+     "zh": "寫出頂點等角及公共邊。",
+     "en": "State the equal vertex angles and the common side."
+    },
+    {
+     "zh": "使用有效全等判定，沒有先假設待證結論。",
+     "en": "Use a valid congruence criterion without assuming the conclusion."
+    },
+    {
+     "zh": "全等式頂點對應正確，並推出距離相等。",
+     "en": "Keep vertex correspondence consistent and deduce equal distances."
+    },
+    {
+     "zh": "其他證法若條件完整、推論有據，亦接受。",
+     "en": "Accept another complete proof if every condition and deduction is justified."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTcuODE3MTIzMjQ4MDA1MTUsMTMwLjIwMDEyMDg4ODE1NDU0IEEzNiwzNiAwIDAsMSAxMDEsMTQ1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTEwNywxNDUgQTQyLDQyIDAgMCwxIDEwMy4yODY2NDM3ODkzMzkzNCwxNjIuMjY2NTI1NjMwNDg2MzciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDEwMi42NzcxMzczNjA4NTIzMyBMMTYzLjM2ODUzMjg3NTMyODU1LDExMi43MDQ1OTE2ODY2MzE2OSBMMTczLjM5NTk4NzIwMTEwNzksMTA4LjE4MjQwNjQwMjQ1NjY4IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDE4Ny4zMjI4NjI2MzkxNDc2NyBMMTYzLjM2ODUzMjg3NTMyODU1LDE3Ny4yOTU0MDgzMTMzNjgzIEwxNzMuMzk1OTg3MjAxMTA3OSwxODEuODE3NTkzNTk3NTQzMzIiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik05Ny44MTcxMjMyNDgwMDUxNSwxMzAuMjAwMTIwODg4MTU0NTQgQTM2LDM2IDAgMCwxIDEwMSwxNDUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTA3LDE0NSBBNDIsNDIgMCAwLDEgMTAzLjI4NjY0Mzc4OTMzOTM0LDE2Mi4yNjY1MjU2MzA0ODYzNyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIyNjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9Ijk4LjE1NDk1MjA3NjY3NzMyIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSIxOTEuODQ1MDQ3OTIzMzIyNjgiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iOTEuMTU0OTUyMDc2Njc3MzIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iMTg0Ljg0NTA0NzkyMzMyMjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk48L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-bisector-distances:guided:forward-fill",
+   "number": 2,
+   "lessonId": "g8-bisector-distances",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "OP 平分 ∠AOB，P 在角內，PM⊥OA、PN⊥OB。完成證明表，不可把 PM=PN 當作證明的已知。\n∠OMP=∠___=90°，因為___。\n∠MOP=∠___，因為___。\n___=___ 為公共邊，所以 △OPM≅△OPN（___）。\n所以 ___=___，理由是___。",
+    "en": "OP bisects ∠AOB, P is inside the angle, PM⊥OA and PN⊥OB. Complete the proof table without using PM=PN as an input.\n∠OMP=∠___=90° because ___.\n∠MOP=∠___ because ___.\n___=___ is common, so △OPM≅△OPN by ___.\nTherefore ___=___, by ___."
+   },
+   "answer": {
+    "zh": "∠OMP、∠ONP 是直角；∠MOP=∠PON；OP=OP；AAS；PM=PN。",
+    "en": "Right angles OMP and ONP; ∠MOP=∠PON; OP=OP; AAS; PM=PN."
+   },
+   "steps": [
+    {
+     "zh": "∠OMP=∠ONP=90°，因為兩線段分別垂直於角的兩邊。",
+     "en": "∠OMP=∠ONP=90° because the two segments are perpendicular to the sides."
+    },
+    {
+     "zh": "∠MOP=∠PON，由角平分線的定義。",
+     "en": "∠MOP=∠PON by the definition of an angle bisector."
+    },
+    {
+     "zh": "OP=OP，為公共邊，且在兩個三角形中均為直角的對邊。",
+     "en": "OP=OP, the common side. It is opposite the right angle in each triangle."
+    },
+    {
+     "zh": "所以 △OPM≅△OPN（AAS）。",
+     "en": "Therefore △OPM≅△OPN by AAS."
+    },
+    {
+     "zh": "因此 PM=PN，因為全等三角形的對應邊相等。",
+     "en": "Hence PM=PN, since corresponding sides of congruent triangles are equal."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較 △OPM 和 △OPN，先標出兩個直角。",
+     "en": "Compare △OPM and △OPN; mark the two right angles."
+    },
+    {
+     "zh": "找出 O 點的一組等角及公共邊 OP。",
+     "en": "Find the equal angles at O and the common side OP."
+    },
+    {
+     "zh": "用兩組等角及 OP 判定 AAS 全等，再找對應邊。",
+     "en": "Use the two angle pairs and OP for AAS, then identify the corresponding sides."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出兩個直角及垂直的理由。",
+     "en": "State the right angles and their perpendicular-line reason."
+    },
+    {
+     "zh": "寫出頂點等角及公共邊。",
+     "en": "State the equal vertex angles and the common side."
+    },
+    {
+     "zh": "使用有效全等判定，沒有先假設待證結論。",
+     "en": "Use a valid congruence criterion without assuming the conclusion."
+    },
+    {
+     "zh": "全等式頂點對應正確，並推出距離相等。",
+     "en": "Keep vertex correspondence consistent and deduce equal distances."
+    },
+    {
+     "zh": "其他證法若條件完整、推論有據，亦接受。",
+     "en": "Accept another complete proof if every condition and deduction is justified."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTcuODE3MTIzMjQ4MDA1MTUsMTMwLjIwMDEyMDg4ODE1NDU0IEEzNiwzNiAwIDAsMSAxMDEsMTQ1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTEwNywxNDUgQTQyLDQyIDAgMCwxIDEwMy4yODY2NDM3ODkzMzkzNCwxNjIuMjY2NTI1NjMwNDg2MzciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDEwMi42NzcxMzczNjA4NTIzMyBMMTYzLjM2ODUzMjg3NTMyODU1LDExMi43MDQ1OTE2ODY2MzE2OSBMMTczLjM5NTk4NzIwMTEwNzksMTA4LjE4MjQwNjQwMjQ1NjY4IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDE4Ny4zMjI4NjI2MzkxNDc2NyBMMTYzLjM2ODUzMjg3NTMyODU1LDE3Ny4yOTU0MDgzMTMzNjgzIEwxNzMuMzk1OTg3MjAxMTA3OSwxODEuODE3NTkzNTk3NTQzMzIiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik05Ny44MTcxMjMyNDgwMDUxNSwxMzAuMjAwMTIwODg4MTU0NTQgQTM2LDM2IDAgMCwxIDEwMSwxNDUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTA3LDE0NSBBNDIsNDIgMCAwLDEgMTAzLjI4NjY0Mzc4OTMzOTM0LDE2Mi4yNjY1MjU2MzA0ODYzNyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIyNjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9Ijk4LjE1NDk1MjA3NjY3NzMyIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSIxOTEuODQ1MDQ3OTIzMzIyNjgiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iOTEuMTU0OTUyMDc2Njc3MzIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iMTg0Ljg0NTA0NzkyMzMyMjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk48L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-bisector-distances:prior:distance-segment",
+   "number": 3,
+   "lessonId": "g8-bisector-distances",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "M、Q 在 OA 上，PM⊥OA，而 PQ 是斜線段。哪條線段表示 P 到 OA 的距離？\nA. PQ\nB. OM\nC. PM\nD. OP",
+    "en": "M,Q lie on OA. PM⊥OA, while PQ is oblique. Which segment measures the distance from P to OA?\nA. PQ\nB. OM\nC. PM\nD. OP"
+   },
+   "answer": {
+    "zh": "C. PM：由該點到這一邊的垂線段。",
+    "en": "C. PM: the perpendicular segment from the point to the side."
+   },
+   "steps": [
+    {
+     "zh": "點到直線的距離是垂線段長。",
+     "en": "Distance from a point to a line means the perpendicular length."
+    },
+    {
+     "zh": "PM 垂直 OA；OP 連到頂點，PQ 則是斜線段。",
+     "en": "PM is perpendicular to OA; OP ends at the vertex and PQ is oblique."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找垂足的直角記號。",
+     "en": "Look for the right-angle mark at the foot."
+    },
+    {
+     "zh": "端點在 OA 上，不代表線段必定垂直。",
+     "en": "A segment ending on OA is not automatically perpendicular."
+    },
+    {
+     "zh": "PM⊥OA 指出所求距離。",
+     "en": "The condition PM⊥OA identifies the required distance."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選 PM，並說明垂直條件。",
+     "en": "Select PM and explain the perpendicular condition."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjI4MCIgeTI9IjQ4LjAzOTIxNTY4NjI3NDUyIiBjbGFzcz0ic2xhbnRlZCI+PC9saW5lPjxwYXRoIGQ9Ik0xNTguODQ2MzQ3NTkxMTUzNTUsMTAyLjY3NzEzNzM2MDg1MjMzIEwxNjMuMzY4NTMyODc1MzI4NTUsMTEyLjcwNDU5MTY4NjYzMTY5IEwxNzMuMzk1OTg3MjAxMTA3OSwxMDguMTgyNDA2NDAyNDU2NjgiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNTguODQ2MzQ3NTkxMTUzNTUsMTg3LjMyMjg2MjYzOTE0NzY3IEwxNjMuMzY4NTMyODc1MzI4NTUsMTc3LjI5NTQwODMxMzM2ODMgTDE3My4zOTU5ODcyMDExMDc5LDE4MS44MTc1OTM1OTc1NDMzMiIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTk3LjgxNzEyMzI0ODAwNTE1LDEzMC4yMDAxMjA4ODgxNTQ1NCBBMzYsMzYgMCAwLDEgMTAxLDE0NSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xMDcsMTQ1IEE0Miw0MiAwIDAsMSAxMDMuMjg2NjQzNzg5MzM5MzQsMTYyLjI2NjUyNTYzMDQ4NjM3IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNjUiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjI2MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iOTguMTU0OTUyMDc2Njc3MzIiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9IjE5MS44NDUwNDc5MjMzMjI2OCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI4MCIgY3k9IjQ4LjAzOTIxNTY4NjI3NDUyIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjx0ZXh0IHg9IjI4NyIgeT0iNDEuMDM5MjE1Njg2Mjc0NTIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UTwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMjgwIiB5Mj0iNDguMDM5MjE1Njg2Mjc0NTIiIGNsYXNzPSJzbGFudGVkIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTcuODE3MTIzMjQ4MDA1MTUsMTMwLjIwMDEyMDg4ODE1NDU0IEEzNiwzNiAwIDAsMSAxMDEsMTQ1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTEwNywxNDUgQTQyLDQyIDAgMCwxIDEwMy4yODY2NDM3ODkzMzkzNCwxNjIuMjY2NTI1NjMwNDg2MzciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjgwIiBjeT0iNDguMDM5MjE1Njg2Mjc0NTIiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iOTEuMTU0OTUyMDc2Njc3MzIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iMTg0Ljg0NTA0NzkyMzMyMjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk48L3RleHQ+PHRleHQgeD0iMjg3IiB5PSI0MS4wMzkyMTU2ODYyNzQ1MiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5RPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-bisector-distances:prior:bisected-angle",
+   "number": 4,
+   "lessonId": "g8-bisector-distances",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "OP 平分 ∠AOB=64°。求 ∠AOP。\nA. 64°\nB. 90°\nC. 128°\nD. 32°",
+    "en": "OP bisects ∠AOB=64°. Find ∠AOP.\nA. 64°\nB. 90°\nC. 128°\nD. 32°"
+   },
+   "answer": {
+    "zh": "D. 32°。",
+    "en": "D. 32°."
+   },
+   "steps": [
+    {
+     "zh": "平分後兩個角相等。",
+     "en": "The two parts have equal angles."
+    },
+    {
+     "zh": "64°÷2=32°。",
+     "en": "64°÷2=32°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "「平分」表示甚麼？",
+     "en": "What does “bisects” mean?"
+    },
+    {
+     "zh": "兩個相等的角合共 64°。",
+     "en": "The two equal parts add to 64°."
+    },
+    {
+     "zh": "用 64° 除以 2。",
+     "en": "Divide 64° by 2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "把整角除以二，並保留度數單位。",
+     "en": "Halve the whole angle and retain the degree unit."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTcuODE3MTIzMjQ4MDA1MTUsMTMwLjIwMDEyMDg4ODE1NDU0IEEzNiwzNiAwIDAsMSAxMDEsMTQ1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTEwNywxNDUgQTQyLDQyIDAgMCwxIDEwMy4yODY2NDM3ODkzMzkzNCwxNjIuMjY2NTI1NjMwNDg2MzciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDEwMi42NzcxMzczNjA4NTIzMyBMMTYzLjM2ODUzMjg3NTMyODU1LDExMi43MDQ1OTE2ODY2MzE2OSBMMTczLjM5NTk4NzIwMTEwNzksMTA4LjE4MjQwNjQwMjQ1NjY4IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDE4Ny4zMjI4NjI2MzkxNDc2NyBMMTYzLjM2ODUzMjg3NTMyODU1LDE3Ny4yOTU0MDgzMTMzNjgzIEwxNzMuMzk1OTg3MjAxMTA3OSwxODEuODE3NTkzNTk3NTQzMzIiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik05Ny44MTcxMjMyNDgwMDUxNSwxMzAuMjAwMTIwODg4MTU0NTQgQTM2LDM2IDAgMCwxIDEwMSwxNDUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTA3LDE0NSBBNDIsNDIgMCAwLDEgMTAzLjI4NjY0Mzc4OTMzOTM0LDE2Mi4yNjY1MjU2MzA0ODYzNyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIyNjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9Ijk4LjE1NDk1MjA3NjY3NzMyIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSIxOTEuODQ1MDQ3OTIzMzIyNjgiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iOTEuMTU0OTUyMDc2Njc3MzIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iMTg0Ljg0NTA0NzkyMzMyMjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk48L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-bisector-distances:independent:distance-decimal",
+   "number": 5,
+   "lessonId": "g8-bisector-distances",
+   "chapter": "g8-12",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "P 在 ∠AOB 的內角平分線上，PM⊥OA、PN⊥OB。若 PM=6.4 cm，求 PN 並寫出所用性質。",
+    "en": "P lies on the internal bisector of ∠AOB; PM⊥OA and PN⊥OB. If PM=6.4 cm, find PN and name the property."
+   },
+   "answer": {
+    "zh": "PN=6.4 cm，由角平分線的性質。",
+    "en": "PN=6.4 cm, by the angle-bisector property."
+   },
+   "steps": [
+    {
+     "zh": "兩者是同一點到兩邊的垂直距離。",
+     "en": "Both lengths are perpendicular distances from the same point."
+    },
+    {
+     "zh": "該點在平分線上，所以 PN=PM=6.4 cm。",
+     "en": "The point lies on the bisector, so PN=PM=6.4 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出由 P 作出的兩條垂線段。",
+     "en": "Identify the two perpendicular segments from P."
+    },
+    {
+     "zh": "角平分線性質使這兩條垂線段等長。",
+     "en": "The angle-bisector property equates their lengths."
+    },
+    {
+     "zh": "把已知長度 6.4 填到另一條垂線段。",
+     "en": "Transfer the given length 6.4 to the other perpendicular segment."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用垂線段長，沒有混用斜線段或到頂點的距離。",
+     "en": "Use perpendicular lengths, not an oblique segment or distance to the vertex."
+    },
+    {
+     "zh": "寫出數值、題目單位及所用性質。",
+     "en": "Give the value with the stated unit and name the property."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTcuODE3MTIzMjQ4MDA1MTUsMTMwLjIwMDEyMDg4ODE1NDU0IEEzNiwzNiAwIDAsMSAxMDEsMTQ1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTEwNywxNDUgQTQyLDQyIDAgMCwxIDEwMy4yODY2NDM3ODkzMzkzNCwxNjIuMjY2NTI1NjMwNDg2MzciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDEwMi42NzcxMzczNjA4NTIzMyBMMTYzLjM2ODUzMjg3NTMyODU1LDExMi43MDQ1OTE2ODY2MzE2OSBMMTczLjM5NTk4NzIwMTEwNzksMTA4LjE4MjQwNjQwMjQ1NjY4IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDE4Ny4zMjI4NjI2MzkxNDc2NyBMMTYzLjM2ODUzMjg3NTMyODU1LDE3Ny4yOTU0MDgzMTMzNjgzIEwxNzMuMzk1OTg3MjAxMTA3OSwxODEuODE3NTkzNTk3NTQzMzIiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik05Ny44MTcxMjMyNDgwMDUxNSwxMzAuMjAwMTIwODg4MTU0NTQgQTM2LDM2IDAgMCwxIDEwMSwxNDUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTA3LDE0NSBBNDIsNDIgMCAwLDEgMTAzLjI4NjY0Mzc4OTMzOTM0LDE2Mi4yNjY1MjU2MzA0ODYzNyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIyNjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9Ijk4LjE1NDk1MjA3NjY3NzMyIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSIxOTEuODQ1MDQ3OTIzMzIyNjgiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iOTEuMTU0OTUyMDc2Njc3MzIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iMTg0Ljg0NTA0NzkyMzMyMjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk48L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-bisector-distances:independent:angle-half",
+   "number": 6,
+   "lessonId": "g8-bisector-distances",
+   "chapter": "g8-12",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "OP 是 ∠AOB=74° 的內角平分線。求 ∠PON。",
+    "en": "OP is the internal bisector of ∠AOB=74°. Find ∠PON."
+   },
+   "answer": {
+    "zh": "∠PON=37°。",
+    "en": "∠PON=37°."
+   },
+   "steps": [
+    {
+     "zh": "∠AOP=∠PON，由平分線定義。",
+     "en": "∠AOP=∠PON by the definition of bisector."
+    },
+    {
+     "zh": "每個角為 74°÷2=37°。",
+     "en": "Each is 74°÷2=37°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "答案是角度，不是長度。",
+     "en": "The answer is an angle, not a length."
+    },
+    {
+     "zh": "整角分成兩個相等部分。",
+     "en": "The whole angle is divided into two equal parts."
+    },
+    {
+     "zh": "計算 74÷2。",
+     "en": "Calculate 74÷2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫 37° 及平分的理由。",
+     "en": "Give 37° with the bisector reason."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTcuODE3MTIzMjQ4MDA1MTUsMTMwLjIwMDEyMDg4ODE1NDU0IEEzNiwzNiAwIDAsMSAxMDEsMTQ1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTEwNywxNDUgQTQyLDQyIDAgMCwxIDEwMy4yODY2NDM3ODkzMzkzNCwxNjIuMjY2NTI1NjMwNDg2MzciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDEwMi42NzcxMzczNjA4NTIzMyBMMTYzLjM2ODUzMjg3NTMyODU1LDExMi43MDQ1OTE2ODY2MzE2OSBMMTczLjM5NTk4NzIwMTEwNzksMTA4LjE4MjQwNjQwMjQ1NjY4IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDE4Ny4zMjI4NjI2MzkxNDc2NyBMMTYzLjM2ODUzMjg3NTMyODU1LDE3Ny4yOTU0MDgzMTMzNjgzIEwxNzMuMzk1OTg3MjAxMTA3OSwxODEuODE3NTkzNTk3NTQzMzIiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik05Ny44MTcxMjMyNDgwMDUxNSwxMzAuMjAwMTIwODg4MTU0NTQgQTM2LDM2IDAgMCwxIDEwMSwxNDUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTA3LDE0NSBBNDIsNDIgMCAwLDEgMTAzLjI4NjY0Mzc4OTMzOTM0LDE2Mi4yNjY1MjU2MzA0ODYzNyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIyNjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9Ijk4LjE1NDk1MjA3NjY3NzMyIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSIxOTEuODQ1MDQ3OTIzMzIyNjgiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iOTEuMTU0OTUyMDc2Njc3MzIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iMTg0Ljg0NTA0NzkyMzMyMjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk48L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-bisector-distances:independent:equal-expressions",
+   "number": 7,
+   "lessonId": "g8-bisector-distances",
+   "chapter": "g8-12",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "P 在內角平分線上，PM⊥OA、PN⊥OB。PM=2x+1 cm，PN=3x−2 cm。求 x，並檢查兩個長度均為正。\n$2x+1=3x-2$",
+    "en": "P lies on the internal bisector; PM⊥OA and PN⊥OB. PM=2x+1 cm and PN=3x−2 cm. Find x and check that both lengths are positive.\n$2x+1=3x-2$"
+   },
+   "answer": {
+    "zh": "x=3；兩條線段均長 7 cm。",
+    "en": "x=3; both lengths are 7 cm."
+   },
+   "steps": [
+    {
+     "zh": "由性質得 PM=PN，即 2x+1=3x−2。",
+     "en": "Set PM=PN by the property: 2x+1=3x−2."
+    },
+    {
+     "zh": "兩邊減 2x，再加 2，得 x=3。",
+     "en": "Subtract 2x and add 2: x=3."
+    },
+    {
+     "zh": "代入得 2×3+1=3×3−2=7>0。",
+     "en": "Substitution gives 2×3+1=3×3−2=7>0."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先寫幾何等量關係。",
+     "en": "First write a geometric equality."
+    },
+    {
+     "zh": "兩條垂線段等長，因此把兩個代數式列成方程。",
+     "en": "The perpendicular lengths are equal, so equate the expressions."
+    },
+    {
+     "zh": "解 2x+1=3x−2，再代回兩個長度。",
+     "en": "Solve 2x+1=3x−2, then substitute x into both lengths."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以垂直距離相等說明方程。",
+     "en": "Justify the equation using perpendicular distances."
+    },
+    {
+     "zh": "解得 x=3，並核對兩長度均為 7 cm。",
+     "en": "Solve x=3 and verify both lengths are 7 cm."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTcuODE3MTIzMjQ4MDA1MTUsMTMwLjIwMDEyMDg4ODE1NDU0IEEzNiwzNiAwIDAsMSAxMDEsMTQ1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTEwNywxNDUgQTQyLDQyIDAgMCwxIDEwMy4yODY2NDM3ODkzMzkzNCwxNjIuMjY2NTI1NjMwNDg2MzciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDEwMi42NzcxMzczNjA4NTIzMyBMMTYzLjM2ODUzMjg3NTMyODU1LDExMi43MDQ1OTE2ODY2MzE2OSBMMTczLjM5NTk4NzIwMTEwNzksMTA4LjE4MjQwNjQwMjQ1NjY4IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDE4Ny4zMjI4NjI2MzkxNDc2NyBMMTYzLjM2ODUzMjg3NTMyODU1LDE3Ny4yOTU0MDgzMTMzNjgzIEwxNzMuMzk1OTg3MjAxMTA3OSwxODEuODE3NTkzNTk3NTQzMzIiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik05Ny44MTcxMjMyNDgwMDUxNSwxMzAuMjAwMTIwODg4MTU0NTQgQTM2LDM2IDAgMCwxIDEwMSwxNDUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTA3LDE0NSBBNDIsNDIgMCAwLDEgMTAzLjI4NjY0Mzc4OTMzOTM0LDE2Mi4yNjY1MjU2MzA0ODYzNyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIyNjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9Ijk4LjE1NDk1MjA3NjY3NzMyIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSIxOTEuODQ1MDQ3OTIzMzIyNjgiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iOTEuMTU0OTUyMDc2Njc3MzIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iMTg0Ljg0NTA0NzkyMzMyMjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk48L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-bisector-distances:independent:renamed-forward",
+   "number": 8,
+   "lessonId": "g8-bisector-distances",
+   "chapter": "g8-12",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "ST 平分 ∠CSD，T 在角內，TH⊥SC、TK⊥SD。自行選取三角形，證明 TH=TK。",
+    "en": "ST bisects ∠CSD and T is inside the angle. TH⊥SC and TK⊥SD. Prove TH=TK; choose the triangles yourself."
+   },
+   "answer": {
+    "zh": "△STH≅△STK（AAS），所以 TH=TK。",
+    "en": "△STH≅△STK by AAS; hence TH=TK."
+   },
+   "steps": [
+    {
+     "zh": "∠SHT=∠SKT=90°，因為兩線段分別垂直於角的兩邊。",
+     "en": "∠SHT=∠SKT=90° because the two segments are perpendicular to the sides."
+    },
+    {
+     "zh": "∠HST=∠TSK，由角平分線的定義。",
+     "en": "∠HST=∠TSK by the definition of an angle bisector."
+    },
+    {
+     "zh": "ST=ST，為公共邊，且在兩個三角形中均為直角的對邊。",
+     "en": "ST=ST, the common side. It is opposite the right angle in each triangle."
+    },
+    {
+     "zh": "所以 △STH≅△STK（AAS）。",
+     "en": "Therefore △STH≅△STK by AAS."
+    },
+    {
+     "zh": "因此 TH=TK，因為全等三角形的對應邊相等。",
+     "en": "Hence TH=TK, since corresponding sides of congruent triangles are equal."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較 △STH 和 △STK，先標出兩個直角。",
+     "en": "Compare △STH and △STK; mark the two right angles."
+    },
+    {
+     "zh": "找出 S 點的一組等角及公共邊 ST。",
+     "en": "Find the equal angles at S and the common side ST."
+    },
+    {
+     "zh": "用兩組等角及 ST 判定 AAS 全等，再找對應邊。",
+     "en": "Use the two angle pairs and ST for AAS, then identify the corresponding sides."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出兩個直角及垂直的理由。",
+     "en": "State the right angles and their perpendicular-line reason."
+    },
+    {
+     "zh": "寫出頂點等角及公共邊。",
+     "en": "State the equal vertex angles and the common side."
+    },
+    {
+     "zh": "使用有效全等判定，沒有先假設待證結論。",
+     "en": "Use a valid congruence criterion without assuming the conclusion."
+    },
+    {
+     "zh": "全等式頂點對應正確，並推出距離相等。",
+     "en": "Keep vertex correspondence consistent and deduce equal distances."
+    },
+    {
+     "zh": "其他證法若條件完整、推論有據，亦接受。",
+     "en": "Accept another complete proof if every condition and deduction is justified."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI3NC4xMDIwMTgxNzkxNTE1NyIgeTE9Ijk4LjE3NDE3NTgyMzAxMSIgeDI9IjM1My42MTM2NTkzMzY1MTIyIiB5Mj0iODcuMDcyNzEzODY4ODg4MDIiPjwvbGluZT48bGluZSB4MT0iNzQuMTAyMDE4MTc5MTUxNTciIHkxPSI5OC4xNzQxNzU4MjMwMTEiIHgyPSIyNjcuNDU0MTQyODUwODUyNDYiIHkyPSIzMDAuMzI1MDAwNDE5MjQ5MTQiPjwvbGluZT48bGluZSB4MT0iNzQuMTAyMDE4MTc5MTUxNTciIHkxPSI5OC4xNzQxNzU4MjMwMTEiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTg3Ljk2MDU5NDA0OTk2MTQzIiB5Mj0iOTMuNjUyMDE0ODAzMzYwMjYiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNTIuODYzNjY2NDA4MDM5MzQiIHkyPSIxODAuNTE5OTU5MDA1MTg0NjYiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxwYXRoIGQ9Ik0xNzYuOTY5MjU5ODcyNTkyNTQsOTQuMDg4NTYxNDgwNTkyOTkgTDE3Ny40MDU4MDY1NDk4MjUzLDEwNS4wNzk4OTU2NTc5NjE4NiBMMTg4LjM5NzE0MDcyNzE5NDE3LDEwNC42NDMzNDg5ODA3MjkxMyIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE0NS4yNjA0MTMwNzg4NzExOCwxNzIuNTcwNzExMzE2NzI0MiBMMTUzLjIwOTY2MDc2NzMzMTYzLDE2NC45Njc0NTc5ODc1NTYwNiBMMTYwLjgxMjkxNDA5NjQ5OTc4LDE3Mi45MTY3MDU2NzYwMTY1IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTEwLjA3MzY1NzMwNTA4NjA2LDk2Ljc0NTQ3NzYwNjYxMjk4IEEzNiwzNiAwIDAsMSAxMDcuNDgwNjM2OTQzNTU1OTIsMTExLjY2MDAxMzE4NTk4MzgzIiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTExMy4wNDM3NDAwNzA5NTY2NCwxMTMuOTA3NjUyNzQ2NDc5MyBBNDIsNDIgMCAwLDEgMTAzLjEzMjYyMTc5OTYxMTc0LDEyOC41MjU4NDg4MTUzMTQ0OCIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9Ijc0LjEwMjAxODE3OTE1MTU3IiBjeT0iOTguMTc0MTc1ODIzMDExIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzUzLjYxMzY1OTMzNjUxMjIiIGN5PSI4Ny4wNzI3MTM4Njg4ODgwMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI2Ny40NTQxNDI4NTA4NTI0NiIgY3k9IjMwMC4zMjUwMDA0MTkyNDkxNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE4Ny45NjA1OTQwNDk5NjE0MyIgY3k9IjkzLjY1MjAxNDgwMzM2MDI2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTUyLjg2MzY2NjQwODAzOTM0IiBjeT0iMTgwLjUxOTk1OTAwNTE4NDY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iODEuMTAyMDE4MTc5MTUxNTciIHk9IjkxLjE3NDE3NTgyMzAxMSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5TPC90ZXh0Pjx0ZXh0IHg9IjM2MC42MTM2NTkzMzY1MTIyIiB5PSI4MC4wNzI3MTM4Njg4ODgwMiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjI3NC40NTQxNDI4NTA4NTI0NiIgeT0iMjkzLjMyNTAwMDQxOTI0OTE0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+VDwvdGV4dD48dGV4dCB4PSIxOTQuOTYwNTk0MDQ5OTYxNDMiIHk9Ijg2LjY1MjAxNDgwMzM2MDI2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkg8L3RleHQ+PHRleHQgeD0iMTU5Ljg2MzY2NjQwODAzOTM0IiB5PSIxNzMuNTE5OTU5MDA1MTg0NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+SzwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9Ijc0LjEwMjAxODE3OTE1MTU3IiB5MT0iOTguMTc0MTc1ODIzMDExIiB4Mj0iMzUzLjYxMzY1OTMzNjUxMjIiIHkyPSI4Ny4wNzI3MTM4Njg4ODgwMiI+PC9saW5lPjxsaW5lIHgxPSI3NC4xMDIwMTgxNzkxNTE1NyIgeTE9Ijk4LjE3NDE3NTgyMzAxMSIgeDI9IjI2Ny40NTQxNDI4NTA4NTI0NiIgeTI9IjMwMC4zMjUwMDA0MTkyNDkxNCI+PC9saW5lPjxsaW5lIHgxPSI3NC4xMDIwMTgxNzkxNTE1NyIgeTE9Ijk4LjE3NDE3NTgyMzAxMSIgeDI9IjE5MCIgeTI9IjE0NSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxODcuOTYwNTk0MDQ5OTYxNDMiIHkyPSI5My42NTIwMTQ4MDMzNjAyNiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE1Mi44NjM2NjY0MDgwMzkzNCIgeTI9IjE4MC41MTk5NTkwMDUxODQ2NiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PHBhdGggZD0iTTE3Ni45NjkyNTk4NzI1OTI1NCw5NC4wODg1NjE0ODA1OTI5OSBMMTc3LjQwNTgwNjU0OTgyNTMsMTA1LjA3OTg5NTY1Nzk2MTg2IEwxODguMzk3MTQwNzI3MTk0MTcsMTA0LjY0MzM0ODk4MDcyOTEzIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTQ1LjI2MDQxMzA3ODg3MTE4LDE3Mi41NzA3MTEzMTY3MjQyIEwxNTMuMjA5NjYwNzY3MzMxNjMsMTY0Ljk2NzQ1Nzk4NzU1NjA2IEwxNjAuODEyOTE0MDk2NDk5NzgsMTcyLjkxNjcwNTY3NjAxNjUiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xMTAuMDczNjU3MzA1MDg2MDYsOTYuNzQ1NDc3NjA2NjEyOTggQTM2LDM2IDAgMCwxIDEwNy40ODA2MzY5NDM1NTU5MiwxMTEuNjYwMDEzMTg1OTgzODMiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTEzLjA0Mzc0MDA3MDk1NjY0LDExMy45MDc2NTI3NDY0NzkzIEE0Miw0MiAwIDAsMSAxMDMuMTMyNjIxNzk5NjExNzQsMTI4LjUyNTg0ODgxNTMxNDQ4IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNzQuMTAyMDE4MTc5MTUxNTciIGN5PSI5OC4xNzQxNzU4MjMwMTEiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzNTMuNjEzNjU5MzM2NTEyMiIgY3k9Ijg3LjA3MjcxMzg2ODg4ODAyIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjY3LjQ1NDE0Mjg1MDg1MjQ2IiBjeT0iMzAwLjMyNTAwMDQxOTI0OTE0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTg3Ljk2MDU5NDA0OTk2MTQzIiBjeT0iOTMuNjUyMDE0ODAzMzYwMjYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNTIuODYzNjY2NDA4MDM5MzQiIGN5PSIxODAuNTE5OTU5MDA1MTg0NjYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI4MS4xMDIwMTgxNzkxNTE1NyIgeT0iOTEuMTc0MTc1ODIzMDExIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlM8L3RleHQ+PHRleHQgeD0iMzYwLjYxMzY1OTMzNjUxMjIiIHk9IjgwLjA3MjcxMzg2ODg4ODAyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMjc0LjQ1NDE0Mjg1MDg1MjQ2IiB5PSIyOTMuMzI1MDAwNDE5MjQ5MTQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5UPC90ZXh0Pjx0ZXh0IHg9IjE5NC45NjA1OTQwNDk5NjE0MyIgeT0iODYuNjUyMDE0ODAzMzYwMjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+SDwvdGV4dD48dGV4dCB4PSIxNTkuODYzNjY2NDA4MDM5MzQiIHk9IjE3My41MTk5NTkwMDUxODQ2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5LPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-bisector-distances:exit:oblique-warning",
+   "number": 9,
+   "lessonId": "g8-bisector-distances",
+   "chapter": "g8-12",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "P 在角平分線上，PN⊥OB。有人給出 PQ=3 cm，Q 在 OA 上，但 PQ 不垂直 OA。是否必有 PN=3 cm？說明理由。",
+    "en": "P lies on the angle bisector and PN⊥OB. Someone gives PQ=3 cm, where Q lies on OA but PQ is not perpendicular to OA. Must PN=3 cm? Explain."
+   },
+   "answer": {
+    "zh": "不一定。PQ 是斜線段，不表示到 OA 的距離；性質只比較垂直距離。",
+    "en": "No. PQ is oblique and does not measure the distance to OA. The property equates perpendicular distances only."
+   },
+   "steps": [
+    {
+     "zh": "應用性質前，先核對給出的長度代表甚麼。",
+     "en": "Check the meaning of the given length before applying the property."
+    },
+    {
+     "zh": "PQ 不是垂直距離，所以不能用它的長度這樣決定 PN。",
+     "en": "PQ is not a perpendicular distance, so its length cannot determine PN this way."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "與前面題目相比，哪個條件改變了？",
+     "en": "Which condition was changed from the earlier questions?"
+    },
+    {
+     "zh": "定理使用到每一邊的垂線段。",
+     "en": "The theorem uses a perpendicular segment to each side."
+    },
+    {
+     "zh": "PQ 是斜線段，不能用它代替 PM。",
+     "en": "PQ is oblique; do not replace PM by PQ."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "指出不能推出，並說明欠缺垂直條件。",
+     "en": "Reject the conclusion and identify the missing perpendicular condition."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjI4MCIgeTI9IjQ4LjAzOTIxNTY4NjI3NDUyIiBjbGFzcz0ic2xhbnRlZCI+PC9saW5lPjxwYXRoIGQ9Ik0xNTguODQ2MzQ3NTkxMTUzNTUsMTAyLjY3NzEzNzM2MDg1MjMzIEwxNjMuMzY4NTMyODc1MzI4NTUsMTEyLjcwNDU5MTY4NjYzMTY5IEwxNzMuMzk1OTg3MjAxMTA3OSwxMDguMTgyNDA2NDAyNDU2NjgiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNTguODQ2MzQ3NTkxMTUzNTUsMTg3LjMyMjg2MjYzOTE0NzY3IEwxNjMuMzY4NTMyODc1MzI4NTUsMTc3LjI5NTQwODMxMzM2ODMgTDE3My4zOTU5ODcyMDExMDc5LDE4MS44MTc1OTM1OTc1NDMzMiIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTk3LjgxNzEyMzI0ODAwNTE1LDEzMC4yMDAxMjA4ODgxNTQ1NCBBMzYsMzYgMCAwLDEgMTAxLDE0NSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xMDcsMTQ1IEE0Miw0MiAwIDAsMSAxMDMuMjg2NjQzNzg5MzM5MzQsMTYyLjI2NjUyNTYzMDQ4NjM3IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNjUiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjI2MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iOTguMTU0OTUyMDc2Njc3MzIiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9IjE5MS44NDUwNDc5MjMzMjI2OCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI4MCIgY3k9IjQ4LjAzOTIxNTY4NjI3NDUyIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjx0ZXh0IHg9IjI4NyIgeT0iNDEuMDM5MjE1Njg2Mjc0NTIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UTwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMjgwIiB5Mj0iNDguMDM5MjE1Njg2Mjc0NTIiIGNsYXNzPSJzbGFudGVkIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTcuODE3MTIzMjQ4MDA1MTUsMTMwLjIwMDEyMDg4ODE1NDU0IEEzNiwzNiAwIDAsMSAxMDEsMTQ1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTEwNywxNDUgQTQyLDQyIDAgMCwxIDEwMy4yODY2NDM3ODkzMzkzNCwxNjIuMjY2NTI1NjMwNDg2MzciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjgwIiBjeT0iNDguMDM5MjE1Njg2Mjc0NTIiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iOTEuMTU0OTUyMDc2Njc3MzIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iMTg0Ljg0NTA0NzkyMzMyMjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk48L3RleHQ+PHRleHQgeD0iMjg3IiB5PSI0MS4wMzkyMTU2ODYyNzQ1MiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5RPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-bisector-distances:exit:distance-in-context",
+   "number": 10,
+   "lessonId": "g8-bisector-distances",
+   "chapter": "g8-12",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "燈 P 在兩條直路所成角的內部，並位於內角平分線上。它到第一條路的最短距離為 9 m。求到第二條路的最短距離。",
+    "en": "A lamp P stands inside the angle formed by two straight paths, on their internal angle bisector. Its shortest distance to the first path is 9 m. Find its shortest distance to the second path."
+   },
+   "answer": {
+    "zh": "9 m；最短距離是垂直距離，而該點位於平分線上。",
+    "en": "9 m: shortest distances are perpendicular distances, and the point is on the bisector."
+   },
+   "steps": [
+    {
+     "zh": "把最短距離理解為垂線段長。",
+     "en": "Interpret each shortest distance as a perpendicular length."
+    },
+    {
+     "zh": "用角平分線性質得第二條路的距離亦為 9 m。",
+     "en": "Use the angle-bisector property to transfer 9 m to the second path."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出由 P 作出的兩條垂線段。",
+     "en": "Identify the two perpendicular segments from P."
+    },
+    {
+     "zh": "角平分線性質使這兩條垂線段等長。",
+     "en": "The angle-bisector property equates their lengths."
+    },
+    {
+     "zh": "把已知長度 9 填到另一條垂線段。",
+     "en": "Transfer the given length 9 to the other perpendicular segment."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用垂線段長，沒有混用斜線段或到頂點的距離。",
+     "en": "Use perpendicular lengths, not an oblique segment or distance to the vertex."
+    },
+    {
+     "zh": "寫出數值、題目單位及所用性質。",
+     "en": "Give the value with the stated unit and name the property."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTcuODE3MTIzMjQ4MDA1MTUsMTMwLjIwMDEyMDg4ODE1NDU0IEEzNiwzNiAwIDAsMSAxMDEsMTQ1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTEwNywxNDUgQTQyLDQyIDAgMCwxIDEwMy4yODY2NDM3ODkzMzkzNCwxNjIuMjY2NTI1NjMwNDg2MzciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDEwMi42NzcxMzczNjA4NTIzMyBMMTYzLjM2ODUzMjg3NTMyODU1LDExMi43MDQ1OTE2ODY2MzE2OSBMMTczLjM5NTk4NzIwMTEwNzksMTA4LjE4MjQwNjQwMjQ1NjY4IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDE4Ny4zMjI4NjI2MzkxNDc2NyBMMTYzLjM2ODUzMjg3NTMyODU1LDE3Ny4yOTU0MDgzMTMzNjgzIEwxNzMuMzk1OTg3MjAxMTA3OSwxODEuODE3NTkzNTk3NTQzMzIiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik05Ny44MTcxMjMyNDgwMDUxNSwxMzAuMjAwMTIwODg4MTU0NTQgQTM2LDM2IDAgMCwxIDEwMSwxNDUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTA3LDE0NSBBNDIsNDIgMCAwLDEgMTAzLjI4NjY0Mzc4OTMzOTM0LDE2Mi4yNjY1MjU2MzA0ODYzNyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIyNjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9Ijk4LjE1NDk1MjA3NjY3NzMyIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSIxOTEuODQ1MDQ3OTIzMzIyNjgiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iOTEuMTU0OTUyMDc2Njc3MzIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iMTg0Ljg0NTA0NzkyMzMyMjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk48L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-bisector-distances:supplement:distance-fraction",
+   "number": 11,
+   "lessonId": "g8-bisector-distances",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "P 在內角平分線上，PM⊥OA、PN⊥OB。PM=3.75 cm，求 PN。",
+    "en": "P lies on the internal bisector, with PM⊥OA and PN⊥OB. PM=3.75 cm. Find PN."
+   },
+   "answer": {
+    "zh": "PN=3.75 cm。",
+    "en": "PN=3.75 cm."
+   },
+   "steps": [
+    {
+     "zh": "PM、PN 是由 P 作出的垂直距離。",
+     "en": "PM and PN are the perpendicular distances from P."
+    },
+    {
+     "zh": "因此 PN=PM=3.75 cm。",
+     "en": "Hence PN=PM=3.75 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出由 P 作出的兩條垂線段。",
+     "en": "Identify the two perpendicular segments from P."
+    },
+    {
+     "zh": "角平分線性質使這兩條垂線段等長。",
+     "en": "The angle-bisector property equates their lengths."
+    },
+    {
+     "zh": "把已知長度 3.75 填到另一條垂線段。",
+     "en": "Transfer the given length 3.75 to the other perpendicular segment."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用垂線段長，沒有混用斜線段或到頂點的距離。",
+     "en": "Use perpendicular lengths, not an oblique segment or distance to the vertex."
+    },
+    {
+     "zh": "寫出數值、題目單位及所用性質。",
+     "en": "Give the value with the stated unit and name the property."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTcuODE3MTIzMjQ4MDA1MTUsMTMwLjIwMDEyMDg4ODE1NDU0IEEzNiwzNiAwIDAsMSAxMDEsMTQ1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTEwNywxNDUgQTQyLDQyIDAgMCwxIDEwMy4yODY2NDM3ODkzMzkzNCwxNjIuMjY2NTI1NjMwNDg2MzciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDEwMi42NzcxMzczNjA4NTIzMyBMMTYzLjM2ODUzMjg3NTMyODU1LDExMi43MDQ1OTE2ODY2MzE2OSBMMTczLjM5NTk4NzIwMTEwNzksMTA4LjE4MjQwNjQwMjQ1NjY4IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDE4Ny4zMjI4NjI2MzkxNDc2NyBMMTYzLjM2ODUzMjg3NTMyODU1LDE3Ny4yOTU0MDgzMTMzNjgzIEwxNzMuMzk1OTg3MjAxMTA3OSwxODEuODE3NTkzNTk3NTQzMzIiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik05Ny44MTcxMjMyNDgwMDUxNSwxMzAuMjAwMTIwODg4MTU0NTQgQTM2LDM2IDAgMCwxIDEwMSwxNDUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTA3LDE0NSBBNDIsNDIgMCAwLDEgMTAzLjI4NjY0Mzc4OTMzOTM0LDE2Mi4yNjY1MjU2MzA0ODYzNyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIyNjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9Ijk4LjE1NDk1MjA3NjY3NzMyIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSIxOTEuODQ1MDQ3OTIzMzIyNjgiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iOTEuMTU0OTUyMDc2Njc3MzIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iMTg0Ljg0NTA0NzkyMzMyMjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk48L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-bisector-distances:supplement:one-expression",
+   "number": 12,
+   "lessonId": "g8-bisector-distances",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "P 在內角平分線上，PM⊥OA、PN⊥OB。PM=3x−1 cm、PN=8 cm，求 x。",
+    "en": "P lies on the internal bisector; PM⊥OA and PN⊥OB. PM=3x−1 cm and PN=8 cm. Find x."
+   },
+   "answer": {
+    "zh": "x=3；兩條垂線段均長 8 cm。",
+    "en": "x=3; both perpendicular lengths are 8 cm."
+   },
+   "steps": [
+    {
+     "zh": "列方程 3x−1=8。",
+     "en": "Set 3x−1=8."
+    },
+    {
+     "zh": "得 3x=9，所以 x=3。",
+     "en": "Then 3x=9, so x=3."
+    },
+    {
+     "zh": "檢查 3×3−1=8>0。",
+     "en": "Check 3×3−1=8>0."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先用距離相等。",
+     "en": "Use equal distances first."
+    },
+    {
+     "zh": "列出 3x−1=8。",
+     "en": "Write 3x−1=8."
+    },
+    {
+     "zh": "兩邊加 1，再除以 3，最後核對長度。",
+     "en": "Add 1, divide by 3, and check the length."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以性質說明方程，並解得 x=3。",
+     "en": "Link the equation to the property and obtain x=3."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTcuODE3MTIzMjQ4MDA1MTUsMTMwLjIwMDEyMDg4ODE1NDU0IEEzNiwzNiAwIDAsMSAxMDEsMTQ1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTEwNywxNDUgQTQyLDQyIDAgMCwxIDEwMy4yODY2NDM3ODkzMzkzNCwxNjIuMjY2NTI1NjMwNDg2MzciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDEwMi42NzcxMzczNjA4NTIzMyBMMTYzLjM2ODUzMjg3NTMyODU1LDExMi43MDQ1OTE2ODY2MzE2OSBMMTczLjM5NTk4NzIwMTEwNzksMTA4LjE4MjQwNjQwMjQ1NjY4IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDE4Ny4zMjI4NjI2MzkxNDc2NyBMMTYzLjM2ODUzMjg3NTMyODU1LDE3Ny4yOTU0MDgzMTMzNjgzIEwxNzMuMzk1OTg3MjAxMTA3OSwxODEuODE3NTkzNTk3NTQzMzIiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik05Ny44MTcxMjMyNDgwMDUxNSwxMzAuMjAwMTIwODg4MTU0NTQgQTM2LDM2IDAgMCwxIDEwMSwxNDUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTA3LDE0NSBBNDIsNDIgMCAwLDEgMTAzLjI4NjY0Mzc4OTMzOTM0LDE2Mi4yNjY1MjU2MzA0ODYzNyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIyNjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9Ijk4LjE1NDk1MjA3NjY3NzMyIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSIxOTEuODQ1MDQ3OTIzMzIyNjgiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iOTEuMTU0OTUyMDc2Njc3MzIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iMTg0Ljg0NTA0NzkyMzMyMjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk48L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-bisector-distances:supplement:avoid-circular-proof",
+   "number": 13,
+   "lessonId": "g8-bisector-distances",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "已知 OP 平分該角及兩個垂直條件，要證明 PM=PN。哪組資料可作證明起點？\nA. 兩個直角、O 點等角及公共邊 OP。\nB. 先用 PM=PN，立即套 HL。\nC. 三組等角，以 AAA 判定全等。\nD. 不加理由地假設 OM=ON。",
+    "en": "To prove PM=PN from OP bisecting the angle and the two perpendicular conditions, which starting data are legitimate?\nA. Two right angles, equal angles at O, and OP common.\nB. PM=PN, so HL applies immediately.\nC. Three equal angles prove congruence by AAA.\nD. Assume OM=ON without justification."
+   },
+   "answer": {
+    "zh": "A. 使用直角、平分所得等角及公共邊 OP，以 AAS 證明結論。",
+    "en": "A. Use the right angles, the bisected angles, and common OP; AAS proves the result."
+   },
+   "steps": [
+    {
+     "zh": "垂直及平分條件給出兩組等角。",
+     "en": "The perpendicular and bisector conditions supply the two angle pairs."
+    },
+    {
+     "zh": "OP 為公共邊；PM=PN 是待證結論，並非前提。",
+     "en": "OP is shared. PM=PN is the target, not a premise."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較 △OPM 和 △OPN，先標出兩個直角。",
+     "en": "Compare △OPM and △OPN; mark the two right angles."
+    },
+    {
+     "zh": "找出 O 點的一組等角及公共邊 OP。",
+     "en": "Find the equal angles at O and the common side OP."
+    },
+    {
+     "zh": "用兩組等角及 OP 判定 AAS 全等，再找對應邊。",
+     "en": "Use the two angle pairs and OP for AAS, then identify the corresponding sides."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只使用已知或已獨立證明的事實。",
+     "en": "Select only given or independently justified facts."
+    },
+    {
+     "zh": "說明先假設 PM=PN 是循環論證。",
+     "en": "Explain why assuming PM=PN would be circular."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTcuODE3MTIzMjQ4MDA1MTUsMTMwLjIwMDEyMDg4ODE1NDU0IEEzNiwzNiAwIDAsMSAxMDEsMTQ1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTEwNywxNDUgQTQyLDQyIDAgMCwxIDEwMy4yODY2NDM3ODkzMzkzNCwxNjIuMjY2NTI1NjMwNDg2MzciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDEwMi42NzcxMzczNjA4NTIzMyBMMTYzLjM2ODUzMjg3NTMyODU1LDExMi43MDQ1OTE2ODY2MzE2OSBMMTczLjM5NTk4NzIwMTEwNzksMTA4LjE4MjQwNjQwMjQ1NjY4IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDE4Ny4zMjI4NjI2MzkxNDc2NyBMMTYzLjM2ODUzMjg3NTMyODU1LDE3Ny4yOTU0MDgzMTMzNjgzIEwxNzMuMzk1OTg3MjAxMTA3OSwxODEuODE3NTkzNTk3NTQzMzIiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik05Ny44MTcxMjMyNDgwMDUxNSwxMzAuMjAwMTIwODg4MTU0NTQgQTM2LDM2IDAgMCwxIDEwMSwxNDUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTA3LDE0NSBBNDIsNDIgMCAwLDEgMTAzLjI4NjY0Mzc4OTMzOTM0LDE2Mi4yNjY1MjU2MzA0ODYzNyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIyNjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9Ijk4LjE1NDk1MjA3NjY3NzMyIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSIxOTEuODQ1MDQ3OTIzMzIyNjgiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iOTEuMTU0OTUyMDc2Njc3MzIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iMTg0Ljg0NTA0NzkyMzMyMjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk48L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-bisector-distances:supplement:perimeter",
+   "number": 14,
+   "lessonId": "g8-bisector-distances",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "P 在內角平分線上，PM⊥OA、PN⊥OB。PM=6 cm，△OPM 的周長是 24 cm。求 OP+ON。",
+    "en": "P is on the internal bisector, PM⊥OA and PN⊥OB. PM=6 cm and △OPM has perimeter 24 cm. Find OP+ON."
+   },
+   "answer": {
+    "zh": "OP+ON=18 cm。",
+    "en": "OP+ON=18 cm."
+   },
+   "steps": [
+    {
+     "zh": "AAS 全等亦給出 OM=ON。",
+     "en": "The AAS congruence also gives OM=ON."
+    },
+    {
+     "zh": "OP+OM=24−6=18 cm。",
+     "en": "OP+OM=24−6=18 cm."
+    },
+    {
+     "zh": "以 ON 代替 OM，得 OP+ON=18 cm。",
+     "en": "Replace OM by ON to obtain OP+ON=18 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "前面的全等還給出另一組等邊。",
+     "en": "The earlier congruence gives another pair of equal sides."
+    },
+    {
+     "zh": "使用 OM=ON，並從周長減去 PM。",
+     "en": "Use OM=ON. Subtract PM from the perimeter."
+    },
+    {
+     "zh": "OP+ON=OP+OM=24−6。",
+     "en": "OP+ON=OP+OM=24−6."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明 OM=ON，並從周長減去正確邊長。",
+     "en": "Justify OM=ON and subtract the correct side."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTcuODE3MTIzMjQ4MDA1MTUsMTMwLjIwMDEyMDg4ODE1NDU0IEEzNiwzNiAwIDAsMSAxMDEsMTQ1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTEwNywxNDUgQTQyLDQyIDAgMCwxIDEwMy4yODY2NDM3ODkzMzkzNCwxNjIuMjY2NTI1NjMwNDg2MzciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDEwMi42NzcxMzczNjA4NTIzMyBMMTYzLjM2ODUzMjg3NTMyODU1LDExMi43MDQ1OTE2ODY2MzE2OSBMMTczLjM5NTk4NzIwMTEwNzksMTA4LjE4MjQwNjQwMjQ1NjY4IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDE4Ny4zMjI4NjI2MzkxNDc2NyBMMTYzLjM2ODUzMjg3NTMyODU1LDE3Ny4yOTU0MDgzMTMzNjgzIEwxNzMuMzk1OTg3MjAxMTA3OSwxODEuODE3NTkzNTk3NTQzMzIiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik05Ny44MTcxMjMyNDgwMDUxNSwxMzAuMjAwMTIwODg4MTU0NTQgQTM2LDM2IDAgMCwxIDEwMSwxNDUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTA3LDE0NSBBNDIsNDIgMCAwLDEgMTAzLjI4NjY0Mzc4OTMzOTM0LDE2Mi4yNjY1MjU2MzA0ODYzNyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIyNjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9Ijk4LjE1NDk1MjA3NjY3NzMyIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSIxOTEuODQ1MDQ3OTIzMzIyNjgiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iOTEuMTU0OTUyMDc2Njc3MzIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iMTg0Ljg0NTA0NzkyMzMyMjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk48L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-bisector-distances:extension:observation-versus-proof",
+   "number": 15,
+   "lessonId": "g8-bisector-distances",
+   "chapter": "g8-12",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "三次實驗中，PM、PN 顯示相同的近似值。說明這支持甚麼，以及要保證平分線上每一點都成立還欠甚麼。",
+    "en": "Three trials show the same rounded values for PM and PN. Explain what this supports, and what is still needed for every point on the bisector."
+   },
+   "answer": {
+    "zh": "實驗支持猜想；要說明所有這類點，仍需一般全等證明，不能只靠重複量度或近似值。",
+    "en": "The trials support the conjecture. A general congruence proof, not repeated or rounded measurements, is needed for all such points."
+   },
+   "steps": [
+    {
+     "zh": "有限次實驗只涵蓋那些設定。",
+     "en": "A finite set of trials covers only those settings."
+    },
+    {
+     "zh": "近似值相同亦可能掩蓋細小差異。",
+     "en": "Rounded equality may conceal a small difference."
+    },
+    {
+     "zh": "AAS 證明對任一符合條件的點使用同一組理由。",
+     "en": "The AAS proof uses the stated conditions for an arbitrary eligible point."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "實驗實際檢查了多少個點？",
+     "en": "How many points did the trials test?"
+    },
+    {
+     "zh": "畫面顯示的是近似量度。",
+     "en": "A screen displays rounded measurements."
+    },
+    {
+     "zh": "把一般條件連到 AAS 證明。",
+     "en": "Connect the general conditions to AAS."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "分清支持猜想的證據與一般證明。",
+     "en": "Distinguish conjectural evidence from a general proof."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTcuODE3MTIzMjQ4MDA1MTUsMTMwLjIwMDEyMDg4ODE1NDU0IEEzNiwzNiAwIDAsMSAxMDEsMTQ1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTEwNywxNDUgQTQyLDQyIDAgMCwxIDEwMy4yODY2NDM3ODkzMzkzNCwxNjIuMjY2NTI1NjMwNDg2MzciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDEwMi42NzcxMzczNjA4NTIzMyBMMTYzLjM2ODUzMjg3NTMyODU1LDExMi43MDQ1OTE2ODY2MzE2OSBMMTczLjM5NTk4NzIwMTEwNzksMTA4LjE4MjQwNjQwMjQ1NjY4IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDE4Ny4zMjI4NjI2MzkxNDc2NyBMMTYzLjM2ODUzMjg3NTMyODU1LDE3Ny4yOTU0MDgzMTMzNjgzIEwxNzMuMzk1OTg3MjAxMTA3OSwxODEuODE3NTkzNTk3NTQzMzIiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik05Ny44MTcxMjMyNDgwMDUxNSwxMzAuMjAwMTIwODg4MTU0NTQgQTM2LDM2IDAgMCwxIDEwMSwxNDUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTA3LDE0NSBBNDIsNDIgMCAwLDEgMTAzLjI4NjY0Mzc4OTMzOTM0LDE2Mi4yNjY1MjU2MzA0ODYzNyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIyNjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9Ijk4LjE1NDk1MjA3NjY3NzMyIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSIxOTEuODQ1MDQ3OTIzMzIyNjgiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iOTEuMTU0OTUyMDc2Njc3MzIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iMTg0Ljg0NTA0NzkyMzMyMjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk48L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-bisector-distances:extension:false-all-interior",
+   "number": 16,
+   "lessonId": "g8-bisector-distances",
+   "chapter": "g8-12",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "同學說：角內每一點到兩邊的距離都相等。角內點 Q 到兩邊的垂直距離是 2 cm、4 cm。這是否反例？應補上甚麼條件？",
+    "en": "A pupil says every point inside an angle has equal distances to the sides. A point Q inside the angle has perpendicular distances 2 cm and 4 cm. Is it a counterexample, and what condition repairs the claim?"
+   },
+   "answer": {
+    "zh": "是，因為 2≠4；應限制該點在內角平分線上。",
+    "en": "Yes: 2≠4. Restrict the point to the internal angle bisector."
+   },
+   "steps": [
+    {
+     "zh": "Q 在角內，符合原命題的前提。",
+     "en": "Q satisfies the proposed premise, being inside the angle."
+    },
+    {
+     "zh": "它的垂直距離不等，所以原結論不成立。",
+     "en": "Its perpendicular distances differ, so the proposed conclusion fails."
+    },
+    {
+     "zh": "正向性質要求該點在平分線上。",
+     "en": "The forward theorem requires the point to be on the bisector."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "反例要符合前提，卻不符合結論。",
+     "en": "A counterexample must satisfy the premise and violate the conclusion."
+    },
+    {
+     "zh": "比較 2 和 4。",
+     "en": "Compare 2 and 4."
+    },
+    {
+     "zh": "「在角內」比「在角平分線上」弱，並不足夠。",
+     "en": "“Inside the angle” alone is weaker than “on the angle bisector”."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "核對反例的前提與結論，並補上平分線條件。",
+     "en": "Verify both parts of the counterexample and state the missing bisector condition."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "角平分線：垂直距離與正向證明",
+    "en": "Angle bisectors: perpendicular distances and the forward proof"
+   },
+   "body": {
+    "zh": "分清垂直距離與斜線段，練習等距計算，再逐步減少 AAS 證明支架。",
+    "en": "Distinguish distance from an oblique segment, practise equal lengths, and fade an AAS proof scaffold."
+   },
+   "steps": [
+    {
+     "zh": "先備：角平分線定義、垂線段、AAS 及簡單一元一次方程。P 是角內且不同於 O 的點；M、N 是兩邊上的垂足。",
+     "en": "Angle-bisector definition, perpendicular segments, AAS, and simple linear equations. P is an interior point different from O; M and N are the perpendicular feet on the sides."
+    }
+   ],
+   "notes": {
+    "zh": "八上全等三角形・角平分線\n投影作短觀察，再示範完整 AAS 證明及帶做填空，之後才獨立作答。正向證明不可把 PM=PN 當已知；其他有據的完整證法亦接受。",
+    "en": "Year 8, upper volume · congruent triangles · angle bisectors\nUse a short projected observation, one complete AAS model, and a fill-in attempt before independent work. Never introduce PM=PN as a given in the forward proof. Accept other justified proofs."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找垂足的直角記號。",
+    "en": "Look for the right-angle mark at the foot."
+   },
+   "questionId": "g8-bisector-distances:prior:distance-segment"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "「平分」表示甚麼？",
+    "en": "What does “bisects” mean?"
+   },
+   "questionId": "g8-bisector-distances:prior:bisected-angle"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "P 沿角平分線遠離頂點 O。P 到兩邊的距離會相等嗎？",
+    "en": "Move P away from O along an angle bisector. Are its distances to the sides equal?"
+   },
+   "steps": [
+    {
+     "zh": "兩個垂足形成的直角三角形共用 OP，頂角相等。由 AAS 得兩距離相等。",
+     "en": "The right triangles share OP and have equal angles at O. AAS gives equal perpendicular distances."
+    }
+   ],
+   "notes": {
+    "zh": "保持 P 在平分線上，比較 OP=2、4、6：哪兩個量一直相等，哪些量會變？再把 P 移離平分線。",
+    "en": "Keep P on the bisector and compare OP=2,4,6. What stays equal, and what changes? Then move P off the bisector."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較 △OPM 和 △OPN，先標出兩個直角。",
+    "en": "Compare △OPM and △OPN; mark the two right angles."
+   },
+   "questionId": "g8-bisector-distances:worked:forward-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較 △OPM 和 △OPN，先標出兩個直角。",
+    "en": "Compare △OPM and △OPN; mark the two right angles."
+   },
+   "questionId": "g8-bisector-distances:guided:forward-fill"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出由 P 作出的兩條垂線段。",
+    "en": "Identify the two perpendicular segments from P."
+   },
+   "questionId": "g8-bisector-distances:independent:distance-decimal"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "答案是角度，不是長度。",
+    "en": "The answer is an angle, not a length."
+   },
+   "questionId": "g8-bisector-distances:independent:angle-half"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先寫幾何等量關係。",
+    "en": "First write a geometric equality."
+   },
+   "questionId": "g8-bisector-distances:independent:equal-expressions"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較 △STH 和 △STK，先標出兩個直角。",
+    "en": "Compare △STH and △STK; mark the two right angles."
+   },
+   "questionId": "g8-bisector-distances:independent:renamed-forward"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "距離相等表示移動時兩段長度都不變。",
+    "en": "Equal distances mean both lengths are constant as P moves."
+   },
+   "steps": [
+    {
+     "zh": "兩段會一起增長。在同一位置比較兩段，才是在驗證等距。",
+     "en": "Both lengths grow together. Compare them at the same position."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 兩段會一起增長。在同一位置比較兩段，才是在驗證等距。\n找出由 P 作出的兩條垂線段。",
+    "en": "False · Both lengths grow together. Compare them at the same position.\nIdentify the two perpendicular segments from P."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 兩段會一起增長。在同一位置比較兩段，才是在驗證等距。",
+      "en": "Check the conditions again. Both lengths grow together. Compare them at the same position."
+     },
+     {
+      "zh": "判斷正確。 兩段會一起增長。在同一位置比較兩段，才是在驗證等距。",
+      "en": "Correct. Both lengths grow together. Compare them at the same position."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "與前面題目相比，哪個條件改變了？",
+    "en": "Which condition was changed from the earlier questions?"
+   },
+   "questionId": "g8-bisector-distances:exit:oblique-warning"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出由 P 作出的兩條垂線段。",
+    "en": "Identify the two perpendicular segments from P."
+   },
+   "questionId": "g8-bisector-distances:exit:distance-in-context"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出由 P 作出的兩條垂線段。",
+    "en": "Identify the two perpendicular segments from P."
+   },
+   "questionId": "g8-bisector-distances:supplement:distance-fraction"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先用距離相等。",
+    "en": "Use equal distances first."
+   },
+   "questionId": "g8-bisector-distances:supplement:one-expression"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較 △OPM 和 △OPN，先標出兩個直角。",
+    "en": "Compare △OPM and △OPN; mark the two right angles."
+   },
+   "questionId": "g8-bisector-distances:supplement:avoid-circular-proof"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "前面的全等還給出另一組等邊。",
+    "en": "The earlier congruence gives another pair of equal sides."
+   },
+   "questionId": "g8-bisector-distances:supplement:perimeter"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "實驗實際檢查了多少個點？",
+    "en": "How many points did the trials test?"
+   },
+   "questionId": "g8-bisector-distances:extension:observation-versus-proof"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "反例要符合前提，卻不符合結論。",
+    "en": "A counterexample must satisfy the premise and violate the conclusion."
+   },
+   "questionId": "g8-bisector-distances:extension:false-all-interior"
+  }
+ ]
+}

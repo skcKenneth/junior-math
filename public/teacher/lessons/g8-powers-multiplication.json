@@ -1,0 +1,1287 @@
+{
+ "id": "g8-powers-multiplication",
+ "chapter": "g8-14",
+ "kind": "pack",
+ "title": {
+  "zh": "冪與整式乘法",
+  "en": "Powers and polynomial multiplication"
+ },
+ "path": "teaching/classroom-packs/g8-powers-multiplication/",
+ "count": 16,
+ "summary": {
+  "zh": "鞏固三種冪法則，準確分配單項式與多項式的乘積。",
+  "en": "Consolidate the three power laws and distribute monomial or polynomial products accurately."
+ },
+ "questions": [
+  {
+   "id": "g8-powers-multiplication:worked:binomial-model",
+   "number": 1,
+   "lessonId": "g8-powers-multiplication",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(2x-3)(x+4)$",
+    "en": "Simplify completely, showing the relevant rule.\n$(2x-3)(x+4)$"
+   },
+   "answer": {
+    "zh": "2x²+5x-12。",
+    "en": "2x²+5x-12."
+   },
+   "steps": [
+    {
+     "zh": "一個括號的每一項須乘另一個括號的每一項，再合併同類項。",
+     "en": "Multiply every term in one bracket by every term in the other, then collect like terms."
+    },
+    {
+     "zh": "$(2x-3)(x+4) = 2x^2+8x-3x-12$。",
+     "en": "$(2x-3)(x+4) = 2x^2+8x-3x-12$."
+    },
+    {
+     "zh": "合併同類項，得 2x²+5x-12。",
+     "en": "Collect like terms to obtain 2x²+5x-12."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "一個括號的每一項須乘另一個括號的每一項，再合併同類項。",
+     "en": "Multiply every term in one bracket by every term in the other, then collect like terms."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 2x²+5x-12；交代每一項的來源。",
+     "en": "The simplified form is 2x²+5x-12; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-powers-multiplication:guided:product-power-fill",
+   "number": 2,
+   "lessonId": "g8-powers-multiplication",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(2x^2y)^3$\n2³=___；$(x^2)^3=x^{\\square}$；y³=___。\n把三個因式相乘：___。",
+    "en": "Simplify completely, showing the relevant rule.\n$(2x^2y)^3$\n2³=___; $(x^2)^3=x^{\\square}$; y³=___.\nMultiply the three factors: ___."
+   },
+   "answer": {
+    "zh": "8x⁶y³。",
+    "en": "8x⁶y³."
+   },
+   "steps": [
+    {
+     "zh": "把每個因式乘方，包括係數及其正負號。",
+     "en": "Raise every factor to the power, including the coefficient and its sign."
+    },
+    {
+     "zh": "$(2x^2y)^3 = 2^3(x^2)^3y^3$。",
+     "en": "$(2x^2y)^3 = 2^3(x^2)^3y^3$."
+    },
+    {
+     "zh": "合併同類項，得 8x⁶y³。",
+     "en": "Collect like terms to obtain 8x⁶y³."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把每個因式乘方，包括係數及其正負號。",
+     "en": "Raise every factor to the power, including the coefficient and its sign."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 8x⁶y³；交代每一項的來源。",
+     "en": "The simplified form is 8x⁶y³; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-powers-multiplication:prior:same-base",
+   "number": 3,
+   "lessonId": "g8-powers-multiplication",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$x^3x^4$",
+    "en": "Simplify completely, showing the relevant rule.\n$x^3x^4$"
+   },
+   "answer": {
+    "zh": "x⁷。",
+    "en": "x⁷."
+   },
+   "steps": [
+    {
+     "zh": "同底數冪相乘時指數相加；冪的乘方時指數相乘。",
+     "en": "For the same base, add exponents in a product and multiply exponents for a power of a power."
+    },
+    {
+     "zh": "$x^3x^4 = x^{3+4}$。",
+     "en": "$x^3x^4 = x^{3+4}$."
+    },
+    {
+     "zh": "合併同類項，得 x⁷。",
+     "en": "Collect like terms to obtain x⁷."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "同底數冪相乘時指數相加；冪的乘方時指數相乘。",
+     "en": "For the same base, add exponents in a product and multiply exponents for a power of a power."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 x⁷；交代每一項的來源。",
+     "en": "The simplified form is x⁷; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-powers-multiplication:prior:power-of-power",
+   "number": 4,
+   "lessonId": "g8-powers-multiplication",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(x^3)^4$",
+    "en": "Simplify completely, showing the relevant rule.\n$(x^3)^4$"
+   },
+   "answer": {
+    "zh": "x¹²。",
+    "en": "x¹²."
+   },
+   "steps": [
+    {
+     "zh": "同底數冪相乘時指數相加；冪的乘方時指數相乘。",
+     "en": "For the same base, add exponents in a product and multiply exponents for a power of a power."
+    },
+    {
+     "zh": "$(x^3)^4 = x^{3\\cdot 4}$。",
+     "en": "$(x^3)^4 = x^{3\\cdot 4}$."
+    },
+    {
+     "zh": "合併同類項，得 x¹²。",
+     "en": "Collect like terms to obtain x¹²."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "同底數冪相乘時指數相加；冪的乘方時指數相乘。",
+     "en": "For the same base, add exponents in a product and multiply exponents for a power of a power."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 x¹²；交代每一項的來源。",
+     "en": "The simplified form is x¹²; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-powers-multiplication:independent:power-of-product",
+   "number": 5,
+   "lessonId": "g8-powers-multiplication",
+   "chapter": "g8-14",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(3xy^2)^2$",
+    "en": "Simplify completely, showing the relevant rule.\n$(3xy^2)^2$"
+   },
+   "answer": {
+    "zh": "9x²y⁴。",
+    "en": "9x²y⁴."
+   },
+   "steps": [
+    {
+     "zh": "把每個因式乘方，包括係數及其正負號。",
+     "en": "Raise every factor to the power, including the coefficient and its sign."
+    },
+    {
+     "zh": "$(3xy^2)^2 = 3^2x^2(y^2)^2$。",
+     "en": "$(3xy^2)^2 = 3^2x^2(y^2)^2$."
+    },
+    {
+     "zh": "合併同類項，得 9x²y⁴。",
+     "en": "Collect like terms to obtain 9x²y⁴."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把每個因式乘方，包括係數及其正負號。",
+     "en": "Raise every factor to the power, including the coefficient and its sign."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 9x²y⁴；交代每一項的來源。",
+     "en": "The simplified form is 9x²y⁴; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-powers-multiplication:independent:monomial-product",
+   "number": 6,
+   "lessonId": "g8-powers-multiplication",
+   "chapter": "g8-14",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(-2x^2y)(3xy^3)$",
+    "en": "Simplify completely, showing the relevant rule.\n$(-2x^2y)(3xy^3)$"
+   },
+   "answer": {
+    "zh": "-6x³y⁴。",
+    "en": "-6x³y⁴."
+   },
+   "steps": [
+    {
+     "zh": "把每個因式乘方，包括係數及其正負號。",
+     "en": "Raise every factor to the power, including the coefficient and its sign."
+    },
+    {
+     "zh": "$(-2x^2y)(3xy^3) = (-2\\cdot 3)x^{2+1}y^{1+3}$。",
+     "en": "$(-2x^2y)(3xy^3) = (-2\\cdot 3)x^{2+1}y^{1+3}$."
+    },
+    {
+     "zh": "合併同類項，得 -6x³y⁴。",
+     "en": "Collect like terms to obtain -6x³y⁴."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把每個因式乘方，包括係數及其正負號。",
+     "en": "Raise every factor to the power, including the coefficient and its sign."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 -6x³y⁴；交代每一項的來源。",
+     "en": "The simplified form is -6x³y⁴; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-powers-multiplication:independent:monomial-distribution",
+   "number": 7,
+   "lessonId": "g8-powers-multiplication",
+   "chapter": "g8-14",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$3x(2x-5)$",
+    "en": "Simplify completely, showing the relevant rule.\n$3x(2x-5)$"
+   },
+   "answer": {
+    "zh": "6x²-15x。",
+    "en": "6x²-15x."
+   },
+   "steps": [
+    {
+     "zh": "一個括號的每一項須乘另一個括號的每一項，再合併同類項。",
+     "en": "Multiply every term in one bracket by every term in the other, then collect like terms."
+    },
+    {
+     "zh": "$3x(2x-5) = 3x\\cdot 2x-3x\\cdot 5$。",
+     "en": "$3x(2x-5) = 3x\\cdot 2x-3x\\cdot 5$."
+    },
+    {
+     "zh": "合併同類項，得 6x²-15x。",
+     "en": "Collect like terms to obtain 6x²-15x."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "一個括號的每一項須乘另一個括號的每一項，再合併同類項。",
+     "en": "Multiply every term in one bracket by every term in the other, then collect like terms."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 6x²-15x；交代每一項的來源。",
+     "en": "The simplified form is 6x²-15x; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-powers-multiplication:independent:binomial-product",
+   "number": 8,
+   "lessonId": "g8-powers-multiplication",
+   "chapter": "g8-14",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(x+2)(x-5)$",
+    "en": "Simplify completely, showing the relevant rule.\n$(x+2)(x-5)$"
+   },
+   "answer": {
+    "zh": "x²-3x-10。",
+    "en": "x²-3x-10."
+   },
+   "steps": [
+    {
+     "zh": "一個括號的每一項須乘另一個括號的每一項，再合併同類項。",
+     "en": "Multiply every term in one bracket by every term in the other, then collect like terms."
+    },
+    {
+     "zh": "$(x+2)(x-5) = x^2-5x+2x-10$。",
+     "en": "$(x+2)(x-5) = x^2-5x+2x-10$."
+    },
+    {
+     "zh": "合併同類項，得 x²-3x-10。",
+     "en": "Collect like terms to obtain x²-3x-10."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "一個括號的每一項須乘另一個括號的每一項，再合併同類項。",
+     "en": "Multiply every term in one bracket by every term in the other, then collect like terms."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 x²-3x-10；交代每一項的來源。",
+     "en": "The simplified form is x²-3x-10; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-powers-multiplication:exit:addition-contrast",
+   "number": 9,
+   "lessonId": "g8-powers-multiplication",
+   "chapter": "g8-14",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$x^2+x^2$",
+    "en": "Simplify completely, showing the relevant rule.\n$x^2+x^2$"
+   },
+   "answer": {
+    "zh": "2x²。",
+    "en": "2x²."
+   },
+   "steps": [
+    {
+     "zh": "這是同類項相加，不是同底數冪相乘；只把係數相加。",
+     "en": "These are added like terms, not multiplied equal-base powers. Add the coefficients only."
+    },
+    {
+     "zh": "$x^2+x^2 = (1+1)x^2$。",
+     "en": "$x^2+x^2 = (1+1)x^2$."
+    },
+    {
+     "zh": "合併同類項，得 2x²。",
+     "en": "Collect like terms to obtain 2x²."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "這是同類項相加，不是同底數冪相乘；只把係數相加。",
+     "en": "These are added like terms, not multiplied equal-base powers. Add the coefficients only."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 2x²；交代每一項的來源。",
+     "en": "The simplified form is 2x²; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-powers-multiplication:exit:negative-distribution",
+   "number": 10,
+   "lessonId": "g8-powers-multiplication",
+   "chapter": "g8-14",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$-2x(x-4)$",
+    "en": "Simplify completely, showing the relevant rule.\n$-2x(x-4)$"
+   },
+   "answer": {
+    "zh": "-2x²+8x。",
+    "en": "-2x²+8x."
+   },
+   "steps": [
+    {
+     "zh": "一個括號的每一項須乘另一個括號的每一項，再合併同類項。",
+     "en": "Multiply every term in one bracket by every term in the other, then collect like terms."
+    },
+    {
+     "zh": "$-2x(x-4) = -2x\\cdot x+(-2x)\\cdot (-4)$。",
+     "en": "$-2x(x-4) = -2x\\cdot x+(-2x)\\cdot (-4)$."
+    },
+    {
+     "zh": "合併同類項，得 -2x²+8x。",
+     "en": "Collect like terms to obtain -2x²+8x."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "一個括號的每一項須乘另一個括號的每一項，再合併同類項。",
+     "en": "Multiply every term in one bracket by every term in the other, then collect like terms."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 -2x²+8x；交代每一項的來源。",
+     "en": "The simplified form is -2x²+8x; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-powers-multiplication:supplement:compound-base",
+   "number": 11,
+   "lessonId": "g8-powers-multiplication",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(a+b)^2(a+b)^3$",
+    "en": "Simplify completely, showing the relevant rule.\n$(a+b)^2(a+b)^3$"
+   },
+   "answer": {
+    "zh": "(a+b)⁵。",
+    "en": "(a+b)⁵."
+   },
+   "steps": [
+    {
+     "zh": "同底數冪相乘時指數相加；冪的乘方時指數相乘。",
+     "en": "For the same base, add exponents in a product and multiply exponents for a power of a power."
+    },
+    {
+     "zh": "$(a+b)^2(a+b)^3 = (a+b)^{2+3}$。",
+     "en": "$(a+b)^2(a+b)^3 = (a+b)^{2+3}$."
+    },
+    {
+     "zh": "合併同類項，得 (a+b)⁵。",
+     "en": "Collect like terms to obtain (a+b)⁵."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "同底數冪相乘時指數相加；冪的乘方時指數相乘。",
+     "en": "For the same base, add exponents in a product and multiply exponents for a power of a power."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 (a+b)⁵；交代每一項的來源。",
+     "en": "The simplified form is (a+b)⁵; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-powers-multiplication:supplement:power-ten",
+   "number": 12,
+   "lessonId": "g8-powers-multiplication",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(y^2)^5$",
+    "en": "Simplify completely, showing the relevant rule.\n$(y^2)^5$"
+   },
+   "answer": {
+    "zh": "y¹⁰。",
+    "en": "y¹⁰."
+   },
+   "steps": [
+    {
+     "zh": "同底數冪相乘時指數相加；冪的乘方時指數相乘。",
+     "en": "For the same base, add exponents in a product and multiply exponents for a power of a power."
+    },
+    {
+     "zh": "$(y^2)^5 = y^{2\\cdot 5}$。",
+     "en": "$(y^2)^5 = y^{2\\cdot 5}$."
+    },
+    {
+     "zh": "合併同類項，得 y¹⁰。",
+     "en": "Collect like terms to obtain y¹⁰."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "同底數冪相乘時指數相加；冪的乘方時指數相乘。",
+     "en": "For the same base, add exponents in a product and multiply exponents for a power of a power."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 y¹⁰；交代每一項的來源。",
+     "en": "The simplified form is y¹⁰; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-powers-multiplication:supplement:signed-product-power",
+   "number": 13,
+   "lessonId": "g8-powers-multiplication",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(-3a^2b)^2$",
+    "en": "Simplify completely, showing the relevant rule.\n$(-3a^2b)^2$"
+   },
+   "answer": {
+    "zh": "9a⁴b²。",
+    "en": "9a⁴b²."
+   },
+   "steps": [
+    {
+     "zh": "把每個因式乘方，包括係數及其正負號。",
+     "en": "Raise every factor to the power, including the coefficient and its sign."
+    },
+    {
+     "zh": "$(-3a^2b)^2 = (-3)^2(a^2)^2b^2$。",
+     "en": "$(-3a^2b)^2 = (-3)^2(a^2)^2b^2$."
+    },
+    {
+     "zh": "合併同類項，得 9a⁴b²。",
+     "en": "Collect like terms to obtain 9a⁴b²."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把每個因式乘方，包括係數及其正負號。",
+     "en": "Raise every factor to the power, including the coefficient and its sign."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 9a⁴b²；交代每一項的來源。",
+     "en": "The simplified form is 9a⁴b²; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-powers-multiplication:supplement:collect-cross-terms",
+   "number": 14,
+   "lessonId": "g8-powers-multiplication",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(2x+1)(3x-2)$",
+    "en": "Simplify completely, showing the relevant rule.\n$(2x+1)(3x-2)$"
+   },
+   "answer": {
+    "zh": "6x²-x-2。",
+    "en": "6x²-x-2."
+   },
+   "steps": [
+    {
+     "zh": "一個括號的每一項須乘另一個括號的每一項，再合併同類項。",
+     "en": "Multiply every term in one bracket by every term in the other, then collect like terms."
+    },
+    {
+     "zh": "$(2x+1)(3x-2) = 6x^2-4x+3x-2$。",
+     "en": "$(2x+1)(3x-2) = 6x^2-4x+3x-2$."
+    },
+    {
+     "zh": "合併同類項，得 6x²-x-2。",
+     "en": "Collect like terms to obtain 6x²-x-2."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "一個括號的每一項須乘另一個括號的每一項，再合併同類項。",
+     "en": "Multiply every term in one bracket by every term in the other, then collect like terms."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 6x²-x-2；交代每一項的來源。",
+     "en": "The simplified form is 6x²-x-2; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-powers-multiplication:extension:three-monomials",
+   "number": 15,
+   "lessonId": "g8-powers-multiplication",
+   "chapter": "g8-14",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(2x^2)(-3x)(4x^3)$",
+    "en": "Simplify completely, showing the relevant rule.\n$(2x^2)(-3x)(4x^3)$"
+   },
+   "answer": {
+    "zh": "-24x⁶。",
+    "en": "-24x⁶."
+   },
+   "steps": [
+    {
+     "zh": "把每個因式乘方，包括係數及其正負號。",
+     "en": "Raise every factor to the power, including the coefficient and its sign."
+    },
+    {
+     "zh": "$(2x^2)(-3x)(4x^3) = (2\\cdot (-3)\\cdot 4)x^{2+1+3}$。",
+     "en": "$(2x^2)(-3x)(4x^3) = (2\\cdot (-3)\\cdot 4)x^{2+1+3}$."
+    },
+    {
+     "zh": "合併同類項，得 -24x⁶。",
+     "en": "Collect like terms to obtain -24x⁶."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把每個因式乘方，包括係數及其正負號。",
+     "en": "Raise every factor to the power, including the coefficient and its sign."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 -24x⁶；交代每一項的來源。",
+     "en": "The simplified form is -24x⁶; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-powers-multiplication:extension:rectangle-area",
+   "number": 16,
+   "lessonId": "g8-powers-multiplication",
+   "chapter": "g8-14",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "長方形邊長為 x+3、x+1 單位，且 x>0。把面積寫成最簡多項式。\n$(x+3)(x+1)$",
+    "en": "A rectangle has positive side lengths x+3 and x+1 units, with x>0. Express its area as a simplified polynomial.\n$(x+3)(x+1)$"
+   },
+   "answer": {
+    "zh": "x²+4x+3。",
+    "en": "x²+4x+3."
+   },
+   "steps": [
+    {
+     "zh": "一個括號的每一項須乘另一個括號的每一項，再合併同類項。",
+     "en": "Multiply every term in one bracket by every term in the other, then collect like terms."
+    },
+    {
+     "zh": "$(x+3)(x+1) = x^2+x+3x+3$。",
+     "en": "$(x+3)(x+1) = x^2+x+3x+3$."
+    },
+    {
+     "zh": "合併同類項，得 x²+4x+3。",
+     "en": "Collect like terms to obtain x²+4x+3."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "一個括號的每一項須乘另一個括號的每一項，再合併同類項。",
+     "en": "Multiply every term in one bracket by every term in the other, then collect like terms."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 x²+4x+3；交代每一項的來源。",
+     "en": "The simplified form is x²+4x+3; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "冪與整式乘法",
+    "en": "Powers and polynomial multiplication"
+   },
+   "body": {
+    "zh": "鞏固三種冪法則，準確分配單項式與多項式的乘積。",
+    "en": "Consolidate the three power laws and distribute monomial or polynomial products accurately."
+   },
+   "steps": [
+    {
+     "zh": "正整數指數、帶正負號係數、同類項及分配律。",
+     "en": "Positive integer powers, signed coefficients, like terms and distributivity."
+    }
+   ],
+   "notes": {
+    "zh": "八上第十四章 整式的乘除與因式分解・第26–31課時\n按需要使用示範及帶做，再完成八題核心；補練及進階按程度選用。要求學生交代理由，並驗算原方程或展開核對。",
+    "en": "Year 8, upper · Chapter 14: polynomial operations and factorisation · lessons 26–31\nUse the worked model and guided attempt selectively, then the eight core questions. Keep further practice and extensions optional. Ask for a reason and an original-equation or expansion check."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "同底數冪相乘時指數相加；冪的乘方時指數相乘。",
+    "en": "For the same base, add exponents in a product and multiply exponents for a power of a power."
+   },
+   "questionId": "g8-powers-multiplication:prior:same-base"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "同底數冪相乘時指數相加；冪的乘方時指數相乘。",
+    "en": "For the same base, add exponents in a product and multiply exponents for a power of a power."
+   },
+   "questionId": "g8-powers-multiplication:prior:power-of-power"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "比較 $x^3x^4$、$(x^3)^4$ 與 $x^3+x^4$。",
+    "en": "Compare $x^3x^4$, $(x^3)^4$ and $x^3+x^4$."
+   },
+   "steps": [
+    {
+     "zh": "前兩式是 $x^7$ 和 $x^{12}$。第三式可提出 $x^3$，得 $x^3(1+x)$。",
+     "en": "The first two give $x^7$ and $x^{12}$. Factoring the third gives $x^3(1+x)$."
+    }
+   ],
+   "notes": {
+    "zh": "比較 x³x⁴、(x³)⁴ 與 x³+x⁴。先猜哪些可用冪法則，再交代理由。",
+    "en": "Compare x³x⁴, (x³)⁴ and x³+x⁴. Predict which can be combined by a power law, then justify."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "一個括號的每一項須乘另一個括號的每一項，再合併同類項。",
+    "en": "Multiply every term in one bracket by every term in the other, then collect like terms."
+   },
+   "questionId": "g8-powers-multiplication:worked:binomial-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把每個因式乘方，包括係數及其正負號。",
+    "en": "Raise every factor to the power, including the coefficient and its sign."
+   },
+   "questionId": "g8-powers-multiplication:guided:product-power-fill"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把每個因式乘方，包括係數及其正負號。",
+    "en": "Raise every factor to the power, including the coefficient and its sign."
+   },
+   "questionId": "g8-powers-multiplication:independent:power-of-product"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把每個因式乘方，包括係數及其正負號。",
+    "en": "Raise every factor to the power, including the coefficient and its sign."
+   },
+   "questionId": "g8-powers-multiplication:independent:monomial-product"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "一個括號的每一項須乘另一個括號的每一項，再合併同類項。",
+    "en": "Multiply every term in one bracket by every term in the other, then collect like terms."
+   },
+   "questionId": "g8-powers-multiplication:independent:monomial-distribution"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "一個括號的每一項須乘另一個括號的每一項，再合併同類項。",
+    "en": "Multiply every term in one bracket by every term in the other, then collect like terms."
+   },
+   "questionId": "g8-powers-multiplication:independent:binomial-product"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "取 x = 1 足以反駁 $x^3+x^4=x^7$ 對所有 x 成立。",
+    "en": "x = 1 disproves $x^3+x^4=x^7$ as a universal identity."
+   },
+   "steps": [
+    {
+     "zh": "代入後左邊 2、右邊 1。一個反例已足夠。",
+     "en": "Substitution gives 2 on the left and 1 on the right. One counterexample suffices."
+    }
+   ],
+   "notes": {
+    "zh": "成立 · 代入後左邊 2、右邊 1。一個反例已足夠。\n同底數冪相乘時指數相加；冪的乘方時指數相乘。",
+    "en": "True · Substitution gives 2 on the left and 1 on the right. One counterexample suffices.\nFor the same base, add exponents in a product and multiply exponents for a power of a power."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "判斷正確。 代入後左邊 2、右邊 1。一個反例已足夠。",
+      "en": "Correct. Substitution gives 2 on the left and 1 on the right. One counterexample suffices."
+     },
+     {
+      "zh": "再檢查條件。 代入後左邊 2、右邊 1。一個反例已足夠。",
+      "en": "Check the conditions again. Substitution gives 2 on the left and 1 on the right. One counterexample suffices."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "這是同類項相加，不是同底數冪相乘；只把係數相加。",
+    "en": "These are added like terms, not multiplied equal-base powers. Add the coefficients only."
+   },
+   "questionId": "g8-powers-multiplication:exit:addition-contrast"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "一個括號的每一項須乘另一個括號的每一項，再合併同類項。",
+    "en": "Multiply every term in one bracket by every term in the other, then collect like terms."
+   },
+   "questionId": "g8-powers-multiplication:exit:negative-distribution"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "同底數冪相乘時指數相加；冪的乘方時指數相乘。",
+    "en": "For the same base, add exponents in a product and multiply exponents for a power of a power."
+   },
+   "questionId": "g8-powers-multiplication:supplement:compound-base"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "同底數冪相乘時指數相加；冪的乘方時指數相乘。",
+    "en": "For the same base, add exponents in a product and multiply exponents for a power of a power."
+   },
+   "questionId": "g8-powers-multiplication:supplement:power-ten"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把每個因式乘方，包括係數及其正負號。",
+    "en": "Raise every factor to the power, including the coefficient and its sign."
+   },
+   "questionId": "g8-powers-multiplication:supplement:signed-product-power"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "一個括號的每一項須乘另一個括號的每一項，再合併同類項。",
+    "en": "Multiply every term in one bracket by every term in the other, then collect like terms."
+   },
+   "questionId": "g8-powers-multiplication:supplement:collect-cross-terms"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把每個因式乘方，包括係數及其正負號。",
+    "en": "Raise every factor to the power, including the coefficient and its sign."
+   },
+   "questionId": "g8-powers-multiplication:extension:three-monomials"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "一個括號的每一項須乘另一個括號的每一項，再合併同類項。",
+    "en": "Multiply every term in one bracket by every term in the other, then collect like terms."
+   },
+   "questionId": "g8-powers-multiplication:extension:rectangle-area"
+  }
+ ]
+}

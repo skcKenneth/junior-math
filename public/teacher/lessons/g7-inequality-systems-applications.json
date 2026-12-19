@@ -1,0 +1,1233 @@
+{
+ "id": "g7-inequality-systems-applications",
+ "chapter": "g7-9",
+ "kind": "pack",
+ "title": {
+  "zh": "不等式組：交集與可行選擇",
+  "en": "Inequality systems: overlap and feasible choices"
+ },
+ "path": "teaching/classroom-packs/g7-inequality-systems-applications/",
+ "count": 16,
+ "summary": {
+  "zh": "把每個限制列式，取交集後再用適當整數條件。",
+  "en": "Translate every restriction, take the overlap and then apply meaningful integer conditions."
+ },
+ "questions": [
+  {
+   "id": "g7-inequality-systems-applications:worked:budget-model",
+   "number": 1,
+   "lessonId": "g7-inequality-systems-applications",
+   "chapter": "g7-9",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "社團付固定 5 元，每次另付 2 元，預算最多 27 元，至少需 3 次。設 x 為整數次數，列限制並求全部可行次數。",
+    "en": "A club pays a fixed 5 dollars plus 2 dollars per visit, has at most 27 dollars and needs at least 3 visits. Let x be the integer visit count. Form the restrictions and find all feasible counts."
+   },
+   "answer": {
+    "zh": "$3\\leq x\\leq11$，$x\\in\\mathbb{Z}$。",
+    "en": "$3\\leq x\\leq11$, $x\\in\\mathbb{Z}$."
+   },
+   "steps": [
+    {
+     "zh": "費用給 $2x+5\\leq27$，需求給 $x\\geq3$。",
+     "en": "Cost gives $2x+5\\leq27$, and need gives $x\\geq3$."
+    },
+    {
+     "zh": "費用限制為 $x\\leq11$，交集是 $3\\leq x\\leq11$。",
+     "en": "The cost limit is $x\\leq11$; intersect to get $3\\leq x\\leq11$."
+    },
+    {
+     "zh": "3 至 11 的每個整數都可行，兩個極端次數都符合預算。",
+     "en": "Every integer from 3 through 11 is feasible; both extreme counts meet the budget."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "「且」表示條件同時成立。",
+     "en": "“And” means the conditions hold at the same time."
+    },
+    {
+     "zh": "先分別標各限制，再找重疊。",
+     "en": "Mark each restriction separately before taking their overlap."
+    },
+    {
+     "zh": "保留開閉端點，只在情境要求時加上整數限制。",
+     "en": "Preserve open/closed endpoints and impose an integer restriction only when the situation requires it."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-inequality-systems-applications:guided:bounded-overlap",
+   "number": 2,
+   "lessonId": "g7-inequality-systems-applications",
+   "chapter": "g7-9",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "解不等式組，各條件須同時成立。\n$\\begin{cases}x>-1\\\\x\\leq4\\end{cases}$\n第一條件保留 −1 的 ____ 方，該端點為空心。\n第二條件保留 4 及其 ____ 方，該端點為實心。\n完成公共部分 $-1\\ \\square\\ x\\ \\square\\ 4$ 並畫出。",
+    "en": "Solve the system of inequalities; require every condition to hold.\n$\\begin{cases}x>-1\\\\x\\leq4\\end{cases}$\nThe first condition keeps values to the ____ of −1; that endpoint is open.\nThe second keeps values at or to the ____ of 4; that endpoint is filled.\nComplete the overlap $-1\\ \\square\\ x\\ \\square\\ 4$ and draw it."
+   },
+   "answer": {
+    "zh": "$-1<x\\leq 4$。",
+    "en": "$-1<x\\leq 4$."
+   },
+   "steps": [
+    {
+     "zh": "逐條解原不等式，只在除以負數時反向。",
+     "en": "Solve each original inequality separately, reversing direction only when dividing by a negative number."
+    },
+    {
+     "zh": "取公共部分：$-1<x\\leq 4$。",
+     "en": "Take their common part: $-1<x\\leq 4$."
+    },
+    {
+     "zh": "把每個包含的邊界代回原不等式核對。",
+     "en": "Check every included boundary in the original inequalities."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "x>−1 排除 −1 並向右。",
+     "en": "x>−1 excludes −1 and extends right."
+    },
+    {
+     "zh": "x≤4 包含 4 並向左。",
+     "en": "x≤4 includes 4 and extends left."
+    },
+    {
+     "zh": "只有重疊部分同時符合，保留下開上閉端點。",
+     "en": "Only the overlapping region satisfies both; retain an open lower and closed upper endpoint."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iMjgiIHkxPSIxNTUiIHgyPSIzMzUiIHkyPSIxNTUiPjwvbGluZT48cGF0aCBjbGFzcz0iZ3JhcGgtYXhpcyIgZD0iTTMyOCAxNTAgTDMzNSAxNTUgTDMyOCAxNjAiPjwvcGF0aD48Zz48bGluZSB4MT0iMzUiIHgyPSIzNSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjM1IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi02PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iNTkuMTY2NjY2NjY2NjY2NjY0IiB4Mj0iNTkuMTY2NjY2NjY2NjY2NjY0IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iNTkuMTY2NjY2NjY2NjY2NjY0IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi01PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iODMuMzMzMzMzMzMzMzMzMzMiIHgyPSI4My4zMzMzMzMzMzMzMzMzMyIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjgzLjMzMzMzMzMzMzMzMzMzIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi00PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTA3LjUiIHgyPSIxMDcuNSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjEwNy41IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0zPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTMxLjY2NjY2NjY2NjY2NjY2IiB4Mj0iMTMxLjY2NjY2NjY2NjY2NjY2IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTMxLjY2NjY2NjY2NjY2NjY2IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0yPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTU1LjgzMzMzMzMzMzMzMzM0IiB4Mj0iMTU1LjgzMzMzMzMzMzMzMzM0IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTU1LjgzMzMzMzMzMzMzMzM0IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0xPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTgwIiB4Mj0iMTgwIiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTgwIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyMDQuMTY2NjY2NjY2NjY2NjkiIHgyPSIyMDQuMTY2NjY2NjY2NjY2NjkiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIyMDQuMTY2NjY2NjY2NjY2NjkiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeDI9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjUyLjUiIHgyPSIyNTIuNSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjI1Mi41IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjM8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyNzYuNjY2NjY2NjY2NjY2NyIgeDI9IjI3Ni42NjY2NjY2NjY2NjY3IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMjc2LjY2NjY2NjY2NjY2NjciIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjMwMC44MzMzMzMzMzMzMzMzIiB4Mj0iMzAwLjgzMzMzMzMzMzMzMzMiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIzMDAuODMzMzMzMzMzMzMzMyIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMzI1IiB4Mj0iMzI1IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMzI1IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjY8L3RleHQ+PC9nPjwvZz48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjI4IiB5MT0iMTU1IiB4Mj0iMzM1IiB5Mj0iMTU1Ij48L2xpbmU+PHBhdGggY2xhc3M9ImdyYXBoLWF4aXMiIGQ9Ik0zMjggMTUwIEwzMzUgMTU1IEwzMjggMTYwIj48L3BhdGg+PGc+PGxpbmUgeDE9IjM1IiB4Mj0iMzUiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIzNSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tNjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjU5LjE2NjY2NjY2NjY2NjY2NCIgeDI9IjU5LjE2NjY2NjY2NjY2NjY2NCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjU5LjE2NjY2NjY2NjY2NjY2NCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tNTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjgzLjMzMzMzMzMzMzMzMzMzIiB4Mj0iODMuMzMzMzMzMzMzMzMzMzMiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSI4My4zMzMzMzMzMzMzMzMzMyIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tNDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjEwNy41IiB4Mj0iMTA3LjUiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIxMDcuNSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMzwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjEzMS42NjY2NjY2NjY2NjY2NiIgeDI9IjEzMS42NjY2NjY2NjY2NjY2NiIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjEzMS42NjY2NjY2NjY2NjY2NiIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjE1NS44MzMzMzMzMzMzMzMzNCIgeDI9IjE1NS44MzMzMzMzMzMzMzMzNCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjE1NS44MzMzMzMzMzMzMzMzNCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjE4MCIgeDI9IjE4MCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjE4MCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjA0LjE2NjY2NjY2NjY2NjY5IiB4Mj0iMjA0LjE2NjY2NjY2NjY2NjY5IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMjA0LjE2NjY2NjY2NjY2NjY5IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyMjguMzMzMzMzMzMzMzMzMzEiIHgyPSIyMjguMzMzMzMzMzMzMzMzMzEiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIyMjguMzMzMzMzMzMzMzMzMzEiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjI1Mi41IiB4Mj0iMjUyLjUiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIyNTIuNSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4zPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjc2LjY2NjY2NjY2NjY2NjciIHgyPSIyNzYuNjY2NjY2NjY2NjY2NyIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjI3Ni42NjY2NjY2NjY2NjY3IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQ8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIzMDAuODMzMzMzMzMzMzMzMyIgeDI9IjMwMC44MzMzMzMzMzMzMzMzIiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMzAwLjgzMzMzMzMzMzMzMzMiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjMyNSIgeDI9IjMyNSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjMyNSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj42PC90ZXh0PjwvZz48L2c+PC9zdmc+"
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iMjgiIHkxPSIxNTUiIHgyPSIzMzUiIHkyPSIxNTUiPjwvbGluZT48cGF0aCBjbGFzcz0iZ3JhcGgtYXhpcyIgZD0iTTMyOCAxNTAgTDMzNSAxNTUgTDMyOCAxNjAiPjwvcGF0aD48Zz48bGluZSB4MT0iMzUiIHgyPSIzNSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjM1IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi02PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iNTkuMTY2NjY2NjY2NjY2NjY0IiB4Mj0iNTkuMTY2NjY2NjY2NjY2NjY0IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iNTkuMTY2NjY2NjY2NjY2NjY0IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi01PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iODMuMzMzMzMzMzMzMzMzMzMiIHgyPSI4My4zMzMzMzMzMzMzMzMzMyIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjgzLjMzMzMzMzMzMzMzMzMzIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi00PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTA3LjUiIHgyPSIxMDcuNSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjEwNy41IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0zPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTMxLjY2NjY2NjY2NjY2NjY2IiB4Mj0iMTMxLjY2NjY2NjY2NjY2NjY2IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTMxLjY2NjY2NjY2NjY2NjY2IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0yPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTU1LjgzMzMzMzMzMzMzMzM0IiB4Mj0iMTU1LjgzMzMzMzMzMzMzMzM0IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTU1LjgzMzMzMzMzMzMzMzM0IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0xPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTgwIiB4Mj0iMTgwIiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTgwIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyMDQuMTY2NjY2NjY2NjY2NjkiIHgyPSIyMDQuMTY2NjY2NjY2NjY2NjkiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIyMDQuMTY2NjY2NjY2NjY2NjkiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeDI9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjUyLjUiIHgyPSIyNTIuNSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjI1Mi41IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjM8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyNzYuNjY2NjY2NjY2NjY2NyIgeDI9IjI3Ni42NjY2NjY2NjY2NjY3IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMjc2LjY2NjY2NjY2NjY2NjciIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjMwMC44MzMzMzMzMzMzMzMzIiB4Mj0iMzAwLjgzMzMzMzMzMzMzMzMiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIzMDAuODMzMzMzMzMzMzMzMyIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMzI1IiB4Mj0iMzI1IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMzI1IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjY8L3RleHQ+PC9nPjxnIGRhdGEtaW50ZXJ2YWwtbG89Ii0xIiBkYXRhLWludGVydmFsLWhpPSI0IiBkYXRhLWxvLWNsb3NlZD0iZmFsc2UiIGRhdGEtaGktY2xvc2VkPSJ0cnVlIiBkYXRhLXNvbHV0aW9uLWxheWVyPSJ0cnVlIj48bGluZSBjbGFzcz0iaW50ZXJ2YWwtc2VnbWVudCIgeDE9IjE1NS44MzMzMzMzMzMzMzMzNCIgeDI9IjI3Ni42NjY2NjY2NjY2NjY3IiB5MT0iNjUiIHkyPSI2NSI+PC9saW5lPjxjaXJjbGUgY2xhc3M9ImludGVydmFsLWVuZHBvaW50IiBjeD0iMTU1LjgzMzMzMzMzMzMzMzM0IiBjeT0iNjUiIHI9IjQiIGZpbGw9IndoaXRlIj48L2NpcmNsZT4gPGNpcmNsZSBjbGFzcz0iaW50ZXJ2YWwtZW5kcG9pbnQiIGN4PSIyNzYuNjY2NjY2NjY2NjY2NyIgY3k9IjY1IiByPSI0IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPiA8L2c+PC9nPjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjI4IiB5MT0iMTU1IiB4Mj0iMzM1IiB5Mj0iMTU1Ij48L2xpbmU+PHBhdGggY2xhc3M9ImdyYXBoLWF4aXMiIGQ9Ik0zMjggMTUwIEwzMzUgMTU1IEwzMjggMTYwIj48L3BhdGg+PGc+PGxpbmUgeDE9IjM1IiB4Mj0iMzUiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIzNSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tNjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjU5LjE2NjY2NjY2NjY2NjY2NCIgeDI9IjU5LjE2NjY2NjY2NjY2NjY2NCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjU5LjE2NjY2NjY2NjY2NjY2NCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tNTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjgzLjMzMzMzMzMzMzMzMzMzIiB4Mj0iODMuMzMzMzMzMzMzMzMzMzMiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSI4My4zMzMzMzMzMzMzMzMzMyIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tNDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjEwNy41IiB4Mj0iMTA3LjUiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIxMDcuNSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMzwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjEzMS42NjY2NjY2NjY2NjY2NiIgeDI9IjEzMS42NjY2NjY2NjY2NjY2NiIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjEzMS42NjY2NjY2NjY2NjY2NiIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjE1NS44MzMzMzMzMzMzMzMzNCIgeDI9IjE1NS44MzMzMzMzMzMzMzMzNCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjE1NS44MzMzMzMzMzMzMzMzNCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjE4MCIgeDI9IjE4MCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjE4MCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjA0LjE2NjY2NjY2NjY2NjY5IiB4Mj0iMjA0LjE2NjY2NjY2NjY2NjY5IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMjA0LjE2NjY2NjY2NjY2NjY5IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyMjguMzMzMzMzMzMzMzMzMzEiIHgyPSIyMjguMzMzMzMzMzMzMzMzMzEiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIyMjguMzMzMzMzMzMzMzMzMzEiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjI1Mi41IiB4Mj0iMjUyLjUiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIyNTIuNSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4zPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjc2LjY2NjY2NjY2NjY2NjciIHgyPSIyNzYuNjY2NjY2NjY2NjY2NyIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjI3Ni42NjY2NjY2NjY2NjY3IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQ8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIzMDAuODMzMzMzMzMzMzMzMyIgeDI9IjMwMC44MzMzMzMzMzMzMzMzIiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMzAwLjgzMzMzMzMzMzMzMzMiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjMyNSIgeDI9IjMyNSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjMyNSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj42PC90ZXh0PjwvZz48ZyBkYXRhLWludGVydmFsLWxvPSItMSIgZGF0YS1pbnRlcnZhbC1oaT0iNCIgZGF0YS1sby1jbG9zZWQ9ImZhbHNlIiBkYXRhLWhpLWNsb3NlZD0idHJ1ZSIgZGF0YS1zb2x1dGlvbi1sYXllcj0idHJ1ZSI+PGxpbmUgY2xhc3M9ImludGVydmFsLXNlZ21lbnQiIHgxPSIxNTUuODMzMzMzMzMzMzMzMzQiIHgyPSIyNzYuNjY2NjY2NjY2NjY2NyIgeTE9IjY1IiB5Mj0iNjUiPjwvbGluZT48Y2lyY2xlIGNsYXNzPSJpbnRlcnZhbC1lbmRwb2ludCIgY3g9IjE1NS44MzMzMzMzMzMzMzMzNCIgY3k9IjY1IiByPSI0IiBmaWxsPSJ3aGl0ZSI+PC9jaXJjbGU+IDxjaXJjbGUgY2xhc3M9ImludGVydmFsLWVuZHBvaW50IiBjeD0iMjc2LjY2NjY2NjY2NjY2NjciIGN5PSI2NSIgcj0iNCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT4gPC9nPjwvZz48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g7-inequality-systems-applications:prior:at-most-language",
+   "number": 3,
+   "lessonId": "g7-inequality-systems-applications",
+   "chapter": "g7-9",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "「x 最多為 7」表示哪項？\nA. $x\\geq7$\nB. $x<7$\nC. $x\\leq7$",
+    "en": "“x is at most 7” means which inequality?\nA. $x\\geq7$\nB. $x<7$\nC. $x\\leq7$"
+   },
+   "answer": {
+    "zh": "C. $x\\leq7$",
+    "en": "C. $x\\leq7$"
+   },
+   "steps": [
+    {
+     "zh": "最多允許 7，排除更大的值。",
+     "en": "At most allows 7 but excludes larger values."
+    },
+    {
+     "zh": "因此 x≤7。",
+     "en": "Thus x≤7."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-inequality-systems-applications:prior:strict-endpoint",
+   "number": 4,
+   "lessonId": "g7-inequality-systems-applications",
+   "chapter": "g7-9",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "$2<x\\leq5$ 包含 2 嗎？\nA. 包含；兩端總會包含。\nB. 不包含；下界是嚴格不等號。",
+    "en": "Is 2 included in $2<x\\leq5$?\nA. Yes; both endpoints are always included.\nB. No; the lower inequality is strict."
+   },
+   "answer": {
+    "zh": "B. 不包含；下界是嚴格不等號。",
+    "en": "B. No; the lower inequality is strict."
+   },
+   "steps": [
+    {
+     "zh": "代入 2 得 2<2，不成立。",
+     "en": "Substituting 2 gives 2<2, which is false."
+    },
+    {
+     "zh": "下端點使用空心點。",
+     "en": "Use an open lower endpoint."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-inequality-systems-applications:independent:solve-then-intersect",
+   "number": 5,
+   "lessonId": "g7-inequality-systems-applications",
+   "chapter": "g7-9",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解不等式組，各條件須同時成立。\n$\\begin{cases}3x-2>4\\\\2x+1\\leq11\\end{cases}$",
+    "en": "Solve the system of inequalities; require every condition to hold.\n$\\begin{cases}3x-2>4\\\\2x+1\\leq11\\end{cases}$"
+   },
+   "answer": {
+    "zh": "$2<x\\leq 5$。",
+    "en": "$2<x\\leq 5$."
+   },
+   "steps": [
+    {
+     "zh": "第一式得 $x>2$，第二式得 $x\\leq5$。",
+     "en": "The first gives $x>2$; the second gives $x\\leq5$."
+    },
+    {
+     "zh": "兩式同時成立於 $2<x\\leq5$。",
+     "en": "Both hold exactly on $2<x\\leq5$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "「且」表示條件同時成立。",
+     "en": "“And” means the conditions hold at the same time."
+    },
+    {
+     "zh": "先分別標各限制，再找重疊。",
+     "en": "Mark each restriction separately before taking their overlap."
+    },
+    {
+     "zh": "保留開閉端點，只在情境要求時加上整數限制。",
+     "en": "Preserve open/closed endpoints and impose an integer restriction only when the situation requires it."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iMjgiIHkxPSIxNTUiIHgyPSIzMzUiIHkyPSIxNTUiPjwvbGluZT48cGF0aCBjbGFzcz0iZ3JhcGgtYXhpcyIgZD0iTTMyOCAxNTAgTDMzNSAxNTUgTDMyOCAxNjAiPjwvcGF0aD48Zz48bGluZSB4MT0iMzUiIHgyPSIzNSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjM1IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi03PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iNTUuNzE0Mjg1NzE0Mjg1NzEiIHgyPSI1NS43MTQyODU3MTQyODU3MSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjU1LjcxNDI4NTcxNDI4NTcxIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi02PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iNzYuNDI4NTcxNDI4NTcxNDIiIHgyPSI3Ni40Mjg1NzE0Mjg1NzE0MiIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9Ijc2LjQyODU3MTQyODU3MTQyIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi01PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iOTcuMTQyODU3MTQyODU3MTQiIHgyPSI5Ny4xNDI4NTcxNDI4NTcxNCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9Ijk3LjE0Mjg1NzE0Mjg1NzE0IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi00PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTE3Ljg1NzE0Mjg1NzE0Mjg1IiB4Mj0iMTE3Ljg1NzE0Mjg1NzE0Mjg1IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTE3Ljg1NzE0Mjg1NzE0Mjg1IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0zPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTM4LjU3MTQyODU3MTQyODU2IiB4Mj0iMTM4LjU3MTQyODU3MTQyODU2IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTM4LjU3MTQyODU3MTQyODU2IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0yPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTU5LjI4NTcxNDI4NTcxNDI4IiB4Mj0iMTU5LjI4NTcxNDI4NTcxNDI4IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTU5LjI4NTcxNDI4NTcxNDI4IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0xPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTgwIiB4Mj0iMTgwIiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTgwIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyMDAuNzE0Mjg1NzE0Mjg1NyIgeDI9IjIwMC43MTQyODU3MTQyODU3IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMjAwLjcxNDI4NTcxNDI4NTciIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjIyMS40Mjg1NzE0Mjg1NzE0NCIgeDI9IjIyMS40Mjg1NzE0Mjg1NzE0NCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjIyMS40Mjg1NzE0Mjg1NzE0NCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjQyLjE0Mjg1NzE0Mjg1NzE0IiB4Mj0iMjQyLjE0Mjg1NzE0Mjg1NzE0IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMjQyLjE0Mjg1NzE0Mjg1NzE0IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjM8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyNjIuODU3MTQyODU3MTQyOSIgeDI9IjI2Mi44NTcxNDI4NTcxNDI5IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMjYyLjg1NzE0Mjg1NzE0MjkiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjI4My41NzE0Mjg1NzE0Mjg1NiIgeDI9IjI4My41NzE0Mjg1NzE0Mjg1NiIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjI4My41NzE0Mjg1NzE0Mjg1NiIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMzA0LjI4NTcxNDI4NTcxNDMiIHgyPSIzMDQuMjg1NzE0Mjg1NzE0MyIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjMwNC4yODU3MTQyODU3MTQzIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjY8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIzMjUiIHgyPSIzMjUiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIzMjUiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NzwvdGV4dD48L2c+PC9nPjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjI4IiB5MT0iMTU1IiB4Mj0iMzM1IiB5Mj0iMTU1Ij48L2xpbmU+PHBhdGggY2xhc3M9ImdyYXBoLWF4aXMiIGQ9Ik0zMjggMTUwIEwzMzUgMTU1IEwzMjggMTYwIj48L3BhdGg+PGc+PGxpbmUgeDE9IjM1IiB4Mj0iMzUiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIzNSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tNzwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjU1LjcxNDI4NTcxNDI4NTcxIiB4Mj0iNTUuNzE0Mjg1NzE0Mjg1NzEiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSI1NS43MTQyODU3MTQyODU3MSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tNjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9Ijc2LjQyODU3MTQyODU3MTQyIiB4Mj0iNzYuNDI4NTcxNDI4NTcxNDIiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSI3Ni40Mjg1NzE0Mjg1NzE0MiIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tNTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9Ijk3LjE0Mjg1NzE0Mjg1NzE0IiB4Mj0iOTcuMTQyODU3MTQyODU3MTQiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSI5Ny4xNDI4NTcxNDI4NTcxNCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tNDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjExNy44NTcxNDI4NTcxNDI4NSIgeDI9IjExNy44NTcxNDI4NTcxNDI4NSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjExNy44NTcxNDI4NTcxNDI4NSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMzwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjEzOC41NzE0Mjg1NzE0Mjg1NiIgeDI9IjEzOC41NzE0Mjg1NzE0Mjg1NiIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjEzOC41NzE0Mjg1NzE0Mjg1NiIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjE1OS4yODU3MTQyODU3MTQyOCIgeDI9IjE1OS4yODU3MTQyODU3MTQyOCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjE1OS4yODU3MTQyODU3MTQyOCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjE4MCIgeDI9IjE4MCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjE4MCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjAwLjcxNDI4NTcxNDI4NTciIHgyPSIyMDAuNzE0Mjg1NzE0Mjg1NyIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjIwMC43MTQyODU3MTQyODU3IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyMjEuNDI4NTcxNDI4NTcxNDQiIHgyPSIyMjEuNDI4NTcxNDI4NTcxNDQiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIyMjEuNDI4NTcxNDI4NTcxNDQiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjI0Mi4xNDI4NTcxNDI4NTcxNCIgeDI9IjI0Mi4xNDI4NTcxNDI4NTcxNCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjI0Mi4xNDI4NTcxNDI4NTcxNCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4zPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjYyLjg1NzE0Mjg1NzE0MjkiIHgyPSIyNjIuODU3MTQyODU3MTQyOSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjI2Mi44NTcxNDI4NTcxNDI5IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQ8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyODMuNTcxNDI4NTcxNDI4NTYiIHgyPSIyODMuNTcxNDI4NTcxNDI4NTYiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIyODMuNTcxNDI4NTcxNDI4NTYiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjMwNC4yODU3MTQyODU3MTQzIiB4Mj0iMzA0LjI4NTcxNDI4NTcxNDMiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIzMDQuMjg1NzE0Mjg1NzE0MyIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj42PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMzI1IiB4Mj0iMzI1IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMzI1IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjc8L3RleHQ+PC9nPjwvZz48L3N2Zz4="
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iMjgiIHkxPSIxNTUiIHgyPSIzMzUiIHkyPSIxNTUiPjwvbGluZT48cGF0aCBjbGFzcz0iZ3JhcGgtYXhpcyIgZD0iTTMyOCAxNTAgTDMzNSAxNTUgTDMyOCAxNjAiPjwvcGF0aD48Zz48bGluZSB4MT0iMzUiIHgyPSIzNSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjM1IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi03PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iNTUuNzE0Mjg1NzE0Mjg1NzEiIHgyPSI1NS43MTQyODU3MTQyODU3MSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjU1LjcxNDI4NTcxNDI4NTcxIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi02PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iNzYuNDI4NTcxNDI4NTcxNDIiIHgyPSI3Ni40Mjg1NzE0Mjg1NzE0MiIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9Ijc2LjQyODU3MTQyODU3MTQyIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi01PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iOTcuMTQyODU3MTQyODU3MTQiIHgyPSI5Ny4xNDI4NTcxNDI4NTcxNCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9Ijk3LjE0Mjg1NzE0Mjg1NzE0IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi00PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTE3Ljg1NzE0Mjg1NzE0Mjg1IiB4Mj0iMTE3Ljg1NzE0Mjg1NzE0Mjg1IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTE3Ljg1NzE0Mjg1NzE0Mjg1IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0zPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTM4LjU3MTQyODU3MTQyODU2IiB4Mj0iMTM4LjU3MTQyODU3MTQyODU2IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTM4LjU3MTQyODU3MTQyODU2IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0yPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTU5LjI4NTcxNDI4NTcxNDI4IiB4Mj0iMTU5LjI4NTcxNDI4NTcxNDI4IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTU5LjI4NTcxNDI4NTcxNDI4IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0xPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTgwIiB4Mj0iMTgwIiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTgwIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyMDAuNzE0Mjg1NzE0Mjg1NyIgeDI9IjIwMC43MTQyODU3MTQyODU3IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMjAwLjcxNDI4NTcxNDI4NTciIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjIyMS40Mjg1NzE0Mjg1NzE0NCIgeDI9IjIyMS40Mjg1NzE0Mjg1NzE0NCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjIyMS40Mjg1NzE0Mjg1NzE0NCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjQyLjE0Mjg1NzE0Mjg1NzE0IiB4Mj0iMjQyLjE0Mjg1NzE0Mjg1NzE0IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMjQyLjE0Mjg1NzE0Mjg1NzE0IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjM8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyNjIuODU3MTQyODU3MTQyOSIgeDI9IjI2Mi44NTcxNDI4NTcxNDI5IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMjYyLjg1NzE0Mjg1NzE0MjkiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjI4My41NzE0Mjg1NzE0Mjg1NiIgeDI9IjI4My41NzE0Mjg1NzE0Mjg1NiIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjI4My41NzE0Mjg1NzE0Mjg1NiIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMzA0LjI4NTcxNDI4NTcxNDMiIHgyPSIzMDQuMjg1NzE0Mjg1NzE0MyIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjMwNC4yODU3MTQyODU3MTQzIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjY8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIzMjUiIHgyPSIzMjUiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIzMjUiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NzwvdGV4dD48L2c+PGcgZGF0YS1pbnRlcnZhbC1sbz0iMiIgZGF0YS1pbnRlcnZhbC1oaT0iNSIgZGF0YS1sby1jbG9zZWQ9ImZhbHNlIiBkYXRhLWhpLWNsb3NlZD0idHJ1ZSIgZGF0YS1zb2x1dGlvbi1sYXllcj0idHJ1ZSI+PGxpbmUgY2xhc3M9ImludGVydmFsLXNlZ21lbnQiIHgxPSIyMjEuNDI4NTcxNDI4NTcxNDQiIHgyPSIyODMuNTcxNDI4NTcxNDI4NTYiIHkxPSI2NSIgeTI9IjY1Ij48L2xpbmU+PGNpcmNsZSBjbGFzcz0iaW50ZXJ2YWwtZW5kcG9pbnQiIGN4PSIyMjEuNDI4NTcxNDI4NTcxNDQiIGN5PSI2NSIgcj0iNCIgZmlsbD0id2hpdGUiPjwvY2lyY2xlPiA8Y2lyY2xlIGNsYXNzPSJpbnRlcnZhbC1lbmRwb2ludCIgY3g9IjI4My41NzE0Mjg1NzE0Mjg1NiIgY3k9IjY1IiByPSI0IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPiA8L2c+PC9nPjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjI4IiB5MT0iMTU1IiB4Mj0iMzM1IiB5Mj0iMTU1Ij48L2xpbmU+PHBhdGggY2xhc3M9ImdyYXBoLWF4aXMiIGQ9Ik0zMjggMTUwIEwzMzUgMTU1IEwzMjggMTYwIj48L3BhdGg+PGc+PGxpbmUgeDE9IjM1IiB4Mj0iMzUiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIzNSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tNzwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjU1LjcxNDI4NTcxNDI4NTcxIiB4Mj0iNTUuNzE0Mjg1NzE0Mjg1NzEiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSI1NS43MTQyODU3MTQyODU3MSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tNjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9Ijc2LjQyODU3MTQyODU3MTQyIiB4Mj0iNzYuNDI4NTcxNDI4NTcxNDIiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSI3Ni40Mjg1NzE0Mjg1NzE0MiIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tNTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9Ijk3LjE0Mjg1NzE0Mjg1NzE0IiB4Mj0iOTcuMTQyODU3MTQyODU3MTQiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSI5Ny4xNDI4NTcxNDI4NTcxNCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tNDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjExNy44NTcxNDI4NTcxNDI4NSIgeDI9IjExNy44NTcxNDI4NTcxNDI4NSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjExNy44NTcxNDI4NTcxNDI4NSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMzwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjEzOC41NzE0Mjg1NzE0Mjg1NiIgeDI9IjEzOC41NzE0Mjg1NzE0Mjg1NiIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjEzOC41NzE0Mjg1NzE0Mjg1NiIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjE1OS4yODU3MTQyODU3MTQyOCIgeDI9IjE1OS4yODU3MTQyODU3MTQyOCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjE1OS4yODU3MTQyODU3MTQyOCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjE4MCIgeDI9IjE4MCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjE4MCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjAwLjcxNDI4NTcxNDI4NTciIHgyPSIyMDAuNzE0Mjg1NzE0Mjg1NyIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjIwMC43MTQyODU3MTQyODU3IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyMjEuNDI4NTcxNDI4NTcxNDQiIHgyPSIyMjEuNDI4NTcxNDI4NTcxNDQiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIyMjEuNDI4NTcxNDI4NTcxNDQiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjI0Mi4xNDI4NTcxNDI4NTcxNCIgeDI9IjI0Mi4xNDI4NTcxNDI4NTcxNCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjI0Mi4xNDI4NTcxNDI4NTcxNCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4zPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjYyLjg1NzE0Mjg1NzE0MjkiIHgyPSIyNjIuODU3MTQyODU3MTQyOSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjI2Mi44NTcxNDI4NTcxNDI5IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQ8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyODMuNTcxNDI4NTcxNDI4NTYiIHgyPSIyODMuNTcxNDI4NTcxNDI4NTYiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIyODMuNTcxNDI4NTcxNDI4NTYiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjMwNC4yODU3MTQyODU3MTQzIiB4Mj0iMzA0LjI4NTcxNDI4NTcxNDMiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIzMDQuMjg1NzE0Mjg1NzE0MyIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj42PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMzI1IiB4Mj0iMzI1IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMzI1IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjc8L3RleHQ+PC9nPjxnIGRhdGEtaW50ZXJ2YWwtbG89IjIiIGRhdGEtaW50ZXJ2YWwtaGk9IjUiIGRhdGEtbG8tY2xvc2VkPSJmYWxzZSIgZGF0YS1oaS1jbG9zZWQ9InRydWUiIGRhdGEtc29sdXRpb24tbGF5ZXI9InRydWUiPjxsaW5lIGNsYXNzPSJpbnRlcnZhbC1zZWdtZW50IiB4MT0iMjIxLjQyODU3MTQyODU3MTQ0IiB4Mj0iMjgzLjU3MTQyODU3MTQyODU2IiB5MT0iNjUiIHkyPSI2NSI+PC9saW5lPjxjaXJjbGUgY2xhc3M9ImludGVydmFsLWVuZHBvaW50IiBjeD0iMjIxLjQyODU3MTQyODU3MTQ0IiBjeT0iNjUiIHI9IjQiIGZpbGw9IndoaXRlIj48L2NpcmNsZT4gPGNpcmNsZSBjbGFzcz0iaW50ZXJ2YWwtZW5kcG9pbnQiIGN4PSIyODMuNTcxNDI4NTcxNDI4NTYiIGN5PSI2NSIgcj0iNCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT4gPC9nPjwvZz48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g7-inequality-systems-applications:independent:no-overlap",
+   "number": 6,
+   "lessonId": "g7-inequality-systems-applications",
+   "chapter": "g7-9",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解不等式組，各條件須同時成立。\n$\\begin{cases}x>4\\\\x\\leq2\\end{cases}$",
+    "en": "Solve the system of inequalities; require every condition to hold.\n$\\begin{cases}x>4\\\\x\\leq2\\end{cases}$"
+   },
+   "answer": {
+    "zh": "$\\varnothing$。",
+    "en": "$\\varnothing$."
+   },
+   "steps": [
+    {
+     "zh": "一式要求 x 大於 4，另一式要求最多為 2。",
+     "en": "One condition requires x greater than 4, the other at most 2."
+    },
+    {
+     "zh": "沒有實數同時符合，解集為空。",
+     "en": "No real number meets both; the solution set is empty."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "「且」表示條件同時成立。",
+     "en": "“And” means the conditions hold at the same time."
+    },
+    {
+     "zh": "先分別標各限制，再找重疊。",
+     "en": "Mark each restriction separately before taking their overlap."
+    },
+    {
+     "zh": "保留開閉端點，只在情境要求時加上整數限制。",
+     "en": "Preserve open/closed endpoints and impose an integer restriction only when the situation requires it."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-inequality-systems-applications:independent:integer-purchases",
+   "number": 7,
+   "lessonId": "g7-inequality-systems-applications",
+   "chapter": "g7-9",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "筆記簿每本 3 元，另一次付包裝費 2 元，預算 20 元，至少買一本。設 x 為本數，求全部可行本數。",
+    "en": "Notebooks cost 3 dollars each with one fixed 2-dollar wrapping fee. With 20 dollars, buy at least one notebook. Let x be the count; find all feasible counts."
+   },
+   "answer": {
+    "zh": "$1\\leq x\\leq6$，$x\\in\\mathbb{Z}$。",
+    "en": "$1\\leq x\\leq6$, $x\\in\\mathbb{Z}$."
+   },
+   "steps": [
+    {
+     "zh": "限制為 $3x+2\\leq20$、$x\\geq1$。",
+     "en": "The restrictions are $3x+2\\leq20$ and $x\\geq1$."
+    },
+    {
+     "zh": "費用給 x≤6；整數本數為 1、2、3、4、5、6。",
+     "en": "Cost gives x≤6; integer counts are 1,2,3,4,5,6."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "「且」表示條件同時成立。",
+     "en": "“And” means the conditions hold at the same time."
+    },
+    {
+     "zh": "先分別標各限制，再找重疊。",
+     "en": "Mark each restriction separately before taking their overlap."
+    },
+    {
+     "zh": "保留開閉端點，只在情境要求時加上整數限制。",
+     "en": "Preserve open/closed endpoints and impose an integer restriction only when the situation requires it."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-inequality-systems-applications:independent:single-point",
+   "number": 8,
+   "lessonId": "g7-inequality-systems-applications",
+   "chapter": "g7-9",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解不等式組，各條件須同時成立。\n$\\begin{cases}x\\geq3\\\\x\\leq3\\end{cases}$",
+    "en": "Solve the system of inequalities; require every condition to hold.\n$\\begin{cases}x\\geq3\\\\x\\leq3\\end{cases}$"
+   },
+   "answer": {
+    "zh": "$x=3$。",
+    "en": "$x=3$."
+   },
+   "steps": [
+    {
+     "zh": "該數至少為 3，且最多為 3。",
+     "en": "The number is at least 3 and at most 3."
+    },
+    {
+     "zh": "只有 x＝3 同時符合；兩式都包含端點。",
+     "en": "Only x=3 meets both; the endpoint is included in each condition."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "「且」表示條件同時成立。",
+     "en": "“And” means the conditions hold at the same time."
+    },
+    {
+     "zh": "先分別標各限制，再找重疊。",
+     "en": "Mark each restriction separately before taking their overlap."
+    },
+    {
+     "zh": "保留開閉端點，只在情境要求時加上整數限制。",
+     "en": "Preserve open/closed endpoints and impose an integer restriction only when the situation requires it."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-inequality-systems-applications:exit:integer-boundary",
+   "number": 9,
+   "lessonId": "g7-inequality-systems-applications",
+   "chapter": "g7-9",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "列出 $\\frac{5}{2}<x<6$ 的整數解。\n$\\begin{cases}x>5/2\\\\x<6\\end{cases}$",
+    "en": "List the integer solutions of $\\frac{5}{2}<x<6$.\n$\\begin{cases}x>5/2\\\\x<6\\end{cases}$"
+   },
+   "answer": {
+    "zh": "$3\\leq x\\leq5$，$x\\in\\mathbb{Z}$。",
+    "en": "$3\\leq x\\leq5$, $x\\in\\mathbb{Z}$."
+   },
+   "steps": [
+    {
+     "zh": "逐條解原不等式，只在除以負數時反向。",
+     "en": "Solve each original inequality separately, reversing direction only when dividing by a negative number."
+    },
+    {
+     "zh": "取公共部分：$\\frac{5}{2}<x<6$。",
+     "en": "Take their common part: $\\frac{5}{2}<x<6$."
+    },
+    {
+     "zh": "再用題目整數限制，核對最小及最大可行整數。",
+     "en": "Apply the stated integer restriction and check the extreme allowed integers."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "「且」表示條件同時成立。",
+     "en": "“And” means the conditions hold at the same time."
+    },
+    {
+     "zh": "先分別標各限制，再找重疊。",
+     "en": "Mark each restriction separately before taking their overlap."
+    },
+    {
+     "zh": "保留開閉端點，只在情境要求時加上整數限制。",
+     "en": "Preserve open/closed endpoints and impose an integer restriction only when the situation requires it."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-inequality-systems-applications:exit:cheap-but-feasible",
+   "number": 10,
+   "lessonId": "g7-inequality-systems-applications",
+   "chapter": "g7-9",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "A 費用為 2n 元，B 為 10＋n 元。n＝14，預算 25 元，哪項可行？\nA. 只有 B：24 元；A 需 28 元。\nB. 兩者都可行，因 B 較便宜。\nC. 只有 A。",
+    "en": "A costs 2n dollars; B costs 10+n dollars. For n=14 and budget 25 dollars, which is feasible?\nA. Only B: 24 dollars; A costs 28.\nB. Both, because B is cheaper.\nC. Only A."
+   },
+   "answer": {
+    "zh": "A. 只有 B：24 元；A 需 28 元。",
+    "en": "A. Only B: 24 dollars; A costs 28."
+   },
+   "steps": [
+    {
+     "zh": "A 需 28 元，超過 25。",
+     "en": "A costs 28, exceeding 25."
+    },
+    {
+     "zh": "B 需 24 元，在預算內。",
+     "en": "B costs 24, within the budget."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-inequality-systems-applications:supplement:unbounded-overlap",
+   "number": 11,
+   "lessonId": "g7-inequality-systems-applications",
+   "chapter": "g7-9",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解不等式組，各條件須同時成立。\n$\\begin{cases}x\\geq1\\\\x>-2\\end{cases}$",
+    "en": "Solve the system of inequalities; require every condition to hold.\n$\\begin{cases}x\\geq1\\\\x>-2\\end{cases}$"
+   },
+   "answer": {
+    "zh": "$x\\geq1$。",
+    "en": "$x\\geq1$."
+   },
+   "steps": [
+    {
+     "zh": "逐條解原不等式，只在除以負數時反向。",
+     "en": "Solve each original inequality separately, reversing direction only when dividing by a negative number."
+    },
+    {
+     "zh": "取公共部分：$x\\geq1$。",
+     "en": "Take their common part: $x\\geq1$."
+    },
+    {
+     "zh": "把每個包含的邊界代回原不等式核對。",
+     "en": "Check every included boundary in the original inequalities."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "「且」表示條件同時成立。",
+     "en": "“And” means the conditions hold at the same time."
+    },
+    {
+     "zh": "先分別標各限制，再找重疊。",
+     "en": "Mark each restriction separately before taking their overlap."
+    },
+    {
+     "zh": "保留開閉端點，只在情境要求時加上整數限制。",
+     "en": "Preserve open/closed endpoints and impose an integer restriction only when the situation requires it."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-inequality-systems-applications:supplement:profit-floor",
+   "number": 12,
+   "lessonId": "g7-inequality-systems-applications",
+   "chapter": "g7-9",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "商品成本 80 元，設售價為 x 元。利潤至少須為成本的 15%，列不等式求最低售價。",
+    "en": "An item costs 80 dollars. Let x be its selling price. The profit must be at least 15% of cost. Form an inequality and find the minimum price."
+   },
+   "answer": {
+    "zh": "$x\\geq92$。",
+    "en": "$x\\geq92$."
+   },
+   "steps": [
+    {
+     "zh": "利潤除以成本給 $\\frac{x-80}{80}\\geq\\frac{15}{100}$。",
+     "en": "Profit divided by cost gives $\\frac{x-80}{80}\\geq\\frac{15}{100}$."
+    },
+    {
+     "zh": "乘正數 80 得 $x-80\\geq12$，故 $x\\geq92$。",
+     "en": "Multiply by positive 80: $x-80\\geq12$, so $x\\geq92$."
+    },
+    {
+     "zh": "最低售價是 92 元。",
+     "en": "The minimum selling price is 92 dollars."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩邊使用相同運算，集中未知數項及常數。",
+     "en": "Collect unknown terms and constants using the same operation on both sides."
+    },
+    {
+     "zh": "判斷所除係數是正還是負。",
+     "en": "Decide whether the coefficient you divide by is positive or negative."
+    },
+    {
+     "zh": "只在乘除負數時反向，再核對嚴格或包含端點。",
+     "en": "Reverse only for negative multiplication or division; then check strict versus included endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-inequality-systems-applications:supplement:capacity-integers",
+   "number": 13,
+   "lessonId": "g7-inequality-systems-applications",
+   "chapter": "g7-9",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "容器容量 11 L，原有 3 L，每整瓶加入 2 L。設 x 為非負整數瓶數，求全部不溢出的瓶數。",
+    "en": "A container has capacity 11 L, initially 3 L. Each full bottle adds 2 L. Let x be a nonnegative integer bottle count. Find all counts that fit."
+   },
+   "answer": {
+    "zh": "$0\\leq x\\leq4$，$x\\in\\mathbb{Z}$。",
+    "en": "$0\\leq x\\leq4$, $x\\in\\mathbb{Z}$."
+   },
+   "steps": [
+    {
+     "zh": "用 $2x+3\\leq11$、$x\\geq0$。",
+     "en": "Use $2x+3\\leq11$ and $x\\geq0$."
+    },
+    {
+     "zh": "所以 0≤x≤4，0 至 4 瓶都容得下。",
+     "en": "Thus 0≤x≤4; counts 0 through 4 fit."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "「且」表示條件同時成立。",
+     "en": "“And” means the conditions hold at the same time."
+    },
+    {
+     "zh": "先分別標各限制，再找重疊。",
+     "en": "Mark each restriction separately before taking their overlap."
+    },
+    {
+     "zh": "保留開閉端點，只在情境要求時加上整數限制。",
+     "en": "Preserve open/closed endpoints and impose an integer restriction only when the situation requires it."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-inequality-systems-applications:supplement:touching-open",
+   "number": 14,
+   "lessonId": "g7-inequality-systems-applications",
+   "chapter": "g7-9",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解不等式組，各條件須同時成立。\n$\\begin{cases}x<3\\\\x\\geq3\\end{cases}$",
+    "en": "Solve the system of inequalities; require every condition to hold.\n$\\begin{cases}x<3\\\\x\\geq3\\end{cases}$"
+   },
+   "answer": {
+    "zh": "$\\varnothing$。",
+    "en": "$\\varnothing$."
+   },
+   "steps": [
+    {
+     "zh": "逐條解原不等式，只在除以負數時反向。",
+     "en": "Solve each original inequality separately, reversing direction only when dividing by a negative number."
+    },
+    {
+     "zh": "取公共部分：$\\varnothing$。",
+     "en": "Take their common part: $\\varnothing$."
+    },
+    {
+     "zh": "把每個包含的邊界代回原不等式核對。",
+     "en": "Check every included boundary in the original inequalities."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "「且」表示條件同時成立。",
+     "en": "“And” means the conditions hold at the same time."
+    },
+    {
+     "zh": "先分別標各限制，再找重疊。",
+     "en": "Mark each restriction separately before taking their overlap."
+    },
+    {
+     "zh": "保留開閉端點，只在情境要求時加上整數限制。",
+     "en": "Preserve open/closed endpoints and impose an integer restriction only when the situation requires it."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-inequality-systems-applications:extension:one-integer-many-reals",
+   "number": 15,
+   "lessonId": "g7-inequality-systems-applications",
+   "chapter": "g7-9",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "求 $2<x<4$ 的整數解，並解釋為何其實數解集不是單點。\n$\\begin{cases}x>2\\\\x<4\\end{cases}$",
+    "en": "Find the integer solutions of $2<x<4$. Explain why its real solution set is not a single point.\n$\\begin{cases}x>2\\\\x<4\\end{cases}$"
+   },
+   "answer": {
+    "zh": "$x=3$，$x\\in\\mathbb{Z}$。",
+    "en": "$x=3$, $x\\in\\mathbb{Z}$."
+   },
+   "steps": [
+    {
+     "zh": "嚴格介乎 2、4 的整數只有 3。",
+     "en": "The only integer strictly between 2 and 4 is 3."
+    },
+    {
+     "zh": "2.5、3.5 等實數也符合，所以實數區間不只有一點。",
+     "en": "Real numbers such as 2.5 and 3.5 also satisfy the inequalities, so the real interval contains more than one point."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "「且」表示條件同時成立。",
+     "en": "“And” means the conditions hold at the same time."
+    },
+    {
+     "zh": "先分別標各限制，再找重疊。",
+     "en": "Mark each restriction separately before taking their overlap."
+    },
+    {
+     "zh": "保留開閉端點，只在情境要求時加上整數限制。",
+     "en": "Preserve open/closed endpoints and impose an integer restriction only when the situation requires it."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-inequality-systems-applications:extension:toy-allocation",
+   "number": 16,
+   "lessonId": "g7-inequality-systems-applications",
+   "chapter": "g7-9",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "有 29 件玩具、x 名兒童。每人 3 件至少餘 8 件；每人 5 件會欠 1 至 4 件（包括兩端）。求正整數兒童人數。",
+    "en": "There are 29 toys and x children. Giving 3 each leaves at least 8 toys; giving 5 each would be short by 1 to 4 toys inclusive. Find the positive integer child count."
+   },
+   "answer": {
+    "zh": "$x=6$，$x\\in\\mathbb{Z}$。",
+    "en": "$x=6$, $x\\in\\mathbb{Z}$."
+   },
+   "steps": [
+    {
+     "zh": "三限制為 $29-3x\\geq8$、$5x-29\\geq1$、$5x-29\\leq4$。",
+     "en": "The three restrictions are $29-3x\\geq8$, $5x-29\\geq1$, $5x-29\\leq4$."
+    },
+    {
+     "zh": "得到 $x\\leq7$ 及 $6\\leq x\\leq\\frac{33}{5}$。",
+     "en": "They give $x\\leq7$ and $6\\leq x\\leq\\frac{33}{5}$."
+    },
+    {
+     "zh": "唯一正整數是 6；每人 3 件餘 11 件，每人 5 件欠 1 件。",
+     "en": "The only positive integer is 6; it leaves 11 with three each and is short 1 with five each."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "「且」表示條件同時成立。",
+     "en": "“And” means the conditions hold at the same time."
+    },
+    {
+     "zh": "先分別標各限制，再找重疊。",
+     "en": "Mark each restriction separately before taking their overlap."
+    },
+    {
+     "zh": "保留開閉端點，只在情境要求時加上整數限制。",
+     "en": "Preserve open/closed endpoints and impose an integer restriction only when the situation requires it."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "不等式組：交集與可行選擇",
+    "en": "Inequality systems: overlap and feasible choices"
+   },
+   "body": {
+    "zh": "把每個限制列式，取交集後再用適當整數條件。",
+    "en": "Translate every restriction, take the overlap and then apply meaningful integer conditions."
+   },
+   "steps": [
+    {
+     "zh": "解一次不等式、標開閉端點，分清實數值與整件數量。",
+     "en": "Solve a linear inequality, mark open/closed endpoints and distinguish real values from whole-item counts."
+    }
+   ],
+   "notes": {
+    "zh": "七下第9章 不等式與不等式組・正文第40–44課時\n按需要選示範與帶做。八題學生核心為先備、獨立及離堂題；補練與延伸按程度選用。",
+    "en": "Year 7 lower · Chapter 9 Inequalities and systems of inequalities · text lessons 40–44\nUse the worked and guided tasks selectively. The eight core paper tasks are prerequisites, independent tasks and exits; further practice and extensions are optional."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-inequality-systems-applications:prior:at-most-language"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-inequality-systems-applications:prior:strict-endpoint"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "A 收 2n 元，B 收 10 + n 元。至少使用 8 次，預算 25 元。哪些整數 n 可行？",
+    "en": "A costs 2n and B costs 10 + n. Use at least 8 times on a budget of 25. Which integers work?"
+   },
+   "steps": [
+    {
+     "zh": "A 要求 8 ≤ n ≤ 12，B 要求 8 ≤ n ≤ 15。",
+     "en": "A allows 8 ≤ n ≤ 12. B allows 8 ≤ n ≤ 15."
+    }
+   ],
+   "notes": {
+    "zh": "18 分鐘 tariffs 探究：A＝2n、B＝10＋n，至少 8 次、預算 25 元。預測 n＝9、14 時哪方案適用（3 分）。計算並記錄費用及可行性，再紙上解各方案預算與最低次數限制（7 分）。單價及最低需求不變，只把預算改為 15 元，檢查兩個交集是否仍存在（5 分）。以精確整數端點說明「較便宜」與「可行」不同（3 分），既有控制支援這些數值。",
+    "en": "18 minutes using tariffs: A=2n, B=10+n, minimum 8 visits, budget 25. Predict which plan is suitable at n=9 and n=14 (3 min). Calculate and record both price and feasibility, then solve each plan’s budget and minimum restrictions on paper (7 min). Hold all prices/minimum fixed and change only budget to 15; check whether either overlap remains (5 min). Explain why “cheaper” and “feasible” are different, with exact integer endpoints (3 min). The existing controls support these parameter values."
+   }
+  },
+  {
+   "title": {
+    "zh": "動手驗證",
+    "en": "Explore"
+   },
+   "body": {
+    "zh": "用 x 表示方案 A 的使用次數。解預算限制後，檢查 12 和 13。",
+    "en": "Use x for plan A. Test 12 and 13 against the budget."
+   },
+   "steps": [
+    {
+     "zh": "12 次需 24 元，13 次需 26 元。再加上最低 8 次的條件。",
+     "en": "12 uses cost 24, while 13 cost 26. Apply the lower limit of 8 as well."
+    }
+   ],
+   "notes": {
+    "zh": "把每個限制列式，取交集後再用適當整數條件。",
+    "en": "Translate every restriction, take the overlap and then apply meaningful integer conditions."
+   },
+   "interactive": {
+    "type": "number",
+    "a": 2,
+    "b": 0,
+    "op": "<=",
+    "c": 25,
+    "xmin": 0,
+    "xmax": 16,
+    "x": 12
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "「且」表示條件同時成立。",
+    "en": "“And” means the conditions hold at the same time."
+   },
+   "questionId": "g7-inequality-systems-applications:worked:budget-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "x>−1 排除 −1 並向右。",
+    "en": "x>−1 excludes −1 and extends right."
+   },
+   "questionId": "g7-inequality-systems-applications:guided:bounded-overlap"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "「且」表示條件同時成立。",
+    "en": "“And” means the conditions hold at the same time."
+   },
+   "questionId": "g7-inequality-systems-applications:independent:solve-then-intersect"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "「且」表示條件同時成立。",
+    "en": "“And” means the conditions hold at the same time."
+   },
+   "questionId": "g7-inequality-systems-applications:independent:no-overlap"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "「且」表示條件同時成立。",
+    "en": "“And” means the conditions hold at the same time."
+   },
+   "questionId": "g7-inequality-systems-applications:independent:integer-purchases"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "「且」表示條件同時成立。",
+    "en": "“And” means the conditions hold at the same time."
+   },
+   "questionId": "g7-inequality-systems-applications:independent:single-point"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "預算改為 15 元，兩個方案都不可行。",
+    "en": "With a budget of 15 neither plan is feasible."
+   },
+   "steps": [
+    {
+     "zh": "最低用量 8 次已分別要 16、18 元。",
+     "en": "Even the minimum of 8 uses costs 16 or 18."
+    }
+   ],
+   "notes": {
+    "zh": "成立 · 最低用量 8 次已分別要 16、18 元。\n「且」表示條件同時成立。",
+    "en": "True · Even the minimum of 8 uses costs 16 or 18.\n“And” means the conditions hold at the same time."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "判斷正確。 最低用量 8 次已分別要 16、18 元。",
+      "en": "Correct. Even the minimum of 8 uses costs 16 or 18."
+     },
+     {
+      "zh": "再檢查條件。 最低用量 8 次已分別要 16、18 元。",
+      "en": "Check the conditions again. Even the minimum of 8 uses costs 16 or 18."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "「且」表示條件同時成立。",
+    "en": "“And” means the conditions hold at the same time."
+   },
+   "questionId": "g7-inequality-systems-applications:exit:integer-boundary"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-inequality-systems-applications:exit:cheap-but-feasible"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "「且」表示條件同時成立。",
+    "en": "“And” means the conditions hold at the same time."
+   },
+   "questionId": "g7-inequality-systems-applications:supplement:unbounded-overlap"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩邊使用相同運算，集中未知數項及常數。",
+    "en": "Collect unknown terms and constants using the same operation on both sides."
+   },
+   "questionId": "g7-inequality-systems-applications:supplement:profit-floor"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "「且」表示條件同時成立。",
+    "en": "“And” means the conditions hold at the same time."
+   },
+   "questionId": "g7-inequality-systems-applications:supplement:capacity-integers"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "「且」表示條件同時成立。",
+    "en": "“And” means the conditions hold at the same time."
+   },
+   "questionId": "g7-inequality-systems-applications:supplement:touching-open"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "「且」表示條件同時成立。",
+    "en": "“And” means the conditions hold at the same time."
+   },
+   "questionId": "g7-inequality-systems-applications:extension:one-integer-many-reals"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "「且」表示條件同時成立。",
+    "en": "“And” means the conditions hold at the same time."
+   },
+   "questionId": "g7-inequality-systems-applications:extension:toy-allocation"
+  }
+ ]
+}

@@ -1,0 +1,1178 @@
+{
+ "id": "g8-triangles-angles",
+ "chapter": "g8-11",
+ "kind": "pack",
+ "title": {
+  "zh": "三角形與多邊形角度",
+  "en": "Triangle and polygon angles"
+ },
+ "path": "teaching/classroom-packs/g8-triangles-angles/",
+ "count": 16,
+ "summary": {
+  "zh": "選用正確角和，分清相鄰角與不相鄰角，並由角度求多邊形邊數。",
+  "en": "Choose the correct angle sum, distinguish adjacent and remote angles, and count polygon sides."
+ },
+ "questions": [
+  {
+   "id": "g8-triangles-angles:worked:triangle-model",
+   "number": 1,
+   "lessonId": "g8-triangles-angles",
+   "chapter": "g8-11",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "兩個內角為42°、68°。說明理由並求第三角。",
+    "en": "Two interior angles are 42° and 68°. Find the third angle with a reason."
+   },
+   "answer": {
+    "zh": "70 °。",
+    "en": "70 °."
+   },
+   "steps": [
+    {
+     "zh": "三個內角和為180°。",
+     "en": "The three interior angles total 180°."
+    },
+    {
+     "zh": "所求角為180−42−68=70°。",
+     "en": "The missing angle is 180−42−68=70°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-angles:guided:pentagon-model",
+   "number": 2,
+   "lessonId": "g8-triangles-angles",
+   "chapter": "g8-11",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "從一個頂點把凸五邊形分成三角形。完成數量，並求內角和。\n三角形數目=5−___=___。\n內角和=___×180°=___。",
+    "en": "A convex pentagon is divided from one vertex into triangles. Complete the count and find its interior-angle sum.\nNumber of triangles=5−___=___.\nInterior sum=___×180°=___."
+   },
+   "answer": {
+    "zh": "540 °。",
+    "en": "540 °."
+   },
+   "steps": [
+    {
+     "zh": "五邊形可分成5−2=3個不重疊三角形。",
+     "en": "A pentagon gives 5−2=3 triangles without overlap."
+    },
+    {
+     "zh": "內角和為3×180°=540°。",
+     "en": "Its interior sum is 3×180°=540°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-angles:prior:straight-angle",
+   "number": 3,
+   "lessonId": "g8-triangles-angles",
+   "chapter": "g8-11",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "一個內角為65°。求與它相鄰的外角。",
+    "en": "An interior angle is 65°. Find its adjacent exterior angle."
+   },
+   "answer": {
+    "zh": "115 °。",
+    "en": "115 °."
+   },
+   "steps": [
+    {
+     "zh": "相鄰內角與外角組成平角。",
+     "en": "Adjacent interior and exterior angles form a straight angle."
+    },
+    {
+     "zh": "180−65=115°。",
+     "en": "180−65=115°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-angles:prior:right-complement",
+   "number": 4,
+   "lessonId": "g8-triangles-angles",
+   "chapter": "g8-11",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "直角三角形一銳角為32°。求另一銳角。",
+    "en": "A right triangle has one acute angle 32°. Find the other acute angle."
+   },
+   "answer": {
+    "zh": "58 °。",
+    "en": "58 °."
+   },
+   "steps": [
+    {
+     "zh": "兩個銳角和為90°。",
+     "en": "The two acute angles total 90°."
+    },
+    {
+     "zh": "90−32=58°。",
+     "en": "90−32=58°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-angles:independent:third-angle",
+   "number": 5,
+   "lessonId": "g8-triangles-angles",
+   "chapter": "g8-11",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "三角形兩內角為37°、76°。求餘下角。",
+    "en": "Two interior angles of a triangle are 37° and 76°. Find the remaining angle."
+   },
+   "answer": {
+    "zh": "67 °。",
+    "en": "67 °."
+   },
+   "steps": [
+    {
+     "zh": "用三角形內角和。",
+     "en": "Use the triangle interior-angle sum."
+    },
+    {
+     "zh": "180−37−76=67°。",
+     "en": "180−37−76=67°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-angles:independent:remote-angles",
+   "number": 6,
+   "lessonId": "g8-triangles-angles",
+   "chapter": "g8-11",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "三角形某外角的兩個不相鄰內角為48°、57°。求該外角。",
+    "en": "The two remote interior angles to a triangle exterior angle are 48° and 57°. Find the exterior angle."
+   },
+   "answer": {
+    "zh": "105 °。",
+    "en": "105 °."
+   },
+   "steps": [
+    {
+     "zh": "外角等於兩個不相鄰內角和。",
+     "en": "An exterior angle equals the sum of the remote interior angles."
+    },
+    {
+     "zh": "48+57=105°；相鄰內角為75°。",
+     "en": "48+57=105°; the adjacent interior angle is 75°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-angles:independent:hexagon-sum",
+   "number": 7,
+   "lessonId": "g8-triangles-angles",
+   "chapter": "g8-11",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "求凸六邊形的內角和。",
+    "en": "Find the sum of the interior angles of a convex hexagon."
+   },
+   "answer": {
+    "zh": "720 °。",
+    "en": "720 °."
+   },
+   "steps": [
+    {
+     "zh": "由一頂點分割，可得6−2=4個三角形。",
+     "en": "A hexagon has 6−2=4 triangles in the vertex triangulation."
+    },
+    {
+     "zh": "4×180°=720°。",
+     "en": "4×180°=720°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-angles:independent:regular-exterior",
+   "number": 8,
+   "lessonId": "g8-triangles-angles",
+   "chapter": "g8-11",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "正凸多邊形每個外角為24°。求其邊數。",
+    "en": "Every exterior angle of a regular convex polygon is 24°. How many sides does it have?"
+   },
+   "answer": {
+    "zh": "15。",
+    "en": "15."
+   },
+   "steps": [
+    {
+     "zh": "各頂點取同一轉向的一個外角，合共360°。",
+     "en": "One exterior angle at each vertex, taken in the same turning direction, totals 360°."
+    },
+    {
+     "zh": "邊數為360/24=15。",
+     "en": "The number of sides is 360/24=15."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-angles:exit:adjacent-exterior",
+   "number": 9,
+   "lessonId": "g8-triangles-angles",
+   "chapter": "g8-11",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "三角形一內角為112°。求其相鄰外角。",
+    "en": "A triangle interior angle is 112°. Find its adjacent exterior angle."
+   },
+   "answer": {
+    "zh": "68 °。",
+    "en": "68 °."
+   },
+   "steps": [
+    {
+     "zh": "用該頂點的平角關係。",
+     "en": "Use the straight angle at that vertex."
+    },
+    {
+     "zh": "180−112=68°。",
+     "en": "180−112=68°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-angles:exit:exterior-sum",
+   "number": 10,
+   "lessonId": "g8-triangles-angles",
+   "chapter": "g8-11",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "凸九邊形各頂點取同一方向的一個外角，其和是多少？",
+    "en": "What is the sum of one exterior angle at each vertex of a convex nonagon, all taken in the same direction?"
+   },
+   "answer": {
+    "zh": "360 °。",
+    "en": "360 °."
+   },
+   "steps": [
+    {
+     "zh": "沿凸多邊形邊界走一圈，共轉一周。",
+     "en": "Traversing a convex polygon makes one complete turn."
+    },
+    {
+     "zh": "外角和為360°，不隨邊數改變。",
+     "en": "The exterior-angle sum is 360°, independent of the number of sides."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-angles:supplement:angle-equation",
+   "number": 11,
+   "lessonId": "g8-triangles-angles",
+   "chapter": "g8-11",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "三角形三角為x°、2x°、3x°。求x。",
+    "en": "A triangle has angles x°,2x° and 3x°. Find x."
+   },
+   "answer": {
+    "zh": "30。",
+    "en": "30."
+   },
+   "steps": [
+    {
+     "zh": "x+2x+3x=180，得6x=180。",
+     "en": "x+2x+3x=180, so 6x=180."
+    },
+    {
+     "zh": "x=30；三角30°、60°、90°均為正，且和為180°。",
+     "en": "x=30; the angles 30°,60°,90° are positive and total 180°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-angles:supplement:remote-unknown",
+   "number": 12,
+   "lessonId": "g8-triangles-angles",
+   "chapter": "g8-11",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "某外角為121°，一個不相鄰內角為54°。求另一個不相鄰內角。",
+    "en": "An exterior angle is 121° and one remote interior angle is 54°. Find the other remote interior angle."
+   },
+   "answer": {
+    "zh": "67 °。",
+    "en": "67 °."
+   },
+   "steps": [
+    {
+     "zh": "兩個不相鄰內角和為121°。",
+     "en": "The two remote interior angles total 121°."
+    },
+    {
+     "zh": "所求角為121−54=67°；相鄰內角為59°。",
+     "en": "The required angle is 121−54=67°; the adjacent interior angle is 59°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-angles:supplement:octagon-sum",
+   "number": 13,
+   "lessonId": "g8-triangles-angles",
+   "chapter": "g8-11",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "求凸八邊形內角和。",
+    "en": "Find the interior-angle sum of a convex octagon."
+   },
+   "answer": {
+    "zh": "1080 °。",
+    "en": "1080 °."
+   },
+   "steps": [
+    {
+     "zh": "在(n−2)180°中代入n=8。",
+     "en": "Use (n−2)180° with n=8."
+    },
+    {
+     "zh": "6×180°=1080°。",
+     "en": "6×180°=1080°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-angles:supplement:regular-interior",
+   "number": 14,
+   "lessonId": "g8-triangles-angles",
+   "chapter": "g8-11",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "求正凸十邊形每個內角。",
+    "en": "Find each interior angle of a regular convex decagon."
+   },
+   "answer": {
+    "zh": "144 °。",
+    "en": "144 °."
+   },
+   "steps": [
+    {
+     "zh": "內角和為(10−2)180°=1440°。",
+     "en": "The interior sum is (10−2)180°=1440°."
+    },
+    {
+     "zh": "除以10，每角144°；其外角為36°。",
+     "en": "Divide by 10: each angle is 144°. Its exterior angle is 36°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-angles:extension:sum-to-sides",
+   "number": 15,
+   "lessonId": "g8-triangles-angles",
+   "chapter": "g8-11",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "某凸多邊形內角和為1980°。求邊數。",
+    "en": "A convex polygon has interior-angle sum 1980°. Find its number of sides."
+   },
+   "answer": {
+    "zh": "13。",
+    "en": "13."
+   },
+   "steps": [
+    {
+     "zh": "(n−2)180=1980，得n−2=11。",
+     "en": "(n−2)180=1980, so n−2=11."
+    },
+    {
+     "zh": "所以n=13，為不少於3的整數。",
+     "en": "Thus n=13, an integer at least 3."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-angles:extension:invalid-triangle-angles",
+   "number": 16,
+   "lessonId": "g8-triangles-angles",
+   "chapter": "g8-11",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "20°、70°、100°能否是同一三角形的內角？\nA. 能，全部均為正。\nB. 能，其中一角為鈍角。\nC. 只有等腰三角形可以。\nD. 不能，角和為190°。",
+    "en": "Can 20°,70°,100° be the interior angles of a triangle?\nA. Yes: all are positive.\nB. Yes: one angle is obtuse.\nC. Only for an isosceles triangle.\nD. No: their sum is 190°."
+   },
+   "answer": {
+    "zh": "D. 不能，角和為190°。",
+    "en": "D. No: their sum is 190°."
+   },
+   "steps": [
+    {
+     "zh": "三角形各角須為正，並恰好合共180°。",
+     "en": "Triangle angles must be positive and total exactly 180°."
+    },
+    {
+     "zh": "20+70+100=190，所以該組角不可能。",
+     "en": "20+70+100=190, so the proposed triple is impossible."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "三角形各角須為正，並恰好合共180°。",
+     "en": "Triangle angles must be positive and total exactly 180°."
+    },
+    {
+     "zh": "20+70+100=190，所以該組角不可能。",
+     "en": "20+70+100=190, so the proposed triple is impossible."
+    },
+    {
+     "zh": "核對：不能，角和為190°。",
+     "en": "Compare with: No: their sum is 190°."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選出符合題目條件的敘述，並說明理由。",
+     "en": "Choose the statement justified by the stated conditions and explain why."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "三角形與多邊形角度",
+    "en": "Triangle and polygon angles"
+   },
+   "body": {
+    "zh": "選用正確角和，分清相鄰角與不相鄰角，並由角度求多邊形邊數。",
+    "en": "Choose the correct angle sum, distinguish adjacent and remote angles, and count polygon sides."
+   },
+   "steps": [
+    {
+     "zh": "平角、簡單方程及三角形內角和。",
+     "en": "Straight angles, simple equations and the triangle angle-sum theorem."
+    }
+   ],
+   "notes": {
+    "zh": "八上第十一章 三角形・第3–6課時\n按需要使用示範及帶做，再完成八題核心；補練及進階按程度選用。要求學生交代理由，並驗算原方程或展開核對。",
+    "en": "Year 8, upper · Chapter 11: triangles · lessons 3–6\nUse the worked model and guided attempt selectively, then the eight core questions. Keep further practice and extensions optional. Ask for a reason and an original-equation or expansion check."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-angles:prior:straight-angle"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-angles:prior:right-complement"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "由凸五邊形一個頂點連到其餘不相鄰頂點，可分成多少個三角形？",
+    "en": "Draw diagonals from one vertex of a convex pentagon. How many triangles form?"
+   },
+   "steps": [
+    {
+     "zh": "分成 3 個，內角和為 3 × 180° = 540°。",
+     "en": "There are 3, giving an interior sum of 3 × 180° = 540°."
+    }
+   ],
+   "notes": {
+    "zh": "從一個頂點把凸五邊形分成三角形，再沿邊界轉一圈。為何兩種角和用不同法則？",
+    "en": "Triangulate a convex pentagon from one vertex, then turn around its boundary. Why do the two sums use different rules?"
+   }
+  },
+  {
+   "title": {
+    "zh": "動手驗證",
+    "en": "Explore"
+   },
+   "body": {
+    "zh": "拖動一個頂點。記錄三邊和三角，再說明哪些條件能固定三角形的形狀和大小。",
+    "en": "Move a vertex. Record the sides and angles. Which measurements determine both shape and size?"
+   },
+   "steps": [
+    {
+     "zh": "三邊長能固定形狀和大小，三角的度數只能固定形狀。",
+     "en": "Three lengths fix shape and size. Three angles determine only shape."
+    }
+   ],
+   "notes": {
+    "zh": "三角形內角和為180°；一個外角等於兩個不相鄰內角和。凸 n 邊形內角和為(n−2)180°，外角和為360°。",
+    "en": "Triangle interior angles total 180°; a triangle exterior angle equals the two remote interior angles. A convex n-gon has interior sum (n−2)180° and exterior sum 360°."
+   },
+   "interactive": {
+    "type": "triangle"
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-angles:worked:triangle-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-angles:guided:pentagon-model"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-angles:independent:third-angle"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-angles:independent:remote-angles"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-angles:independent:hexagon-sum"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-angles:independent:regular-exterior"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "沿邊界同向走一圈，五個轉角之和也是 540°。",
+    "en": "A walk around its boundary also gives 540° in turns."
+   },
+   "steps": [
+    {
+     "zh": "行走方向轉了完整一圈，所以同向外角和是 360°。",
+     "en": "The direction completes one full turn, so the exterior angles sum to 360°."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 行走方向轉了完整一圈，所以同向外角和是 360°。\n先辨認已知量及所求量。",
+    "en": "False · The direction completes one full turn, so the exterior angles sum to 360°.\nIdentify the known quantities and the required quantity."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 行走方向轉了完整一圈，所以同向外角和是 360°。",
+      "en": "Check the conditions again. The direction completes one full turn, so the exterior angles sum to 360°."
+     },
+     {
+      "zh": "判斷正確。 行走方向轉了完整一圈，所以同向外角和是 360°。",
+      "en": "Correct. The direction completes one full turn, so the exterior angles sum to 360°."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-angles:exit:adjacent-exterior"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-angles:exit:exterior-sum"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-angles:supplement:angle-equation"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-angles:supplement:remote-unknown"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-angles:supplement:octagon-sum"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-angles:supplement:regular-interior"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-angles:extension:sum-to-sides"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "三角形各角須為正，並恰好合共180°。",
+    "en": "Triangle angles must be positive and total exactly 180°."
+   },
+   "questionId": "g8-triangles-angles:extension:invalid-triangle-angles"
+  }
+ ]
+}

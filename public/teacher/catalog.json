@@ -1,0 +1,797 @@
+[
+ {
+  "id": "g7-rational-number-line",
+  "chapter": "g7-1",
+  "kind": "pack",
+  "title": {
+   "zh": "有理數：數軸、相反數與絕對值",
+   "en": "Rational numbers: position, opposites and absolute value"
+  },
+  "path": "teaching/classroom-packs/g7-rational-number-line/",
+  "count": 16,
+  "summary": {
+   "zh": "用有向數量、數軸次序、相反數及到零的距離作核心鞏固。",
+   "en": "Use signed quantities, number-line order, opposite numbers and distance from zero in a fixed core-practice lesson."
+  }
+ },
+ {
+  "id": "g7-rational-operations",
+  "chapter": "g7-1",
+  "kind": "pack",
+  "title": {
+   "zh": "有理數：運算、乘方與大數表示",
+   "en": "Rational numbers: operations, powers and large numbers"
+  },
+  "path": "teaching/classroom-packs/g7-rational-operations/",
+  "count": 16,
+  "summary": {
+   "zh": "在相關教材課時後，選練有理數運算、分數、乘方、科學記數法及近似數。",
+   "en": "Select core signed arithmetic, fractions, powers, scientific notation and rounding after the relevant textbook periods."
+  }
+ },
+ {
+  "id": "g7-expressions-values",
+  "chapter": "g7-2",
+  "kind": "pack",
+  "title": {
+   "zh": "整式：項、係數、次數與代值",
+   "en": "Expressions: terms, coefficients and values"
+  },
+  "path": "teaching/classroom-packs/g7-expressions-values/",
+  "count": 16,
+  "summary": {
+   "zh": "辨認單項式與多項式的結構，分清係數與次數，並代入帶符號數值。",
+   "en": "Read the structure of a monomial or polynomial, distinguish coefficient from degree, and substitute signed values."
+  }
+ },
+ {
+  "id": "g7-polynomial-add-subtract",
+  "chapter": "g7-2",
+  "kind": "pack",
+  "title": {
+   "zh": "整式加減：合併同類項與去括號",
+   "en": "Polynomials: collect terms and remove brackets"
+  },
+  "path": "teaching/classroom-packs/g7-polynomial-add-subtract/",
+  "count": 16,
+  "summary": {
+   "zh": "保留帶符號係數，分辨不同指數，使用分配律，再以代值檢查。",
+   "en": "Keep signed coefficients, distinguish unlike powers, apply the distributive law and check by substitution."
+  }
+ },
+ {
+  "id": "g7-equations-applications",
+  "chapter": "g7-3",
+  "kind": "pack",
+  "title": {
+   "zh": "列方程應用：數量、速率與條件",
+   "en": "Equations in context: quantities, rates and conditions"
+  },
+  "path": "teaching/classroom-packs/g7-equations-applications/",
+  "count": 16,
+  "summary": {
+   "zh": "選練費用、行程、工程、百分率、比例及分段收費模型，並按情境驗證解。",
+   "en": "Choose representative cost, travel, work-rate, percentage, ratio and tiered-price models; verify the solution in context."
+  }
+ },
+ {
+  "id": "g7-equations-brackets-fractions",
+  "chapter": "g7-3",
+  "kind": "pack",
+  "title": {
+   "zh": "解方程：去括號與去分母",
+   "en": "Equations: brackets and constant denominators"
+  },
+  "path": "teaching/classroom-packs/g7-equations-brackets-fractions/",
+  "count": 16,
+  "summary": {
+   "zh": "把因數分配到每一項，對整個等式去常數分母，並代回原方程驗算。",
+   "en": "Distribute to every term, clear constant denominators on the whole equality and verify in the original equation."
+  }
+ },
+ {
+  "id": "g7-equations-collect",
+  "chapter": "g7-3",
+  "kind": "pack",
+  "title": {
+   "zh": "一元一次方程：合併同類項",
+   "en": "Linear equations: collect like terms"
+  },
+  "path": "teaching/classroom-packs/g7-equations-collect/",
+  "count": 16,
+  "summary": {
+   "zh": "合併同一邊的字母項、處理負係數，再驗算解；40 分鐘投影與紙筆課堂。",
+   "en": "Collect variable terms on the same side, handle negative coefficients and check each solution. A 40-minute projection and paper lesson."
+  }
+ },
+ {
+  "id": "g7-equations-meaning",
+  "chapter": "g7-3",
+  "kind": "pack",
+  "title": {
+   "zh": "方程：意義、解與等式性質",
+   "en": "Equations: meaning, solutions and equal operations"
+  },
+  "path": "teaching/classroom-packs/g7-equations-meaning/",
+  "count": 16,
+  "summary": {
+   "zh": "分清代數式與含未知數的方程，檢驗解，並解釋等式兩邊的運算。",
+   "en": "Distinguish an expression from an equation in an unknown, test a solution and explain operations on both sides."
+  }
+ },
+ {
+  "id": "g7-equations-transpose",
+  "chapter": "g7-3",
+  "kind": "pack",
+  "title": {
+   "zh": "一元一次方程：移項與驗算",
+   "en": "Linear equations: transpose and verify"
+  },
+  "path": "teaching/classroom-packs/g7-equations-transpose/",
+  "count": 16,
+  "summary": {
+   "zh": "解兩邊含未知數的方程，解釋移項變號，再代回原方程；40 分鐘紙筆為主的課堂。",
+   "en": "Solve equations with variable terms on both sides, explain each sign change and verify in the original equation. A 40-minute paper-first lesson."
+  }
+ },
+ {
+  "id": "g7-geometry-angles",
+  "chapter": "g7-4",
+  "kind": "pack",
+  "title": {
+   "zh": "角：加減、平分、餘角與補角",
+   "en": "Angles: addition, bisectors, complements and supplements"
+  },
+  "path": "teaching/classroom-packs/g7-geometry-angles/",
+  "count": 16,
+  "summary": {
+   "zh": "依射線次序計算角度，處理度分換算、內角平分及互餘互補關係。",
+   "en": "Use ray order, degree-minute conversion, internal bisectors and the correct total for complementary or supplementary angles."
+  }
+ },
+ {
+  "id": "g7-geometry-segments",
+  "chapter": "g7-4",
+  "kind": "pack",
+  "title": {
+   "zh": "幾何圖形、線段與中點",
+   "en": "Geometric objects, segments and midpoints"
+  },
+  "path": "teaching/classroom-packs/g7-geometry-segments/",
+  "count": 16,
+  "summary": {
+   "zh": "分清直線、射線與線段，計算正方體的基本元素，使用點的次序及中點條件。",
+   "en": "Distinguish lines, rays and segments; count cube elements and use point order and midpoint conditions."
+  }
+ },
+ {
+  "id": "g7-intersections-perpendicular",
+  "chapter": "g7-5",
+  "kind": "pack",
+  "title": {
+   "zh": "相交線、垂線與距離",
+   "en": "Intersections, perpendiculars and distance"
+  },
+  "path": "teaching/classroom-packs/g7-intersections-perpendicular/",
+  "count": 16,
+  "summary": {
+   "zh": "分清角的位置與大小，以及垂直距離與斜線段長。",
+   "en": "Distinguish angle position from angle size, and perpendicular distance from an oblique segment."
+  }
+ },
+ {
+  "id": "g7-parallel-conditions",
+  "chapter": "g7-5",
+  "kind": "pack",
+  "title": {
+   "zh": "平行線：條件與推理",
+   "en": "Parallel lines: conditions and reasoning"
+  },
+  "path": "teaching/classroom-packs/g7-parallel-conditions/",
+  "count": 16,
+  "summary": {
+   "zh": "正確使用角關係的推理方向，分清題設與結論。",
+   "en": "Use angle relations in the correct direction and distinguish a hypothesis from a conclusion."
+  }
+ },
+ {
+  "id": "g7-translation",
+  "chapter": "g7-5",
+  "kind": "pack",
+  "title": {
+   "zh": "平移：對應點與不變量",
+   "en": "Translation: matching points and invariant lengths"
+  },
+  "path": "teaching/classroom-packs/g7-translation/",
+  "count": 16,
+  "summary": {
+   "zh": "整個圖形同方向、同距離移動，分清平移、旋轉與反射。",
+   "en": "Move a whole figure in one direction by one distance; distinguish translation from rotation or reflection."
+  }
+ },
+ {
+  "id": "g7-real-number-estimation",
+  "chapter": "g7-6",
+  "kind": "pack",
+  "title": {
+   "zh": "實數：分類、界與近似",
+   "en": "Real numbers: classification, bounds and approximation"
+  },
+  "path": "teaching/classroom-packs/g7-real-number-estimation/",
+  "count": 16,
+  "summary": {
+   "zh": "以精確定義及平方比較判斷，分清近似與等號。",
+   "en": "Use exact definitions and square comparisons; keep an approximation distinct from an equality."
+  }
+ },
+ {
+  "id": "g7-square-cube-roots",
+  "chapter": "g7-6",
+  "kind": "pack",
+  "title": {
+   "zh": "平方根與立方根：意義及符號",
+   "en": "Square roots and cube roots: meanings and signs"
+  },
+  "path": "teaching/classroom-packs/g7-square-cube-roots/",
+  "count": 16,
+  "summary": {
+   "zh": "分清兩個平方根與一個算術平方根，並理解負數立方根。",
+   "en": "Distinguish two square roots from one principal square root, and allow negative cube roots."
+  }
+ },
+ {
+  "id": "g7-coordinate-location-translation",
+  "chapter": "g7-7",
+  "kind": "pack",
+  "title": {
+   "zh": "坐標：位置與平移",
+   "en": "Coordinates: location and translation"
+  },
+  "path": "teaching/classroom-packs/g7-coordinate-location-translation/",
+  "count": 16,
+  "summary": {
+   "zh": "使用有序數對、象限、地圖單位及共同坐標改變。",
+   "en": "Use ordered pairs, quadrants, map scales and one common coordinate change."
+  }
+ },
+ {
+  "id": "g7-systems-elimination",
+  "chapter": "g7-8",
+  "kind": "pack",
+  "title": {
+   "zh": "二元方程組：代入與加減消元",
+   "en": "Two-variable systems: substitution and elimination"
+  },
+  "path": "teaching/classroom-packs/g7-systems-elimination/",
+  "count": 16,
+  "summary": {
+   "zh": "把二元轉成一元，再回代求完整解並驗算兩式。",
+   "en": "Reduce two unknowns to one, then recover the complete solution and check both equations."
+  }
+ },
+ {
+  "id": "g7-systems-modelling",
+  "chapter": "g7-8",
+  "kind": "pack",
+  "title": {
+   "zh": "二元方程組：數量與建模",
+   "en": "Two-variable systems: quantities and models"
+  },
+  "path": "teaching/classroom-packs/g7-systems-modelling/",
+  "count": 16,
+  "summary": {
+   "zh": "說明未知數、統一單位、列獨立條件，再檢查情境可行性。",
+   "en": "Name unknowns, keep units consistent, build independent conditions and check contextual feasibility."
+  }
+ },
+ {
+  "id": "g7-three-variable-systems",
+  "chapter": "g7-8",
+  "kind": "pack",
+  "title": {
+   "zh": "三元方程組：消元、求解與驗算",
+   "en": "Three-variable systems: eliminate, solve and check"
+  },
+  "path": "teaching/classroom-packs/g7-three-variable-systems/",
+  "count": 16,
+  "summary": {
+   "zh": "消去同一未知數得到二元方程組，再回代求三個值。",
+   "en": "Eliminate the same unknown to obtain a two-variable system, then back-substitute all three values."
+  }
+ },
+ {
+  "id": "g7-inequality-systems-applications",
+  "chapter": "g7-9",
+  "kind": "pack",
+  "title": {
+   "zh": "不等式組：交集與可行選擇",
+   "en": "Inequality systems: overlap and feasible choices"
+  },
+  "path": "teaching/classroom-packs/g7-inequality-systems-applications/",
+  "count": 16,
+  "summary": {
+   "zh": "把每個限制列式，取交集後再用適當整數條件。",
+   "en": "Translate every restriction, take the overlap and then apply meaningful integer conditions."
+  }
+ },
+ {
+  "id": "g7-linear-inequalities",
+  "chapter": "g7-9",
+  "kind": "pack",
+  "title": {
+   "zh": "一次不等式：方向與端點",
+   "en": "Linear inequalities: direction and endpoints"
+  },
+  "path": "teaching/classroom-packs/g7-linear-inequalities/",
+  "count": 16,
+  "summary": {
+   "zh": "保持等價條件，除以負數時反向，並表示完整解集。",
+   "en": "Keep equivalent conditions, reverse for negative division and show the complete solution set."
+  }
+ },
+ {
+  "id": "g7-frequency-histograms",
+  "chapter": "g7-10",
+  "kind": "pack",
+  "title": {
+   "zh": "分組與直方圖：頻數及面積",
+   "en": "Grouped data and histograms: frequency and area"
+  },
+  "path": "teaching/classroom-packs/g7-frequency-histograms/",
+  "count": 16,
+  "summary": {
+   "zh": "邊界值恰記一次，標清縱軸量，不等組距用頻數除以組距。",
+   "en": "Count boundary values once, label the vertical measure, and use frequency per class width for unequal classes."
+  }
+ },
+ {
+  "id": "g7-statistical-surveys",
+  "chapter": "g7-10",
+  "kind": "pack",
+  "title": {
+   "zh": "統計調查：樣本、比例與結論",
+   "en": "Statistical surveys: samples, proportions and claims"
+  },
+  "path": "teaching/classroom-packs/g7-statistical-surveys/",
+  "count": 16,
+  "summary": {
+   "zh": "選擇合理調查方法、讀取比例，並交代樣本估計的限制。",
+   "en": "Choose a defensible survey method, read proportions and state the limits of sample-based estimates."
+  }
+ },
+ {
+  "id": "g8-triangles-angles",
+  "chapter": "g8-11",
+  "kind": "pack",
+  "title": {
+   "zh": "三角形與多邊形角度",
+   "en": "Triangle and polygon angles"
+  },
+  "path": "teaching/classroom-packs/g8-triangles-angles/",
+  "count": 16,
+  "summary": {
+   "zh": "選用正確角和，分清相鄰角與不相鄰角，並由角度求多邊形邊數。",
+   "en": "Choose the correct angle sum, distinguish adjacent and remote angles, and count polygon sides."
+  }
+ },
+ {
+  "id": "g8-triangles-sides",
+  "chapter": "g8-11",
+  "kind": "pack",
+  "title": {
+   "zh": "三角形邊長、中線與高",
+   "en": "Triangle sides, medians and altitudes"
+  },
+  "path": "teaching/classroom-packs/g8-triangles-sides/",
+  "count": 16,
+  "summary": {
+   "zh": "鞏固三角形嚴格不等式、周長及相關線段的定義。",
+   "en": "Consolidate strict triangle inequalities, perimeter and the definitions of supporting segments."
+  }
+ },
+ {
+  "id": "g8-bisector-converse",
+  "chapter": "g8-12",
+  "kind": "pack",
+  "title": {
+   "zh": "角平分線：逆命題與應用",
+   "en": "Angle bisectors: the converse and applications"
+  },
+  "path": "teaching/classroom-packs/g8-bisector-converse/",
+  "count": 16,
+  "summary": {
+   "zh": "分清正逆兩個方向，完成 HL 證明，再把等距用於角度及周長問題。",
+   "en": "Separate the two directions, construct an HL proof, and use equal distances in angle and perimeter problems."
+  }
+ },
+ {
+  "id": "g8-bisector-distances",
+  "chapter": "g8-12",
+  "kind": "pack",
+  "title": {
+   "zh": "角平分線：垂直距離與正向證明",
+   "en": "Angle bisectors: perpendicular distances and the forward proof"
+  },
+  "path": "teaching/classroom-packs/g8-bisector-distances/",
+  "count": 16,
+  "summary": {
+   "zh": "分清垂直距離與斜線段，練習等距計算，再逐步減少 AAS 證明支架。",
+   "en": "Distinguish distance from an oblique segment, practise equal lengths, and fade an AAS proof scaffold."
+  }
+ },
+ {
+  "id": "g8-congruence-angle-hl",
+  "chapter": "g8-12",
+  "kind": "pack",
+  "title": {
+   "zh": "全等：ASA、AAS 與直角三角形 HL",
+   "en": "Congruence: ASA, AAS and right-triangle HL"
+  },
+  "path": "teaching/classroom-packs/g8-congruence-angle-hl/",
+  "count": 16,
+  "summary": {
+   "zh": "根據真正已知選擇判定，完成沒有循環假設的短證明。",
+   "en": "Select a criterion from the actual givens and complete a short proof without circular assumptions."
+  }
+ },
+ {
+  "id": "g8-congruence-sss-sas",
+  "chapter": "g8-12",
+  "kind": "pack",
+  "title": {
+   "zh": "全等：對應關係、SSS 與 SAS",
+   "en": "Congruence: correspondence, SSS and SAS"
+  },
+  "path": "teaching/classroom-packs/g8-congruence-sss-sas/",
+  "count": 16,
+  "summary": {
+   "zh": "讀懂頂點順序，檢查夾角，並寫出簡短而有據的證明。",
+   "en": "Read the vertex order, check included angles and build short justified proofs."
+  }
+ },
+ {
+  "id": "g8-isosceles-equilateral",
+  "chapter": "g8-13",
+  "kind": "pack",
+  "title": {
+   "zh": "等腰、等邊與特殊三角形練習",
+   "en": "Isosceles, equilateral and special-triangle practice"
+  },
+  "path": "teaching/classroom-packs/g8-isosceles-equilateral/",
+  "count": 16,
+  "summary": {
+   "zh": "有條件地應用性質及逆命題，練習30°直角三角形，並選做反射最短路徑進階。",
+   "en": "Apply properties and converses with conditions; use 30° right triangles and an optional reflection shortest-path extension."
+  }
+ },
+ {
+  "id": "g8-perpendicular-bisector",
+  "chapter": "g8-13",
+  "kind": "pack",
+  "title": {
+   "zh": "垂直平分線：性質與 SSS 逆命題",
+   "en": "Perpendicular bisectors: properties and the SSS converse"
+  },
+  "path": "teaching/classroom-packs/g8-perpendicular-bisector/",
+  "count": 16,
+  "summary": {
+   "zh": "分清垂直與中點資料，證明到兩端等距，再以 SSS 證明逆命題。",
+   "en": "Separate perpendicularity from midpoint information, prove equal endpoint distances, and use SSS for the converse."
+  }
+ },
+ {
+  "id": "g8-reflection-coordinates",
+  "chapter": "g8-13",
+  "kind": "pack",
+  "title": {
+   "zh": "作軸對稱圖形與坐標",
+   "en": "Reflecting whole figures and coordinates"
+  },
+  "path": "teaching/classroom-packs/g8-reflection-coordinates/",
+  "count": 16,
+  "summary": {
+   "zh": "利用已知軸逐點反射整個圖形，再聯繫x、y軸的坐標規律。",
+   "en": "Use a given axis to reflect every vertex, then connect the construction with x/y-coordinate rules."
+  }
+ },
+ {
+  "id": "g8-symmetry-axis-construction",
+  "chapter": "g8-13",
+  "kind": "pack",
+  "title": {
+   "zh": "用尺規畫圖形的對稱軸",
+   "en": "Constructing symmetry axes with ruler and compass"
+  },
+  "path": "teaching/classroom-packs/g8-symmetry-axis-construction/",
+  "count": 16,
+  "summary": {
+   "zh": "作垂直平分線，把同一條軸與全部已給對應點核對，再畫熟悉圖形的完整對稱軸。",
+   "en": "Construct perpendicular bisectors, check one common axis against all supplied pairs, and draw complete axes of familiar figures."
+  }
+ },
+ {
+  "id": "g8-symmetry-recognition",
+  "chapter": "g8-13",
+  "kind": "pack",
+  "title": {
+   "zh": "辨認軸對稱圖形與對稱軸數目",
+   "en": "Recognising reflection symmetry and counting axes"
+  },
+  "path": "teaching/classroom-packs/g8-symmetry-recognition/",
+  "count": 16,
+  "summary": {
+   "zh": "用摺合檢查辨認軸對稱，分清單個圖形的對稱與兩圖成軸對稱，並數完整對稱軸。",
+   "en": "Use the fold test, distinguish a figure’s own symmetry from a pair of reflected figures, and count complete axes."
+  }
+ },
+ {
+  "id": "g8-factorisation",
+  "chapter": "g8-14",
+  "kind": "pack",
+  "title": {
+   "zh": "因式分解：公因式與平方結構",
+   "en": "Factorisation: common factors and square patterns"
+  },
+  "path": "teaching/classroom-packs/g8-factorisation/",
+  "count": 16,
+  "summary": {
+   "zh": "選擇方法，在整數範圍完全分解，再展開核對。",
+   "en": "Choose a method, factor completely over integers and check by expanding."
+  }
+ },
+ {
+  "id": "g8-powers-multiplication",
+  "chapter": "g8-14",
+  "kind": "pack",
+  "title": {
+   "zh": "冪與整式乘法",
+   "en": "Powers and polynomial multiplication"
+  },
+  "path": "teaching/classroom-packs/g8-powers-multiplication/",
+  "count": 16,
+  "summary": {
+   "zh": "鞏固三種冪法則，準確分配單項式與多項式的乘積。",
+   "en": "Consolidate the three power laws and distribute monomial or polynomial products accurately."
+  }
+ },
+ {
+  "id": "g8-products-division",
+  "chapter": "g8-14",
+  "kind": "pack",
+  "title": {
+   "zh": "乘法公式與整式除法",
+   "en": "Special products and polynomial division"
+  },
+  "path": "teaching/classroom-packs/g8-products-division/",
+  "count": 16,
+  "summary": {
+   "zh": "練習平方差、完全平方及逐項相除，並保留除式不為零的限制。",
+   "en": "Practise difference of squares, complete squares and every-term division while retaining nonzero divisors."
+  }
+ },
+ {
+  "id": "g8-rational-equations",
+  "chapter": "g8-15",
+  "kind": "pack",
+  "title": {
+   "zh": "分式方程：驗根與應用",
+   "en": "Rational equations: checking and applications"
+  },
+  "path": "teaching/classroom-packs/g8-rational-equations/",
+  "count": 16,
+  "summary": {
+   "zh": "完整去分母、檢查增根，並建立工程與行程模型。",
+   "en": "Clear denominators completely, check extraneous candidates, and model work-rate and travel problems."
+  }
+ },
+ {
+  "id": "g8-rational-expressions",
+  "chapter": "g8-15",
+  "kind": "pack",
+  "title": {
+   "zh": "分式：意義、取值限制與約分",
+   "en": "Rational expressions: meaning, domain and cancellation"
+  },
+  "path": "teaching/classroom-packs/g8-rational-expressions/",
+  "count": 16,
+  "summary": {
+   "zh": "分清分子為零與分母為零，約分後仍保留原限制。",
+   "en": "Separate zero numerators from zero denominators and retain restrictions after cancellation."
+  }
+ },
+ {
+  "id": "g8-rational-operations",
+  "chapter": "g8-15",
+  "kind": "pack",
+  "title": {
+   "zh": "分式運算、整數指數與科學記數法",
+   "en": "Rational operations, integer powers and scientific notation"
+  },
+  "path": "teaching/classroom-packs/g8-rational-operations/",
+  "count": 16,
+  "summary": {
+   "zh": "鞏固通分、乘除及負整數指數，配合短題核對科學記數法。",
+   "en": "Consolidate common denominators, multiplication/division and negative powers, with short scientific-notation checks."
+  }
+ },
+ {
+  "id": "g8-radicals-meaning",
+  "chapter": "g8-16",
+  "kind": "pack",
+  "title": {
+   "zh": "二次根式：意義、化簡與取值範圍",
+   "en": "Square roots: meaning, simplification and domain"
+  },
+  "path": "teaching/classroom-packs/g8-radicals-meaning/",
+  "count": 16,
+  "summary": {
+   "zh": "分清算術平方根與平方方程的解，保留全部實數範圍條件。",
+   "en": "Distinguish a square root from the solutions of a squared equation, and retain every real-domain condition."
+  }
+ },
+ {
+  "id": "g8-radicals-operations",
+  "chapter": "g8-16",
+  "kind": "pack",
+  "title": {
+   "zh": "二次根式運算：化簡、乘除與合併",
+   "en": "Square-root operations: factor, multiply and combine"
+  },
+  "path": "teaching/classroom-packs/g8-radicals-operations/",
+  "count": 16,
+  "summary": {
+   "zh": "提出完全平方因數，按實數條件運用乘除法，再合併同類根式。",
+   "en": "Simplify square factors, apply real-domain product and quotient laws, then combine like radicals."
+  }
+ },
+ {
+  "id": "g8-pythagoras-converse",
+  "chapter": "g8-17",
+  "kind": "pack",
+  "title": {
+   "zh": "勾股逆定理：條件與綜合問題",
+   "en": "Pythagoras converse: conditions and combined problems"
+  },
+  "path": "teaching/classroom-packs/g8-pythagoras-converse/",
+  "count": 16,
+  "summary": {
+   "zh": "檢查實際邊長資料，並把逆定理與長度、中點及垂直推理結合。",
+   "en": "Test actual side data and combine the converse with length, midpoint and perpendicularity reasoning."
+  }
+ },
+ {
+  "id": "g8-pythagoras-lengths",
+  "chapter": "g8-17",
+  "kind": "pack",
+  "title": {
+   "zh": "勾股定理：辨認邊與計算長度",
+   "en": "Pythagoras: identify the sides and calculate lengths"
+  },
+  "path": "teaching/classroom-packs/g8-pythagoras-lengths/",
+  "count": 16,
+  "summary": {
+   "zh": "建立直角三角形，選擇平方相加或相減，保留正的精確長度。",
+   "en": "Model right triangles, choose addition or subtraction of squares, and retain positive exact lengths."
+  }
+ },
+ {
+  "id": "g8-parallelograms-tests",
+  "chapter": "g8-18",
+  "kind": "pack",
+  "title": {
+   "zh": "平行四邊形：性質、判定與中位線",
+   "en": "Parallelograms: properties, criteria and midsegments"
+  },
+  "path": "teaching/classroom-packs/g8-parallelograms-tests/",
+  "count": 16,
+  "summary": {
+   "zh": "分清已知與結論，小心使用對角線，並證明三角形中位線定理。",
+   "en": "Separate given facts from conclusions, use diagonals carefully, and prove the triangle midsegment theorem."
+  }
+ },
+ {
+  "id": "g8-rectangles-rhombi",
+  "chapter": "g8-18",
+  "kind": "pack",
+  "title": {
+   "zh": "矩形與菱形：對角線條件及逆向判定",
+   "en": "Rectangles and rhombi: diagonal conditions and converses"
+  },
+  "path": "teaching/classroom-packs/g8-rectangles-rhombi/",
+  "count": 16,
+  "summary": {
+   "zh": "保留平行四邊形前提，分清對角線相等與垂直，並使用直角三角形斜邊中線定理。",
+   "en": "Keep the parallelogram premise, distinguish equal from perpendicular diagonals, and use the right-triangle median theorem."
+  }
+ },
+ {
+  "id": "g8-squares-classification",
+  "chapter": "g8-18",
+  "kind": "pack",
+  "title": {
+   "zh": "正方形與四邊形包含式分類",
+   "en": "Squares and inclusive quadrilateral classification"
+  },
+  "path": "teaching/classroom-packs/g8-squares-classification/",
+  "count": 16,
+  "summary": {
+   "zh": "結合矩形與菱形條件，比較對角線，反駁欠缺條件的逆向敘述。",
+   "en": "Combine rectangle and rhombus conditions, compare diagonals and reject unsupported converse statements."
+  }
+ },
+ {
+  "id": "g8-functions-representations",
+  "chapter": "g8-19",
+  "kind": "pack",
+  "title": {
+   "zh": "函數：輸入、範圍、列表與圖象",
+   "en": "Functions: inputs, domains, tables and graphs"
+  },
+  "path": "teaching/classroom-packs/g8-functions-representations/",
+  "count": 16,
+  "summary": {
+   "zh": "判斷函數關係，運用三種表示法，檢查數學與情境範圍。",
+   "en": "Decide whether a relation is a function, use three representations and check mathematical and contextual domains."
+  }
+ },
+ {
+  "id": "g8-linear-functions-models",
+  "chapter": "g8-19",
+  "kind": "pack",
+  "title": {
+   "zh": "一次函數模型：方程、不等式與交點",
+   "en": "Linear models: equations, inequalities and intersections"
+  },
+  "path": "teaching/classroom-packs/g8-linear-functions-models/",
+  "count": 16,
+  "summary": {
+   "zh": "把情境條件轉成數學關係，聯繫圖象解法與精確代數。",
+   "en": "Translate contextual conditions and connect graphical solutions with exact algebra."
+  }
+ },
+ {
+  "id": "g8-linear-functions-properties",
+  "chapter": "g8-19",
+  "kind": "pack",
+  "title": {
+   "zh": "一次函數：係數、圖象與待定係數",
+   "en": "Linear functions: coefficients, graphs and determination"
+  },
+  "path": "teaching/classroom-packs/g8-linear-functions-properties/",
+  "count": 16,
+  "summary": {
+   "zh": "聯繫斜率、截距與圖象，分清常數函數，並由兩個不同輸入的點定直線。",
+   "en": "Relate slope and intercept to the graph, distinguish constant functions, and determine a line from two distinct inputs."
+  }
+ },
+ {
+  "id": "g8-data-centres",
+  "chapter": "g8-20",
+  "kind": "pack",
+  "title": {
+   "zh": "數據中心：權重、排序與指標選擇",
+   "en": "Data centres: weights, ordering and choosing a summary"
+  },
+  "path": "teaching/classroom-packs/g8-data-centres/",
+  "count": 16,
+  "summary": {
+   "zh": "計算加權平均數、中位數及全部同頻眾數，分清分組估計與原數據結果。",
+   "en": "Calculate weighted means, medians and all tied modes; distinguish grouped estimates from raw-data answers."
+  }
+ },
+ {
+  "id": "g8-data-variance",
+  "chapter": "g8-20",
+  "kind": "pack",
+  "title": {
+   "zh": "方差：計算、穩定性與變換",
+   "en": "Variance: calculation, stability and transformations"
+  },
+  "path": "teaching/classroom-packs/g8-data-variance/",
+  "count": 16,
+  "summary": {
+   "zh": "使用教材以 n 為分母的定義，比較相同中心的數據，再探討平移及縮放。",
+   "en": "Use the textbook’s n-denominator definition, compare data with the same centre and reason about shifts and scales."
+  }
+ }
+]

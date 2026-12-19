@@ -1,0 +1,1250 @@
+{
+ "id": "g8-radicals-meaning",
+ "chapter": "g8-16",
+ "kind": "pack",
+ "title": {
+  "zh": "二次根式：意義、化簡與取值範圍",
+  "en": "Square roots: meaning, simplification and domain"
+ },
+ "path": "teaching/classroom-packs/g8-radicals-meaning/",
+ "count": 16,
+ "summary": {
+  "zh": "分清算術平方根與平方方程的解，保留全部實數範圍條件。",
+  "en": "Distinguish a square root from the solutions of a squared equation, and retain every real-domain condition."
+ },
+ "questions": [
+  {
+   "id": "g8-radicals-meaning:worked:negative-square",
+   "number": 1,
+   "lessonId": "g8-radicals-meaning",
+   "chapter": "g8-16",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\sqrt{(-7)^{2}}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\sqrt{(-7)^{2}}$"
+   },
+   "answer": {
+    "zh": "$7$",
+    "en": "$7$"
+   },
+   "steps": [
+    {
+     "zh": "根號表示非負的算術平方根；實數範圍的被開方數須非負。",
+     "en": "The square-root symbol gives the nonnegative root; a real radicand must be nonnegative."
+    },
+    {
+     "zh": "中間一步為 $\\sqrt{49}=7$。",
+     "en": "An intermediate form is $\\sqrt{49}=7$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "根號表示非負的算術平方根；實數範圍的被開方數須非負。",
+     "en": "The square-root symbol gives the nonnegative root; a real radicand must be nonnegative."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $7$，並解釋化簡步驟。",
+     "en": "Compare your result with $7$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-meaning:guided:extract-square",
+   "number": 2,
+   "lessonId": "g8-radicals-meaning",
+   "chapter": "g8-16",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\sqrt{50}$\n補上完全平方因數分拆：$50=25\\times\\square$。\n然後 $\\sqrt{50}=\\sqrt{25}\\sqrt{\\square}=\\square\\sqrt{2}$。\n檢查係數非負，且結果平方後為 50。",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\sqrt{50}$\nComplete the square-factor split: $50=25\\times\\square$.\nThen $\\sqrt{50}=\\sqrt{25}\\sqrt{\\square}=\\square\\sqrt{2}$.\nCheck that the coefficient is nonnegative and the square of the result is 50."
+   },
+   "answer": {
+    "zh": "$5\\sqrt{2}$",
+    "en": "$5\\sqrt{2}$"
+   },
+   "steps": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "中間一步為 $\\sqrt{25\\times2}=5\\sqrt{2}$。",
+     "en": "An intermediate form is $\\sqrt{25\\times2}=5\\sqrt{2}$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找 50 的最大完全平方因數，試用 25。",
+     "en": "Look for the largest perfect-square factor of 50; try 25."
+    },
+    {
+     "zh": "$50=25\\times2$；把乘積的平方根分拆。",
+     "en": "$50=25\\times2$; split the square root of this product."
+    },
+    {
+     "zh": "計算 25 的算術平方根，保留 √2，再平方核對。",
+     "en": "Evaluate the square root of 25 and retain the factor √2; check by squaring."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-meaning:prior:perfect-square",
+   "number": 3,
+   "lessonId": "g8-radicals-meaning",
+   "chapter": "g8-16",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\sqrt{49}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\sqrt{49}$"
+   },
+   "answer": {
+    "zh": "$7$",
+    "en": "$7$"
+   },
+   "steps": [
+    {
+     "zh": "根號表示非負的算術平方根；實數範圍的被開方數須非負。",
+     "en": "The square-root symbol gives the nonnegative root; a real radicand must be nonnegative."
+    },
+    {
+     "zh": "化簡式為 $7$。",
+     "en": "The simplified form is $7$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "根號表示非負的算術平方根；實數範圍的被開方數須非負。",
+     "en": "The square-root symbol gives the nonnegative root; a real radicand must be nonnegative."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $7$，並解釋化簡步驟。",
+     "en": "Compare your result with $7$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-meaning:prior:negative-radicand",
+   "number": 4,
+   "lessonId": "g8-radicals-meaning",
+   "chapter": "g8-16",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "這個式子在實數範圍有意義嗎？說明理由。\n$\\sqrt{-4}$",
+    "en": "Is this expression defined over the real numbers? Explain.\n$\\sqrt{-4}$"
+   },
+   "answer": {
+    "zh": "沒有實數值；常數被開方數 −4 為負。",
+    "en": "No real value; the constant radicand −4 is negative."
+   },
+   "steps": [
+    {
+     "zh": "每個被開方數須非負；位於分母的根式更須嚴格大於零。",
+     "en": "Every radicand must be nonnegative."
+    },
+    {
+     "zh": "解所得的一次不等式，再取共同部分。",
+     "en": "Solve the resulting linear inequalities, then take their common part."
+    },
+    {
+     "zh": "全部允許取值為 $\\varnothing$。",
+     "en": "The complete permitted set is $\\varnothing$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "由原式的被開方數開始。",
+     "en": "Start with the original radicands."
+    },
+    {
+     "zh": "根號內可以為零，但分母不能為零。",
+     "en": "Zero is allowed under a square-root sign."
+    },
+    {
+     "zh": "把每個端點代回原式檢查。",
+     "en": "Check every endpoint in the original expression."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-meaning:independent:lower-bound",
+   "number": 5,
+   "lessonId": "g8-radicals-meaning",
+   "chapter": "g8-16",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "求使式子在實數範圍有意義的全部 x 值。\n$\\sqrt{x-3}$",
+    "en": "Find all real values of x for which the expression is defined.\n$\\sqrt{x-3}$"
+   },
+   "answer": {
+    "zh": "$x\\geq3$",
+    "en": "$x\\geq3$"
+   },
+   "steps": [
+    {
+     "zh": "每個被開方數須非負；位於分母的根式更須嚴格大於零。",
+     "en": "Every radicand must be nonnegative."
+    },
+    {
+     "zh": "解所得的一次不等式，再取共同部分。",
+     "en": "Solve the resulting linear inequalities, then take their common part."
+    },
+    {
+     "zh": "全部允許取值為 $x\\geq3$。",
+     "en": "The complete permitted set is $x\\geq3$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "由原式的被開方數開始。",
+     "en": "Start with the original radicands."
+    },
+    {
+     "zh": "根號內可以為零，但分母不能為零。",
+     "en": "Zero is allowed under a square-root sign."
+    },
+    {
+     "zh": "把每個端點代回原式檢查。",
+     "en": "Check every endpoint in the original expression."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-meaning:independent:upper-bound",
+   "number": 6,
+   "lessonId": "g8-radicals-meaning",
+   "chapter": "g8-16",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "求使式子在實數範圍有意義的全部 x 值。\n$\\sqrt{5-2x}$",
+    "en": "Find all real values of x for which the expression is defined.\n$\\sqrt{5-2x}$"
+   },
+   "answer": {
+    "zh": "$x\\leq\\frac{5}{2}$",
+    "en": "$x\\leq\\frac{5}{2}$"
+   },
+   "steps": [
+    {
+     "zh": "每個被開方數須非負；位於分母的根式更須嚴格大於零。",
+     "en": "Every radicand must be nonnegative."
+    },
+    {
+     "zh": "解所得的一次不等式，再取共同部分。",
+     "en": "Solve the resulting linear inequalities, then take their common part."
+    },
+    {
+     "zh": "全部允許取值為 $x\\leq\\frac{5}{2}$。",
+     "en": "The complete permitted set is $x\\leq\\frac{5}{2}$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "由原式的被開方數開始。",
+     "en": "Start with the original radicands."
+    },
+    {
+     "zh": "根號內可以為零，但分母不能為零。",
+     "en": "Zero is allowed under a square-root sign."
+    },
+    {
+     "zh": "把每個端點代回原式檢查。",
+     "en": "Check every endpoint in the original expression."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-meaning:independent:absolute-value",
+   "number": 7,
+   "lessonId": "g8-radicals-meaning",
+   "chapter": "g8-16",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\sqrt{x^{2}}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\sqrt{x^{2}}$"
+   },
+   "answer": {
+    "zh": "$|x|$",
+    "en": "$|x|$"
+   },
+   "steps": [
+    {
+     "zh": "即使 x 為負數，算術平方根也不能為負。",
+     "en": "A square root cannot be negative, even when x is negative."
+    },
+    {
+     "zh": "化簡式為 $|x|$。",
+     "en": "The simplified form is $|x|$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "即使 x 為負數，算術平方根也不能為負。",
+     "en": "A square root cannot be negative, even when x is negative."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $|x|$，並解釋化簡步驟。",
+     "en": "Compare your result with $|x|$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-meaning:independent:denominator-root",
+   "number": 8,
+   "lessonId": "g8-radicals-meaning",
+   "chapter": "g8-16",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "求使式子在實數範圍有意義的全部 x 值。\n$\\frac{1}{\\sqrt{x+2}}$",
+    "en": "Find all real values of x for which the expression is defined.\n$\\frac{1}{\\sqrt{x+2}}$"
+   },
+   "answer": {
+    "zh": "$x>-2$",
+    "en": "$x>-2$"
+   },
+   "steps": [
+    {
+     "zh": "每個被開方數須非負；位於分母的根式更須嚴格大於零。",
+     "en": "Every radicand must be nonnegative; a square root in a denominator must be strictly positive."
+    },
+    {
+     "zh": "解所得的一次不等式，再取共同部分。",
+     "en": "Solve the resulting linear inequalities, then take their common part."
+    },
+    {
+     "zh": "全部允許取值為 $x>-2$。",
+     "en": "The complete permitted set is $x>-2$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "由原式的被開方數開始。",
+     "en": "Start with the original radicands."
+    },
+    {
+     "zh": "根號內可以為零，但分母不能為零。",
+     "en": "Do not allow a zero denominator."
+    },
+    {
+     "zh": "把每個端點代回原式檢查。",
+     "en": "Check every endpoint in the original expression."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-meaning:exit:zero-root",
+   "number": 9,
+   "lessonId": "g8-radicals-meaning",
+   "chapter": "g8-16",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\sqrt{0}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\sqrt{0}$"
+   },
+   "answer": {
+    "zh": "$0$",
+    "en": "$0$"
+   },
+   "steps": [
+    {
+     "zh": "根號表示非負的算術平方根；實數範圍的被開方數須非負。",
+     "en": "The square-root symbol gives the nonnegative root; a real radicand must be nonnegative."
+    },
+    {
+     "zh": "化簡式為 $0$。",
+     "en": "The simplified form is $0$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "根號表示非負的算術平方根；實數範圍的被開方數須非負。",
+     "en": "The square-root symbol gives the nonnegative root; a real radicand must be nonnegative."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $0$，並解釋化簡步驟。",
+     "en": "Compare your result with $0$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-meaning:exit:not-plus-minus",
+   "number": 10,
+   "lessonId": "g8-radicals-meaning",
+   "chapter": "g8-16",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "學生寫 $\\sqrt{25}=\\pm5$。寫正確值並說明錯誤。",
+    "en": "A learner writes $\\sqrt{25}=\\pm5$. Give the correct value and explain the error."
+   },
+   "answer": {
+    "zh": "$5$",
+    "en": "$5$"
+   },
+   "steps": [
+    {
+     "zh": "x²＝25 有兩個解，但算術平方根的符號本身只表示 5。",
+     "en": "The equation x²=25 has two solutions; the square-root symbol itself denotes only 5."
+    },
+    {
+     "zh": "化簡式為 $5$。",
+     "en": "The simplified form is $5$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "x²＝25 有兩個解，但算術平方根的符號本身只表示 5。",
+     "en": "The equation x²=25 has two solutions; the square-root symbol itself denotes only 5."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $5$，並解釋化簡步驟。",
+     "en": "Compare your result with $5$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-meaning:supplement:fraction-root",
+   "number": 11,
+   "lessonId": "g8-radicals-meaning",
+   "chapter": "g8-16",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\sqrt{\\frac{1}{4}}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\sqrt{\\frac{1}{4}}$"
+   },
+   "answer": {
+    "zh": "$\\frac{1}{2}$",
+    "en": "$\\frac{1}{2}$"
+   },
+   "steps": [
+    {
+     "zh": "根號表示非負的算術平方根；實數範圍的被開方數須非負。",
+     "en": "The square-root symbol gives the nonnegative root; a real radicand must be nonnegative."
+    },
+    {
+     "zh": "化簡式為 $\\frac{1}{2}$。",
+     "en": "The simplified form is $\\frac{1}{2}$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "根號表示非負的算術平方根；實數範圍的被開方數須非負。",
+     "en": "The square-root symbol gives the nonnegative root; a real radicand must be nonnegative."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $\\frac{1}{2}$，並解釋化簡步驟。",
+     "en": "Compare your result with $\\frac{1}{2}$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-meaning:supplement:two-radicands",
+   "number": 12,
+   "lessonId": "g8-radicals-meaning",
+   "chapter": "g8-16",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "求使式子在實數範圍有意義的全部 x 值。\n$\\sqrt{x-1}+\\sqrt{4-x}$",
+    "en": "Find all real values of x for which the expression is defined.\n$\\sqrt{x-1}+\\sqrt{4-x}$"
+   },
+   "answer": {
+    "zh": "$1\\leq x\\leq4$",
+    "en": "$1\\leq x\\leq4$"
+   },
+   "steps": [
+    {
+     "zh": "每個被開方數須非負；位於分母的根式更須嚴格大於零。",
+     "en": "Every radicand must be nonnegative."
+    },
+    {
+     "zh": "解所得的一次不等式，再取共同部分。",
+     "en": "Solve the resulting linear inequalities, then take their common part."
+    },
+    {
+     "zh": "全部允許取值為 $1\\leq x\\leq4$。",
+     "en": "The complete permitted set is $1\\leq x\\leq4$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "由原式的被開方數開始。",
+     "en": "Start with the original radicands."
+    },
+    {
+     "zh": "根號內可以為零，但分母不能為零。",
+     "en": "Zero is allowed under a square-root sign."
+    },
+    {
+     "zh": "把每個端點代回原式檢查。",
+     "en": "Check every endpoint in the original expression."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-meaning:supplement:shifted-negative",
+   "number": 13,
+   "lessonId": "g8-radicals-meaning",
+   "chapter": "g8-16",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\sqrt{(0-2)^{2}}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\sqrt{(0-2)^{2}}$"
+   },
+   "answer": {
+    "zh": "$2$",
+    "en": "$2$"
+   },
+   "steps": [
+    {
+     "zh": "根號表示非負的算術平方根；實數範圍的被開方數須非負。",
+     "en": "The square-root symbol gives the nonnegative root; a real radicand must be nonnegative."
+    },
+    {
+     "zh": "中間一步為 $|0-2|=2$。",
+     "en": "An intermediate form is $|0-2|=2$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "根號表示非負的算術平方根；實數範圍的被開方數須非負。",
+     "en": "The square-root symbol gives the nonnegative root; a real radicand must be nonnegative."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $2$，並解釋化簡步驟。",
+     "en": "Compare your result with $2$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-meaning:supplement:square-of-root",
+   "number": 14,
+   "lessonId": "g8-radicals-meaning",
+   "chapter": "g8-16",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$(\\sqrt{11})^{2}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$(\\sqrt{11})^{2}$"
+   },
+   "answer": {
+    "zh": "$11$",
+    "en": "$11$"
+   },
+   "steps": [
+    {
+     "zh": "把非負的算術平方根平方，可還原非負被開方數。",
+     "en": "Squaring the nonnegative square root restores its nonnegative radicand."
+    },
+    {
+     "zh": "化簡式為 $11$。",
+     "en": "The simplified form is $11$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把非負的算術平方根平方，可還原非負被開方數。",
+     "en": "Squaring the nonnegative square root restores its nonnegative radicand."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $11$，並解釋化簡步驟。",
+     "en": "Compare your result with $11$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-meaning:extension:mixed-endpoints",
+   "number": 15,
+   "lessonId": "g8-radicals-meaning",
+   "chapter": "g8-16",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "求使式子在實數範圍有意義的全部 x 值。\n$\\frac{\\sqrt{2x+1}}{\\sqrt{3-x}}$",
+    "en": "Find all real values of x for which the expression is defined.\n$\\frac{\\sqrt{2x+1}}{\\sqrt{3-x}}$"
+   },
+   "answer": {
+    "zh": "$-\\frac{1}{2}\\leq x<3$",
+    "en": "$-\\frac{1}{2}\\leq x<3$"
+   },
+   "steps": [
+    {
+     "zh": "每個被開方數須非負；位於分母的根式更須嚴格大於零。",
+     "en": "Every radicand must be nonnegative; a square root in a denominator must be strictly positive."
+    },
+    {
+     "zh": "解所得的一次不等式，再取共同部分。",
+     "en": "Solve the resulting linear inequalities, then take their common part."
+    },
+    {
+     "zh": "全部允許取值為 $-\\frac{1}{2}\\leq x<3$。",
+     "en": "The complete permitted set is $-\\frac{1}{2}\\leq x<3$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "由原式的被開方數開始。",
+     "en": "Start with the original radicands."
+    },
+    {
+     "zh": "根號內可以為零，但分母不能為零。",
+     "en": "Do not allow a zero denominator."
+    },
+    {
+     "zh": "把每個端點代回原式檢查。",
+     "en": "Check every endpoint in the original expression."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-meaning:extension:sign-counterexample",
+   "number": 16,
+   "lessonId": "g8-radicals-meaning",
+   "chapter": "g8-16",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "用這個值反駁「對所有實數 x，$\\sqrt{x^{2}}=x$」。\n$\\sqrt{(-2)^{2}}$",
+    "en": "Use this value to disprove the claim $\\sqrt{x^{2}}=x$ for every real x.\n$\\sqrt{(-2)^{2}}$"
+   },
+   "answer": {
+    "zh": "$2$",
+    "en": "$2$"
+   },
+   "steps": [
+    {
+     "zh": "x＝−2 時根式為 2，但 x 為 −2；正確恆等式須用絕對值。",
+     "en": "At x=−2, the root is 2 while x is −2. The correct identity uses absolute value."
+    },
+    {
+     "zh": "化簡式為 $2$。",
+     "en": "The simplified form is $2$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "x＝−2 時根式為 2，但 x 為 −2；正確恆等式須用絕對值。",
+     "en": "At x=−2, the root is 2 while x is −2. The correct identity uses absolute value."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $2$，並解釋化簡步驟。",
+     "en": "Compare your result with $2$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "二次根式：意義、化簡與取值範圍",
+    "en": "Square roots: meaning, simplification and domain"
+   },
+   "body": {
+    "zh": "分清算術平方根與平方方程的解，保留全部實數範圍條件。",
+    "en": "Distinguish a square root from the solutions of a squared equation, and retain every real-domain condition."
+   },
+   "steps": [
+    {
+     "zh": "平方、非負數及一次不等式。",
+     "en": "Squares, nonnegative numbers and linear inequalities."
+    }
+   ],
+   "notes": {
+    "zh": "八下第16章 二次根式・第1–2課時\n以兩題先備判斷支援需要；投影示範及帶做，再收集八題紙筆核心作答。補練及進階按需要選用，接受其他完整正確方法；本頁不保存學生紙筆答案。",
+    "en": "Year 8, lower volume · Chapter 16: Square-root expressions · lessons 1–2\nUse the two prerequisite checks to choose support. Project the worked and guided tasks, then collect the eight paper core questions. Follow-ups and extensions are optional; accept other complete valid methods. This page does not save learners’ paper answers."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "根號表示非負的算術平方根；實數範圍的被開方數須非負。",
+    "en": "The square-root symbol gives the nonnegative root; a real radicand must be nonnegative."
+   },
+   "questionId": "g8-radicals-meaning:prior:perfect-square"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "由原式的被開方數開始。",
+    "en": "Start with the original radicands."
+   },
+   "questionId": "g8-radicals-meaning:prior:negative-radicand"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "取 x = 3、−3、0，逐一求 $\\sqrt{x^2}$。",
+    "en": "Evaluate $\\sqrt{x^2}$ at x = 3, −3 and 0."
+   },
+   "steps": [
+    {
+     "zh": "結果是 3、3、0。實數 x 的平方取算術平方根，所得是絕對值。",
+     "en": "The results are 3, 3 and 0. The principal square root of x squared gives its absolute value."
+    }
+   ],
+   "notes": {
+    "zh": "3分鐘：預測 x＝3、−3、0 時 $\\sqrt{x^{2}}$ 的值；原來的符號會保留嗎？先寫理由。 8分鐘：紙上列表記錄 x、x的平方及該平方的算術平方根，再用 x＝1、3、7 檢查 √(x−3)，標記哪些輸入在實數範圍有意義。 5分鐘：解釋 $\\sqrt{x^{2}}=|x|$ 及條件 $x-3\\geq0$。例子只協助猜想，須用非負算術平方根的定義說明。 2分鐘：獨立化簡 $\\sqrt{(-5)^{2}}$，並分辨它與解 $x^{2}=25$ 的要求。",
+    "en": "3 min: Predict the values of $\\sqrt{x^{2}}$ for x=3, −3 and 0. Does the original sign survive? Write a reason before calculating. 8 min: On paper, make columns for x, its square and the principal root of that square. Then test the expression √(x−3) at x=1,3,7; mark which inputs are allowed over the reals. 5 min: Explain $\\sqrt{x^{2}}=|x|$ and the condition $x-3\\geq0$. A few examples suggest the rule; justify it using the definition of the nonnegative root. 2 min: Individually simplify $\\sqrt{(-5)^{2}}$ and distinguish it from solving $x^{2}=25$."
+   }
+  },
+  {
+   "title": {
+    "zh": "動手驗證",
+    "en": "Explore"
+   },
+   "body": {
+    "zh": "x 取負值時，圖像會走到橫軸下方嗎？",
+    "en": "Does the graph dip below the axis for negative x?"
+   },
+   "steps": [
+    {
+     "zh": "算術平方根永遠非負。",
+     "en": "The principal square root is nonnegative."
+    }
+   ],
+   "notes": {
+    "zh": "$\\sqrt{a}$ 的值非負，而且 $\\sqrt{x^{2}}=|x|$。",
+    "en": "The value of $\\sqrt{a}$ is nonnegative, and $\\sqrt{x^{2}}=|x|$."
+   },
+   "interactive": {
+    "type": "graph",
+    "expr": "sqrt(x^2)",
+    "x": -3,
+    "probe": true,
+    "params": []
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "根號表示非負的算術平方根；實數範圍的被開方數須非負。",
+    "en": "The square-root symbol gives the nonnegative root; a real radicand must be nonnegative."
+   },
+   "questionId": "g8-radicals-meaning:worked:negative-square"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找 50 的最大完全平方因數，試用 25。",
+    "en": "Look for the largest perfect-square factor of 50; try 25."
+   },
+   "questionId": "g8-radicals-meaning:guided:extract-square"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "由原式的被開方數開始。",
+    "en": "Start with the original radicands."
+   },
+   "questionId": "g8-radicals-meaning:independent:lower-bound"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "由原式的被開方數開始。",
+    "en": "Start with the original radicands."
+   },
+   "questionId": "g8-radicals-meaning:independent:upper-bound"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "即使 x 為負數，算術平方根也不能為負。",
+    "en": "A square root cannot be negative, even when x is negative."
+   },
+   "questionId": "g8-radicals-meaning:independent:absolute-value"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "由原式的被開方數開始。",
+    "en": "Start with the original radicands."
+   },
+   "questionId": "g8-radicals-meaning:independent:denominator-root"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "$\\sqrt{x-3}$ 取實數值時，必有 x > 3。",
+    "en": "For $\\sqrt{x-3}$ to be real we must have x > 3."
+   },
+   "steps": [
+    {
+     "zh": "x = 3 也可以，因為 0 的算術平方根是 0。",
+     "en": "x = 3 also works because the principal square root of 0 is 0."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · x = 3 也可以，因為 0 的算術平方根是 0。\n根號表示非負的算術平方根；實數範圍的被開方數須非負。",
+    "en": "False · x = 3 also works because the principal square root of 0 is 0.\nThe square-root symbol gives the nonnegative root; a real radicand must be nonnegative."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 x = 3 也可以，因為 0 的算術平方根是 0。",
+      "en": "Check the conditions again. x = 3 also works because the principal square root of 0 is 0."
+     },
+     {
+      "zh": "判斷正確。 x = 3 也可以，因為 0 的算術平方根是 0。",
+      "en": "Correct. x = 3 also works because the principal square root of 0 is 0."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "根號表示非負的算術平方根；實數範圍的被開方數須非負。",
+    "en": "The square-root symbol gives the nonnegative root; a real radicand must be nonnegative."
+   },
+   "questionId": "g8-radicals-meaning:exit:zero-root"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "x²＝25 有兩個解，但算術平方根的符號本身只表示 5。",
+    "en": "The equation x²=25 has two solutions; the square-root symbol itself denotes only 5."
+   },
+   "questionId": "g8-radicals-meaning:exit:not-plus-minus"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "根號表示非負的算術平方根；實數範圍的被開方數須非負。",
+    "en": "The square-root symbol gives the nonnegative root; a real radicand must be nonnegative."
+   },
+   "questionId": "g8-radicals-meaning:supplement:fraction-root"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "由原式的被開方數開始。",
+    "en": "Start with the original radicands."
+   },
+   "questionId": "g8-radicals-meaning:supplement:two-radicands"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "根號表示非負的算術平方根；實數範圍的被開方數須非負。",
+    "en": "The square-root symbol gives the nonnegative root; a real radicand must be nonnegative."
+   },
+   "questionId": "g8-radicals-meaning:supplement:shifted-negative"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把非負的算術平方根平方，可還原非負被開方數。",
+    "en": "Squaring the nonnegative square root restores its nonnegative radicand."
+   },
+   "questionId": "g8-radicals-meaning:supplement:square-of-root"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "由原式的被開方數開始。",
+    "en": "Start with the original radicands."
+   },
+   "questionId": "g8-radicals-meaning:extension:mixed-endpoints"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "x＝−2 時根式為 2，但 x 為 −2；正確恆等式須用絕對值。",
+    "en": "At x=−2, the root is 2 while x is −2. The correct identity uses absolute value."
+   },
+   "questionId": "g8-radicals-meaning:extension:sign-counterexample"
+  }
+ ]
+}

@@ -1,0 +1,1223 @@
+{
+ "id": "g8-radicals-operations",
+ "chapter": "g8-16",
+ "kind": "pack",
+ "title": {
+  "zh": "二次根式運算：化簡、乘除與合併",
+  "en": "Square-root operations: factor, multiply and combine"
+ },
+ "path": "teaching/classroom-packs/g8-radicals-operations/",
+ "count": 16,
+ "summary": {
+  "zh": "提出完全平方因數，按實數條件運用乘除法，再合併同類根式。",
+  "en": "Simplify square factors, apply real-domain product and quotient laws, then combine like radicals."
+ },
+ "questions": [
+  {
+   "id": "g8-radicals-operations:worked:sum-model",
+   "number": 1,
+   "lessonId": "g8-radicals-operations",
+   "chapter": "g8-16",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\sqrt{12}+\\sqrt{27}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\sqrt{12}+\\sqrt{27}$"
+   },
+   "answer": {
+    "zh": "$5\\sqrt{3}$",
+    "en": "$5\\sqrt{3}$"
+   },
+   "steps": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "中間一步為 $2\\sqrt{3}+3\\sqrt{3}$。",
+     "en": "An intermediate form is $2\\sqrt{3}+3\\sqrt{3}$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $5\\sqrt{3}$，並解釋化簡步驟。",
+     "en": "Compare your result with $5\\sqrt{3}$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-operations:guided:product-model",
+   "number": 2,
+   "lessonId": "g8-radicals-operations",
+   "chapter": "g8-16",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\sqrt{18}\\times\\sqrt{8}$\n兩個被開方數均非負，所以 $\\sqrt{18}\\sqrt{8}=\\sqrt{18\\times8}=\\sqrt{\\square}$。\n找出滿足 $\\square^{2}=144$ 的非負數。\n把原來兩根式分別化簡，再相乘檢查。",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\sqrt{18}\\times\\sqrt{8}$\nBoth radicands are nonnegative, so $\\sqrt{18}\\sqrt{8}=\\sqrt{18\\times8}=\\sqrt{\\square}$.\nFind the nonnegative number satisfying $\\square^{2}=144$.\nCheck the product by simplifying both original roots separately."
+   },
+   "answer": {
+    "zh": "$12$",
+    "en": "$12$"
+   },
+   "steps": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "中間一步為 $\\sqrt{144}=12$。",
+     "en": "An intermediate form is $\\sqrt{144}=12$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "被開方數非負時，兩根式乘積可合併為一個根式。",
+     "en": "A product of square roots with nonnegative radicands can be combined into one root."
+    },
+    {
+     "zh": "18×8＝144，把此乘積放在同一根號內。",
+     "en": "18×8=144. Put that product under one square-root sign."
+    },
+    {
+     "zh": "取 144 的非負算術平方根，不是平方方程的正負兩解。",
+     "en": "Choose the nonnegative square root of 144, not both signs of a squared equation."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-operations:prior:root-sixteen",
+   "number": 3,
+   "lessonId": "g8-radicals-operations",
+   "chapter": "g8-16",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\sqrt{16}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\sqrt{16}$"
+   },
+   "answer": {
+    "zh": "$4$",
+    "en": "$4$"
+   },
+   "steps": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "化簡式為 $4$。",
+     "en": "The simplified form is $4$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $4$，並解釋化簡步驟。",
+     "en": "Compare your result with $4$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-operations:prior:same-root-product",
+   "number": 4,
+   "lessonId": "g8-radicals-operations",
+   "chapter": "g8-16",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\sqrt{3}\\times\\sqrt{3}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\sqrt{3}\\times\\sqrt{3}$"
+   },
+   "answer": {
+    "zh": "$3$",
+    "en": "$3$"
+   },
+   "steps": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "化簡式為 $3$。",
+     "en": "The simplified form is $3$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $3$，並解釋化簡步驟。",
+     "en": "Compare your result with $3$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-operations:independent:subtract-like",
+   "number": 5,
+   "lessonId": "g8-radicals-operations",
+   "chapter": "g8-16",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\sqrt{75}-\\sqrt{12}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\sqrt{75}-\\sqrt{12}$"
+   },
+   "answer": {
+    "zh": "$3\\sqrt{3}$",
+    "en": "$3\\sqrt{3}$"
+   },
+   "steps": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "中間一步為 $5\\sqrt{3}-2\\sqrt{3}$。",
+     "en": "An intermediate form is $5\\sqrt{3}-2\\sqrt{3}$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $3\\sqrt{3}$，並解釋化簡步驟。",
+     "en": "Compare your result with $3\\sqrt{3}$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-operations:independent:quotient",
+   "number": 6,
+   "lessonId": "g8-radicals-operations",
+   "chapter": "g8-16",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\frac{\\sqrt{48}}{\\sqrt{3}}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\frac{\\sqrt{48}}{\\sqrt{3}}$"
+   },
+   "answer": {
+    "zh": "$4$",
+    "en": "$4$"
+   },
+   "steps": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "中間一步為 $\\sqrt{16}=4$。",
+     "en": "An intermediate form is $\\sqrt{16}=4$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $4$，並解釋化簡步驟。",
+     "en": "Compare your result with $4$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-operations:independent:distribute",
+   "number": 7,
+   "lessonId": "g8-radicals-operations",
+   "chapter": "g8-16",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\sqrt{2}(\\sqrt{8}+\\sqrt{18})$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\sqrt{2}(\\sqrt{8}+\\sqrt{18})$"
+   },
+   "answer": {
+    "zh": "$10$",
+    "en": "$10$"
+   },
+   "steps": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "中間一步為 $4+6=10$。",
+     "en": "An intermediate form is $4+6=10$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $10$，並解釋化簡步驟。",
+     "en": "Compare your result with $10$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-operations:independent:root-denominator",
+   "number": 8,
+   "lessonId": "g8-radicals-operations",
+   "chapter": "g8-16",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\frac{3}{\\sqrt{3}}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\frac{3}{\\sqrt{3}}$"
+   },
+   "answer": {
+    "zh": "$\\sqrt{3}$",
+    "en": "$\\sqrt{3}$"
+   },
+   "steps": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "中間一步為 $\\frac{3\\sqrt{3}}{3}$。",
+     "en": "An intermediate form is $\\frac{3\\sqrt{3}}{3}$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $\\sqrt{3}$，並解釋化簡步驟。",
+     "en": "Compare your result with $\\sqrt{3}$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-operations:exit:combine-extracted",
+   "number": 9,
+   "lessonId": "g8-radicals-operations",
+   "chapter": "g8-16",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\sqrt{20}+\\sqrt{5}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\sqrt{20}+\\sqrt{5}$"
+   },
+   "answer": {
+    "zh": "$3\\sqrt{5}$",
+    "en": "$3\\sqrt{5}$"
+   },
+   "steps": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "中間一步為 $2\\sqrt{5}+\\sqrt{5}$。",
+     "en": "An intermediate form is $2\\sqrt{5}+\\sqrt{5}$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $3\\sqrt{5}$，並解釋化簡步驟。",
+     "en": "Compare your result with $3\\sqrt{5}$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-operations:exit:quotient-check",
+   "number": 10,
+   "lessonId": "g8-radicals-operations",
+   "chapter": "g8-16",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\frac{\\sqrt{54}}{\\sqrt{6}}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\frac{\\sqrt{54}}{\\sqrt{6}}$"
+   },
+   "answer": {
+    "zh": "$3$",
+    "en": "$3$"
+   },
+   "steps": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "中間一步為 $\\sqrt{9}=3$。",
+     "en": "An intermediate form is $\\sqrt{9}=3$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $3$，並解釋化簡步驟。",
+     "en": "Compare your result with $3$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-operations:supplement:signed-coefficients",
+   "number": 11,
+   "lessonId": "g8-radicals-operations",
+   "chapter": "g8-16",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$2\\sqrt{18}-\\sqrt{8}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$2\\sqrt{18}-\\sqrt{8}$"
+   },
+   "answer": {
+    "zh": "$4\\sqrt{2}$",
+    "en": "$4\\sqrt{2}$"
+   },
+   "steps": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "中間一步為 $6\\sqrt{2}-2\\sqrt{2}$。",
+     "en": "An intermediate form is $6\\sqrt{2}-2\\sqrt{2}$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $4\\sqrt{2}$，並解釋化簡步驟。",
+     "en": "Compare your result with $4\\sqrt{2}$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-operations:supplement:fractional-radicand",
+   "number": 12,
+   "lessonId": "g8-radicals-operations",
+   "chapter": "g8-16",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\sqrt{\\frac{3}{4}}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\sqrt{\\frac{3}{4}}$"
+   },
+   "answer": {
+    "zh": "$\\frac{\\sqrt{3}}{2}$",
+    "en": "$\\frac{\\sqrt{3}}{2}$"
+   },
+   "steps": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "化簡式為 $\\frac{\\sqrt{3}}{2}$。",
+     "en": "The simplified form is $\\frac{\\sqrt{3}}{2}$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $\\frac{\\sqrt{3}}{2}$，並解釋化簡步驟。",
+     "en": "Compare your result with $\\frac{\\sqrt{3}}{2}$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-operations:supplement:negative-product",
+   "number": 13,
+   "lessonId": "g8-radicals-operations",
+   "chapter": "g8-16",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$(-2\\sqrt{3})(3\\sqrt{12})$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$(-2\\sqrt{3})(3\\sqrt{12})$"
+   },
+   "answer": {
+    "zh": "$-36$",
+    "en": "$-36$"
+   },
+   "steps": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "中間一步為 $-6\\sqrt{36}=-36$。",
+     "en": "An intermediate form is $-6\\sqrt{36}=-36$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $-36$，並解釋化簡步驟。",
+     "en": "Compare your result with $-36$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-operations:supplement:unlike-radicals",
+   "number": 14,
+   "lessonId": "g8-radicals-operations",
+   "chapter": "g8-16",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$\\sqrt{2}+\\sqrt{3}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$\\sqrt{2}+\\sqrt{3}$"
+   },
+   "answer": {
+    "zh": "$\\sqrt{2}+\\sqrt{3}$",
+    "en": "$\\sqrt{2}+\\sqrt{3}$"
+   },
+   "steps": [
+    {
+     "zh": "兩項的最簡根式部分不同，不能當作同類根式合併。",
+     "en": "The squarefree radical parts differ, so the two terms cannot be combined into one like-radical term."
+    },
+    {
+     "zh": "化簡式為 $\\sqrt{2}+\\sqrt{3}$。",
+     "en": "The simplified form is $\\sqrt{2}+\\sqrt{3}$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩項的最簡根式部分不同，不能當作同類根式合併。",
+     "en": "The squarefree radical parts differ, so the two terms cannot be combined into one like-radical term."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $\\sqrt{2}+\\sqrt{3}$，並解釋化簡步驟。",
+     "en": "Compare your result with $\\sqrt{2}+\\sqrt{3}$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-operations:extension:square-binomial",
+   "number": 15,
+   "lessonId": "g8-radicals-operations",
+   "chapter": "g8-16",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "精確化簡，並寫出所需限制。\n$(\\sqrt{3}+\\sqrt{2})^{2}$",
+    "en": "Simplify exactly. State any restriction that is needed.\n$(\\sqrt{3}+\\sqrt{2})^{2}$"
+   },
+   "answer": {
+    "zh": "$5+2\\sqrt{6}$",
+    "en": "$5+2\\sqrt{6}$"
+   },
+   "steps": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "中間一步為 $3+2\\sqrt{6}+2$。",
+     "en": "An intermediate form is $3+2\\sqrt{6}+2$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+     "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $5+2\\sqrt{6}$，並解釋化簡步驟。",
+     "en": "Compare your result with $5+2\\sqrt{6}$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-radicals-operations:extension:sum-law-counterexample",
+   "number": 16,
+   "lessonId": "g8-radicals-operations",
+   "chapter": "g8-16",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "把此值與 $\\sqrt{9}+\\sqrt{16}$ 比較，檢查根號能否對加法分配。\n$\\sqrt{9+16}$",
+    "en": "Compare this value with $\\sqrt{9}+\\sqrt{16}$ to test whether square roots distribute over addition.\n$\\sqrt{9+16}$"
+   },
+   "answer": {
+    "zh": "$5\\neq7$",
+    "en": "$5\\neq7$"
+   },
+   "steps": [
+    {
+     "zh": "左值為 5；所聲稱右值為 3＋4＝7，因此該法則不成立。",
+     "en": "The left value is 5; the proposed right value is 3+4=7, so the proposed rule fails."
+    },
+    {
+     "zh": "化簡式為 $5\\neq7$。",
+     "en": "The simplified form is $5\\neq7$."
+    },
+    {
+     "zh": "核對原式及算術平方根的正負號。",
+     "en": "Check the original expression and the sign of the square-root value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "左值為 5；所聲稱右值為 3＋4＝7，因此該法則不成立。",
+     "en": "The left value is 5; the proposed right value is 3+4=7, so the proposed rule fails."
+    },
+    {
+     "zh": "根式乘除法須符合實數範圍的條件。",
+     "en": "Use products or quotients of square roots only under their real-domain conditions."
+    },
+    {
+     "zh": "核對 $5\\neq7$，並解釋化簡步驟。",
+     "en": "Compare your result with $5\\neq7$ and explain the simplification."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "二次根式運算：化簡、乘除與合併",
+    "en": "Square-root operations: factor, multiply and combine"
+   },
+   "body": {
+    "zh": "提出完全平方因數，按實數條件運用乘除法，再合併同類根式。",
+    "en": "Simplify square factors, apply real-domain product and quotient laws, then combine like radicals."
+   },
+   "steps": [
+    {
+     "zh": "根式意義、帶符號分數及分配律。",
+     "en": "Root meaning, signed fractions and the distributive law."
+    }
+   ],
+   "notes": {
+    "zh": "八下第16章 二次根式・第3–6課時\n以兩題先備判斷支援需要；投影示範及帶做，再收集八題紙筆核心作答。補練及進階按需要選用，接受其他完整正確方法；本頁不保存學生紙筆答案。",
+    "en": "Year 8, lower volume · Chapter 16: Square-root expressions · lessons 3–6\nUse the two prerequisite checks to choose support. Project the worked and guided tasks, then collect the eight paper core questions. Follow-ups and extensions are optional; accept other complete valid methods. This page does not save learners’ paper answers."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+    "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+   },
+   "questionId": "g8-radicals-operations:prior:root-sixteen"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+    "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+   },
+   "questionId": "g8-radicals-operations:prior:same-root-product"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "比較 $\\sqrt8\\sqrt2$ 和 $\\sqrt8+\\sqrt2$。",
+    "en": "Compare $\\sqrt8\\sqrt2$ and $\\sqrt8+\\sqrt2$."
+   },
+   "steps": [
+    {
+     "zh": "先化成 $\\sqrt8=2\\sqrt2$，乘積是 4，和是 $3\\sqrt2$。",
+     "en": "Use $\\sqrt8=2\\sqrt2$. The product is 4 and the sum is $3\\sqrt2$."
+    }
+   ],
+   "notes": {
+    "zh": "3分鐘：預測根式加法是否跟乘法有同一規律，先舉一個測試例子。 8分鐘：紙上比較 $\\sqrt8\\sqrt2=4$ 與 $\\sqrt8+\\sqrt2=3\\sqrt2$；畫邊長為 √8、√2 的長方形解釋乘積，再比較 $\\sqrt9+\\sqrt{16}$ 與 $\\sqrt{9+16}$。 5分鐘：說明 7≠5 如何反駁所猜加法規律。$\\sqrt a\\sqrt b=\\sqrt{ab}$ 須有 a、b≥0；化簡後只合併同類根式。 2分鐘：獨立化簡 $\\sqrt{18}+\\sqrt8$，交代每次變形理由。",
+    "en": "3 min: Predict whether adding square roots obeys the same rule as multiplying them. Give one test case. 8 min: On paper compare $\\sqrt8\\sqrt2=4$ with $\\sqrt8+\\sqrt2=3\\sqrt2$. Draw rectangles with sides √8 and √2 to interpret the product. Test $\\sqrt9+\\sqrt{16}$ against $\\sqrt{9+16}$. 5 min: Explain why 7≠5 refutes the proposed addition rule. State a,b≥0 for $\\sqrt a\\sqrt b=\\sqrt{ab}$; combine only like radical terms after simplification. 2 min: Individually simplify $\\sqrt{18}+\\sqrt8$ and explain each transformation."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+    "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+   },
+   "questionId": "g8-radicals-operations:worked:sum-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "被開方數非負時，兩根式乘積可合併為一個根式。",
+    "en": "A product of square roots with nonnegative radicands can be combined into one root."
+   },
+   "questionId": "g8-radicals-operations:guided:product-model"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+    "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+   },
+   "questionId": "g8-radicals-operations:independent:subtract-like"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+    "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+   },
+   "questionId": "g8-radicals-operations:independent:quotient"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+    "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+   },
+   "questionId": "g8-radicals-operations:independent:distribute"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+    "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+   },
+   "questionId": "g8-radicals-operations:independent:root-denominator"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "$\\sqrt9+\\sqrt{16}=\\sqrt{9+16}$。",
+    "en": "$\\sqrt9+\\sqrt{16}=\\sqrt{9+16}$."
+   },
+   "steps": [
+    {
+     "zh": "左邊是 7，右邊是 5。",
+     "en": "The left side is 7 and the right side is 5."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 左邊是 7，右邊是 5。\n先提出完全平方因數；根號表示非負的算術平方根。",
+    "en": "False · The left side is 7 and the right side is 5.\nExtract square factors first. The square-root symbol denotes the nonnegative root."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 左邊是 7，右邊是 5。",
+      "en": "Check the conditions again. The left side is 7 and the right side is 5."
+     },
+     {
+      "zh": "判斷正確。 左邊是 7，右邊是 5。",
+      "en": "Correct. The left side is 7 and the right side is 5."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+    "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+   },
+   "questionId": "g8-radicals-operations:exit:combine-extracted"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+    "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+   },
+   "questionId": "g8-radicals-operations:exit:quotient-check"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+    "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+   },
+   "questionId": "g8-radicals-operations:supplement:signed-coefficients"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+    "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+   },
+   "questionId": "g8-radicals-operations:supplement:fractional-radicand"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+    "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+   },
+   "questionId": "g8-radicals-operations:supplement:negative-product"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩項的最簡根式部分不同，不能當作同類根式合併。",
+    "en": "The squarefree radical parts differ, so the two terms cannot be combined into one like-radical term."
+   },
+   "questionId": "g8-radicals-operations:supplement:unlike-radicals"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先提出完全平方因數；根號表示非負的算術平方根。",
+    "en": "Extract square factors first. The square-root symbol denotes the nonnegative root."
+   },
+   "questionId": "g8-radicals-operations:extension:square-binomial"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "左值為 5；所聲稱右值為 3＋4＝7，因此該法則不成立。",
+    "en": "The left value is 5; the proposed right value is 3+4=7, so the proposed rule fails."
+   },
+   "questionId": "g8-radicals-operations:extension:sum-law-counterexample"
+  }
+ ]
+}

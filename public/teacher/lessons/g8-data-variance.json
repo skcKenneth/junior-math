@@ -1,0 +1,1187 @@
+{
+ "id": "g8-data-variance",
+ "chapter": "g8-20",
+ "kind": "pack",
+ "title": {
+  "zh": "方差：計算、穩定性與變換",
+  "en": "Variance: calculation, stability and transformations"
+ },
+ "path": "teaching/classroom-packs/g8-data-variance/",
+ "count": 16,
+ "summary": {
+  "zh": "使用教材以 n 為分母的定義，比較相同中心的數據，再探討平移及縮放。",
+  "en": "Use the textbook’s n-denominator definition, compare data with the same centre and reason about shifts and scales."
+ },
+ "questions": [
+  {
+   "id": "g8-data-variance:worked:variance-model",
+   "number": 1,
+   "lessonId": "g8-data-variance",
+   "chapter": "g8-20",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "以觀察值個數作分母，求 $\\{2,4,4,6\\}$ 的描述性方差，先寫平均數。",
+    "en": "Find the descriptive variance of $\\{2,4,4,6\\}$, using the number of observations as the denominator. Show the mean first."
+   },
+   "answer": {
+    "zh": "$s^{2}=2$",
+    "en": "$s^{2}=2$"
+   },
+   "steps": [
+    {
+     "zh": "平均數＝（2＋4＋4＋6）/4＝4。",
+     "en": "Mean=(2+4+4+6)/4=4."
+    },
+    {
+     "zh": "離均差平方為 4、0、0、4，總和為 8。",
+     "en": "Squared deviations are 4,0,0,4; their sum is 8."
+    },
+    {
+     "zh": "方差＝8/4＝2。",
+     "en": "Variance=8/4=2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Use the mean, square each deviation, sum, and divide by the number of observations."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-variance:guided:variance-fill",
+   "number": 2,
+   "lessonId": "g8-data-variance",
+   "chapter": "g8-20",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "以觀察值個數作分母，求 $\\{1,3,5\\}$ 的描述性方差，先寫平均數。\n平均數＝$\\frac{1+3+5}{3}=\\square$。\n離均差：$1-\\square,\\quad3-\\square,\\quad5-\\square$。\n平方和＝$(-2)^{2}+0^{2}+2^{2}=\\square$；方差＝$\\frac{\\square}{3}$。",
+    "en": "Find the descriptive variance of $\\{1,3,5\\}$, using the number of observations as the denominator. Show the mean first.\nMean = $\\frac{1+3+5}{3}=\\square$.\nDeviations: $1-\\square,\\quad3-\\square,\\quad5-\\square$.\nSquared total = $(-2)^{2}+0^{2}+2^{2}=\\square$; variance = $\\frac{\\square}{3}$."
+   },
+   "answer": {
+    "zh": "$s^{2}=\\frac{8}{3}$",
+    "en": "$s^{2}=\\frac{8}{3}$"
+   },
+   "steps": [
+    {
+     "zh": "平均數＝3；離均差為 −2、0、2。",
+     "en": "Mean=3; deviations are −2,0,2."
+    },
+    {
+     "zh": "平方和為 8，除以 3 個觀察值。",
+     "en": "The square total is 8, divided by 3 observations."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "三個值總和為 9，所以平均數為 3。",
+     "en": "The three values sum to 9, so their mean is 3."
+    },
+    {
+     "zh": "每個值減 3，得 −2、0、2；平方為 4、0、4。",
+     "en": "Subtract 3 from each value: −2,0,2. Their squares are 4,0,4."
+    },
+    {
+     "zh": "平方相加得 8，再按以 n 作分母的定義除以 3 個觀察值。",
+     "en": "Add the squares to get 8, then divide by 3 observations, following the n-denominator definition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-variance:prior:mean-before-variance",
+   "number": 3,
+   "lessonId": "g8-data-variance",
+   "chapter": "g8-20",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "求 $\\{2,4\\}$ 的平均數，寫出所需排序或計算。",
+    "en": "Find the mean of $\\{2,4\\}$. Show the relevant ordering or calculation."
+   },
+   "answer": {
+    "zh": "$3$",
+    "en": "$3$"
+   },
+   "steps": [
+    {
+     "zh": "把所有觀察值相加，再除以個數。",
+     "en": "Add every observation, then divide by the number of observations."
+    },
+    {
+     "zh": "結果為 $3$。",
+     "en": "The result is $3$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Form a weighted total and divide by the total weight."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-variance:prior:square-deviations",
+   "number": 4,
+   "lessonId": "g8-data-variance",
+   "chapter": "g8-20",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "參考平均數為 5，求 3、5、7 的離均差平方和。",
+    "en": "The reference mean is 5. Find the sum of squared deviations for 3,5,7."
+   },
+   "answer": {
+    "zh": "8。",
+    "en": "8."
+   },
+   "steps": [
+    {
+     "zh": "離均差為 −2、0、2，平方為 4、0、4。",
+     "en": "The deviations are −2,0,2 and their squares are 4,0,4."
+    },
+    {
+     "zh": "把平方相加，得 8。",
+     "en": "Add the squares: 8."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先減平均數，再平方。",
+     "en": "Subtract the mean before squaring."
+    },
+    {
+     "zh": "負的離均差平方後為正。",
+     "en": "A negative deviation has a positive square."
+    },
+    {
+     "zh": "把 4、0、4 相加。",
+     "en": "Sum 4,0,4."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-variance:independent:two-level-data",
+   "number": 5,
+   "lessonId": "g8-data-variance",
+   "chapter": "g8-20",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "以觀察值個數作分母，求 $\\{1,1,3,3\\}$ 的描述性方差，先寫平均數。",
+    "en": "Find the descriptive variance of $\\{1,1,3,3\\}$, using the number of observations as the denominator. Show the mean first."
+   },
+   "answer": {
+    "zh": "$s^{2}=1$",
+    "en": "$s^{2}=1$"
+   },
+   "steps": [
+    {
+     "zh": "由所有觀察值計算平均數。",
+     "en": "Compute the mean from every observation."
+    },
+    {
+     "zh": "每項減平均數後平方，相加，再除以 n。",
+     "en": "Square each deviation from the mean, add, and divide by n."
+    },
+    {
+     "zh": "方差為 $1$；單位為原數據單位的平方。",
+     "en": "The variance is $1$; its unit is the square of the data unit."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Use the mean, square each deviation, sum, and divide by the number of observations."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-variance:independent:constant-data",
+   "number": 6,
+   "lessonId": "g8-data-variance",
+   "chapter": "g8-20",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "以觀察值個數作分母，求 $\\{2,2,2\\}$ 的描述性方差，先寫平均數。",
+    "en": "Find the descriptive variance of $\\{2,2,2\\}$, using the number of observations as the denominator. Show the mean first."
+   },
+   "answer": {
+    "zh": "$s^{2}=0$",
+    "en": "$s^{2}=0$"
+   },
+   "steps": [
+    {
+     "zh": "由所有觀察值計算平均數。",
+     "en": "Compute the mean from every observation."
+    },
+    {
+     "zh": "每項減平均數後平方，相加，再除以 n。",
+     "en": "Square each deviation from the mean, add, and divide by n."
+    },
+    {
+     "zh": "方差為 $0$；單位為原數據單位的平方。",
+     "en": "The variance is $0$; its unit is the square of the data unit."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Use the mean, square each deviation, sum, and divide by the number of observations."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-variance:independent:same-centre-comparison",
+   "number": 7,
+   "lessonId": "g8-data-variance",
+   "chapter": "g8-20",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "A 組為 4、5、6，B 組為 3、5、7。核對兩組平均數，比較以 n 作分母的方差，判斷同尺度下哪組較穩定。",
+    "en": "Group A is 4,5,6 and group B is 3,5,7. Check both means, compare both n-denominator variances, and decide which set is more stable on the same scale."
+   },
+   "answer": {
+    "zh": "兩組平均數均為 5；A 方差為 2/3，B 為 8/3，所以 A 波動較小。",
+    "en": "Both means are 5. A has variance 2/3, B has 8/3, so A is less variable."
+   },
+   "steps": [
+    {
+     "zh": "兩組平均相同，須比較分散而非中心。",
+     "en": "The two means agree, so compare spread rather than centre."
+    },
+    {
+     "zh": "平方和分別為 2、8，兩組均有 3 個值。",
+     "en": "Square totals are 2 and 8, and both sets contain 3 values."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Form a weighted total and divide by the total weight."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-variance:independent:include-zero",
+   "number": 8,
+   "lessonId": "g8-data-variance",
+   "chapter": "g8-20",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "以觀察值個數作分母，求 $\\{0,2,4\\}$ 的描述性方差，先寫平均數。",
+    "en": "Find the descriptive variance of $\\{0,2,4\\}$, using the number of observations as the denominator. Show the mean first."
+   },
+   "answer": {
+    "zh": "$s^{2}=\\frac{8}{3}$",
+    "en": "$s^{2}=\\frac{8}{3}$"
+   },
+   "steps": [
+    {
+     "zh": "由所有觀察值計算平均數。",
+     "en": "Compute the mean from every observation."
+    },
+    {
+     "zh": "每項減平均數後平方，相加，再除以 n。",
+     "en": "Square each deviation from the mean, add, and divide by n."
+    },
+    {
+     "zh": "方差為 $8/3$；單位為原數據單位的平方。",
+     "en": "The variance is $8/3$; its unit is the square of the data unit."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Use the mean, square each deviation, sum, and divide by the number of observations."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-variance:exit:two-observations",
+   "number": 9,
+   "lessonId": "g8-data-variance",
+   "chapter": "g8-20",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "以觀察值個數作分母，求 $\\{1,3\\}$ 的描述性方差，先寫平均數。",
+    "en": "Find the descriptive variance of $\\{1,3\\}$, using the number of observations as the denominator. Show the mean first."
+   },
+   "answer": {
+    "zh": "$s^{2}=1$",
+    "en": "$s^{2}=1$"
+   },
+   "steps": [
+    {
+     "zh": "由所有觀察值計算平均數。",
+     "en": "Compute the mean from every observation."
+    },
+    {
+     "zh": "每項減平均數後平方，相加，再除以 n。",
+     "en": "Square each deviation from the mean, add, and divide by n."
+    },
+    {
+     "zh": "方差為 $1$；單位為原數據單位的平方。",
+     "en": "The variance is $1$; its unit is the square of the data unit."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Use the mean, square each deviation, sum, and divide by the number of observations."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-variance:exit:zero-spread",
+   "number": 10,
+   "lessonId": "g8-data-variance",
+   "chapter": "g8-20",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "以觀察值個數作分母，求 $\\{5,5,5,5\\}$ 的描述性方差，先寫平均數。",
+    "en": "Find the descriptive variance of $\\{5,5,5,5\\}$, using the number of observations as the denominator. Show the mean first."
+   },
+   "answer": {
+    "zh": "$s^{2}=0$",
+    "en": "$s^{2}=0$"
+   },
+   "steps": [
+    {
+     "zh": "由所有觀察值計算平均數。",
+     "en": "Compute the mean from every observation."
+    },
+    {
+     "zh": "每項減平均數後平方，相加，再除以 n。",
+     "en": "Square each deviation from the mean, add, and divide by n."
+    },
+    {
+     "zh": "方差為 $0$；單位為原數據單位的平方。",
+     "en": "The variance is $0$; its unit is the square of the data unit."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Use the mean, square each deviation, sum, and divide by the number of observations."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-variance:supplement:shifted-data",
+   "number": 11,
+   "lessonId": "g8-data-variance",
+   "chapter": "g8-20",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "2、4、4、6 的方差為 2。每個值加 3，求新方差並解釋離均差為何不變。",
+    "en": "The data 2,4,4,6 have variance 2. Add 3 to every value. Find the new variance and explain the unchanged deviations."
+   },
+   "answer": {
+    "zh": "$s^{2}=2$",
+    "en": "$s^{2}=2$"
+   },
+   "steps": [
+    {
+     "zh": "平均數亦加 3，由 4 變成 7。",
+     "en": "The mean also increases by 3, from 4 to 7."
+    },
+    {
+     "zh": "各離均差仍為 −2、0、0、2，方差仍為 2。",
+     "en": "Every deviation remains −2,0,0,2; the variance remains 2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Use the mean, square each deviation, sum, and divide by the number of observations."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-variance:supplement:scaled-data",
+   "number": 12,
+   "lessonId": "g8-data-variance",
+   "chapter": "g8-20",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "2、4、4、6 方差為 2。每個值乘 2，求新方差並解釋倍數。",
+    "en": "The data 2,4,4,6 have variance 2. Multiply every value by 2. Find the new variance and explain the scale factor."
+   },
+   "answer": {
+    "zh": "$s^{2}=8$",
+    "en": "$s^{2}=8$"
+   },
+   "steps": [
+    {
+     "zh": "每個離均差加倍，故每項離均差平方乘 4。",
+     "en": "Each deviation doubles, so each squared deviation is multiplied by 4."
+    },
+    {
+     "zh": "方差成為 4×2＝8。",
+     "en": "The variance becomes 4×2=8."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Use the mean, square each deviation, sum, and divide by the number of observations."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-variance:supplement:negative-observations",
+   "number": 13,
+   "lessonId": "g8-data-variance",
+   "chapter": "g8-20",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "以觀察值個數作分母，求 $\\{-2,0,2\\}$ 的描述性方差，先寫平均數。",
+    "en": "Find the descriptive variance of $\\{-2,0,2\\}$, using the number of observations as the denominator. Show the mean first."
+   },
+   "answer": {
+    "zh": "$s^{2}=\\frac{8}{3}$",
+    "en": "$s^{2}=\\frac{8}{3}$"
+   },
+   "steps": [
+    {
+     "zh": "由所有觀察值計算平均數。",
+     "en": "Compute the mean from every observation."
+    },
+    {
+     "zh": "每項減平均數後平方，相加，再除以 n。",
+     "en": "Square each deviation from the mean, add, and divide by n."
+    },
+    {
+     "zh": "方差為 $8/3$；單位為原數據單位的平方。",
+     "en": "The variance is $8/3$; its unit is the square of the data unit."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Use the mean, square each deviation, sum, and divide by the number of observations."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-variance:supplement:frequency-variance",
+   "number": 14,
+   "lessonId": "g8-data-variance",
+   "chapter": "g8-20",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "數值 1、3 各出現兩次。計入全部四個觀察值，求平均數及以 n 作分母的方差。\n數值  |  頻數／權重\n1  |  2\n3  |  2",
+    "en": "Values 1 and 3 each occur twice. Find the mean and n-denominator variance, counting all four observations.\nValue  |  Frequency / weight\n1  |  2\n3  |  2"
+   },
+   "answer": {
+    "zh": "平均數 2，方差 1。",
+    "en": "Mean 2 and variance 1."
+   },
+   "steps": [
+    {
+     "zh": "數據為 1、1、3、3，平均數為 2。",
+     "en": "The data are 1,1,3,3; the mean is 2."
+    },
+    {
+     "zh": "離均差平方和為 4，共 4 個觀察值。",
+     "en": "The squared-deviation total is 4 over 4 observations."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Use the mean, square each deviation, sum, and divide by the number of observations."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-variance:extension:same-mean-larger-spread",
+   "number": 15,
+   "lessonId": "g8-data-variance",
+   "chapter": "g8-20",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "1、1、5、5 的平均數為 3。求方差，說明為何單憑平均數不能確定分散程度。",
+    "en": "The data 1,1,5,5 have mean 3. Find their variance and explain why knowing the mean alone does not determine spread."
+   },
+   "answer": {
+    "zh": "$s^{2}=4$",
+    "en": "$s^{2}=4$"
+   },
+   "steps": [
+    {
+     "zh": "每個離均差為 −2 或 2，所以平方均為 4。",
+     "en": "Every deviation is −2 or 2, so every squared deviation is 4."
+    },
+    {
+     "zh": "方差＝16/4＝4；3、3、3、3 平均相同，方差卻為零。",
+     "en": "Variance=16/4=4; data 3,3,3,3 have the same mean but zero variance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Use the mean, square each deviation, sum, and divide by the number of observations."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-variance:extension:denominator-definition",
+   "number": 16,
+   "lessonId": "g8-data-variance",
+   "chapter": "g8-20",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "按本章描述性方差定義，學生把 2、4 的離均差平方和 2 除以 n−1，報告方差為 2。按指定以 n 作分母的定義改正。",
+    "en": "For this chapter’s descriptive variance of 2,4, a learner divides the squared-deviation total 2 by n−1 and reports 2. Correct the calculation under the stated n-denominator definition."
+   },
+   "answer": {
+    "zh": "$s^{2}=1$",
+    "en": "$s^{2}=1$"
+   },
+   "steps": [
+    {
+     "zh": "平均數為 3，離均差平方和為 2。",
+     "en": "The mean is 3 and the square total is 2."
+    },
+    {
+     "zh": "本題 n＝2，故描述性方差為 2/2＝1；另一種統計估計量採不同定義，不能混用。",
+     "en": "Here n=2, so the descriptive variance is 2/2=1. A different statistical estimator uses another definition."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Use the mean, square each deviation, sum, and divide by the number of observations."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "方差：計算、穩定性與變換",
+    "en": "Variance: calculation, stability and transformations"
+   },
+   "body": {
+    "zh": "使用教材以 n 為分母的定義，比較相同中心的數據，再探討平移及縮放。",
+    "en": "Use the textbook’s n-denominator definition, compare data with the same centre and reason about shifts and scales."
+   },
+   "steps": [
+    {
+     "zh": "平均數、帶符號差、平方及分數。",
+     "en": "Mean, signed differences, squares and fractions."
+    }
+   ],
+   "notes": {
+    "zh": "八下第20章 數據的分析・第42–42課時\n以兩題先備判斷支援需要；投影示範及帶做，再收集八題紙筆核心作答。補練及進階按需要選用，接受其他完整正確方法；本頁不保存學生紙筆答案。",
+    "en": "Year 8, lower volume · Chapter 20: Analysing data · lessons 42–42\nUse the two prerequisite checks to choose support. Project the worked and guided tasks, then collect the eight paper core questions. Follow-ups and extensions are optional; accept other complete valid methods. This page does not save learners’ paper answers."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-variance:prior:mean-before-variance"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先減平均數，再平方。",
+    "en": "Subtract the mean before squaring."
+   },
+   "questionId": "g8-data-variance:prior:square-deviations"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "比較 4、5、6 與 1、5、9。平均數相同，分散程度相同嗎？",
+    "en": "Compare 4, 5, 6 with 1, 5, 9. Does the common mean imply the same spread?"
+   },
+   "steps": [
+    {
+     "zh": "離均差為 −1、0、1 和 −4、0、4。平方和除以 3 得方差 2/3 和 32/3。",
+     "en": "Deviations are −1, 0, 1 and −4, 0, 4. Divide the sums of squares by 3 for variances 2/3 and 32/3."
+    }
+   ],
+   "notes": {
+    "zh": "3分鐘：預測 A＝{4,5,6} 與 B＝{1,5,9} 哪組較分散，兩組平均數同為5。 8分鐘：紙上逐項算離均差及平方，除以 n＝3，方差為 $\\frac23$、$\\frac{32}{3}$。把A各值加3；另一次把原A各值乘2。現有極端值引擎不計方差。 5分鐘：說明全加3後方差不變，全乘2後方差 $\\frac83$ 是原來4倍；保留平方單位及本課除以n的約定。 2分鐘：獨立說明各值乘−2後方差如何改變，用離均差平方解釋。",
+    "en": "3 min: Predict which is more spread out: A={4,5,6} or B={1,5,9}, both with mean 5. 8 min: On paper compute every deviation and squared deviation. Divide by n=3: variances $\\frac23$ and $\\frac{32}{3}$. Add 3 to every value of A, then separately double every original value of A. The existing outlier engine does not calculate variance. 5 min: Explain unchanged variance after adding 3 and variance $\\frac83$ after doubling, four times the original. State squared units and retain the course convention of dividing by n. 2 min: Individually state how multiplying every value by −2 changes the variance, with a squared-deviation reason."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-variance:worked:variance-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "三個值總和為 9，所以平均數為 3。",
+    "en": "The three values sum to 9, so their mean is 3."
+   },
+   "questionId": "g8-data-variance:guided:variance-fill"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-variance:independent:two-level-data"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-variance:independent:constant-data"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-variance:independent:same-centre-comparison"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-variance:independent:include-zero"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "每一項乘 2，方差就乘 4。",
+    "en": "Doubling every value multiplies the variance by 4."
+   },
+   "steps": [
+    {
+     "zh": "平均數也加倍，離均差加倍，所以每個平方都是原來的 4 倍。",
+     "en": "The mean doubles and so does every deviation. Each square is four times as large."
+    }
+   ],
+   "notes": {
+    "zh": "成立 · 平均數也加倍，離均差加倍，所以每個平方都是原來的 4 倍。\n辨認原數據及頻數或權重。",
+    "en": "True · The mean doubles and so does every deviation. Each square is four times as large.\nIdentify the observations and any frequencies or weights."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "判斷正確。 平均數也加倍，離均差加倍，所以每個平方都是原來的 4 倍。",
+      "en": "Correct. The mean doubles and so does every deviation. Each square is four times as large."
+     },
+     {
+      "zh": "再檢查條件。 平均數也加倍，離均差加倍，所以每個平方都是原來的 4 倍。",
+      "en": "Check the conditions again. The mean doubles and so does every deviation. Each square is four times as large."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-variance:exit:two-observations"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-variance:exit:zero-spread"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-variance:supplement:shifted-data"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-variance:supplement:scaled-data"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-variance:supplement:negative-observations"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-variance:supplement:frequency-variance"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-variance:extension:same-mean-larger-spread"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-variance:extension:denominator-definition"
+  }
+ ]
+}

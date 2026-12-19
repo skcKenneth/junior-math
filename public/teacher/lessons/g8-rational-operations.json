@@ -1,0 +1,1247 @@
+{
+ "id": "g8-rational-operations",
+ "chapter": "g8-15",
+ "kind": "pack",
+ "title": {
+  "zh": "分式運算、整數指數與科學記數法",
+  "en": "Rational operations, integer powers and scientific notation"
+ },
+ "path": "teaching/classroom-packs/g8-rational-operations/",
+ "count": 16,
+ "summary": {
+  "zh": "鞏固通分、乘除及負整數指數，配合短題核對科學記數法。",
+  "en": "Consolidate common denominators, multiplication/division and negative powers, with short scientific-notation checks."
+ },
+ "questions": [
+  {
+   "id": "g8-rational-operations:worked:lcd-add-model",
+   "number": 1,
+   "lessonId": "g8-rational-operations",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "化簡，並保留原式的所有取值限制。\n$\\frac{1}{x-1}+\\frac{2}{x+1}$",
+    "en": "Simplify and retain every restriction from the original expression.\n$\\frac{1}{x-1}+\\frac{2}{x+1}$"
+   },
+   "answer": {
+    "zh": "(3x-1)/(x²-1)；x≠-1、1。",
+    "en": "(3x-1)/(x²-1); x≠-1, 1."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠-1、1。",
+     "en": "First record x≠-1, 1 from the original denominators and any divisor."
+    },
+    {
+     "zh": "先通分，並把整個分子乘上所需因式。",
+     "en": "Use a common denominator and multiply the entire numerator by the required factor."
+    },
+    {
+     "zh": "(1)/(x-1)+(2)/(x+1) = ((x+1)+2(x-1))/((x-1)(x+1))。",
+     "en": "(1)/(x-1)+(2)/(x+1) = ((x+1)+2(x-1))/((x-1)(x+1))."
+    },
+    {
+     "zh": "所以為 (3x-1)/(x²-1)，仍須保留 x≠-1、1。",
+     "en": "Therefore (3x-1)/(x²-1), with x≠-1, 1 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "先通分，並把整個分子乘上所需因式。",
+     "en": "Use a common denominator and multiply the entire numerator by the required factor."
+    },
+    {
+     "zh": "化簡式為 (3x-1)/(x²-1)；保留 x≠-1、1。",
+     "en": "The simplified expression is (3x-1)/(x²-1); keep x≠-1, 1."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-operations:guided:division-fill",
+   "number": 2,
+   "lessonId": "g8-rational-operations",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "化簡，並保留原式的所有取值限制。\n$\\frac{x^2-4}{x+1}\\div\\frac{x-2}{x+1}$\n原分母排除___；除式還須排除___。\n把÷改成乘倒數，因式分解，再約去___。",
+    "en": "Simplify and retain every restriction from the original expression.\n$\\frac{x^2-4}{x+1}\\div\\frac{x-2}{x+1}$\nOriginal denominators exclude ___; the divisor also excludes ___.\nReplace÷ by× the reciprocal, factor, then cancel ___."
+   },
+   "answer": {
+    "zh": "x+2；x≠-1、2。",
+    "en": "x+2; x≠-1, 2."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠-1、2。",
+     "en": "First record x≠-1, 2 from the original denominators and any divisor."
+    },
+    {
+     "zh": "把除法改成乘倒數；原除式仍不可為零。",
+     "en": "Replace division by multiplication by the reciprocal; the original divisor must remain nonzero."
+    },
+    {
+     "zh": "(x²-4)/(x+1)÷(x-2)/(x+1) = ((x-2)(x+2))/(x+1)×(x+1)/(x-2)。",
+     "en": "(x²-4)/(x+1)÷(x-2)/(x+1) = ((x-2)(x+2))/(x+1)×(x+1)/(x-2)."
+    },
+    {
+     "zh": "所以為 x+2，仍須保留 x≠-1、2。",
+     "en": "Therefore x+2, with x≠-1, 2 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "把除法改成乘倒數；原除式仍不可為零。",
+     "en": "Replace division by multiplication by the reciprocal; the original divisor must remain nonzero."
+    },
+    {
+     "zh": "化簡式為 x+2；保留 x≠-1、2。",
+     "en": "The simplified expression is x+2; keep x≠-1, 2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-operations:prior:negative-power",
+   "number": 3,
+   "lessonId": "g8-rational-operations",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "計算2⁻³，說明負指數的意義。\n$2^{-3}$",
+    "en": "Evaluate 2⁻³. Explain the negative exponent.\n$2^{-3}$"
+   },
+   "answer": {
+    "zh": "1/8。",
+    "en": "1/8."
+   },
+   "steps": [
+    {
+     "zh": "負指數表示倒數，不表示負值。",
+     "en": "A negative exponent means a reciprocal, not a negative value."
+    },
+    {
+     "zh": "2⁻³=1/2³=1/8。",
+     "en": "2⁻³=1/2³=1/8."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-operations:prior:same-denominator",
+   "number": 4,
+   "lessonId": "g8-rational-operations",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "化簡，並保留原式的所有取值限制。\n$\\frac{x+1}{x-2}+\\frac{2}{x-2}$",
+    "en": "Simplify and retain every restriction from the original expression.\n$\\frac{x+1}{x-2}+\\frac{2}{x-2}$"
+   },
+   "answer": {
+    "zh": "(x+3)/(x-2)；x≠2。",
+    "en": "(x+3)/(x-2); x≠2."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠2。",
+     "en": "First record x≠2 from the original denominators and any divisor."
+    },
+    {
+     "zh": "分母已相同，只把分子相加。",
+     "en": "The denominators already match; add the numerators only."
+    },
+    {
+     "zh": "(x+1)/(x-2)+(2)/(x-2) = (x+1+2)/(x-2)。",
+     "en": "(x+1)/(x-2)+(2)/(x-2) = (x+1+2)/(x-2)."
+    },
+    {
+     "zh": "所以為 (x+3)/(x-2)，仍須保留 x≠2。",
+     "en": "Therefore (x+3)/(x-2), with x≠2 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "分母已相同，只把分子相加。",
+     "en": "The denominators already match; add the numerators only."
+    },
+    {
+     "zh": "化簡式為 (x+3)/(x-2)；保留 x≠2。",
+     "en": "The simplified expression is (x+3)/(x-2); keep x≠2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-operations:independent:factor-product",
+   "number": 5,
+   "lessonId": "g8-rational-operations",
+   "chapter": "g8-15",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "化簡，並保留原式的所有取值限制。\n$\\frac{x^2-9}{x-1}\\times\\frac{x-1}{x+3}$",
+    "en": "Simplify and retain every restriction from the original expression.\n$\\frac{x^2-9}{x-1}\\times\\frac{x-1}{x+3}$"
+   },
+   "answer": {
+    "zh": "x-3；x≠1、-3。",
+    "en": "x-3; x≠1, -3."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠1、-3。",
+     "en": "First record x≠1, -3 from the original denominators and any divisor."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "(x²-9)/(x-1)×(x-1)/(x+3) = ((x-3)(x+3)(x-1))/((x-1)(x+3))。",
+     "en": "(x²-9)/(x-1)×(x-1)/(x+3) = ((x-3)(x+3)(x-1))/((x-1)(x+3))."
+    },
+    {
+     "zh": "所以為 x-3，仍須保留 x≠1、-3。",
+     "en": "Therefore x-3, with x≠1, -3 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "化簡式為 x-3；保留 x≠1、-3。",
+     "en": "The simplified expression is x-3; keep x≠1, -3."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-operations:independent:subtract-unlike",
+   "number": 6,
+   "lessonId": "g8-rational-operations",
+   "chapter": "g8-15",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "化簡，並保留原式的所有取值限制。\n$\\frac{2}{x}-\\frac{1}{x+1}$",
+    "en": "Simplify and retain every restriction from the original expression.\n$\\frac{2}{x}-\\frac{1}{x+1}$"
+   },
+   "answer": {
+    "zh": "(x+2)/(x(x+1))；x≠0、-1。",
+    "en": "(x+2)/(x(x+1)); x≠0, -1."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠0、-1。",
+     "en": "First record x≠0, -1 from the original denominators and any divisor."
+    },
+    {
+     "zh": "先通分，並把整個分子乘上所需因式。",
+     "en": "Use a common denominator and multiply the entire numerator by the required factor."
+    },
+    {
+     "zh": "(2)/(x)-(1)/(x+1) = (2(x+1)-x)/(x(x+1))。",
+     "en": "(2)/(x)-(1)/(x+1) = (2(x+1)-x)/(x(x+1))."
+    },
+    {
+     "zh": "所以為 (x+2)/(x(x+1))，仍須保留 x≠0、-1。",
+     "en": "Therefore (x+2)/(x(x+1)), with x≠0, -1 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "先通分，並把整個分子乘上所需因式。",
+     "en": "Use a common denominator and multiply the entire numerator by the required factor."
+    },
+    {
+     "zh": "化簡式為 (x+2)/(x(x+1))；保留 x≠0、-1。",
+     "en": "The simplified expression is (x+2)/(x(x+1)); keep x≠0, -1."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-operations:independent:negative-base-power",
+   "number": 7,
+   "lessonId": "g8-rational-operations",
+   "chapter": "g8-15",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "計算(−2)⁻²，先寫成倒數。\n$(-2)^{-2}$",
+    "en": "Evaluate (−2)⁻². Show the reciprocal before calculating.\n$(-2)^{-2}$"
+   },
+   "answer": {
+    "zh": "1/4。",
+    "en": "1/4."
+   },
+   "steps": [
+    {
+     "zh": "整個負底數在倒數中平方。",
+     "en": "The whole negative base is squared after taking the reciprocal."
+    },
+    {
+     "zh": "(−2)⁻²=1/(−2)²=1/4。",
+     "en": "(−2)⁻²=1/(−2)²=1/4."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-operations:independent:small-number",
+   "number": 8,
+   "lessonId": "g8-rational-operations",
+   "chapter": "g8-15",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "把 0.00056 寫成科學記數法，要求1≤|a|<10。",
+    "en": "Write 0.00056 in scientific notation with 1≤|a|<10."
+   },
+   "answer": {
+    "zh": "5.6×10⁻⁴。",
+    "en": "5.6×10⁻⁴."
+   },
+   "steps": [
+    {
+     "zh": "移動小數點，得尾數5.6，其絕對值介乎1與10之間。",
+     "en": "Move the decimal point to obtain mantissa 5.6, whose absolute value is between 1 and 10."
+    },
+    {
+     "zh": "用10⁻⁴補償，所以 0.00056=5.6×10⁻⁴。",
+     "en": "Compensate with 10⁻⁴, so 0.00056=5.6×10⁻⁴."
+    },
+    {
+     "zh": "核對正負號及小數的數量級。",
+     "en": "Check the sign and the decimal order of magnitude."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留原負號；負號不影響移動小數點的位數。",
+     "en": "Keep any negative sign; it does not change the decimal shift count."
+    },
+    {
+     "zh": "絕對值小於1時，10的指數為負。",
+     "en": "For a number with absolute value below 1, the power of 10 is negative."
+    },
+    {
+     "zh": "寫成 5.6×10⁻⁴，再還原核對。",
+     "en": "Use 5.6×10⁻⁴; check by converting back."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用標準化的非零尾數及整數指數。",
+     "en": "Use a normalized nonzero mantissa and an integer exponent."
+    },
+    {
+     "zh": "保持原值及正負號。",
+     "en": "Preserve the original value and sign."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-operations:exit:division-domain",
+   "number": 9,
+   "lessonId": "g8-rational-operations",
+   "chapter": "g8-15",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "化簡，並保留原式的所有取值限制。\n$\\frac{3}{x}\\div\\frac{6}{x}$",
+    "en": "Simplify and retain every restriction from the original expression.\n$\\frac{3}{x}\\div\\frac{6}{x}$"
+   },
+   "answer": {
+    "zh": "(1)/(2)；x≠0。",
+    "en": "(1)/(2); x≠0."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠0。",
+     "en": "First record x≠0 from the original denominators and any divisor."
+    },
+    {
+     "zh": "把除法改成乘倒數；原除式仍不可為零。",
+     "en": "Replace division by multiplication by the reciprocal; the original divisor must remain nonzero."
+    },
+    {
+     "zh": "(3)/(x)÷(6)/(x) = (3)/(x)×(x)/(6)。",
+     "en": "(3)/(x)÷(6)/(x) = (3)/(x)×(x)/(6)."
+    },
+    {
+     "zh": "所以為 (1)/(2)，仍須保留 x≠0。",
+     "en": "Therefore (1)/(2), with x≠0 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "把除法改成乘倒數；原除式仍不可為零。",
+     "en": "Replace division by multiplication by the reciprocal; the original divisor must remain nonzero."
+    },
+    {
+     "zh": "化簡式為 (1)/(2)；保留 x≠0。",
+     "en": "The simplified expression is (1)/(2); keep x≠0."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-operations:exit:normalize-small",
+   "number": 10,
+   "lessonId": "g8-rational-operations",
+   "chapter": "g8-15",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "把 0.000072 寫成科學記數法，要求1≤|a|<10。",
+    "en": "Write 0.000072 in scientific notation with 1≤|a|<10."
+   },
+   "answer": {
+    "zh": "7.2×10⁻⁵。",
+    "en": "7.2×10⁻⁵."
+   },
+   "steps": [
+    {
+     "zh": "移動小數點，得尾數7.2，其絕對值介乎1與10之間。",
+     "en": "Move the decimal point to obtain mantissa 7.2, whose absolute value is between 1 and 10."
+    },
+    {
+     "zh": "用10⁻⁵補償，所以 0.000072=7.2×10⁻⁵。",
+     "en": "Compensate with 10⁻⁵, so 0.000072=7.2×10⁻⁵."
+    },
+    {
+     "zh": "核對正負號及小數的數量級。",
+     "en": "Check the sign and the decimal order of magnitude."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留原負號；負號不影響移動小數點的位數。",
+     "en": "Keep any negative sign; it does not change the decimal shift count."
+    },
+    {
+     "zh": "絕對值小於1時，10的指數為負。",
+     "en": "For a number with absolute value below 1, the power of 10 is negative."
+    },
+    {
+     "zh": "寫成 7.2×10⁻⁵，再還原核對。",
+     "en": "Use 7.2×10⁻⁵; check by converting back."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用標準化的非零尾數及整數指數。",
+     "en": "Use a normalized nonzero mantissa and an integer exponent."
+    },
+    {
+     "zh": "保持原值及正負號。",
+     "en": "Preserve the original value and sign."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-operations:supplement:mixed-product",
+   "number": 11,
+   "lessonId": "g8-rational-operations",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "化簡，並保留原式的所有取值限制。\n$(\\frac{1}{x}-\\frac{1}{x+1})(x^2+x)$",
+    "en": "Simplify and retain every restriction from the original expression.\n$(\\frac{1}{x}-\\frac{1}{x+1})(x^2+x)$"
+   },
+   "answer": {
+    "zh": "1；x≠0、-1。",
+    "en": "1; x≠0, -1."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠0、-1。",
+     "en": "First record x≠0, -1 from the original denominators and any divisor."
+    },
+    {
+     "zh": "先完成減法，把x²+x分解成x(x+1)，再相乘約分。",
+     "en": "Complete the subtraction first, factor x²+x=x(x+1), then multiply and cancel."
+    },
+    {
+     "zh": "((1)/(x)-(1)/(x+1))(x²+x) = (1)/(x(x+1))x(x+1)。",
+     "en": "((1)/(x)-(1)/(x+1))(x²+x) = (1)/(x(x+1))x(x+1)."
+    },
+    {
+     "zh": "所以為 1，仍須保留 x≠0、-1。",
+     "en": "Therefore 1, with x≠0, -1 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "先完成減法，把x²+x分解成x(x+1)，再相乘約分。",
+     "en": "Complete the subtraction first, factor x²+x=x(x+1), then multiply and cancel."
+    },
+    {
+     "zh": "化簡式為 1；保留 x≠0、-1。",
+     "en": "The simplified expression is 1; keep x≠0, -1."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-operations:supplement:subtract-same",
+   "number": 12,
+   "lessonId": "g8-rational-operations",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "化簡，並保留原式的所有取值限制。\n$\\frac{x+2}{x}-\\frac{2}{x}$",
+    "en": "Simplify and retain every restriction from the original expression.\n$\\frac{x+2}{x}-\\frac{2}{x}$"
+   },
+   "answer": {
+    "zh": "1；x≠0。",
+    "en": "1; x≠0."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠0。",
+     "en": "First record x≠0 from the original denominators and any divisor."
+    },
+    {
+     "zh": "減去整個第二分子：(x+2)−2=x。",
+     "en": "Subtract the entire second numerator: (x+2)−2=x."
+    },
+    {
+     "zh": "(x+2)/(x)-(2)/(x) = (x+2-2)/(x)。",
+     "en": "(x+2)/(x)-(2)/(x) = (x+2-2)/(x)."
+    },
+    {
+     "zh": "所以為 1，仍須保留 x≠0。",
+     "en": "Therefore 1, with x≠0 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "減去整個第二分子：(x+2)−2=x。",
+     "en": "Subtract the entire second numerator: (x+2)−2=x."
+    },
+    {
+     "zh": "化簡式為 1；保留 x≠0。",
+     "en": "The simplified expression is 1; keep x≠0."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-operations:supplement:negative-small",
+   "number": 13,
+   "lessonId": "g8-rational-operations",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "把 -0.00032 寫成科學記數法，要求1≤|a|<10。",
+    "en": "Write -0.00032 in scientific notation with 1≤|a|<10."
+   },
+   "answer": {
+    "zh": "-3.2×10⁻⁴。",
+    "en": "-3.2×10⁻⁴."
+   },
+   "steps": [
+    {
+     "zh": "移動小數點，得尾數-3.2，其絕對值介乎1與10之間。",
+     "en": "Move the decimal point to obtain mantissa -3.2, whose absolute value is between 1 and 10."
+    },
+    {
+     "zh": "用10⁻⁴補償，所以 -0.00032=-3.2×10⁻⁴。",
+     "en": "Compensate with 10⁻⁴, so -0.00032=-3.2×10⁻⁴."
+    },
+    {
+     "zh": "核對正負號及小數的數量級。",
+     "en": "Check the sign and the decimal order of magnitude."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留原負號；負號不影響移動小數點的位數。",
+     "en": "Keep any negative sign; it does not change the decimal shift count."
+    },
+    {
+     "zh": "絕對值小於1時，10的指數為負。",
+     "en": "For a number with absolute value below 1, the power of 10 is negative."
+    },
+    {
+     "zh": "寫成 -3.2×10⁻⁴，再還原核對。",
+     "en": "Use -3.2×10⁻⁴; check by converting back."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用標準化的非零尾數及整數指數。",
+     "en": "Use a normalized nonzero mantissa and an integer exponent."
+    },
+    {
+     "zh": "保持原值及正負號。",
+     "en": "Preserve the original value and sign."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-operations:supplement:negative-fraction-base",
+   "number": 14,
+   "lessonId": "g8-rational-operations",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "計算(−2/3)⁻²。\n$(-2/3)^{-2}$",
+    "en": "Evaluate (−2/3)⁻².\n$(-2/3)^{-2}$"
+   },
+   "answer": {
+    "zh": "9/4。",
+    "en": "9/4."
+   },
+   "steps": [
+    {
+     "zh": "把底數取倒數，指數改為正2。",
+     "en": "Invert the base and change the exponent to positive 2."
+    },
+    {
+     "zh": "(−3/2)²=9/4。",
+     "en": "(−3/2)²=9/4."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-operations:extension:mixed-division",
+   "number": 15,
+   "lessonId": "g8-rational-operations",
+   "chapter": "g8-15",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "化簡，並保留原式的所有取值限制。\n$(\\frac{1}{x-1}-\\frac{1}{x+1})\\div\\frac{2}{x^2-1}$",
+    "en": "Simplify and retain every restriction from the original expression.\n$(\\frac{1}{x-1}-\\frac{1}{x+1})\\div\\frac{2}{x^2-1}$"
+   },
+   "answer": {
+    "zh": "1；x≠-1、1。",
+    "en": "1; x≠-1, 1."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠-1、1。",
+     "en": "First record x≠-1, 1 from the original denominators and any divisor."
+    },
+    {
+     "zh": "括號先化成2/(x²−1)，再除以同一個非零式。",
+     "en": "The bracket simplifies to 2/(x²−1), then divides by that same nonzero expression."
+    },
+    {
+     "zh": "((1)/(x-1)-(1)/(x+1))÷(2)/(x²-1) = (2)/(x²-1)÷(2)/(x²-1)。",
+     "en": "((1)/(x-1)-(1)/(x+1))÷(2)/(x²-1) = (2)/(x²-1)÷(2)/(x²-1)."
+    },
+    {
+     "zh": "所以為 1，仍須保留 x≠-1、1。",
+     "en": "Therefore 1, with x≠-1, 1 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "括號先化成2/(x²−1)，再除以同一個非零式。",
+     "en": "The bracket simplifies to 2/(x²−1), then divides by that same nonzero expression."
+    },
+    {
+     "zh": "化簡式為 1；保留 x≠-1、1。",
+     "en": "The simplified expression is 1; keep x≠-1, 1."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-operations:extension:scientific-product",
+   "number": 16,
+   "lessonId": "g8-rational-operations",
+   "chapter": "g8-15",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "計算0.0003×0.0002，並把乘積寫成科學記數法。\n$0.0003\\times0.0002$",
+    "en": "Calculate 0.0003×0.0002 and express the product in scientific notation.\n$0.0003\\times0.0002$"
+   },
+   "answer": {
+    "zh": "6×10⁻⁸。",
+    "en": "6×10⁻⁸."
+   },
+   "steps": [
+    {
+     "zh": "0.0003=3×10⁻⁴，0.0002=2×10⁻⁴。",
+     "en": "0.0003=3×10⁻⁴ and 0.0002=2×10⁻⁴."
+    },
+    {
+     "zh": "尾數相乘，指數相加：3×2×10⁻⁸=6×10⁻⁸。",
+     "en": "Multiply the mantissas and add the exponents:3×2×10⁻⁸=6×10⁻⁸."
+    },
+    {
+     "zh": "尾數6已標準化；乘積為0.00000006。",
+     "en": "The mantissa 6 is normalized; the product is 0.00000006."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留原負號；負號不影響移動小數點的位數。",
+     "en": "Keep any negative sign; it does not change the decimal shift count."
+    },
+    {
+     "zh": "絕對值小於1時，10的指數為負。",
+     "en": "For a number with absolute value below 1, the power of 10 is negative."
+    },
+    {
+     "zh": "寫成 6×10⁻⁸，再還原核對。",
+     "en": "Use 6×10⁻⁸; check by converting back."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用標準化的非零尾數及整數指數。",
+     "en": "Use a normalized nonzero mantissa and an integer exponent."
+    },
+    {
+     "zh": "保持原值及正負號。",
+     "en": "Preserve the original value and sign."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "分式運算、整數指數與科學記數法",
+    "en": "Rational operations, integer powers and scientific notation"
+   },
+   "body": {
+    "zh": "鞏固通分、乘除及負整數指數，配合短題核對科學記數法。",
+    "en": "Consolidate common denominators, multiplication/division and negative powers, with short scientific-notation checks."
+   },
+   "steps": [
+    {
+     "zh": "因式分解、取值限制、分數運算及正整數冪法則。",
+     "en": "Factorisation, domain restrictions, fraction arithmetic and positive power laws."
+    }
+   ],
+   "notes": {
+    "zh": "八上第十五章 分式・第42–48課時\n按需要使用示範及帶做，再完成八題核心；補練及進階按程度選用。要求學生交代理由，並驗算原方程或展開核對。",
+    "en": "Year 8, upper · Chapter 15: rational expressions · lessons 42–48\nUse the worked model and guided attempt selectively, then the eight core questions. Keep further practice and extensions optional. Ask for a reason and an original-equation or expansion check."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-rational-operations:prior:negative-power"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-operations:prior:same-denominator"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "計算 $1/x-1/(x+1)$。哪些值不可取？",
+    "en": "Compute $1/x-1/(x+1)$. Which values must be excluded?"
+   },
+   "steps": [
+    {
+     "zh": "通分後分子為 (x + 1) − x = 1，分母為 x(x + 1)。",
+     "en": "With a common denominator the numerator is (x + 1) − x = 1. The denominator is x(x + 1)."
+    }
+   ],
+   "notes": {
+    "zh": "比較1/x−1/(x+1)的兩種正確做法：為何無論哪種做法都須保留原限制？",
+    "en": "Compare two correct routes for 1/x−1/(x+1). Why must the final restrictions survive either route?"
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-operations:worked:lcd-add-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-operations:guided:division-fill"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-operations:independent:factor-product"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-operations:independent:subtract-unlike"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-rational-operations:independent:negative-base-power"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留原負號；負號不影響移動小數點的位數。",
+    "en": "Keep any negative sign; it does not change the decimal shift count."
+   },
+   "questionId": "g8-rational-operations:independent:small-number"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "只須排除 x = 0。",
+    "en": "Only x = 0 must be excluded."
+   },
+   "steps": [
+    {
+     "zh": "x = −1 會令第二個分母為 0。",
+     "en": "x = −1 makes the second denominator zero."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · x = −1 會令第二個分母為 0。\n先找使原分母或除式為零的取值。",
+    "en": "False · x = −1 makes the second denominator zero.\nFind values that make an original denominator or a divisor zero."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 x = −1 會令第二個分母為 0。",
+      "en": "Check the conditions again. x = −1 makes the second denominator zero."
+     },
+     {
+      "zh": "判斷正確。 x = −1 會令第二個分母為 0。",
+      "en": "Correct. x = −1 makes the second denominator zero."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-operations:exit:division-domain"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留原負號；負號不影響移動小數點的位數。",
+    "en": "Keep any negative sign; it does not change the decimal shift count."
+   },
+   "questionId": "g8-rational-operations:exit:normalize-small"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-operations:supplement:mixed-product"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-operations:supplement:subtract-same"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留原負號；負號不影響移動小數點的位數。",
+    "en": "Keep any negative sign; it does not change the decimal shift count."
+   },
+   "questionId": "g8-rational-operations:supplement:negative-small"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-rational-operations:supplement:negative-fraction-base"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-operations:extension:mixed-division"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留原負號；負號不影響移動小數點的位數。",
+    "en": "Keep any negative sign; it does not change the decimal shift count."
+   },
+   "questionId": "g8-rational-operations:extension:scientific-product"
+  }
+ ]
+}

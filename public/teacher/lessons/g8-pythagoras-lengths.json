@@ -1,0 +1,1191 @@
+{
+ "id": "g8-pythagoras-lengths",
+ "chapter": "g8-17",
+ "kind": "pack",
+ "title": {
+  "zh": "勾股定理：辨認邊與計算長度",
+  "en": "Pythagoras: identify the sides and calculate lengths"
+ },
+ "path": "teaching/classroom-packs/g8-pythagoras-lengths/",
+ "count": 16,
+ "summary": {
+  "zh": "建立直角三角形，選擇平方相加或相減，保留正的精確長度。",
+  "en": "Model right triangles, choose addition or subtraction of squares, and retain positive exact lengths."
+ },
+ "questions": [
+  {
+   "id": "g8-pythagoras-lengths:worked:five-twelve",
+   "number": 1,
+   "lessonId": "g8-pythagoras-lengths",
+   "chapter": "g8-17",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "直角三角形兩直角邊為 $5$ cm、$12$ cm，求斜邊。",
+    "en": "A right triangle has legs $5$ cm and $12$ cm. Find its hypotenuse."
+   },
+   "answer": {
+    "zh": "$13$ cm。",
+    "en": "$13$ cm."
+   },
+   "steps": [
+    {
+     "zh": "已知直角及斜邊位置；求斜邊時平方相加，求直角邊時從斜邊平方減去另一邊平方。",
+     "en": "The right angle is given; add the two leg squares to find the hypotenuse square."
+    },
+    {
+     "zh": "所求邊的平方為 $5^{2}+12^{2}$；取正平方根。",
+     "en": "The required square is $5^{2}+12^{2}$; take the positive square root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找直角及其對面的斜邊。",
+     "en": "Locate the right angle and the opposite hypotenuse."
+    },
+    {
+     "zh": "先列平方關係，再代入。",
+     "en": "Write the square relation before substituting."
+    },
+    {
+     "zh": "邊長為正，並保留指定單位。",
+     "en": "A length is positive; retain the stated unit."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMjMwLjM4NDYxNTM4NDYxNTQsMjQxLjkyMzA3NjkyMzA3NjkgMTQ5LjYxNTM4NDYxNTM4NDYsNDguMDc2OTIzMDc2OTIzMDggMTQ5LjYxNTM4NDYxNTM4NDYsMjQxLjkyMzA3NjkyMzA3NjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48cGF0aCBkPSJNMTYwLjYxNTM4NDYxNTM4NDYsMjQxLjkyMzA3NjkyMzA3NjkgTDE2MC42MTUzODQ2MTUzODQ2LDIzMC45MjMwNzY5MjMwNzY5IEwxNDkuNjE1Mzg0NjE1Mzg0NiwyMzAuOTIzMDc2OTIzMDc2OSIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iMTQ5LjYxNTM4NDYxNTM4NDYiIGN5PSIyNDEuOTIzMDc2OTIzMDc2OSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIzMC4zODQ2MTUzODQ2MTU0IiBjeT0iMjQxLjkyMzA3NjkyMzA3NjkiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNDkuNjE1Mzg0NjE1Mzg0NiIgY3k9IjQ4LjA3NjkyMzA3NjkyMzA4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTU2LjYxNTM4NDYxNTM4NDYiIHk9IjIzNC45MjMwNzY5MjMwNzY5IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMjM3LjM4NDYxNTM4NDYxNTQiIHk9IjIzNC45MjMwNzY5MjMwNzY5IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMTU2LjYxNTM4NDYxNTM4NDYiIHk9IjQxLjA3NjkyMzA3NjkyMzA4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIyMzAuMzg0NjE1Mzg0NjE1NCwyNDEuOTIzMDc2OTIzMDc2OSAxNDkuNjE1Mzg0NjE1Mzg0Niw0OC4wNzY5MjMwNzY5MjMwOCAxNDkuNjE1Mzg0NjE1Mzg0NiwyNDEuOTIzMDc2OTIzMDc2OSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxwYXRoIGQ9Ik0xNjAuNjE1Mzg0NjE1Mzg0NiwyNDEuOTIzMDc2OTIzMDc2OSBMMTYwLjYxNTM4NDYxNTM4NDYsMjMwLjkyMzA3NjkyMzA3NjkgTDE0OS42MTUzODQ2MTUzODQ2LDIzMC45MjMwNzY5MjMwNzY5IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSIxNDkuNjE1Mzg0NjE1Mzg0NiIgY3k9IjI0MS45MjMwNzY5MjMwNzY5IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjMwLjM4NDYxNTM4NDYxNTQiIGN5PSIyNDEuOTIzMDc2OTIzMDc2OSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE0OS42MTUzODQ2MTUzODQ2IiBjeT0iNDguMDc2OTIzMDc2OTIzMDgiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxNTYuNjE1Mzg0NjE1Mzg0NiIgeT0iMjM0LjkyMzA3NjkyMzA3NjkiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIyMzcuMzg0NjE1Mzg0NjE1NCIgeT0iMjM0LjkyMzA3NjkyMzA3NjkiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxNTYuNjE1Mzg0NjE1Mzg0NiIgeT0iNDEuMDc2OTIzMDc2OTIzMDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-pythagoras-lengths:guided:missing-leg",
+   "number": 2,
+   "lessonId": "g8-pythagoras-lengths",
+   "chapter": "g8-17",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "直角三角形斜邊為 $10$ cm，一直角邊為 $6$ cm，求另一直角邊。\n設未知直角邊為 b：$b^{2}+6^{2}=10^{2}$。\n$b^{2}=100-36=\\square$。\n正的邊長：$b=\\sqrt{\\square}=\\square$ cm。",
+    "en": "A right triangle has hypotenuse $10$ cm and one leg $6$ cm. Find the other leg.\nLet the missing leg be b: $b^{2}+6^{2}=10^{2}$.\n$b^{2}=100-36=\\square$.\nPositive length: $b=\\sqrt{\\square}=\\square$ cm."
+   },
+   "answer": {
+    "zh": "$8$ cm。",
+    "en": "$8$ cm."
+   },
+   "steps": [
+    {
+     "zh": "已知直角及斜邊位置；求斜邊時平方相加，求直角邊時從斜邊平方減去另一邊平方。",
+     "en": "The hypotenuse is known; subtract the square of the known leg from its square."
+    },
+    {
+     "zh": "所求邊的平方為 $10^{2}-6^{2}$；取正平方根。",
+     "en": "The required square is $10^{2}-6^{2}$; take the positive square root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "10 cm 是斜邊，其平方等於兩直角邊的平方和。",
+     "en": "The 10 cm side is the hypotenuse, so its square is the total of the two leg squares."
+    },
+    {
+     "zh": "把未知邊平方獨立出來：$b^{2}=10^{2}-6^{2}$。",
+     "en": "Isolate the missing square: $b^{2}=10^{2}-6^{2}$."
+    },
+    {
+     "zh": "平方差為 64；b 是邊長，取正平方根。",
+     "en": "The difference of squares is 64. Take its positive square root because b is a length."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-pythagoras-lengths:prior:square-sum",
+   "number": 3,
+   "lessonId": "g8-pythagoras-lengths",
+   "chapter": "g8-17",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "計算 $3^{2}+4^{2}$。",
+    "en": "Calculate $3^{2}+4^{2}$."
+   },
+   "answer": {
+    "zh": "$25$",
+    "en": "$25$"
+   },
+   "steps": [
+    {
+     "zh": "先平方再相加：9＋16＝25。",
+     "en": "Square before adding: 9+16=25."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "不要先把邊長相加才平方。",
+     "en": "Do not add the sides before squaring."
+    },
+    {
+     "zh": "兩個平方為 9 和 16。",
+     "en": "The two squares are 9 and 16."
+    },
+    {
+     "zh": "把兩個平方相加。",
+     "en": "Add the two squares."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-pythagoras-lengths:prior:identify-hypotenuse",
+   "number": 4,
+   "lessonId": "g8-pythagoras-lengths",
+   "chapter": "g8-17",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "圖中 ∠C 為直角。哪一邊是斜邊？",
+    "en": "In the diagram, ∠C is a right angle. Which side is the hypotenuse?"
+   },
+   "answer": {
+    "zh": "AB，即直角的對邊。",
+    "en": "AB, the side opposite the right angle."
+   },
+   "steps": [
+    {
+     "zh": "先找 C，再選不以 C 為端點的邊。",
+     "en": "Locate C, then choose the side not touching C."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用直角標記。",
+     "en": "Use the right-angle mark."
+    },
+    {
+     "zh": "斜邊位於該角的對面。",
+     "en": "The hypotenuse lies opposite that angle."
+    },
+    {
+     "zh": "其端點為 A、B。",
+     "en": "Its endpoints are A and B."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMjUzLDIyOSAxMjcsNjEgMTI3LDIyOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxwYXRoIGQ9Ik0xMzgsMjI5IEwxMzgsMjE4IEwxMjcsMjE4IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSIxMjciIGN5PSIyMjkiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNTMiIGN5PSIyMjkiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMjciIGN5PSI2MSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjEzNCIgeT0iMjIyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMjYwIiB5PSIyMjIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxMzQiIHk9IjU0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIyNTMsMjI5IDEyNyw2MSAxMjcsMjI5IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBhdGggZD0iTTEzOCwyMjkgTDEzOCwyMTggTDEyNywyMTgiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjEyNyIgY3k9IjIyOSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI1MyIgY3k9IjIyOSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEyNyIgY3k9IjYxIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTM0IiB5PSIyMjIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIyNjAiIHk9IjIyMiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjEzNCIgeT0iNTQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-pythagoras-lengths:independent:seven-twenty-four",
+   "number": 5,
+   "lessonId": "g8-pythagoras-lengths",
+   "chapter": "g8-17",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "直角三角形兩直角邊為 $7$ cm、$24$ cm，求斜邊。",
+    "en": "A right triangle has legs $7$ cm and $24$ cm. Find its hypotenuse."
+   },
+   "answer": {
+    "zh": "$25$ cm。",
+    "en": "$25$ cm."
+   },
+   "steps": [
+    {
+     "zh": "已知直角及斜邊位置；求斜邊時平方相加，求直角邊時從斜邊平方減去另一邊平方。",
+     "en": "The right angle is given; add the two leg squares to find the hypotenuse square."
+    },
+    {
+     "zh": "所求邊的平方為 $7^{2}+24^{2}$；取正平方根。",
+     "en": "The required square is $7^{2}+24^{2}$; take the positive square root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找直角及其對面的斜邊。",
+     "en": "Locate the right angle and the opposite hypotenuse."
+    },
+    {
+     "zh": "先列平方關係，再代入。",
+     "en": "Write the square relation before substituting."
+    },
+    {
+     "zh": "邊長為正，並保留指定單位。",
+     "en": "A length is positive; retain the stated unit."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMjE5LjQsMjQ1LjggMTYwLjYsNDQuMTk5OTk5OTk5OTk5OTkgMTYwLjYsMjQ1LjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48cGF0aCBkPSJNMTcxLjYsMjQ1LjggTDE3MS42LDIzNC44IEwxNjAuNiwyMzQuOCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iMTYwLjYiIGN5PSIyNDUuOCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIxOS40IiBjeT0iMjQ1LjgiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjAuNiIgY3k9IjQ0LjE5OTk5OTk5OTk5OTk5IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTY3LjYiIHk9IjIzOC44IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMjI2LjQiIHk9IjIzOC44IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMTY3LjYiIHk9IjM3LjE5OTk5OTk5OTk5OTk5IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIyMTkuNCwyNDUuOCAxNjAuNiw0NC4xOTk5OTk5OTk5OTk5OSAxNjAuNiwyNDUuOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxwYXRoIGQ9Ik0xNzEuNiwyNDUuOCBMMTcxLjYsMjM0LjggTDE2MC42LDIzNC44IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSIxNjAuNiIgY3k9IjI0NS44IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjE5LjQiIGN5PSIyNDUuOCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2MC42IiBjeT0iNDQuMTk5OTk5OTk5OTk5OTkiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxNjcuNiIgeT0iMjM4LjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIyMjYuNCIgeT0iMjM4LjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxNjcuNiIgeT0iMzcuMTk5OTk5OTk5OTk5OTkiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-pythagoras-lengths:independent:seventeen-eight",
+   "number": 6,
+   "lessonId": "g8-pythagoras-lengths",
+   "chapter": "g8-17",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "直角三角形斜邊為 $17$ cm，一直角邊為 $8$ cm，求另一直角邊。",
+    "en": "A right triangle has hypotenuse $17$ cm and one leg $8$ cm. Find the other leg."
+   },
+   "answer": {
+    "zh": "$15$ cm。",
+    "en": "$15$ cm."
+   },
+   "steps": [
+    {
+     "zh": "已知直角及斜邊位置；求斜邊時平方相加，求直角邊時從斜邊平方減去另一邊平方。",
+     "en": "The hypotenuse is known; subtract the square of the known leg from its square."
+    },
+    {
+     "zh": "所求邊的平方為 $17^{2}-8^{2}$；取正平方根。",
+     "en": "The required square is $17^{2}-8^{2}$; take the positive square root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找直角及其對面的斜邊。",
+     "en": "Locate the right angle and the opposite hypotenuse."
+    },
+    {
+     "zh": "先列平方關係，再代入。",
+     "en": "Write the square relation before substituting."
+    },
+    {
+     "zh": "邊長為正，並保留指定單位。",
+     "en": "A length is positive; retain the stated unit."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-pythagoras-lengths:independent:rectangle-diagonal",
+   "number": 7,
+   "lessonId": "g8-pythagoras-lengths",
+   "chapter": "g8-17",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "長方形相鄰邊為 6 cm、8 cm。求對角線，並指出所用直角三角形。",
+    "en": "A rectangle has adjacent sides 6 cm and 8 cm. Find its diagonal, naming the right triangle used."
+   },
+   "answer": {
+    "zh": "$10$ cm。",
+    "en": "$10$ cm."
+   },
+   "steps": [
+    {
+     "zh": "已知直角及斜邊位置；求斜邊時平方相加，求直角邊時從斜邊平方減去另一邊平方。",
+     "en": "The right angle is given; add the two leg squares to find the hypotenuse square."
+    },
+    {
+     "zh": "所求邊的平方為 $6^{2}+8^{2}$；取正平方根。",
+     "en": "The required square is $6^{2}+8^{2}$; take the positive square root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找直角及其對面的斜邊。",
+     "en": "Locate the right angle and the opposite hypotenuse."
+    },
+    {
+     "zh": "先列平方關係，再代入。",
+     "en": "Write the square relation before substituting."
+    },
+    {
+     "zh": "邊長為正，並保留指定單位。",
+     "en": "A length is positive; retain the stated unit."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iNzAsMjM1IDMxMCwyMzUgMzEwLDU1IDcwLDU1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjcwIiB5MT0iMjM1IiB4Mj0iMzEwIiB5Mj0iNTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48cGF0aCBkPSJNMjk5LDIzNSBMMjk5LDIyNCBMMzEwLDIyNCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNzAiIGN5PSIyMzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSIyMzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSI1NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjcwIiBjeT0iNTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NyIgeT0iMjI4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMzE3IiB5PSIyMjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjQ4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iNzciIHk9IjQ4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI3MCwyMzUgMzEwLDIzNSAzMTAsNTUgNzAsNTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iNzAiIHkxPSIyMzUiIHgyPSIzMTAiIHkyPSI1NSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxwYXRoIGQ9Ik0yOTksMjM1IEwyOTksMjI0IEwzMTAsMjI0IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI3MCIgY3k9IjIzNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjIzNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjU1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNzAiIGN5PSI1NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc3IiB5PSIyMjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjIyOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMxNyIgeT0iNDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSI3NyIgeT0iNDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-pythagoras-lengths:independent:ladder-height",
+   "number": 8,
+   "lessonId": "g8-pythagoras-lengths",
+   "chapter": "g8-17",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "13 m 長梯靠在垂直牆上，梯腳在水平地面，距牆 5 m。求梯頂離地高度。",
+    "en": "A 13 m ladder leans against a vertical wall. Its foot is 5 m from the wall on level ground. Find the height reached."
+   },
+   "answer": {
+    "zh": "$12$ m。",
+    "en": "$12$ m."
+   },
+   "steps": [
+    {
+     "zh": "已知直角及斜邊位置；求斜邊時平方相加，求直角邊時從斜邊平方減去另一邊平方。",
+     "en": "The hypotenuse is known; subtract the square of the known leg from its square."
+    },
+    {
+     "zh": "所求邊的平方為 $13^{2}-5^{2}$；取正平方根。",
+     "en": "The required square is $13^{2}-5^{2}$; take the positive square root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找直角及其對面的斜邊。",
+     "en": "Locate the right angle and the opposite hypotenuse."
+    },
+    {
+     "zh": "先列平方關係，再代入。",
+     "en": "Write the square relation before substituting."
+    },
+    {
+     "zh": "邊長為正，並保留指定單位。",
+     "en": "A length is positive; retain the stated unit."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-pythagoras-lengths:exit:eight-fifteen",
+   "number": 9,
+   "lessonId": "g8-pythagoras-lengths",
+   "chapter": "g8-17",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "直角三角形兩直角邊為 $8$ cm、$15$ cm，求斜邊。",
+    "en": "A right triangle has legs $8$ cm and $15$ cm. Find its hypotenuse."
+   },
+   "answer": {
+    "zh": "$17$ cm。",
+    "en": "$17$ cm."
+   },
+   "steps": [
+    {
+     "zh": "已知直角及斜邊位置；求斜邊時平方相加，求直角邊時從斜邊平方減去另一邊平方。",
+     "en": "The right angle is given; add the two leg squares to find the hypotenuse square."
+    },
+    {
+     "zh": "所求邊的平方為 $8^{2}+15^{2}$；取正平方根。",
+     "en": "The required square is $8^{2}+15^{2}$; take the positive square root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找直角及其對面的斜邊。",
+     "en": "Locate the right angle and the opposite hypotenuse."
+    },
+    {
+     "zh": "先列平方關係，再代入。",
+     "en": "Write the square relation before substituting."
+    },
+    {
+     "zh": "邊長為正，並保留指定單位。",
+     "en": "A length is positive; retain the stated unit."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMjQyLjUsMjQzLjQzNzUgMTM3LjUsNDYuNTYyNSAxMzcuNSwyNDMuNDM3NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxwYXRoIGQ9Ik0xNDguNSwyNDMuNDM3NSBMMTQ4LjUsMjMyLjQzNzUgTDEzNy41LDIzMi40Mzc1IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSIxMzcuNSIgY3k9IjI0My40Mzc1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjQyLjUiIGN5PSIyNDMuNDM3NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEzNy41IiBjeT0iNDYuNTYyNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjE0NC41IiB5PSIyMzYuNDM3NSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjI0OS41IiB5PSIyMzYuNDM3NSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE0NC41IiB5PSIzOS41NjI1IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIyNDIuNSwyNDMuNDM3NSAxMzcuNSw0Ni41NjI1IDEzNy41LDI0My40Mzc1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBhdGggZD0iTTE0OC41LDI0My40Mzc1IEwxNDguNSwyMzIuNDM3NSBMMTM3LjUsMjMyLjQzNzUiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjEzNy41IiBjeT0iMjQzLjQzNzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNDIuNSIgY3k9IjI0My40Mzc1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTM3LjUiIGN5PSI0Ni41NjI1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTQ0LjUiIHk9IjIzNi40Mzc1IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMjQ5LjUiIHk9IjIzNi40Mzc1IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMTQ0LjUiIHk9IjM5LjU2MjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-pythagoras-lengths:exit:twenty-five-seven",
+   "number": 10,
+   "lessonId": "g8-pythagoras-lengths",
+   "chapter": "g8-17",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "直角三角形斜邊為 $25$ cm，一直角邊為 $7$ cm，求另一直角邊。",
+    "en": "A right triangle has hypotenuse $25$ cm and one leg $7$ cm. Find the other leg."
+   },
+   "answer": {
+    "zh": "$24$ cm。",
+    "en": "$24$ cm."
+   },
+   "steps": [
+    {
+     "zh": "已知直角及斜邊位置；求斜邊時平方相加，求直角邊時從斜邊平方減去另一邊平方。",
+     "en": "The hypotenuse is known; subtract the square of the known leg from its square."
+    },
+    {
+     "zh": "所求邊的平方為 $25^{2}-7^{2}$；取正平方根。",
+     "en": "The required square is $25^{2}-7^{2}$; take the positive square root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找直角及其對面的斜邊。",
+     "en": "Locate the right angle and the opposite hypotenuse."
+    },
+    {
+     "zh": "先列平方關係，再代入。",
+     "en": "Write the square relation before substituting."
+    },
+    {
+     "zh": "邊長為正，並保留指定單位。",
+     "en": "A length is positive; retain the stated unit."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-pythagoras-lengths:supplement:decimal-legs",
+   "number": 11,
+   "lessonId": "g8-pythagoras-lengths",
+   "chapter": "g8-17",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "直角三角形兩直角邊為 $1.5$ cm、$2$ cm，求斜邊。",
+    "en": "A right triangle has legs $1.5$ cm and $2$ cm. Find its hypotenuse."
+   },
+   "answer": {
+    "zh": "$2.5$ cm。",
+    "en": "$2.5$ cm."
+   },
+   "steps": [
+    {
+     "zh": "已知直角及斜邊位置；求斜邊時平方相加，求直角邊時從斜邊平方減去另一邊平方。",
+     "en": "The right angle is given; add the two leg squares to find the hypotenuse square."
+    },
+    {
+     "zh": "所求邊的平方為 $1.5^{2}+2^{2}$；取正平方根。",
+     "en": "The required square is $1.5^{2}+2^{2}$; take the positive square root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找直角及其對面的斜邊。",
+     "en": "Locate the right angle and the opposite hypotenuse."
+    },
+    {
+     "zh": "先列平方關係，再代入。",
+     "en": "Write the square relation before substituting."
+    },
+    {
+     "zh": "邊長為正，並保留指定單位。",
+     "en": "A length is positive; retain the stated unit."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMjQyLjUsMjE1IDEzNy41LDc1IDEzNy41LDIxNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxwYXRoIGQ9Ik0xNDguNSwyMTUgTDE0OC41LDIwNCBMMTM3LjUsMjA0IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSIxMzcuNSIgY3k9IjIxNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI0Mi41IiBjeT0iMjE1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTM3LjUiIGN5PSI3NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjE0NC41IiB5PSIyMDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIyNDkuNSIgeT0iMjA4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMTQ0LjUiIHk9IjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIyNDIuNSwyMTUgMTM3LjUsNzUgMTM3LjUsMjE1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBhdGggZD0iTTE0OC41LDIxNSBMMTQ4LjUsMjA0IEwxMzcuNSwyMDQiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjEzNy41IiBjeT0iMjE1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjQyLjUiIGN5PSIyMTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMzcuNSIgY3k9Ijc1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTQ0LjUiIHk9IjIwOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjI0OS41IiB5PSIyMDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxNDQuNSIgeT0iNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-pythagoras-lengths:supplement:square-diagonal",
+   "number": 12,
+   "lessonId": "g8-pythagoras-lengths",
+   "chapter": "g8-17",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "正方形邊長為 5 cm。精確求對角線。",
+    "en": "A square has side 5 cm. Find its diagonal exactly."
+   },
+   "answer": {
+    "zh": "$5\\sqrt{2}$ cm。",
+    "en": "$5\\sqrt{2}$ cm."
+   },
+   "steps": [
+    {
+     "zh": "已知直角及斜邊位置；求斜邊時平方相加，求直角邊時從斜邊平方減去另一邊平方。",
+     "en": "The right angle is given; add the two leg squares to find the hypotenuse square."
+    },
+    {
+     "zh": "所求邊的平方為 $5^{2}+5^{2}$；取正平方根。",
+     "en": "The required square is $5^{2}+5^{2}$; take the positive square root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找直角及其對面的斜邊。",
+     "en": "Locate the right angle and the opposite hypotenuse."
+    },
+    {
+     "zh": "先列平方關係，再代入。",
+     "en": "Write the square relation before substituting."
+    },
+    {
+     "zh": "邊長為正，並保留指定單位。",
+     "en": "A length is positive; retain the stated unit."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMjc3LjUsMjMyLjUgMTAyLjUsNTcuNSAxMDIuNSwyMzIuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxwYXRoIGQ9Ik0xMTMuNSwyMzIuNSBMMTEzLjUsMjIxLjUgTDEwMi41LDIyMS41IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSIxMDIuNSIgY3k9IjIzMi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjc3LjUiIGN5PSIyMzIuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEwMi41IiBjeT0iNTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjEwOS41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjI4NC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjEwOS41IiB5PSI1MC41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIyNzcuNSwyMzIuNSAxMDIuNSw1Ny41IDEwMi41LDIzMi41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBhdGggZD0iTTExMy41LDIzMi41IEwxMTMuNSwyMjEuNSBMMTAyLjUsMjIxLjUiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjEwMi41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNzcuNSIgY3k9IjIzMi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTAyLjUiIGN5PSI1Ny41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTA5LjUiIHk9IjIyNS41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMjg0LjUiIHk9IjIyNS41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMTA5LjUiIHk9IjUwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-pythagoras-lengths:supplement:coordinate-distance",
+   "number": 13,
+   "lessonId": "g8-pythagoras-lengths",
+   "chapter": "g8-17",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "補成直角三角形，求 $(0,0)$ 至 $(3,4)$ 的距離。",
+    "en": "Find the distance from $(0,0)$ to $(3,4)$ by completing a right triangle."
+   },
+   "answer": {
+    "zh": "$5$ 個單位。",
+    "en": "$5$ units."
+   },
+   "steps": [
+    {
+     "zh": "已知直角及斜邊位置；求斜邊時平方相加，求直角邊時從斜邊平方減去另一邊平方。",
+     "en": "The right angle is given; add the two leg squares to find the hypotenuse square."
+    },
+    {
+     "zh": "所求邊的平方為 $3^{2}+4^{2}$；取正平方根。",
+     "en": "The required square is $3^{2}+4^{2}$; take the positive square root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找直角及其對面的斜邊。",
+     "en": "Locate the right angle and the opposite hypotenuse."
+    },
+    {
+     "zh": "先列平方關係，再代入。",
+     "en": "Write the square relation before substituting."
+    },
+    {
+     "zh": "邊長為正，並保留指定單位。",
+     "en": "A length is positive; retain the stated unit."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIyMiIgeDI9IjQwIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iNDAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+LTE8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iODcuNSIgeTE9IjIyIiB4Mj0iODcuNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9Ijg3LjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIxMzUiIHkxPSIyMiIgeDI9IjEzNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjEzNSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjE4Mi41IiB5MT0iMjIiIHgyPSIxODIuNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjE4Mi41IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjI8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMjMwIiB5MT0iMjIiIHgyPSIyMzAiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIyMzAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MzwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIyNzcuNSIgeTE9IjIyIiB4Mj0iMjc3LjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIyNzcuNSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj40PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjMyNSIgeTE9IjIyIiB4Mj0iMzI1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzI1IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjU8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxOTAiIHgyPSIzMjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTk1IiB0ZXh0LWFuY2hvcj0iZW5kIj4tMTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjE2MiIgeDI9IjMyNSIgeTI9IjE2MiI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxNjciIHRleHQtYW5jaG9yPSJlbmQiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxMzQiIHgyPSIzMjUiIHkyPSIxMzQiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTM5IiB0ZXh0LWFuY2hvcj0iZW5kIj4xPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTA2IiB4Mj0iMzI1IiB5Mj0iMTA2Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjExMSIgdGV4dC1hbmNob3I9ImVuZCI+MjwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9Ijc4IiB4Mj0iMzI1IiB5Mj0iNzgiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iODMiIHRleHQtYW5jaG9yPSJlbmQiPjM8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSI1MCIgeDI9IjMyNSIgeTI9IjUwIj48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjU1IiB0ZXh0LWFuY2hvcj0iZW5kIj40PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMjIiIHgyPSIzMjUiIHkyPSIyMiI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIyNyIgdGV4dC1hbmNob3I9ImVuZCI+NTwvdGV4dD48L2c+PHJlY3QgY2xhc3M9ImdyYXBoLWZyYW1lIiB4PSI0MCIgeT0iMjIiIHdpZHRoPSIyODUiIGhlaWdodD0iMTY4Ij48L3JlY3Q+PGxpbmUgY2xhc3M9ImdyYXBoLWF4aXMiIHgxPSI0MCIgeDI9IjMzMyIgeTE9IjE2MiIgeTI9IjE2MiI+PC9saW5lPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iODcuNSIgeDI9Ijg3LjUiIHkxPSIxNCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMzNSIgeT0iMjEwIj54PC90ZXh0Pjx0ZXh0IHg9IjE4IiB5PSIxNCI+eTwvdGV4dD48ZyBkYXRhLXBvaW50PSJPIiBkYXRhLXg9IjAiIGRhdGEteT0iMCI+PGNpcmNsZSBjeD0iODcuNSIgY3k9IjE2MiIgcj0iMyI+PC9jaXJjbGU+PHRleHQgeD0iOTQuNSIgeT0iMTU1Ij5PPC90ZXh0PjwvZz48ZyBkYXRhLXBvaW50PSJBIiBkYXRhLXg9IjMiIGRhdGEteT0iNCI+PGNpcmNsZSBjeD0iMjMwIiBjeT0iNTAiIHI9IjMiPjwvY2lyY2xlPjx0ZXh0IHg9IjIzNyIgeT0iNDMiPkE8L3RleHQ+PC9nPjwvZz48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMjIiIHgyPSI0MCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjQwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0xPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9Ijg3LjUiIHkxPSIyMiIgeDI9Ijg3LjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSI4Ny41IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMTM1IiB5MT0iMjIiIHgyPSIxMzUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxMzUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIxODIuNSIgeTE9IjIyIiB4Mj0iMTgyLjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxODIuNSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjIzMCIgeTE9IjIyIiB4Mj0iMjMwIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMjMwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjM8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMjc3LjUiIHkxPSIyMiIgeDI9IjI3Ny41IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMjc3LjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NDwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIzMjUiIHkxPSIyMiIgeDI9IjMyNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMyNSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTkwIiB4Mj0iMzI1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjE5NSIgdGV4dC1hbmNob3I9ImVuZCI+LTE8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxNjIiIHgyPSIzMjUiIHkyPSIxNjIiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTY3IiB0ZXh0LWFuY2hvcj0iZW5kIj4wPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTM0IiB4Mj0iMzI1IiB5Mj0iMTM0Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjEzOSIgdGV4dC1hbmNob3I9ImVuZCI+MTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjEwNiIgeDI9IjMyNSIgeTI9IjEwNiI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxMTEiIHRleHQtYW5jaG9yPSJlbmQiPjI8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSI3OCIgeDI9IjMyNSIgeTI9Ijc4Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjgzIiB0ZXh0LWFuY2hvcj0iZW5kIj4zPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iNTAiIHgyPSIzMjUiIHkyPSI1MCI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSI1NSIgdGV4dC1hbmNob3I9ImVuZCI+NDwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjIyIiB4Mj0iMzI1IiB5Mj0iMjIiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMjciIHRleHQtYW5jaG9yPSJlbmQiPjU8L3RleHQ+PC9nPjxyZWN0IGNsYXNzPSJncmFwaC1mcmFtZSIgeD0iNDAiIHk9IjIyIiB3aWR0aD0iMjg1IiBoZWlnaHQ9IjE2OCI+PC9yZWN0PjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iNDAiIHgyPSIzMzMiIHkxPSIxNjIiIHkyPSIxNjIiPjwvbGluZT48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9Ijg3LjUiIHgyPSI4Ny41IiB5MT0iMTQiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMzUiIHk9IjIxMCI+eDwvdGV4dD48dGV4dCB4PSIxOCIgeT0iMTQiPnk8L3RleHQ+PGcgZGF0YS1wb2ludD0iTyIgZGF0YS14PSIwIiBkYXRhLXk9IjAiPjxjaXJjbGUgY3g9Ijg3LjUiIGN5PSIxNjIiIHI9IjMiPjwvY2lyY2xlPjx0ZXh0IHg9Ijk0LjUiIHk9IjE1NSI+TzwvdGV4dD48L2c+PGcgZGF0YS1wb2ludD0iQSIgZGF0YS14PSIzIiBkYXRhLXk9IjQiPjxjaXJjbGUgY3g9IjIzMCIgY3k9IjUwIiByPSIzIj48L2NpcmNsZT48dGV4dCB4PSIyMzciIHk9IjQzIj5BPC90ZXh0PjwvZz48L2c+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-pythagoras-lengths:supplement:large-hypotenuse",
+   "number": 14,
+   "lessonId": "g8-pythagoras-lengths",
+   "chapter": "g8-17",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "直角三角形斜邊為 $29$ cm，一直角邊為 $20$ cm，求另一直角邊。",
+    "en": "A right triangle has hypotenuse $29$ cm and one leg $20$ cm. Find the other leg."
+   },
+   "answer": {
+    "zh": "$21$ cm。",
+    "en": "$21$ cm."
+   },
+   "steps": [
+    {
+     "zh": "已知直角及斜邊位置；求斜邊時平方相加，求直角邊時從斜邊平方減去另一邊平方。",
+     "en": "The hypotenuse is known; subtract the square of the known leg from its square."
+    },
+    {
+     "zh": "所求邊的平方為 $29^{2}-20^{2}$；取正平方根。",
+     "en": "The required square is $29^{2}-20^{2}$; take the positive square root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找直角及其對面的斜邊。",
+     "en": "Locate the right angle and the opposite hypotenuse."
+    },
+    {
+     "zh": "先列平方關係，再代入。",
+     "en": "Write the square relation before substituting."
+    },
+    {
+     "zh": "邊長為正，並保留指定單位。",
+     "en": "A length is positive; retain the stated unit."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-pythagoras-lengths:extension:irrational-length",
+   "number": 15,
+   "lessonId": "g8-pythagoras-lengths",
+   "chapter": "g8-17",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "直角三角形兩直角邊為 4 cm、5 cm。求精確斜邊，並說明為何不可能是 9 cm。",
+    "en": "A right triangle has legs 4 cm and 5 cm. Find the exact hypotenuse and explain why 9 cm is impossible."
+   },
+   "answer": {
+    "zh": "$\\sqrt{41}$ cm。",
+    "en": "$\\sqrt{41}$ cm."
+   },
+   "steps": [
+    {
+     "zh": "平方為 $4^{2}+5^{2}=41$，故邊長為 $\\sqrt{41}$ cm。",
+     "en": "The square is $4^{2}+5^{2}=41$, so the length is $\\sqrt{41}$ cm."
+    },
+    {
+     "zh": "9 是兩邊和，不是平方和的平方根；斜邊等於兩直角邊和會退化。",
+     "en": "The sum 9 is not the square-root calculation; equality with the two-leg sum would be degenerate."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找直角及其對面的斜邊。",
+     "en": "Locate the right angle and the opposite hypotenuse."
+    },
+    {
+     "zh": "先列平方關係，再代入。",
+     "en": "Write the square relation before substituting."
+    },
+    {
+     "zh": "邊長為正，並保留指定單位。",
+     "en": "A length is positive; retain the stated unit."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMjYwLDIzMi41IDEyMCw1Ny41IDEyMCwyMzIuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxwYXRoIGQ9Ik0xMzEsMjMyLjUgTDEzMSwyMjEuNSBMMTIwLDIyMS41IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSIxMjAiIGN5PSIyMzIuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI2MCIgY3k9IjIzMi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTIwIiBjeT0iNTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjEyNyIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIyNjciIHk9IjIyNS41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMTI3IiB5PSI1MC41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIyNjAsMjMyLjUgMTIwLDU3LjUgMTIwLDIzMi41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBhdGggZD0iTTEzMSwyMzIuNSBMMTMxLDIyMS41IEwxMjAsMjIxLjUiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjEyMCIgY3k9IjIzMi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjYwIiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMjAiIGN5PSI1Ny41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTI3IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjI2NyIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxMjciIHk9IjUwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-pythagoras-lengths:extension:scaling-reason",
+   "number": 16,
+   "lessonId": "g8-pythagoras-lengths",
+   "chapter": "g8-17",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "把兩直角邊為 3 cm、4 cm 的直角三角形放大 2 倍。求新斜邊，並解釋為何亦加倍。",
+    "en": "A right triangle with legs 3 cm and 4 cm is enlarged by scale factor 2. Find its new hypotenuse and explain why it doubles."
+   },
+   "answer": {
+    "zh": "$10$ cm。",
+    "en": "$10$ cm."
+   },
+   "steps": [
+    {
+     "zh": "新直角邊為 6 cm、8 cm，平方和為 100，故斜邊為 10 cm。",
+     "en": "New legs are 6 cm and 8 cm. Their squares total 100, so the hypotenuse is 10 cm."
+    },
+    {
+     "zh": "兩直角邊乘 2，平方和乘 4；正平方根因此乘 2。",
+     "en": "Scaling each leg by 2 multiplies the sum of squares by 4; its positive square root scales by 2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找直角及其對面的斜邊。",
+     "en": "Locate the right angle and the opposite hypotenuse."
+    },
+    {
+     "zh": "先列平方關係，再代入。",
+     "en": "Write the square relation before substituting."
+    },
+    {
+     "zh": "邊長為正，並保留指定單位。",
+     "en": "A length is positive; retain the stated unit."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMjYwLDIzOC4zMzMzMzMzMzMzMzMzMSAxMjAsNTEuNjY2NjY2NjY2NjY2NjcgMTIwLDIzOC4zMzMzMzMzMzMzMzMzMSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxwYXRoIGQ9Ik0xMzEsMjM4LjMzMzMzMzMzMzMzMzMxIEwxMzEsMjI3LjMzMzMzMzMzMzMzMzMxIEwxMjAsMjI3LjMzMzMzMzMzMzMzMzMxIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSIxMjAiIGN5PSIyMzguMzMzMzMzMzMzMzMzMzEiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNjAiIGN5PSIyMzguMzMzMzMzMzMzMzMzMzEiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMjAiIGN5PSI1MS42NjY2NjY2NjY2NjY2NyIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjEyNyIgeT0iMjMxLjMzMzMzMzMzMzMzMzMxIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMjY3IiB5PSIyMzEuMzMzMzMzMzMzMzMzMzEiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxMjciIHk9IjQ0LjY2NjY2NjY2NjY2NjY3IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIyNjAsMjM4LjMzMzMzMzMzMzMzMzMxIDEyMCw1MS42NjY2NjY2NjY2NjY2NyAxMjAsMjM4LjMzMzMzMzMzMzMzMzMxIiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBhdGggZD0iTTEzMSwyMzguMzMzMzMzMzMzMzMzMzEgTDEzMSwyMjcuMzMzMzMzMzMzMzMzMzEgTDEyMCwyMjcuMzMzMzMzMzMzMzMzMzEiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjEyMCIgY3k9IjIzOC4zMzMzMzMzMzMzMzMzMSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI2MCIgY3k9IjIzOC4zMzMzMzMzMzMzMzMzMSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEyMCIgY3k9IjUxLjY2NjY2NjY2NjY2NjY3IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTI3IiB5PSIyMzEuMzMzMzMzMzMzMzMzMzEiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIyNjciIHk9IjIzMS4zMzMzMzMzMzMzMzMzMSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjEyNyIgeT0iNDQuNjY2NjY2NjY2NjY2NjciIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4="
+   }
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "勾股定理：辨認邊與計算長度",
+    "en": "Pythagoras: identify the sides and calculate lengths"
+   },
+   "body": {
+    "zh": "建立直角三角形，選擇平方相加或相減，保留正的精確長度。",
+    "en": "Model right triangles, choose addition or subtraction of squares, and retain positive exact lengths."
+   },
+   "steps": [
+    {
+     "zh": "平方、平方根、垂直及長度單位。",
+     "en": "Squares, roots, perpendicular lines and units of length."
+    }
+   ],
+   "notes": {
+    "zh": "八下第17章 勾股定理・第7–9課時\n以兩題先備判斷支援需要；投影示範及帶做，再收集八題紙筆核心作答。補練及進階按需要選用，接受其他完整正確方法；本頁不保存學生紙筆答案。",
+    "en": "Year 8, lower volume · Chapter 17: Pythagorean theorem · lessons 7–9\nUse the two prerequisite checks to choose support. Project the worked and guided tasks, then collect the eight paper core questions. Follow-ups and extensions are optional; accept other complete valid methods. This page does not save learners’ paper answers."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "不要先把邊長相加才平方。",
+    "en": "Do not add the sides before squaring."
+   },
+   "questionId": "g8-pythagoras-lengths:prior:square-sum"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用直角標記。",
+    "en": "Use the right-angle mark."
+   },
+   "questionId": "g8-pythagoras-lengths:prior:identify-hypotenuse"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "直角邊由 3、4 變成 6、8。斜邊及其平方如何改變？",
+    "en": "The legs change from 3,4 to 6,8. How do the hypotenuse and its square change?"
+   },
+   "steps": [
+    {
+     "zh": "斜邊由 5 變 10，平方由 25 變 100。",
+     "en": "The hypotenuse goes from 5 to 10 and its square from 25 to 100."
+    }
+   ],
+   "notes": {
+    "zh": "3分鐘：預測兩直角邊同時加倍時，斜邊及其平方如何改變；先指出斜邊。 8分鐘：在現有勾股探究記錄直角邊 (3,4)、(6,8)：c＝5、10，c²＝25、100。再只把第一邊由3改6，第二邊維持4；分開記錄精確平方關係與小數顯示。 5分鐘：用勾股定理解釋長度2倍、平方4倍；為何只改一條邊不會得到相同比例？ 2分鐘：獨立求直角邊9、12的斜邊，寫出直角條件及單位。",
+    "en": "3 min: Predict how the hypotenuse and its square change when both legs double. Name the hypotenuse first. 8 min: In the existing Pythagoras inquiry, record legs (3,4) then (6,8): c=5,10 and c²=25,100. Next change only the first leg from 3 to 6 while the second stays 4; keep exact square relations separate from decimal readouts. 5 min: Explain the length factor 2 and square factor 4 using the theorem. Why does changing only one leg fail to produce the same scale factor? 2 min: Individually find the hypotenuse for legs 9 and 12, stating the right-angle condition and units."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找直角及其對面的斜邊。",
+    "en": "Locate the right angle and the opposite hypotenuse."
+   },
+   "questionId": "g8-pythagoras-lengths:worked:five-twelve"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "10 cm 是斜邊，其平方等於兩直角邊的平方和。",
+    "en": "The 10 cm side is the hypotenuse, so its square is the total of the two leg squares."
+   },
+   "questionId": "g8-pythagoras-lengths:guided:missing-leg"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找直角及其對面的斜邊。",
+    "en": "Locate the right angle and the opposite hypotenuse."
+   },
+   "questionId": "g8-pythagoras-lengths:independent:seven-twenty-four"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找直角及其對面的斜邊。",
+    "en": "Locate the right angle and the opposite hypotenuse."
+   },
+   "questionId": "g8-pythagoras-lengths:independent:seventeen-eight"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找直角及其對面的斜邊。",
+    "en": "Locate the right angle and the opposite hypotenuse."
+   },
+   "questionId": "g8-pythagoras-lengths:independent:rectangle-diagonal"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找直角及其對面的斜邊。",
+    "en": "Locate the right angle and the opposite hypotenuse."
+   },
+   "questionId": "g8-pythagoras-lengths:independent:ladder-height"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "只把 3 改為 6，斜邊也會加倍。",
+    "en": "Doubling just 3 to 6 doubles the hypotenuse."
+   },
+   "steps": [
+    {
+     "zh": "6² + 4² = 52，與 10² 不同。",
+     "en": "6² + 4² = 52, which differs from 10²."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 6² + 4² = 52，與 10² 不同。\n先找直角及其對面的斜邊。",
+    "en": "False · 6² + 4² = 52, which differs from 10².\nLocate the right angle and the opposite hypotenuse."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 6² + 4² = 52，與 10² 不同。",
+      "en": "Check the conditions again. 6² + 4² = 52, which differs from 10²."
+     },
+     {
+      "zh": "判斷正確。 6² + 4² = 52，與 10² 不同。",
+      "en": "Correct. 6² + 4² = 52, which differs from 10²."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找直角及其對面的斜邊。",
+    "en": "Locate the right angle and the opposite hypotenuse."
+   },
+   "questionId": "g8-pythagoras-lengths:exit:eight-fifteen"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找直角及其對面的斜邊。",
+    "en": "Locate the right angle and the opposite hypotenuse."
+   },
+   "questionId": "g8-pythagoras-lengths:exit:twenty-five-seven"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找直角及其對面的斜邊。",
+    "en": "Locate the right angle and the opposite hypotenuse."
+   },
+   "questionId": "g8-pythagoras-lengths:supplement:decimal-legs"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找直角及其對面的斜邊。",
+    "en": "Locate the right angle and the opposite hypotenuse."
+   },
+   "questionId": "g8-pythagoras-lengths:supplement:square-diagonal"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找直角及其對面的斜邊。",
+    "en": "Locate the right angle and the opposite hypotenuse."
+   },
+   "questionId": "g8-pythagoras-lengths:supplement:coordinate-distance"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找直角及其對面的斜邊。",
+    "en": "Locate the right angle and the opposite hypotenuse."
+   },
+   "questionId": "g8-pythagoras-lengths:supplement:large-hypotenuse"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找直角及其對面的斜邊。",
+    "en": "Locate the right angle and the opposite hypotenuse."
+   },
+   "questionId": "g8-pythagoras-lengths:extension:irrational-length"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找直角及其對面的斜邊。",
+    "en": "Locate the right angle and the opposite hypotenuse."
+   },
+   "questionId": "g8-pythagoras-lengths:extension:scaling-reason"
+  }
+ ]
+}

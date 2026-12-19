@@ -1,0 +1,1203 @@
+{
+ "id": "g7-equations-applications",
+ "chapter": "g7-3",
+ "kind": "pack",
+ "title": {
+  "zh": "列方程應用：數量、速率與條件",
+  "en": "Equations in context: quantities, rates and conditions"
+ },
+ "path": "teaching/classroom-packs/g7-equations-applications/",
+ "count": 16,
+ "summary": {
+  "zh": "選練費用、行程、工程、百分率、比例及分段收費模型，並按情境驗證解。",
+  "en": "Choose representative cost, travel, work-rate, percentage, ratio and tiered-price models; verify the solution in context."
+ },
+ "questions": [
+  {
+   "id": "g7-equations-applications:worked:sum-and-difference",
+   "number": 1,
+   "lessonId": "g7-equations-applications",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "兩組共收集 32 張卡，較多的一組比較少的一組多 8 張。設較少的一組有 x 張，求兩組各有多少張。",
+    "en": "Two groups collected 32 cards in total. The larger group collected 8 more than the smaller. Let x be the smaller group’s number. Find both numbers."
+   },
+   "answer": {
+    "zh": "x＝12 張，較多的一組有 20 張。",
+    "en": "x = 12 cards; the larger group has 20 cards."
+   },
+   "steps": [
+    {
+     "zh": "較多的一組是 x＋8，所以 x＋（x＋8）＝32。",
+     "en": "The larger number is x + 8, so x + (x + 8) = 32."
+    },
+    {
+     "zh": "2x＋8＝32，得 x＝12，另一數為 20。",
+     "en": "2x + 8 = 32 gives x = 12; the other number is 20."
+    },
+    {
+     "zh": "檢驗：12＋20＝32，20−12＝8。",
+     "en": "Check: 12 + 20 = 32 and 20 − 12 = 8."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以較少數量為 x。",
+     "en": "Use the smaller quantity as x."
+    },
+    {
+     "zh": "把較多數量寫成 x＋8。",
+     "en": "Express the larger quantity as x + 8."
+    },
+    {
+     "zh": "總數是兩個數量相加，不只是差。",
+     "en": "Add both quantities, not just their difference."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明 x 及單位，列出符合情境的等量關係。",
+     "en": "Define x with its unit and write an equality matching the situation."
+    },
+    {
+     "zh": "求解後，檢查原來數量、單位，以及範圍或整數條件。",
+     "en": "Solve, then check the original quantities, units and any range or whole-number condition."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-applications:guided:catch-up-delay",
+   "number": 2,
+   "lessonId": "g7-equations-applications",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "步行者每分鐘走 60 m，跑者從同一點遲 2 分鐘出發，以每分鐘 80 m 同向追趕，兩者速度不變。設跑者追上所用時間為 x 分鐘，求 x。\n步行者：時間 ____ 分鐘；路程 ____ m。\n跑者：時間 ____ 分鐘；路程 ____ m。\n路程相等方程：____。",
+    "en": "A walker moves at 60 m/min. A runner starts from the same point 2 minutes later at 80 m/min in the same direction. Speeds stay constant. Let x be the runner’s time until catching up. Find x.\nWalker: time ____ min; distance ____ m.\nRunner: time ____ min; distance ____ m.\nEqual-distance equation: ____."
+   },
+   "answer": {
+    "zh": "x＝6 分鐘。步行者走 8 分鐘，兩者都是 480 m。",
+    "en": "x = 6 minutes. The walker travels for 8 minutes; both cover 480 m."
+   },
+   "steps": [
+    {
+     "zh": "步行者時間為 x＋2，跑者時間為 x。",
+     "en": "The walker’s time is x + 2, whereas the runner’s time is x."
+    },
+    {
+     "zh": "追上時路程相等：60（x＋2）＝80x。",
+     "en": "Equal distances give 60(x + 2) = 80x."
+    },
+    {
+     "zh": "60x＋120＝80x，得 x＝6；檢驗 60×8＝80×6＝480。",
+     "en": "60x + 120 = 80x gives x = 6; check 60 × 8 = 80 × 6 = 480."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩者行走時間不相同。",
+     "en": "The two travelling times are not equal."
+    },
+    {
+     "zh": "步行者多走了 2 分鐘。",
+     "en": "The walker has travelled 2 minutes longer."
+    },
+    {
+     "zh": "兩邊都用速度×時間。",
+     "en": "Use speed × time on both sides."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明 x 及單位，列出符合情境的等量關係。",
+     "en": "Define x with its unit and write an equality matching the situation."
+    },
+    {
+     "zh": "求解後，檢查原來數量、單位，以及範圍或整數條件。",
+     "en": "Solve, then check the original quantities, units and any range or whole-number condition."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-applications:prior:sum-work-rates",
+   "number": 3,
+   "lessonId": "g7-equations-applications",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "一人每小時完成全工作量的 1/6，另一人完成 1/3。求兩人每小時合共完成多少。\n$\\frac{1}{6}+\\frac{1}{3}$",
+    "en": "One worker completes 1/6 of a job each hour and another completes 1/3. Find their combined hourly rate.\n$\\frac{1}{6}+\\frac{1}{3}$"
+   },
+   "answer": {
+    "zh": "每小時完成全工作的 1/2。",
+    "en": "1/2 of the job per hour."
+   },
+   "steps": [
+    {
+     "zh": "兩個效率都以同一份全工作及同一小時為單位。",
+     "en": "The rates use the same whole job and the same hour unit."
+    },
+    {
+     "zh": "1/6＋1/3＝1/6＋2/6＝1/2。",
+     "en": "1/6 + 1/3 = 1/6 + 2/6 = 1/2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "相加的是每小時工作量，不是各自完成時間。",
+     "en": "Add work per hour, not the separate completion times."
+    },
+    {
+     "zh": "通分為 6。",
+     "en": "Use denominator 6."
+    },
+    {
+     "zh": "把 1/6 與 2/6 相加。",
+     "en": "Add 1/6 and 2/6."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-applications:prior:percentage-base",
+   "number": 4,
+   "lessonId": "g7-equations-applications",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "利潤是 50 元成本的 20%。求利潤，不是售價。\n$\\frac{20}{100}\\times50$",
+    "en": "Profit is 20% of a 50-dollar cost. Find the profit, not the selling price.\n$\\frac{20}{100}\\times50$"
+   },
+   "answer": {
+    "zh": "利潤為 10 元，百分率以成本為基準。",
+    "en": "10 dollars of profit; the cost is the percentage base."
+   },
+   "steps": [
+    {
+     "zh": "20% 表示成本的 20/100。",
+     "en": "20% means 20/100 of the cost."
+    },
+    {
+     "zh": "乘 50，得 10。",
+     "en": "Multiply by 50 to get 10."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "相乘之前先認清基準。",
+     "en": "Identify the base before multiplying."
+    },
+    {
+     "zh": "基準是 50，不是售價。",
+     "en": "The base is 50, not the selling price."
+    },
+    {
+     "zh": "計算 50 的五分之一。",
+     "en": "Calculate one fifth of 50."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-applications:independent:notebook-count",
+   "number": 5,
+   "lessonId": "g7-equations-applications",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "每本簿 4 元，另收一次 3 元包裝費，共付 27 元。設簿本數為 x，求 x。",
+    "en": "Notebooks cost 4 dollars each, plus a single 3-dollar packing fee. The total is 27 dollars. Let x be the number of notebooks. Find x."
+   },
+   "answer": {
+    "zh": "6 本。",
+    "en": "6 notebooks."
+   },
+   "steps": [
+    {
+     "zh": "4x＋3＝27。",
+     "en": "4x + 3 = 27."
+    },
+    {
+     "zh": "4x＝24，得 x＝6；檢驗 4×6＋3＝27。",
+     "en": "4x = 24 gives x = 6. Check 4 × 6 + 3 = 27."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "包裝費只收一次。",
+     "en": "The packing fee is charged only once."
+    },
+    {
+     "zh": "先從總額減 3，再除。",
+     "en": "Subtract 3 from the total before dividing."
+    },
+    {
+     "zh": "本數須為非負整數。",
+     "en": "The count must be a nonnegative whole number."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明 x 及單位，列出符合情境的等量關係。",
+     "en": "Define x with its unit and write an equality matching the situation."
+    },
+    {
+     "zh": "求解後，檢查原來數量、單位，以及範圍或整數條件。",
+     "en": "Solve, then check the original quantities, units and any range or whole-number condition."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-applications:independent:together-work",
+   "number": 6,
+   "lessonId": "g7-equations-applications",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "兩人各自單獨完成同一份工作需 4 小時及 6 小時。現按恆定且可相加的效率合作，設完成時間為 x 小時，求 x。",
+    "en": "Two workers would finish the same job alone in 4 hours and 6 hours. They work together at constant independent rates. Let x be their time together. Find x."
+   },
+   "answer": {
+    "zh": "12/5 小時，即 2.4 小時。",
+    "en": "12/5 hours, or 2.4 hours."
+   },
+   "steps": [
+    {
+     "zh": "各人工作量是效率×時間，即 x/4 與 x/6；總和是全工作 1。",
+     "en": "Each contribution is rate × time: x/4 and x/6; their sum is one job."
+    },
+    {
+     "zh": "x/4＋x/6＝1 同乘 12，得 3x＋2x＝12，所以 x＝12/5。",
+     "en": "Multiply x/4 + x/6 = 1 by 12: 3x + 2x = 12, so x = 12/5."
+    },
+    {
+     "zh": "檢驗：3/5＋2/5＝1，且合作時間比各自單獨時間短。",
+     "en": "Check: 3/5 + 2/5 = 1, and the time is shorter than either solo time."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把全工作量看作 1。",
+     "en": "Treat the whole job as 1."
+    },
+    {
+     "zh": "不要把 4 和 6 當效率相加。",
+     "en": "Do not add 4 and 6 as work rates."
+    },
+    {
+     "zh": "使用 x/4＋x/6＝1。",
+     "en": "Use x/4 + x/6 = 1."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明 x 及單位，列出符合情境的等量關係。",
+     "en": "Define x with its unit and write an equality matching the situation."
+    },
+    {
+     "zh": "求解後，檢查原來數量、單位，以及範圍或整數條件。",
+     "en": "Solve, then check the original quantities, units and any range or whole-number condition."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-applications:independent:profit-cost",
+   "number": 7,
+   "lessonId": "g7-equations-applications",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "商品售價 60 元，利潤為成本的 20%。設成本為 x 元，求 x。",
+    "en": "A product sells for 60 dollars at a profit of 20% of its cost. Let the cost be x dollars. Find x."
+   },
+   "answer": {
+    "zh": "成本為 50 元。",
+    "en": "The cost is 50 dollars."
+   },
+   "steps": [
+    {
+     "zh": "售價＝成本＋成本的 20%＝1.2x。",
+     "en": "Selling price = cost + 20% of cost = 1.2x."
+    },
+    {
+     "zh": "1.2x＝60，得 x＝50；檢驗 50＋10＝60。",
+     "en": "1.2x = 60 gives x = 50. Check 50 + 10 = 60."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "利潤率以成本為基準。",
+     "en": "Profit percentage uses cost as its base."
+    },
+    {
+     "zh": "售價是成本的 120%。",
+     "en": "Selling price is 120% of cost."
+    },
+    {
+     "zh": "把 60 除以 1.2。",
+     "en": "Divide 60 by 1.2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明 x 及單位，列出符合情境的等量關係。",
+     "en": "Define x with its unit and write an equality matching the situation."
+    },
+    {
+     "zh": "求解後，檢查原來數量、單位，以及範圍或整數條件。",
+     "en": "Solve, then check the original quantities, units and any range or whole-number condition."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-applications:independent:ratio-boys",
+   "number": 8,
+   "lessonId": "g7-equations-applications",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "男生與女生人數比為 2：3，共 35 人。設男生有 x 人，求 x 並檢查兩種人數。",
+    "en": "The ratio of boys to girls is 2:3 and there are 35 pupils. Let x be the number of boys. Find x and check both counts."
+   },
+   "answer": {
+    "zh": "男生 14 人，女生 21 人。",
+    "en": "14 boys and 21 girls."
+   },
+   "steps": [
+    {
+     "zh": "女生為（3/2）x 人，所以 x＋（3/2）x＝35。",
+     "en": "Girls number (3/2)x, so x + (3/2)x = 35."
+    },
+    {
+     "zh": "（5/2）x＝35，得 x＝14；女生為 21。",
+     "en": "(5/2)x = 35 gives x = 14; girls = 21."
+    },
+    {
+     "zh": "檢驗 14＋21＝35，14：21＝2：3。",
+     "en": "Check 14 + 21 = 35 and 14:21 = 2:3."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "x 代表比例中的 2 份，不是 1 份。",
+     "en": "x represents 2 ratio parts, not 1 part."
+    },
+    {
+     "zh": "女生是男生的 3/2 倍。",
+     "en": "The girls are 3/2 times the boys."
+    },
+    {
+     "zh": "檢查兩種人數都是整數。",
+     "en": "Check that both final counts are whole numbers."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明 x 及單位，列出符合情境的等量關係。",
+     "en": "Define x with its unit and write an equality matching the situation."
+    },
+    {
+     "zh": "求解後，檢查原來數量、單位，以及範圍或整數條件。",
+     "en": "Solve, then check the original quantities, units and any range or whole-number condition."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-applications:exit:discount-and-profit",
+   "number": 9,
+   "lessonId": "g7-equations-applications",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "商品標價 80 元，按七五折出售；折後售價仍比成本高 20%。設成本為 x 元，求 x 並指出兩個百分率的基準。",
+    "en": "An item marked at 80 dollars is sold at 25% off. That selling price is 20% above cost. Let cost be x dollars. Find x and identify both percentage bases."
+   },
+   "answer": {
+    "zh": "成本＝50 元。折扣以標價為基準，利潤率以成本為基準。",
+    "en": "Cost = 50 dollars. Discount uses the marked price; profit uses the cost."
+   },
+   "steps": [
+    {
+     "zh": "售價＝80×75%＝60 元。",
+     "en": "Selling price = 80 × 75% = 60 dollars."
+    },
+    {
+     "zh": "60＝1.2x，所以 x＝50。",
+     "en": "60 = 1.2x, so x = 50."
+    },
+    {
+     "zh": "檢驗 50×120%＝60，80×75%＝60。",
+     "en": "Check 50 × 120% = 60 and 80 × 75% = 60."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "減價 25% 即付標價的 75%。",
+     "en": "25% off leaves 75% of the marked price."
+    },
+    {
+     "zh": "比成本高 20% 即成本的 120%。",
+     "en": "20% above cost means 120% of cost."
+    },
+    {
+     "zh": "不要把售價直接減 20% 當成本。",
+     "en": "Do not take 20% away from the selling price to find cost."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明 x 及單位，列出符合情境的等量關係。",
+     "en": "Define x with its unit and write an equality matching the situation."
+    },
+    {
+     "zh": "求解後，檢查原來數量、單位，以及範圍或整數條件。",
+     "en": "Solve, then check the original quantities, units and any range or whole-number condition."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-applications:exit:tiered-upper",
+   "number": 10,
+   "lessonId": "g7-equations-applications",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "首 20 單位每單位 2 元，超出部分每單位 3 元。賬單為 49 元，設總用量為 x，選正確收費段求解並檢查條件。",
+    "en": "The first 20 units cost 2 dollars each; additional units cost 3 dollars each. A bill is 49 dollars. Let x be total units used. Choose the correct branch, solve and check its condition."
+   },
+   "answer": {
+    "zh": "23 單位。首 20 單位收 40 元，額外 3 單位收 9 元。",
+    "en": "23 units. The first 20 cost 40 dollars and the extra 3 cost 9 dollars."
+   },
+   "steps": [
+    {
+     "zh": "49 元超過首段 40 元，所以使用 x＞20 的一段。",
+     "en": "49 exceeds the first-block bill of 40, so use x > 20."
+    },
+    {
+     "zh": "40＋3（x−20）＝49，得 x−20＝3，x＝23。",
+     "en": "40 + 3(x − 20) = 49 gives x − 20 = 3 and x = 23."
+    },
+    {
+     "zh": "核對賬單及條件 23＞20。",
+     "en": "Check the bill and the condition 23 > 20."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先求 20 單位的費用。",
+     "en": "First calculate the price of 20 units."
+    },
+    {
+     "zh": "只有 x−20 單位用較高費率。",
+     "en": "Only x − 20 units use the higher rate."
+    },
+    {
+     "zh": "先減 40，再除以 3。",
+     "en": "Subtract 40 before dividing by 3."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明 x 及單位，列出符合情境的等量關係。",
+     "en": "Define x with its unit and write an equality matching the situation."
+    },
+    {
+     "zh": "求解後，檢查原來數量、單位，以及範圍或整數條件。",
+     "en": "Solve, then check the original quantities, units and any range or whole-number condition."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-applications:supplement:two-collections",
+   "number": 11,
+   "lessonId": "g7-equations-applications",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "兩份收藏共 26 件，一份比另一份多 6 件。設較少數量為 x，求兩份各有多少。",
+    "en": "Two collections total 26 items. One has 6 more than the other. Let x be the smaller count. Find both."
+   },
+   "answer": {
+    "zh": "10 件與 16 件。",
+    "en": "10 items and 16 items."
+   },
+   "steps": [
+    {
+     "zh": "x＋（x＋6）＝26，得 2x＝20。",
+     "en": "x + (x + 6) = 26 gives 2x = 20."
+    },
+    {
+     "zh": "x＝10；檢驗 10＋16＝26，16−10＝6。",
+     "en": "x = 10; check 10 + 16 = 26 and 16 − 10 = 6."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩個數量都用 x 表示。",
+     "en": "Express both counts using x."
+    },
+    {
+     "zh": "較多數量是 x＋6。",
+     "en": "The larger is x + 6."
+    },
+    {
+     "zh": "使用總數 26。",
+     "en": "Use their total 26."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明 x 及單位，列出符合情境的等量關係。",
+     "en": "Define x with its unit and write an equality matching the situation."
+    },
+    {
+     "zh": "求解後，檢查原來數量、單位，以及範圍或整數條件。",
+     "en": "Solve, then check the original quantities, units and any range or whole-number condition."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-applications:supplement:rectangle-width",
+   "number": 12,
+   "lessonId": "g7-equations-applications",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "長方形的長比寬多 3 cm，周長 30 cm。設寬為 x cm，求長和寬。",
+    "en": "A rectangle is 3 cm longer than it is wide and has perimeter 30 cm. Let x be its width. Find the dimensions."
+   },
+   "answer": {
+    "zh": "寬 6 cm，長 9 cm。",
+    "en": "Width 6 cm and length 9 cm."
+   },
+   "steps": [
+    {
+     "zh": "兩條寬加兩條長：2x＋2（x＋3）＝30。",
+     "en": "There are two widths and two lengths: 2x + 2(x + 3) = 30."
+    },
+    {
+     "zh": "4x＋6＝30，得 x＝6。",
+     "en": "4x + 6 = 30 gives x = 6."
+    },
+    {
+     "zh": "檢驗 2×6＋2×9＝30。",
+     "en": "Check 2 × 6 + 2 × 9 = 30."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用周長，不是面積。",
+     "en": "Use perimeter, not area."
+    },
+    {
+     "zh": "長是 x＋3。",
+     "en": "The length is x + 3."
+    },
+    {
+     "zh": "兩組相對邊都要計算。",
+     "en": "Count both opposite sides."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明 x 及單位，列出符合情境的等量關係。",
+     "en": "Define x with its unit and write an equality matching the situation."
+    },
+    {
+     "zh": "求解後，檢查原來數量、單位，以及範圍或整數條件。",
+     "en": "Solve, then check the original quantities, units and any range or whole-number condition."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-applications:supplement:catch-up-distance",
+   "number": 13,
+   "lessonId": "g7-equations-applications",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "慢跑者領先 60 m，兩人同向速度分別保持 3 m/s 和 5 m/s。設快跑者追上所用時間為 x 秒，求 x。",
+    "en": "A slower runner is 60 m ahead. Speeds remain 3 m/s and 5 m/s in the same direction. Let x be the faster runner’s catching time in seconds. Find x."
+   },
+   "answer": {
+    "zh": "30 秒。",
+    "en": "30 seconds."
+   },
+   "steps": [
+    {
+     "zh": "距離每秒縮短 5−3＝2 m。",
+     "en": "The gap closes at 5 − 3 = 2 m/s."
+    },
+    {
+     "zh": "2x＝60，得 x＝30。",
+     "en": "2x = 60 gives x = 30."
+    },
+    {
+     "zh": "檢查快者多走的路程為 60 m。",
+     "en": "Check the faster distance exceeds the slower distance by 60 m."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "同向追趕用速度差。",
+     "en": "For same-direction catching, use the speed difference."
+    },
+    {
+     "zh": "要縮短的距離是 60 m。",
+     "en": "The gap to close is 60 m."
+    },
+    {
+     "zh": "把 60 除以 2。",
+     "en": "Divide 60 by 2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明 x 及單位，列出符合情境的等量關係。",
+     "en": "Define x with its unit and write an equality matching the situation."
+    },
+    {
+     "zh": "求解後，檢查原來數量、單位，以及範圍或整數條件。",
+     "en": "Solve, then check the original quantities, units and any range or whole-number condition."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-applications:supplement:work-three-six",
+   "number": 14,
+   "lessonId": "g7-equations-applications",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "兩人單獨完成同一工作需 3 小時及 6 小時。按恆定且可相加的效率合作，設完成時間為 x 小時，求 x。",
+    "en": "Two workers take 3 hours and 6 hours alone for the same job. At constant additive rates, how long do they take together? Let the time be x hours."
+   },
+   "answer": {
+    "zh": "2 小時。",
+    "en": "2 hours."
+   },
+   "steps": [
+    {
+     "zh": "x/3＋x/6＝1。",
+     "en": "x/3 + x/6 = 1."
+    },
+    {
+     "zh": "同乘 6，得 2x＋x＝6，所以 x＝2。",
+     "en": "Multiply by 6: 2x + x = 6, so x = 2."
+    },
+    {
+     "zh": "檢驗 2/3＋2/6＝1。",
+     "en": "Check 2/3 + 2/6 = 1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用已完成工作量的分數。",
+     "en": "Use the completed-work fractions."
+    },
+    {
+     "zh": "總工作量為 1。",
+     "en": "The total completed work is 1."
+    },
+    {
+     "zh": "合共效率為每小時半份工作。",
+     "en": "The combined rate is 1/2 job per hour."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明 x 及單位，列出符合情境的等量關係。",
+     "en": "Define x with its unit and write an equality matching the situation."
+    },
+    {
+     "zh": "求解後，檢查原來數量、單位，以及範圍或整數條件。",
+     "en": "Solve, then check the original quantities, units and any range or whole-number condition."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-applications:extension:ticket-mixture",
+   "number": 15,
+   "lessonId": "g7-equations-applications",
+   "chapter": "g7-3",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "8 張票共 200 元，成人票每張 30 元，學生票每張 20 元。設成人票有 x 張，求兩種票數並檢查是否合理。",
+    "en": "Eight tickets cost 200 dollars. Adult tickets cost 30 dollars and student tickets 20 dollars. Let x be the adult-ticket count. Find both counts and check that they are possible."
+   },
+   "answer": {
+    "zh": "成人票 4 張，學生票 4 張。",
+    "en": "4 adult tickets and 4 student tickets."
+   },
+   "steps": [
+    {
+     "zh": "學生票數是 8−x。",
+     "en": "The student-ticket count is 8 − x."
+    },
+    {
+     "zh": "30x＋20（8−x）＝200，得 10x＝40，x＝4。",
+     "en": "30x + 20(8 − x) = 200 gives 10x = 40 and x = 4."
+    },
+    {
+     "zh": "兩種票數都是 0 至 8 之間的整數；費用 120＋80＝200。",
+     "en": "Both counts are whole numbers between 0 and 8; cost is 120 + 80 = 200."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩種票不用另設兩個未知數。",
+     "en": "Do not give the two ticket types independent unknowns."
+    },
+    {
+     "zh": "用總數 8 表示第二種票數。",
+     "en": "Use the total 8 to write the second count."
+    },
+    {
+     "zh": "同時檢查總票數與總價。",
+     "en": "Check both total count and total price."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明 x 及單位，列出符合情境的等量關係。",
+     "en": "Define x with its unit and write an equality matching the situation."
+    },
+    {
+     "zh": "求解後，檢查原來數量、單位，以及範圍或整數條件。",
+     "en": "Solve, then check the original quantities, units and any range or whole-number condition."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-applications:extension:tiered-lower-condition",
+   "number": 16,
+   "lessonId": "g7-equations-applications",
+   "chapter": "g7-3",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "同樣首 20 單位每單位 2 元，超出部分每單位 3 元。賬單只有 30 元，求用量 x，並解釋為何不應用超額段公式。",
+    "en": "Use the same tariff: first 20 units at 2 dollars, extra units at 3 dollars. The bill is only 30 dollars. Find usage x and explain why the extra-unit formula would use the wrong branch."
+   },
+   "answer": {
+    "zh": "15 單位，符合 0≤x≤20。超額段公式要求 x＞20，本題不符合。",
+    "en": "15 units, within 0 ≤ x ≤ 20. The extra-unit formula assumes x > 20, which is not satisfied."
+   },
+   "steps": [
+    {
+     "zh": "首段最高賬單是 20×2＝40 元，而 30 元較少。",
+     "en": "The first-block maximum bill is 20 × 2 = 40 dollars; 30 is below it."
+    },
+    {
+     "zh": "用 2x＝30，得 x＝15。",
+     "en": "Use 2x = 30, giving x = 15."
+    },
+    {
+     "zh": "檢查 15≤20，2×15＝30。",
+     "en": "Check 15 ≤ 20 and 2 × 15 = 30."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把 30 元與 40 元分界比較。",
+     "en": "Compare 30 with the 40-dollar boundary."
+    },
+    {
+     "zh": "全部用量都在首段內。",
+     "en": "All used units are within the first block."
+    },
+    {
+     "zh": "用 2x＝30，再檢查範圍。",
+     "en": "Use 2x = 30 and check the range."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明 x 及單位，列出符合情境的等量關係。",
+     "en": "Define x with its unit and write an equality matching the situation."
+    },
+    {
+     "zh": "求解後，檢查原來數量、單位，以及範圍或整數條件。",
+     "en": "Solve, then check the original quantities, units and any range or whole-number condition."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "列方程應用：數量、速率與條件",
+    "en": "Equations in context: quantities, rates and conditions"
+   },
+   "body": {
+    "zh": "選練費用、行程、工程、百分率、比例及分段收費模型，並按情境驗證解。",
+    "en": "Choose representative cost, travel, work-rate, percentage, ratio and tiered-price models; verify the solution in context."
+   },
+   "steps": [
+    {
+     "zh": "會解帶括號及常數分母的一元一次方程，並懂路程＝速度×時間及百分率基準。",
+     "en": "Linear equations including brackets and constant fractions; speed × time and percentage bases."
+    }
+   ],
+   "notes": {
+    "zh": "七上・第三章 一元一次方程\n以先備題判斷支援需要，投影示範及帶做，再讓學生紙筆練習。按需要選補練或延伸；此展示不保存學生答案。",
+    "en": "Year 7, upper volume · Chapter 3 · Linear equations\nUse the prerequisite checks to choose support, project the worked and guided items, then let learners work on paper. Select supplements or extensions as needed. No learner answers are saved by this presentation."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "相加的是每小時工作量，不是各自完成時間。",
+    "en": "Add work per hour, not the separate completion times."
+   },
+   "questionId": "g7-equations-applications:prior:sum-work-rates"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "相乘之前先認清基準。",
+    "en": "Identify the base before multiplying."
+   },
+   "questionId": "g7-equations-applications:prior:percentage-base"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "首 20 單位每單位 2 元，其後每單位 3 元。賬單 49 元用了多少單位？",
+    "en": "The first 20 units cost 2 each. Extra units cost 3 each. How many units cost 49?"
+   },
+   "steps": [
+    {
+     "zh": "先用 40 元買 20 單位，餘下 9 元剛好買 3 單位，共 23。",
+     "en": "The first 20 cost 40. The remaining 9 buys 3, so the total is 23."
+    }
+   ],
+   "notes": {
+    "zh": "首 20 單位每單位 2 元，超出部分每單位 3 元。比較 30 元與 49 元賬單，先判斷應用哪一段才列方程。",
+    "en": "For a bill with the first 20 units at 2 dollars and extra units at 3 dollars, compare a bill of 30 dollars with 49 dollars. Decide the applicable branch before solving."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以較少數量為 x。",
+    "en": "Use the smaller quantity as x."
+   },
+   "questionId": "g7-equations-applications:worked:sum-and-difference"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩者行走時間不相同。",
+    "en": "The two travelling times are not equal."
+   },
+   "questionId": "g7-equations-applications:guided:catch-up-delay"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "包裝費只收一次。",
+    "en": "The packing fee is charged only once."
+   },
+   "questionId": "g7-equations-applications:independent:notebook-count"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把全工作量看作 1。",
+    "en": "Treat the whole job as 1."
+   },
+   "questionId": "g7-equations-applications:independent:together-work"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "利潤率以成本為基準。",
+    "en": "Profit percentage uses cost as its base."
+   },
+   "questionId": "g7-equations-applications:independent:profit-cost"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "x 代表比例中的 2 份，不是 1 份。",
+    "en": "x represents 2 ratio parts, not 1 part."
+   },
+   "questionId": "g7-equations-applications:independent:ratio-boys"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "賬單 30 元也可以用 $40+3(x-20)=30$ 求用量。",
+    "en": "The equation $40+3(x-20)=30$ also works for a bill of 30."
+   },
+   "steps": [
+    {
+     "zh": "第二段只適用於 x 大於 20。30 元落在第一段，用量是 15。",
+     "en": "The second rate requires x above 20. A bill of 30 is in the first band and buys 15 units."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 第二段只適用於 x 大於 20。30 元落在第一段，用量是 15。\n兩個數量都用 x 表示。",
+    "en": "False · The second rate requires x above 20. A bill of 30 is in the first band and buys 15 units.\nExpress both counts using x."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 第二段只適用於 x 大於 20。30 元落在第一段，用量是 15。",
+      "en": "Check the conditions again. The second rate requires x above 20. A bill of 30 is in the first band and buys 15 units."
+     },
+     {
+      "zh": "判斷正確。 第二段只適用於 x 大於 20。30 元落在第一段，用量是 15。",
+      "en": "Correct. The second rate requires x above 20. A bill of 30 is in the first band and buys 15 units."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "減價 25% 即付標價的 75%。",
+    "en": "25% off leaves 75% of the marked price."
+   },
+   "questionId": "g7-equations-applications:exit:discount-and-profit"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先求 20 單位的費用。",
+    "en": "First calculate the price of 20 units."
+   },
+   "questionId": "g7-equations-applications:exit:tiered-upper"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩個數量都用 x 表示。",
+    "en": "Express both counts using x."
+   },
+   "questionId": "g7-equations-applications:supplement:two-collections"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用周長，不是面積。",
+    "en": "Use perimeter, not area."
+   },
+   "questionId": "g7-equations-applications:supplement:rectangle-width"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "同向追趕用速度差。",
+    "en": "For same-direction catching, use the speed difference."
+   },
+   "questionId": "g7-equations-applications:supplement:catch-up-distance"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用已完成工作量的分數。",
+    "en": "Use the completed-work fractions."
+   },
+   "questionId": "g7-equations-applications:supplement:work-three-six"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩種票不用另設兩個未知數。",
+    "en": "Do not give the two ticket types independent unknowns."
+   },
+   "questionId": "g7-equations-applications:extension:ticket-mixture"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把 30 元與 40 元分界比較。",
+    "en": "Compare 30 with the 40-dollar boundary."
+   },
+   "questionId": "g7-equations-applications:extension:tiered-lower-condition"
+  }
+ ]
+}

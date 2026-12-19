@@ -1,0 +1,1183 @@
+{
+ "id": "g8-parallelograms-tests",
+ "chapter": "g8-18",
+ "kind": "pack",
+ "title": {
+  "zh": "平行四邊形：性質、判定與中位線",
+  "en": "Parallelograms: properties, criteria and midsegments"
+ },
+ "path": "teaching/classroom-packs/g8-parallelograms-tests/",
+ "count": 16,
+ "summary": {
+  "zh": "分清已知與結論，小心使用對角線，並證明三角形中位線定理。",
+  "en": "Separate given facts from conclusions, use diagonals carefully, and prove the triangle midsegment theorem."
+ },
+ "questions": [
+  {
+   "id": "g8-parallelograms-tests:worked:opposite-side",
+   "number": 1,
+   "lessonId": "g8-parallelograms-tests",
+   "chapter": "g8-18",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "ABCD 為平行四邊形，AB＝8 cm。求 CD 並寫所用性質。",
+    "en": "ABCD is a parallelogram and AB=8 cm. Find CD and name the property."
+   },
+   "answer": {
+    "zh": "$CD=8$ cm。",
+    "en": "$CD=8$ cm."
+   },
+   "steps": [
+    {
+     "zh": "平行四邊形對邊相等。",
+     "en": "Opposite sides of a parallelogram are equal."
+    },
+    {
+     "zh": "CD＝AB＝8 cm。",
+     "en": "CD=AB=8 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知條件及待證／待求結論。",
+     "en": "Separate the given conditions from the conclusion being requested."
+    },
+    {
+     "zh": "選用準確性質或判定；不能從圖形外觀補上條件。",
+     "en": "Choose the exact property or criterion; a picture alone cannot supply a condition."
+    },
+    {
+     "zh": "用該關係及原有條件交代結論。",
+     "en": "Explain the conclusion using that relation and the original givens."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iNjEuNjY2NjY2NjY2NjY2Njg2LDE5MS42NjY2NjY2NjY2NjY2NiAyNDguMzMzMzMzMzMzMzMzMzEsMTkxLjY2NjY2NjY2NjY2NjY2IDMxOC4zMzMzMzMzMzMzMzMzLDk4LjMzMzMzMzMzMzMzMzM0IDEzMS42NjY2NjY2NjY2NjY2OSw5OC4zMzMzMzMzMzMzMzMzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxjaXJjbGUgY3g9IjYxLjY2NjY2NjY2NjY2NjY4NiIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI0OC4zMzMzMzMzMzMzMzMzMSIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxOC4zMzMzMzMzMzMzMzMzIiBjeT0iOTguMzMzMzMzMzMzMzMzMzQiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMzEuNjY2NjY2NjY2NjY2NjkiIGN5PSI5OC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjY4LjY2NjY2NjY2NjY2NjY5IiB5PSIxODQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyNTUuMzMzMzMzMzMzMzMzMzEiIHk9IjE4NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMyNS4zMzMzMzMzMzMzMzMzIiB5PSI5MS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjEzOC42NjY2NjY2NjY2NjY2OSIgeT0iOTEuMzMzMzMzMzMzMzMzMzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2MS42NjY2NjY2NjY2NjY2ODYsMTkxLjY2NjY2NjY2NjY2NjY2IDI0OC4zMzMzMzMzMzMzMzMzMSwxOTEuNjY2NjY2NjY2NjY2NjYgMzE4LjMzMzMzMzMzMzMzMzMsOTguMzMzMzMzMzMzMzMzMzQgMTMxLjY2NjY2NjY2NjY2NjY5LDk4LjMzMzMzMzMzMzMzMzM0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGNpcmNsZSBjeD0iNjEuNjY2NjY2NjY2NjY2Njg2IiBjeT0iMTkxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjQ4LjMzMzMzMzMzMzMzMzMxIiBjeT0iMTkxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzE4LjMzMzMzMzMzMzMzMzMiIGN5PSI5OC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEzMS42NjY2NjY2NjY2NjY2OSIgY3k9Ijk4LjMzMzMzMzMzMzMzMzM0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNjguNjY2NjY2NjY2NjY2NjkiIHk9IjE4NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjI1NS4zMzMzMzMzMzMzMzMzMSIgeT0iMTg0LjY2NjY2NjY2NjY2NjY2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzI1LjMzMzMzMzMzMzMzMzMiIHk9IjkxLjMzMzMzMzMzMzMzMzM0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTM4LjY2NjY2NjY2NjY2NjY5IiB5PSI5MS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-parallelograms-tests:guided:diagonal-half",
+   "number": 2,
+   "lessonId": "g8-parallelograms-tests",
+   "chapter": "g8-18",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "ABCD 為平行四邊形，對角線交於 O，AO＝5 cm。求 OC。\n平行四邊形的兩對角線互相____。\n$AO=OC$，所以 $OC=\\square$ cm。\n檢查整條對角線：$AC=AO+OC=\\square$ cm。",
+    "en": "ABCD is a parallelogram. Its diagonals meet at O and AO=5 cm. Find OC.\nThe diagonals of a parallelogram ____ each other.\n$AO=OC$, so $OC=\\square$ cm.\nCheck the whole diagonal: $AC=AO+OC=\\square$ cm."
+   },
+   "answer": {
+    "zh": "$OC=5$ cm。",
+    "en": "$OC=5$ cm."
+   },
+   "steps": [
+    {
+     "zh": "對角線互相平分，所以 AO＝OC。",
+     "en": "The diagonals bisect each other, so AO=OC."
+    },
+    {
+     "zh": "因此 OC＝5 cm。",
+     "en": "Thus OC=5 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "AO、OC 是同一條對角線 AC 的兩部分。",
+     "en": "AO and OC are the two parts of the same diagonal AC."
+    },
+    {
+     "zh": "平行四邊形條件使 O 為 AC 中點，所以兩部分等長。",
+     "en": "The parallelogram condition makes O the midpoint of AC, so the two parts are equal."
+    },
+    {
+     "zh": "把已知半長 5 cm 用於另一半，不要再把 5 減半。",
+     "en": "Copy the given half-length 5 cm to the other half; do not halve 5 again."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iNzAsMjM1IDI1MCwyMzUgMzEwLDU1IDEzMCw1NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxsaW5lIHgxPSI3MCIgeTE9IjIzNSIgeDI9IjMxMCIgeTI9IjU1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjI1MCIgeTE9IjIzNSIgeDI9IjEzMCIgeTI9IjU1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGNpcmNsZSBjeD0iNzAiIGN5PSIyMzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNTAiIGN5PSIyMzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSI1NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjU1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzciIHk9IjIyOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjI1NyIgeT0iMjI4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzE3IiB5PSI0OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjEzNyIgeT0iNDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI3MCwyMzUgMjUwLDIzNSAzMTAsNTUgMTMwLDU1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjcwIiB5MT0iMjM1IiB4Mj0iMzEwIiB5Mj0iNTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iMjM1IiB4Mj0iMTMwIiB5Mj0iNTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48Y2lyY2xlIGN4PSI3MCIgY3k9IjIzNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI1MCIgY3k9IjIzNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjU1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTMwIiBjeT0iNTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NyIgeT0iMjI4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMjU3IiB5PSIyMjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjQ4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTM3IiB5PSI0OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-parallelograms-tests:prior:parallel-definition",
+   "number": 3,
+   "lessonId": "g8-parallelograms-tests",
+   "chapter": "g8-18",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "AB∥CD，AD∥BC。按定義屬於哪類四邊形？",
+    "en": "AB∥CD and AD∥BC. Which quadrilateral family follows directly from the definition?"
+   },
+   "answer": {
+    "zh": "平行四邊形。",
+    "en": "A parallelogram."
+   },
+   "steps": [
+    {
+     "zh": "兩組對邊分別平行。",
+     "en": "Both pairs of opposite sides are parallel."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知條件及待證／待求結論。",
+     "en": "Separate the given conditions from the conclusion being requested."
+    },
+    {
+     "zh": "選用準確性質或判定；不能從圖形外觀補上條件。",
+     "en": "Choose the exact property or criterion; a picture alone cannot supply a condition."
+    },
+    {
+     "zh": "用該關係及原有條件交代結論。",
+     "en": "Explain the conclusion using that relation and the original givens."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iNjEuNjY2NjY2NjY2NjY2Njg2LDE5MS42NjY2NjY2NjY2NjY2NiAyNDguMzMzMzMzMzMzMzMzMzEsMTkxLjY2NjY2NjY2NjY2NjY2IDMxOC4zMzMzMzMzMzMzMzMzLDk4LjMzMzMzMzMzMzMzMzM0IDEzMS42NjY2NjY2NjY2NjY2OSw5OC4zMzMzMzMzMzMzMzMzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxjaXJjbGUgY3g9IjYxLjY2NjY2NjY2NjY2NjY4NiIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI0OC4zMzMzMzMzMzMzMzMzMSIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxOC4zMzMzMzMzMzMzMzMzIiBjeT0iOTguMzMzMzMzMzMzMzMzMzQiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMzEuNjY2NjY2NjY2NjY2NjkiIGN5PSI5OC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjY4LjY2NjY2NjY2NjY2NjY5IiB5PSIxODQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyNTUuMzMzMzMzMzMzMzMzMzEiIHk9IjE4NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMyNS4zMzMzMzMzMzMzMzMzIiB5PSI5MS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjEzOC42NjY2NjY2NjY2NjY2OSIgeT0iOTEuMzMzMzMzMzMzMzMzMzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2MS42NjY2NjY2NjY2NjY2ODYsMTkxLjY2NjY2NjY2NjY2NjY2IDI0OC4zMzMzMzMzMzMzMzMzMSwxOTEuNjY2NjY2NjY2NjY2NjYgMzE4LjMzMzMzMzMzMzMzMzMsOTguMzMzMzMzMzMzMzMzMzQgMTMxLjY2NjY2NjY2NjY2NjY5LDk4LjMzMzMzMzMzMzMzMzM0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGNpcmNsZSBjeD0iNjEuNjY2NjY2NjY2NjY2Njg2IiBjeT0iMTkxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjQ4LjMzMzMzMzMzMzMzMzMxIiBjeT0iMTkxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzE4LjMzMzMzMzMzMzMzMzMiIGN5PSI5OC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEzMS42NjY2NjY2NjY2NjY2OSIgY3k9Ijk4LjMzMzMzMzMzMzMzMzM0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNjguNjY2NjY2NjY2NjY2NjkiIHk9IjE4NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjI1NS4zMzMzMzMzMzMzMzMzMSIgeT0iMTg0LjY2NjY2NjY2NjY2NjY2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzI1LjMzMzMzMzMzMzMzMzMiIHk9IjkxLjMzMzMzMzMzMzMzMzM0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTM4LjY2NjY2NjY2NjY2NjY5IiB5PSI5MS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-parallelograms-tests:prior:midpoint-half",
+   "number": 4,
+   "lessonId": "g8-parallelograms-tests",
+   "chapter": "g8-18",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "D 是 AB 中點，AB＝10 cm，求 AD。",
+    "en": "D is the midpoint of AB and AB=10 cm. Find AD."
+   },
+   "answer": {
+    "zh": "5 cm。",
+    "en": "5 cm."
+   },
+   "steps": [
+    {
+     "zh": "中點把全長分成兩等份：10/2＝5。",
+     "en": "A midpoint divides the whole into two equal parts: 10/2=5."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用中點定義。",
+     "en": "Use the midpoint definition."
+    },
+    {
+     "zh": "AD 是 AB 一半。",
+     "en": "AD is half of AB."
+    },
+    {
+     "zh": "把 10 除以 2。",
+     "en": "Divide 10 by 2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-parallelograms-tests:independent:adjacent-angle",
+   "number": 5,
+   "lessonId": "g8-parallelograms-tests",
+   "chapter": "g8-18",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "ABCD 為平行四邊形，∠A＝60°。求 ∠B，並說明角度關係。",
+    "en": "ABCD is a parallelogram with ∠A=60°. Find ∠B and explain the angle relation."
+   },
+   "answer": {
+    "zh": "120°；平行邊間的相鄰內角互補。",
+    "en": "120°; adjacent angles between parallel sides are supplementary."
+   },
+   "steps": [
+    {
+     "zh": "∠A＋∠B＝180°。",
+     "en": "∠A+∠B=180°."
+    },
+    {
+     "zh": "∠B＝180°−60°＝120°。",
+     "en": "∠B=180°−60°=120°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知條件及待證／待求結論。",
+     "en": "Separate the given conditions from the conclusion being requested."
+    },
+    {
+     "zh": "選用準確性質或判定；不能從圖形外觀補上條件。",
+     "en": "Choose the exact property or criterion; a picture alone cannot supply a condition."
+    },
+    {
+     "zh": "用該關係及原有條件交代結論。",
+     "en": "Explain the conclusion using that relation and the original givens."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iNjQsMjE3Ljc0NjEzMzkxNzg5Mjg1IDIzMiwyMTcuNzQ2MTMzOTE3ODkyODUgMzE2LDcyLjI1Mzg2NjA4MjEwNzE1IDE0OCw3Mi4yNTM4NjYwODIxMDcxNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxjaXJjbGUgY3g9IjY0IiBjeT0iMjE3Ljc0NjEzMzkxNzg5Mjg1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjMyIiBjeT0iMjE3Ljc0NjEzMzkxNzg5Mjg1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzE2IiBjeT0iNzIuMjUzODY2MDgyMTA3MTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNDgiIGN5PSI3Mi4yNTM4NjYwODIxMDcxNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjcxIiB5PSIyMTAuNzQ2MTMzOTE3ODkyODUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyMzkiIHk9IjIxMC43NDYxMzM5MTc4OTI4NSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMyMyIgeT0iNjUuMjUzODY2MDgyMTA3MTUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIxNTUiIHk9IjY1LjI1Mzg2NjA4MjEwNzE1IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2NCwyMTcuNzQ2MTMzOTE3ODkyODUgMjMyLDIxNy43NDYxMzM5MTc4OTI4NSAzMTYsNzIuMjUzODY2MDgyMTA3MTUgMTQ4LDcyLjI1Mzg2NjA4MjEwNzE1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGNpcmNsZSBjeD0iNjQiIGN5PSIyMTcuNzQ2MTMzOTE3ODkyODUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMzIiIGN5PSIyMTcuNzQ2MTMzOTE3ODkyODUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTYiIGN5PSI3Mi4yNTM4NjYwODIxMDcxNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE0OCIgY3k9IjcyLjI1Mzg2NjA4MjEwNzE1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzEiIHk9IjIxMC43NDYxMzM5MTc4OTI4NSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjIzOSIgeT0iMjEwLjc0NjEzMzkxNzg5Mjg1IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzIzIiB5PSI2NS4yNTM4NjYwODIxMDcxNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjE1NSIgeT0iNjUuMjUzODY2MDgyMTA3MTUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-parallelograms-tests:independent:equal-opposite-pairs",
+   "number": 6,
+   "lessonId": "g8-parallelograms-tests",
+   "chapter": "g8-18",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "ABCD 兩組對邊分別相等。寫出判定及結論。",
+    "en": "Both pairs of opposite sides of ABCD are equal. State the criterion and conclusion."
+   },
+   "answer": {
+    "zh": "由兩組對邊分別相等判定，ABCD 是平行四邊形。",
+    "en": "ABCD is a parallelogram by the two-pairs-of-equal-opposite-sides criterion."
+   },
+   "steps": [
+    {
+     "zh": "須使用兩組等邊，不能略去其中一組。",
+     "en": "Use both equal-side pairs; neither pair is omitted."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知條件及待證／待求結論。",
+     "en": "Separate the given conditions from the conclusion being requested."
+    },
+    {
+     "zh": "選用準確性質或判定；不能從圖形外觀補上條件。",
+     "en": "Choose the exact property or criterion; a picture alone cannot supply a condition."
+    },
+    {
+     "zh": "用該關係及原有條件交代結論。",
+     "en": "Explain the conclusion using that relation and the original givens."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iNjEuNjY2NjY2NjY2NjY2Njg2LDE5MS42NjY2NjY2NjY2NjY2NiAyNDguMzMzMzMzMzMzMzMzMzEsMTkxLjY2NjY2NjY2NjY2NjY2IDMxOC4zMzMzMzMzMzMzMzMzLDk4LjMzMzMzMzMzMzMzMzM0IDEzMS42NjY2NjY2NjY2NjY2OSw5OC4zMzMzMzMzMzMzMzMzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxjaXJjbGUgY3g9IjYxLjY2NjY2NjY2NjY2NjY4NiIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI0OC4zMzMzMzMzMzMzMzMzMSIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxOC4zMzMzMzMzMzMzMzMzIiBjeT0iOTguMzMzMzMzMzMzMzMzMzQiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMzEuNjY2NjY2NjY2NjY2NjkiIGN5PSI5OC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjY4LjY2NjY2NjY2NjY2NjY5IiB5PSIxODQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyNTUuMzMzMzMzMzMzMzMzMzEiIHk9IjE4NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMyNS4zMzMzMzMzMzMzMzMzIiB5PSI5MS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjEzOC42NjY2NjY2NjY2NjY2OSIgeT0iOTEuMzMzMzMzMzMzMzMzMzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2MS42NjY2NjY2NjY2NjY2ODYsMTkxLjY2NjY2NjY2NjY2NjY2IDI0OC4zMzMzMzMzMzMzMzMzMSwxOTEuNjY2NjY2NjY2NjY2NjYgMzE4LjMzMzMzMzMzMzMzMzMsOTguMzMzMzMzMzMzMzMzMzQgMTMxLjY2NjY2NjY2NjY2NjY5LDk4LjMzMzMzMzMzMzMzMzM0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGNpcmNsZSBjeD0iNjEuNjY2NjY2NjY2NjY2Njg2IiBjeT0iMTkxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjQ4LjMzMzMzMzMzMzMzMzMxIiBjeT0iMTkxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzE4LjMzMzMzMzMzMzMzMzMiIGN5PSI5OC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEzMS42NjY2NjY2NjY2NjY2OSIgY3k9Ijk4LjMzMzMzMzMzMzMzMzM0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNjguNjY2NjY2NjY2NjY2NjkiIHk9IjE4NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjI1NS4zMzMzMzMzMzMzMzMzMSIgeT0iMTg0LjY2NjY2NjY2NjY2NjY2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzI1LjMzMzMzMzMzMzMzMzMiIHk9IjkxLjMzMzMzMzMzMzMzMzM0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTM4LjY2NjY2NjY2NjY2NjY5IiB5PSI5MS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-parallelograms-tests:independent:one-pair-parallel-equal",
+   "number": 7,
+   "lessonId": "g8-parallelograms-tests",
+   "chapter": "g8-18",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "AB∥CD 且 AB＝CD。ABCD 是否平行四邊形？指出為何須是同一組對邊。",
+    "en": "AB∥CD and AB=CD. Is ABCD a parallelogram? Identify why the same pair matters."
+   },
+   "answer": {
+    "zh": "是；同一組對邊既平行又相等。",
+    "en": "Yes. One pair of opposite sides is both parallel and equal."
+   },
+   "steps": [
+    {
+     "zh": "平行與相等條件同時作用於 AB、CD。",
+     "en": "The parallel and equality conditions concern AB and CD together."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知條件及待證／待求結論。",
+     "en": "Separate the given conditions from the conclusion being requested."
+    },
+    {
+     "zh": "選用準確性質或判定；不能從圖形外觀補上條件。",
+     "en": "Choose the exact property or criterion; a picture alone cannot supply a condition."
+    },
+    {
+     "zh": "用該關係及原有條件交代結論。",
+     "en": "Explain the conclusion using that relation and the original givens."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iNjEuNjY2NjY2NjY2NjY2Njg2LDE5MS42NjY2NjY2NjY2NjY2NiAyNDguMzMzMzMzMzMzMzMzMzEsMTkxLjY2NjY2NjY2NjY2NjY2IDMxOC4zMzMzMzMzMzMzMzMzLDk4LjMzMzMzMzMzMzMzMzM0IDEzMS42NjY2NjY2NjY2NjY2OSw5OC4zMzMzMzMzMzMzMzMzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxjaXJjbGUgY3g9IjYxLjY2NjY2NjY2NjY2NjY4NiIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI0OC4zMzMzMzMzMzMzMzMzMSIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxOC4zMzMzMzMzMzMzMzMzIiBjeT0iOTguMzMzMzMzMzMzMzMzMzQiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMzEuNjY2NjY2NjY2NjY2NjkiIGN5PSI5OC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjY4LjY2NjY2NjY2NjY2NjY5IiB5PSIxODQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyNTUuMzMzMzMzMzMzMzMzMzEiIHk9IjE4NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMyNS4zMzMzMzMzMzMzMzMzIiB5PSI5MS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjEzOC42NjY2NjY2NjY2NjY2OSIgeT0iOTEuMzMzMzMzMzMzMzMzMzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2MS42NjY2NjY2NjY2NjY2ODYsMTkxLjY2NjY2NjY2NjY2NjY2IDI0OC4zMzMzMzMzMzMzMzMzMSwxOTEuNjY2NjY2NjY2NjY2NjYgMzE4LjMzMzMzMzMzMzMzMzMsOTguMzMzMzMzMzMzMzMzMzQgMTMxLjY2NjY2NjY2NjY2NjY5LDk4LjMzMzMzMzMzMzMzMzM0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGNpcmNsZSBjeD0iNjEuNjY2NjY2NjY2NjY2Njg2IiBjeT0iMTkxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjQ4LjMzMzMzMzMzMzMzMzMxIiBjeT0iMTkxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzE4LjMzMzMzMzMzMzMzMzMiIGN5PSI5OC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEzMS42NjY2NjY2NjY2NjY2OSIgY3k9Ijk4LjMzMzMzMzMzMzMzMzM0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNjguNjY2NjY2NjY2NjY2NjkiIHk9IjE4NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjI1NS4zMzMzMzMzMzMzMzMzMSIgeT0iMTg0LjY2NjY2NjY2NjY2NjY2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzI1LjMzMzMzMzMzMzMzMzMiIHk9IjkxLjMzMzMzMzMzMzMzMzM0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTM4LjY2NjY2NjY2NjY2NjY5IiB5PSI5MS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-parallelograms-tests:independent:midsegment-proof",
+   "number": 8,
+   "lessonId": "g8-parallelograms-tests",
+   "chapter": "g8-18",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "D、E 分別是 AB、AC 中點。延長 DE 至 F，使 DE＝EF。利用全等及平行四邊形判定，證明 DE∥BC 且 DE＝BC/2。",
+    "en": "D and E are midpoints of AB and AC. Extend DE to F so DE=EF. Prove DE∥BC and DE=BC/2 using congruence and a parallelogram criterion."
+   },
+   "answer": {
+    "zh": "△ADE≅△CFE（SAS），得 AD＝CF、AD∥CF；DB＝AD，故 DB＝CF，DBCF 為平行四邊形。因此 DF∥BC、DF＝BC；又 DF＝2DE，得所求。",
+    "en": "△ADE≅△CFE by SAS. Thus AD=CF and AD∥CF; DB=AD gives DB=CF. Hence DBCF is a parallelogram, so DF∥BC and DF=BC. Since DF=2DE, the claims follow."
+   },
+   "steps": [
+    {
+     "zh": "AE＝EC、DE＝EF，且 ∠AED＝∠CEF 為對頂角；用 SAS。",
+     "en": "AE=EC, DE=EF, and ∠AED=∠CEF are vertical angles; apply SAS."
+    },
+    {
+     "zh": "對應邊、角給出 AD＝CF、AD∥CF；由 DB＝AD，得 DB、CF 平行且相等。",
+     "en": "Corresponding sides and angles give AD=CF and AD∥CF. Since DB=AD, DB and CF are parallel and equal."
+    },
+    {
+     "zh": "由平行四邊形 DBCF 得 DF∥BC、DF＝BC；再由 DE＝EF 得 DE＝BC/2。",
+     "en": "Use the parallelogram DBCF to obtain DF∥BC and DF=BC; DE=EF then gives DE=BC/2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知條件及待證／待求結論。",
+     "en": "Separate the given conditions from the conclusion being requested."
+    },
+    {
+     "zh": "選用準確性質或判定；不能從圖形外觀補上條件。",
+     "en": "Choose the exact property or criterion; a picture alone cannot supply a condition."
+    },
+    {
+     "zh": "用該關係及原有條件交代結論。",
+     "en": "Explain the conclusion using that relation and the original givens."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMTY0LjU0NTQ1NDU0NTQ1NDU2LDk0LjA5MDkwOTA5MDkwOTEgNjIuNzI3MjcyNzI3MjcyNzM0LDE5NS45MDkwOTA5MDkwOTA5IDI2Ni4zNjM2MzYzNjM2MzY0LDE5NS45MDkwOTA5MDkwOTA5IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjExMy42MzYzNjM2MzYzNjM2NCIgeTE9IjE0NSIgeDI9IjMxNy4yNzI3MjcyNzI3MjcyNSIgeTI9IjE0NSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxsaW5lIHgxPSIyNjYuMzYzNjM2MzYzNjM2NCIgeTE9IjE5NS45MDkwOTA5MDkwOTA5IiB4Mj0iMzE3LjI3MjcyNzI3MjcyNzI1IiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGNpcmNsZSBjeD0iMTY0LjU0NTQ1NDU0NTQ1NDU2IiBjeT0iOTQuMDkwOTA5MDkwOTA5MSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjYyLjcyNzI3MjcyNzI3MjczNCIgY3k9IjE5NS45MDkwOTA5MDkwOTA5IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjY2LjM2MzYzNjM2MzYzNjQiIGN5PSIxOTUuOTA5MDkwOTA5MDkwOSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjExMy42MzYzNjM2MzYzNjM2NCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIxNS40NTQ1NDU0NTQ1NDU0NCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxNy4yNzI3MjcyNzI3MjcyNSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjE3MS41NDU0NTQ1NDU0NTQ1NiIgeT0iODcuMDkwOTA5MDkwOTA5MSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjY5LjcyNzI3MjcyNzI3MjczIiB5PSIxODguOTA5MDkwOTA5MDkwOSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjI3My4zNjM2MzYzNjM2MzY0IiB5PSIxODguOTA5MDkwOTA5MDkwOSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjEyMC42MzYzNjM2MzYzNjM2NCIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PHRleHQgeD0iMjIyLjQ1NDU0NTQ1NDU0NTQ0IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RTwvdGV4dD48dGV4dCB4PSIzMjQuMjcyNzI3MjcyNzI3MjUiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5GPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIxNjQuNTQ1NDU0NTQ1NDU0NTYsOTQuMDkwOTA5MDkwOTA5MSA2Mi43MjcyNzI3MjcyNzI3MzQsMTk1LjkwOTA5MDkwOTA5MDkgMjY2LjM2MzYzNjM2MzYzNjQsMTk1LjkwOTA5MDkwOTA5MDkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTEzLjYzNjM2MzYzNjM2MzY0IiB5MT0iMTQ1IiB4Mj0iMzE3LjI3MjcyNzI3MjcyNzI1IiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjI2Ni4zNjM2MzYzNjM2MzY0IiB5MT0iMTk1LjkwOTA5MDkwOTA5MDkiIHgyPSIzMTcuMjcyNzI3MjcyNzI3MjUiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48Y2lyY2xlIGN4PSIxNjQuNTQ1NDU0NTQ1NDU0NTYiIGN5PSI5NC4wOTA5MDkwOTA5MDkxIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNjIuNzI3MjcyNzI3MjcyNzM0IiBjeT0iMTk1LjkwOTA5MDkwOTA5MDkiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNjYuMzYzNjM2MzYzNjM2NCIgY3k9IjE5NS45MDkwOTA5MDkwOTA5IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTEzLjYzNjM2MzYzNjM2MzY0IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjE1LjQ1NDU0NTQ1NDU0NTQ0IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzE3LjI3MjcyNzI3MjcyNzI1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTcxLjU0NTQ1NDU0NTQ1NDU2IiB5PSI4Ny4wOTA5MDkwOTA5MDkxIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iNjkuNzI3MjcyNzI3MjcyNzMiIHk9IjE4OC45MDkwOTA5MDkwOTA5IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMjczLjM2MzYzNjM2MzYzNjQiIHk9IjE4OC45MDkwOTA5MDkwOTA5IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTIwLjYzNjM2MzYzNjM2MzY0IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIyMjIuNDU0NTQ1NDU0NTQ1NDQiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5FPC90ZXh0Pjx0ZXh0IHg9IjMyNC4yNzI3MjcyNzI3MjcyNSIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-parallelograms-tests:exit:bisecting-diagonals",
+   "number": 9,
+   "lessonId": "g8-parallelograms-tests",
+   "chapter": "g8-18",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "ABCD 的對角線於 O 互相平分，可推出甚麼？",
+    "en": "The diagonals of ABCD bisect each other at O. What follows?"
+   },
+   "answer": {
+    "zh": "ABCD 為平行四邊形。",
+    "en": "ABCD is a parallelogram."
+   },
+   "steps": [
+    {
+     "zh": "使用兩條對角線的中點條件判定。",
+     "en": "Use the criterion involving both diagonal midpoint conditions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知條件及待證／待求結論。",
+     "en": "Separate the given conditions from the conclusion being requested."
+    },
+    {
+     "zh": "選用準確性質或判定；不能從圖形外觀補上條件。",
+     "en": "Choose the exact property or criterion; a picture alone cannot supply a condition."
+    },
+    {
+     "zh": "用該關係及原有條件交代結論。",
+     "en": "Explain the conclusion using that relation and the original givens."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iNjEuNjY2NjY2NjY2NjY2Njg2LDE5MS42NjY2NjY2NjY2NjY2NiAyNDguMzMzMzMzMzMzMzMzMzEsMTkxLjY2NjY2NjY2NjY2NjY2IDMxOC4zMzMzMzMzMzMzMzMzLDk4LjMzMzMzMzMzMzMzMzM0IDEzMS42NjY2NjY2NjY2NjY2OSw5OC4zMzMzMzMzMzMzMzMzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxjaXJjbGUgY3g9IjYxLjY2NjY2NjY2NjY2NjY4NiIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI0OC4zMzMzMzMzMzMzMzMzMSIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxOC4zMzMzMzMzMzMzMzMzIiBjeT0iOTguMzMzMzMzMzMzMzMzMzQiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMzEuNjY2NjY2NjY2NjY2NjkiIGN5PSI5OC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjY4LjY2NjY2NjY2NjY2NjY5IiB5PSIxODQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyNTUuMzMzMzMzMzMzMzMzMzEiIHk9IjE4NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMyNS4zMzMzMzMzMzMzMzMzIiB5PSI5MS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjEzOC42NjY2NjY2NjY2NjY2OSIgeT0iOTEuMzMzMzMzMzMzMzMzMzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2MS42NjY2NjY2NjY2NjY2ODYsMTkxLjY2NjY2NjY2NjY2NjY2IDI0OC4zMzMzMzMzMzMzMzMzMSwxOTEuNjY2NjY2NjY2NjY2NjYgMzE4LjMzMzMzMzMzMzMzMzMsOTguMzMzMzMzMzMzMzMzMzQgMTMxLjY2NjY2NjY2NjY2NjY5LDk4LjMzMzMzMzMzMzMzMzM0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGNpcmNsZSBjeD0iNjEuNjY2NjY2NjY2NjY2Njg2IiBjeT0iMTkxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjQ4LjMzMzMzMzMzMzMzMzMxIiBjeT0iMTkxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzE4LjMzMzMzMzMzMzMzMzMiIGN5PSI5OC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEzMS42NjY2NjY2NjY2NjY2OSIgY3k9Ijk4LjMzMzMzMzMzMzMzMzM0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNjguNjY2NjY2NjY2NjY2NjkiIHk9IjE4NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjI1NS4zMzMzMzMzMzMzMzMzMSIgeT0iMTg0LjY2NjY2NjY2NjY2NjY2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzI1LjMzMzMzMzMzMzMzMzMiIHk9IjkxLjMzMzMzMzMzMzMzMzM0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTM4LjY2NjY2NjY2NjY2NjY5IiB5PSI5MS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-parallelograms-tests:exit:equal-one-pair-insufficient",
+   "number": 10,
+   "lessonId": "g8-parallelograms-tests",
+   "chapter": "g8-18",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "只知 AD＝BC，ABCD 必為平行四邊形嗎？用圖中的等腰梯形作反例。",
+    "en": "Only AD=BC is given. Must ABCD be a parallelogram? Use the shown isosceles trapezium as a counterexample."
+   },
+   "answer": {
+    "zh": "不一定；只有一組對邊相等，不能保證兩組對邊均平行。",
+    "en": "No. One equal opposite-side pair does not ensure both opposite-side pairs are parallel."
+   },
+   "steps": [
+    {
+     "zh": "腰 AD、BC 相等，但 AB、CD 長度不同。",
+     "en": "The legs AD and BC are equal, but AB and CD have different lengths."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知條件及待證／待求結論。",
+     "en": "Separate the given conditions from the conclusion being requested."
+    },
+    {
+     "zh": "選用準確性質或判定；不能從圖形外觀補上條件。",
+     "en": "Choose the exact property or criterion; a picture alone cannot supply a condition."
+    },
+    {
+     "zh": "用該關係及原有條件交代結論。",
+     "en": "Explain the conclusion using that relation and the original givens."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iNzAsMTg1IDMxMCwxODUgMjcwLDEwNSAxMTAsMTA1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGNpcmNsZSBjeD0iNzAiIGN5PSIxODUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSIxODUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNzAiIGN5PSIxMDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMTAiIGN5PSIxMDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NyIgeT0iMTc4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMzE3IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIyNzciIHk9Ijk4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTE3IiB5PSI5OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI3MCwxODUgMzEwLDE4NSAyNzAsMTA1IDExMCwxMDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48Y2lyY2xlIGN4PSI3MCIgY3k9IjE4NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjE4NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI3MCIgY3k9IjEwNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjExMCIgY3k9IjEwNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc3IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjE3OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjI3NyIgeT0iOTgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIxMTciIHk9Ijk4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-parallelograms-tests:supplement:other-opposite-side",
+   "number": 11,
+   "lessonId": "g8-parallelograms-tests",
+   "chapter": "g8-18",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "ABCD 為平行四邊形，AD＝5 cm，求 BC。",
+    "en": "ABCD is a parallelogram with AD=5 cm. Find BC."
+   },
+   "answer": {
+    "zh": "$BC=5$ cm。",
+    "en": "$BC=5$ cm."
+   },
+   "steps": [
+    {
+     "zh": "BC、AD 為對邊，所以 BC＝AD。",
+     "en": "BC=AD because they are opposite sides."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知條件及待證／待求結論。",
+     "en": "Separate the given conditions from the conclusion being requested."
+    },
+    {
+     "zh": "選用準確性質或判定；不能從圖形外觀補上條件。",
+     "en": "Choose the exact property or criterion; a picture alone cannot supply a condition."
+    },
+    {
+     "zh": "用該關係及原有條件交代結論。",
+     "en": "Explain the conclusion using that relation and the original givens."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iNjEuNjY2NjY2NjY2NjY2Njg2LDE5MS42NjY2NjY2NjY2NjY2NiAyNDguMzMzMzMzMzMzMzMzMzEsMTkxLjY2NjY2NjY2NjY2NjY2IDMxOC4zMzMzMzMzMzMzMzMzLDk4LjMzMzMzMzMzMzMzMzM0IDEzMS42NjY2NjY2NjY2NjY2OSw5OC4zMzMzMzMzMzMzMzMzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxjaXJjbGUgY3g9IjYxLjY2NjY2NjY2NjY2NjY4NiIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI0OC4zMzMzMzMzMzMzMzMzMSIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxOC4zMzMzMzMzMzMzMzMzIiBjeT0iOTguMzMzMzMzMzMzMzMzMzQiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMzEuNjY2NjY2NjY2NjY2NjkiIGN5PSI5OC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjY4LjY2NjY2NjY2NjY2NjY5IiB5PSIxODQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyNTUuMzMzMzMzMzMzMzMzMzEiIHk9IjE4NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMyNS4zMzMzMzMzMzMzMzMzIiB5PSI5MS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjEzOC42NjY2NjY2NjY2NjY2OSIgeT0iOTEuMzMzMzMzMzMzMzMzMzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2MS42NjY2NjY2NjY2NjY2ODYsMTkxLjY2NjY2NjY2NjY2NjY2IDI0OC4zMzMzMzMzMzMzMzMzMSwxOTEuNjY2NjY2NjY2NjY2NjYgMzE4LjMzMzMzMzMzMzMzMzMsOTguMzMzMzMzMzMzMzMzMzQgMTMxLjY2NjY2NjY2NjY2NjY5LDk4LjMzMzMzMzMzMzMzMzM0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGNpcmNsZSBjeD0iNjEuNjY2NjY2NjY2NjY2Njg2IiBjeT0iMTkxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjQ4LjMzMzMzMzMzMzMzMzMxIiBjeT0iMTkxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzE4LjMzMzMzMzMzMzMzMzMiIGN5PSI5OC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEzMS42NjY2NjY2NjY2NjY2OSIgY3k9Ijk4LjMzMzMzMzMzMzMzMzM0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNjguNjY2NjY2NjY2NjY2NjkiIHk9IjE4NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjI1NS4zMzMzMzMzMzMzMzMzMSIgeT0iMTg0LjY2NjY2NjY2NjY2NjY2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzI1LjMzMzMzMzMzMzMzMzMiIHk9IjkxLjMzMzMzMzMzMzMzMzM0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTM4LjY2NjY2NjY2NjY2NjY5IiB5PSI5MS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-parallelograms-tests:supplement:rectangle-diagonal-halves",
+   "number": 12,
+   "lessonId": "g8-parallelograms-tests",
+   "chapter": "g8-18",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "矩形 ABCD 對角線 AC＝10 cm，兩對角線交於 O。用平行四邊形性質求 AO。",
+    "en": "A rectangle ABCD has diagonal AC=10 cm. Its diagonals meet at O. Find AO using a parallelogram property."
+   },
+   "answer": {
+    "zh": "$AO=5$ cm。",
+    "en": "$AO=5$ cm."
+   },
+   "steps": [
+    {
+     "zh": "矩形屬平行四邊形，所以 O 平分 AC。",
+     "en": "A rectangle is a parallelogram, so O bisects AC."
+    },
+    {
+     "zh": "AO＝10/2＝5 cm。",
+     "en": "AO=10/2=5 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知條件及待證／待求結論。",
+     "en": "Separate the given conditions from the conclusion being requested."
+    },
+    {
+     "zh": "選用準確性質或判定；不能從圖形外觀補上條件。",
+     "en": "Choose the exact property or criterion; a picture alone cannot supply a condition."
+    },
+    {
+     "zh": "用該關係及原有條件交代結論。",
+     "en": "Explain the conclusion using that relation and the original givens."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iNzAsMjM1IDMxMCwyMzUgMzEwLDU1IDcwLDU1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGNpcmNsZSBjeD0iNzAiIGN5PSIyMzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSIyMzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSI1NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjcwIiBjeT0iNTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NyIgeT0iMjI4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMzE3IiB5PSIyMjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjQ4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iNzciIHk9IjQ4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TzwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI3MCwyMzUgMzEwLDIzNSAzMTAsNTUgNzAsNTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48Y2lyY2xlIGN4PSI3MCIgY3k9IjIzNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjIzNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjU1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNzAiIGN5PSI1NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc3IiB5PSIyMjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjIyOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMxNyIgeT0iNDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSI3NyIgeT0iNDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-parallelograms-tests:supplement:midsegment-length",
+   "number": 13,
+   "lessonId": "g8-parallelograms-tests",
+   "chapter": "g8-18",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "D、E 分別是 AB、AC 中點，BC＝12 cm。求 DE 及它與 BC 的方向關係。",
+    "en": "D,E are midpoints of AB,AC and BC=12 cm. Find DE and its direction relative to BC."
+   },
+   "answer": {
+    "zh": "DE＝6 cm，且 DE∥BC。",
+    "en": "DE=6 cm and DE∥BC."
+   },
+   "steps": [
+    {
+     "zh": "三角形中位線平行第三邊，且長度為其一半。",
+     "en": "The triangle midsegment is parallel to the third side and half its length."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知條件及待證／待求結論。",
+     "en": "Separate the given conditions from the conclusion being requested."
+    },
+    {
+     "zh": "選用準確性質或判定；不能從圖形外觀補上條件。",
+     "en": "Choose the exact property or criterion; a picture alone cannot supply a condition."
+    },
+    {
+     "zh": "用該關係及原有條件交代結論。",
+     "en": "Explain the conclusion using that relation and the original givens."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMTkwLDgwLjM4NDYxNTM4NDYxNTM5IDYwLjc2OTIzMDc2OTIzMDc3NCwyMDkuNjE1Mzg0NjE1Mzg0NiAzMTkuMjMwNzY5MjMwNzY5MiwyMDkuNjE1Mzg0NjE1Mzg0NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxsaW5lIHgxPSIxMjUuMzg0NjE1Mzg0NjE1MzkiIHkxPSIxNDUiIHgyPSIyNTQuNjE1Mzg0NjE1Mzg0NiIgeTI9IjE0NSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjgwLjM4NDYxNTM4NDYxNTM5IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNjAuNzY5MjMwNzY5MjMwNzc0IiBjeT0iMjA5LjYxNTM4NDYxNTM4NDYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTkuMjMwNzY5MjMwNzY5MiIgY3k9IjIwOS42MTUzODQ2MTUzODQ2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTI1LjM4NDYxNTM4NDYxNTM5IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjU0LjYxNTM4NDYxNTM4NDYiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxOTciIHk9IjczLjM4NDYxNTM4NDYxNTM5IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iNjcuNzY5MjMwNzY5MjMwNzciIHk9IjIwMi42MTUzODQ2MTUzODQ2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzI2LjIzMDc2OTIzMDc2OTIiIHk9IjIwMi42MTUzODQ2MTUzODQ2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTMyLjM4NDYxNTM4NDYxNTQiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjI2MS42MTUzODQ2MTUzODQ2NCIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIxOTAsODAuMzg0NjE1Mzg0NjE1MzkgNjAuNzY5MjMwNzY5MjMwNzc0LDIwOS42MTUzODQ2MTUzODQ2IDMxOS4yMzA3NjkyMzA3NjkyLDIwOS42MTUzODQ2MTUzODQ2IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjEyNS4zODQ2MTUzODQ2MTUzOSIgeTE9IjE0NSIgeDI9IjI1NC42MTUzODQ2MTUzODQ2IiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iODAuMzg0NjE1Mzg0NjE1MzkiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI2MC43NjkyMzA3NjkyMzA3NzQiIGN5PSIyMDkuNjE1Mzg0NjE1Mzg0NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxOS4yMzA3NjkyMzA3NjkyIiBjeT0iMjA5LjYxNTM4NDYxNTM4NDYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMjUuMzg0NjE1Mzg0NjE1MzkiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNTQuNjE1Mzg0NjE1Mzg0NiIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjE5NyIgeT0iNzMuMzg0NjE1Mzg0NjE1MzkiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSI2Ny43NjkyMzA3NjkyMzA3NyIgeT0iMjAyLjYxNTM4NDYxNTM4NDYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIzMjYuMjMwNzY5MjMwNzY5MiIgeT0iMjAyLjYxNTM4NDYxNTM4NDYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIxMzIuMzg0NjE1Mzg0NjE1NCIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PHRleHQgeD0iMjYxLjYxNTM4NDYxNTM4NDY0IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RTwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-parallelograms-tests:supplement:midsegment-base",
+   "number": 14,
+   "lessonId": "g8-parallelograms-tests",
+   "chapter": "g8-18",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "D、E 為三角形兩邊中點，DE＝7 cm，求第三邊 BC。",
+    "en": "D,E are midpoints of two triangle sides and DE=7 cm. Find the third side BC."
+   },
+   "answer": {
+    "zh": "BC＝14 cm。",
+    "en": "BC=14 cm."
+   },
+   "steps": [
+    {
+     "zh": "DE＝BC/2，所以 BC＝2×7＝14 cm。",
+     "en": "DE=BC/2, so BC=2×7=14 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知條件及待證／待求結論。",
+     "en": "Separate the given conditions from the conclusion being requested."
+    },
+    {
+     "zh": "選用準確性質或判定；不能從圖形外觀補上條件。",
+     "en": "Choose the exact property or criterion; a picture alone cannot supply a condition."
+    },
+    {
+     "zh": "用該關係及原有條件交代結論。",
+     "en": "Explain the conclusion using that relation and the original givens."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMTkwLDcwLjMzMzMzMzMzMzMzMzMzIDU5LjMzMzMzMzMzMzMzMzMxNCwyMTkuNjY2NjY2NjY2NjY2NjkgMzIwLjY2NjY2NjY2NjY2NjcsMjE5LjY2NjY2NjY2NjY2NjY5IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjEyNC42NjY2NjY2NjY2NjY2NiIgeTE9IjE0NSIgeDI9IjI1NS4zMzMzMzMzMzMzMzMzNCIgeTI9IjE0NSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjcwLjMzMzMzMzMzMzMzMzMzIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNTkuMzMzMzMzMzMzMzMzMzE0IiBjeT0iMjE5LjY2NjY2NjY2NjY2NjY5IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwLjY2NjY2NjY2NjY2NjciIGN5PSIyMTkuNjY2NjY2NjY2NjY2NjkiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMjQuNjY2NjY2NjY2NjY2NjYiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNTUuMzMzMzMzMzMzMzMzMzQiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxOTciIHk9IjYzLjMzMzMzMzMzMzMzMzMzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iNjYuMzMzMzMzMzMzMzMzMzEiIHk9IjIxMi42NjY2NjY2NjY2NjY2OSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMyNy42NjY2NjY2NjY2NjY3IiB5PSIyMTIuNjY2NjY2NjY2NjY2NjkiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIxMzEuNjY2NjY2NjY2NjY2NjYiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjI2Mi4zMzMzMzMzMzMzMzMzNyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIxOTAsNzAuMzMzMzMzMzMzMzMzMzMgNTkuMzMzMzMzMzMzMzMzMzE0LDIxOS42NjY2NjY2NjY2NjY2OSAzMjAuNjY2NjY2NjY2NjY2NywyMTkuNjY2NjY2NjY2NjY2NjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTI0LjY2NjY2NjY2NjY2NjY2IiB5MT0iMTQ1IiB4Mj0iMjU1LjMzMzMzMzMzMzMzMzM0IiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iNzAuMzMzMzMzMzMzMzMzMzMiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI1OS4zMzMzMzMzMzMzMzMzMTQiIGN5PSIyMTkuNjY2NjY2NjY2NjY2NjkiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAuNjY2NjY2NjY2NjY2NyIgY3k9IjIxOS42NjY2NjY2NjY2NjY2OSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEyNC42NjY2NjY2NjY2NjY2NiIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI1NS4zMzMzMzMzMzMzMzMzNCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjE5NyIgeT0iNjMuMzMzMzMzMzMzMzMzMzMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSI2Ni4zMzMzMzMzMzMzMzMzMSIgeT0iMjEyLjY2NjY2NjY2NjY2NjY5IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzI3LjY2NjY2NjY2NjY2NjciIHk9IjIxMi42NjY2NjY2NjY2NjY2OSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjEzMS42NjY2NjY2NjY2NjY2NiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PHRleHQgeD0iMjYyLjMzMzMzMzMzMzMzMzM3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RTwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-parallelograms-tests:extension:perpendicular-not-automatic",
+   "number": 15,
+   "lessonId": "g8-parallelograms-tests",
+   "chapter": "g8-18",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "平行四邊形對角線 AC＝BD＝10 cm，交於 O，且 AB＝8 cm。兩對角線垂直嗎？用勾股定理檢查，再寫出一個可得菱形的額外邊長條件。",
+    "en": "A parallelogram has diagonals AC=BD=10 cm, meeting at O, and AB=8 cm. Are the diagonals perpendicular? Test this using Pythagoras. Then state an extra side condition that would give a rhombus."
+   },
+   "answer": {
+    "zh": "不垂直。$AO=BO=5$ cm；若垂直，應有 $AB^{2}=5^{2}+5^{2}=50$，但 $AB^{2}=64$。額外加上相鄰邊相等，可得菱形。",
+    "en": "No. $AO=BO=5$ cm; if the diagonals were perpendicular, $AB^{2}=5^{2}+5^{2}=50$, but $AB^{2}=64$. Equal adjacent sides would give a rhombus."
+   },
+   "steps": [
+    {
+     "zh": "平行四邊形給出兩個對角線中點條件。",
+     "en": "The parallelogram gives two diagonal midpoint conditions."
+    },
+    {
+     "zh": "若構成直角三角形，兩直角邊為 5、5，斜邊卻為 8，與平方關係矛盾。",
+     "en": "The proposed right triangle would have legs 5 and 5 but hypotenuse 8, contradicting its square relation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知條件及待證／待求結論。",
+     "en": "Separate the given conditions from the conclusion being requested."
+    },
+    {
+     "zh": "選用準確性質或判定；不能從圖形外觀補上條件。",
+     "en": "Choose the exact property or criterion; a picture alone cannot supply a condition."
+    },
+    {
+     "zh": "用該關係及原有條件交代結論。",
+     "en": "Explain the conclusion using that relation and the original givens."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iNzAsMjM1IDMxMCwyMzUgMzEwLDU1IDcwLDU1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjcwIiB5MT0iMjM1IiB4Mj0iMzEwIiB5Mj0iNTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMzEwIiB5MT0iMjM1IiB4Mj0iNzAiIHkyPSI1NSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxjaXJjbGUgY3g9IjcwIiBjeT0iMjM1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEwIiBjeT0iMjM1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEwIiBjeT0iNTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI3MCIgY3k9IjU1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzciIHk9IjIyOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMxNyIgeT0iMjI4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzE3IiB5PSI0OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9Ijc3IiB5PSI0OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI3MCwyMzUgMzEwLDIzNSAzMTAsNTUgNzAsNTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iNzAiIHkxPSIyMzUiIHgyPSIzMTAiIHkyPSI1NSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxsaW5lIHgxPSIzMTAiIHkxPSIyMzUiIHgyPSI3MCIgeTI9IjU1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGNpcmNsZSBjeD0iNzAiIGN5PSIyMzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSIyMzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSI1NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjcwIiBjeT0iNTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NyIgeT0iMjI4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMzE3IiB5PSIyMjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjQ4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iNzciIHk9IjQ4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TzwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-parallelograms-tests:extension:one-diagonal-midpoint-not-enough",
+   "number": 16,
+   "lessonId": "g8-parallelograms-tests",
+   "chapter": "g8-18",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "AC 平分 BD，但 AO≠OC。ABCD 必為平行四邊形嗎？用圖中箏形說明。",
+    "en": "AC bisects BD, but AO≠OC. Must ABCD be a parallelogram? Explain using the shown kite."
+   },
+   "answer": {
+    "zh": "不一定；需要兩條對角線互相平分，只有一個平分條件不足夠。",
+    "en": "No. Both diagonals must bisect each other; one bisection condition is insufficient."
+   },
+   "steps": [
+    {
+     "zh": "BO＝OD＝2，但 AO＝3、OC＝1。",
+     "en": "BO=OD=2, while AO=3 and OC=1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知條件及待證／待求結論。",
+     "en": "Separate the given conditions from the conclusion being requested."
+    },
+    {
+     "zh": "選用準確性質或判定；不能從圖形外觀補上條件。",
+     "en": "Choose the exact property or criterion; a picture alone cannot supply a condition."
+    },
+    {
+     "zh": "用該關係及原有條件交代結論。",
+     "en": "Explain the conclusion using that relation and the original givens."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMTkwLDYxIDI3NCwxODcgMTkwLDIyOSAxMDYsMTg3IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGNpcmNsZSBjeD0iMTkwIiBjeT0iNjEiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNzQiIGN5PSIxODciIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIyMjkiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMDYiIGN5PSIxODciIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxODciIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxOTciIHk9IjU0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMjgxIiB5PSIxODAiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjIyMiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjExMyIgeT0iMTgwIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxODAiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TzwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIxOTAsNjEgMjc0LDE4NyAxOTAsMjI5IDEwNiwxODciIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48Y2lyY2xlIGN4PSIxOTAiIGN5PSI2MSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI3NCIgY3k9IjE4NyIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjIyOSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEwNiIgY3k9IjE4NyIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE4NyIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjE5NyIgeT0iNTQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyODEiIHk9IjE4MCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMjIyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTEzIiB5PSIxODAiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjE4MCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjwvc3ZnPg=="
+   }
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "平行四邊形：性質、判定與中位線",
+    "en": "Parallelograms: properties, criteria and midsegments"
+   },
+   "body": {
+    "zh": "分清已知與結論，小心使用對角線，並證明三角形中位線定理。",
+    "en": "Separate given facts from conclusions, use diagonals carefully, and prove the triangle midsegment theorem."
+   },
+   "steps": [
+    {
+     "zh": "平行線、三角形全等及中點。",
+     "en": "Parallel lines, triangle congruence and midpoints."
+    }
+   ],
+   "notes": {
+    "zh": "八下第18章 平行四邊形・第14–18課時\n以兩題先備判斷支援需要；投影示範及帶做，再收集八題紙筆核心作答。補練及進階按需要選用，接受其他完整正確方法；本頁不保存學生紙筆答案。",
+    "en": "Year 8, lower volume · Chapter 18: Parallelograms · lessons 14–18\nUse the two prerequisite checks to choose support. Project the worked and guided tasks, then collect the eight paper core questions. Follow-ups and extensions are optional; accept other complete valid methods. This page does not save learners’ paper answers."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知條件及待證／待求結論。",
+    "en": "Separate the given conditions from the conclusion being requested."
+   },
+   "questionId": "g8-parallelograms-tests:prior:parallel-definition"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用中點定義。",
+    "en": "Use the midpoint definition."
+   },
+   "questionId": "g8-parallelograms-tests:prior:midpoint-half"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "連接 A(0,0)、B(4,0)、C(6,2)、D(2,2)。兩對角線中點相同嗎？",
+    "en": "Connect A(0,0), B(4,0), C(6,2), D(2,2). Compare the diagonal midpoints."
+   },
+   "steps": [
+    {
+     "zh": "AC 和 BD 的中點都是 (3,1)，兩條對角線互相平分。",
+     "en": "AC and BD both have midpoint (3,1). The diagonals bisect each other."
+    }
+   ],
+   "notes": {
+    "zh": "3分鐘：預測平行四邊形兩對角線分成的四段中，哪些必相等；四段一定全相等嗎？ 8分鐘：畫 A(0,0)、B(4,0)、C(6,2)、D(2,2)，連對角線並找共同中點；再比較頂點 (0,0)、(4,0)、(3,2)、(1,2) 的梯形：對角線等長卻不互相平分。另畫三角形連接兩邊中點，預測中位線方向及長度。 5分鐘：分清「每條對角線被平分」與「兩對角線等長」；用已知平行條件、全等或已學判定交代理由，量度不能代替證明。 2分鐘：獨立寫出三角形中位線的兩個中點條件及長度關係。",
+    "en": "3 min: Predict which of the four half-diagonals in a parallelogram must be equal. Must all four be equal? 8 min: Draw A(0,0), B(4,0), C(6,2), D(2,2); join the diagonals and find their common midpoint. Compare a trapezium with vertices (0,0),(4,0),(3,2),(1,2), whose diagonals are equal but do not bisect each other. In a separate triangle, join two side midpoints and predict the new segment’s direction and length. 5 min: Separate “each diagonal is bisected” from “the diagonals are equal”. Use stated parallelism and triangle congruence or an established criterion to justify the claim; measurement alone is not proof. 2 min: Individually state the two conditions and length relation for a triangle midsegment."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知條件及待證／待求結論。",
+    "en": "Separate the given conditions from the conclusion being requested."
+   },
+   "questionId": "g8-parallelograms-tests:worked:opposite-side"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "AO、OC 是同一條對角線 AC 的兩部分。",
+    "en": "AO and OC are the two parts of the same diagonal AC."
+   },
+   "questionId": "g8-parallelograms-tests:guided:diagonal-half"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知條件及待證／待求結論。",
+    "en": "Separate the given conditions from the conclusion being requested."
+   },
+   "questionId": "g8-parallelograms-tests:independent:adjacent-angle"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知條件及待證／待求結論。",
+    "en": "Separate the given conditions from the conclusion being requested."
+   },
+   "questionId": "g8-parallelograms-tests:independent:equal-opposite-pairs"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知條件及待證／待求結論。",
+    "en": "Separate the given conditions from the conclusion being requested."
+   },
+   "questionId": "g8-parallelograms-tests:independent:one-pair-parallel-equal"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知條件及待證／待求結論。",
+    "en": "Separate the given conditions from the conclusion being requested."
+   },
+   "questionId": "g8-parallelograms-tests:independent:midsegment-proof"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "對角線互相平分，所以四個半段必等長。",
+    "en": "Diagonals bisecting each other make all four half-segments equal."
+   },
+   "steps": [
+    {
+     "zh": "每一條被分成自身的兩等份。這裏 AC² = 40，BD² = 8。",
+     "en": "Each diagonal is halved separately. Here AC² = 40 and BD² = 8."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 每一條被分成自身的兩等份。這裏 AC² = 40，BD² = 8。\n分清已知條件及待證／待求結論。",
+    "en": "False · Each diagonal is halved separately. Here AC² = 40 and BD² = 8.\nSeparate the given conditions from the conclusion being requested."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 每一條被分成自身的兩等份。這裏 AC² = 40，BD² = 8。",
+      "en": "Check the conditions again. Each diagonal is halved separately. Here AC² = 40 and BD² = 8."
+     },
+     {
+      "zh": "判斷正確。 每一條被分成自身的兩等份。這裏 AC² = 40，BD² = 8。",
+      "en": "Correct. Each diagonal is halved separately. Here AC² = 40 and BD² = 8."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知條件及待證／待求結論。",
+    "en": "Separate the given conditions from the conclusion being requested."
+   },
+   "questionId": "g8-parallelograms-tests:exit:bisecting-diagonals"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知條件及待證／待求結論。",
+    "en": "Separate the given conditions from the conclusion being requested."
+   },
+   "questionId": "g8-parallelograms-tests:exit:equal-one-pair-insufficient"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知條件及待證／待求結論。",
+    "en": "Separate the given conditions from the conclusion being requested."
+   },
+   "questionId": "g8-parallelograms-tests:supplement:other-opposite-side"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知條件及待證／待求結論。",
+    "en": "Separate the given conditions from the conclusion being requested."
+   },
+   "questionId": "g8-parallelograms-tests:supplement:rectangle-diagonal-halves"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知條件及待證／待求結論。",
+    "en": "Separate the given conditions from the conclusion being requested."
+   },
+   "questionId": "g8-parallelograms-tests:supplement:midsegment-length"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知條件及待證／待求結論。",
+    "en": "Separate the given conditions from the conclusion being requested."
+   },
+   "questionId": "g8-parallelograms-tests:supplement:midsegment-base"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知條件及待證／待求結論。",
+    "en": "Separate the given conditions from the conclusion being requested."
+   },
+   "questionId": "g8-parallelograms-tests:extension:perpendicular-not-automatic"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知條件及待證／待求結論。",
+    "en": "Separate the given conditions from the conclusion being requested."
+   },
+   "questionId": "g8-parallelograms-tests:extension:one-diagonal-midpoint-not-enough"
+  }
+ ]
+}

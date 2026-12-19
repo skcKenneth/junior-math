@@ -1,0 +1,1214 @@
+{
+ "id": "g8-linear-functions-models",
+ "chapter": "g8-19",
+ "kind": "pack",
+ "title": {
+  "zh": "一次函數模型：方程、不等式與交點",
+  "en": "Linear models: equations, inequalities and intersections"
+ },
+ "path": "teaching/classroom-packs/g8-linear-functions-models/",
+ "count": 16,
+ "summary": {
+  "zh": "把情境條件轉成數學關係，聯繫圖象解法與精確代數。",
+  "en": "Translate contextual conditions and connect graphical solutions with exact algebra."
+ },
+ "questions": [
+  {
+   "id": "g8-linear-functions-models:worked:fixed-plus-rate",
+   "number": 1,
+   "lessonId": "g8-linear-functions-models",
+   "chapter": "g8-19",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "配送收固定費 6 元，每件另收 2 元。寫 C 與件數 n 的關係，並求 5 件的費用。",
+    "en": "A delivery costs a fixed 6 dollars plus 2 dollars per item. Write C in terms of item count n and find the cost of 5 items."
+   },
+   "answer": {
+    "zh": "$C=2n+6,\\quad C(5)=16$ 元。",
+    "en": "$C=2n+6,\\quad C(5)=16$ dollars."
+   },
+   "steps": [
+    {
+     "zh": "固定費只收一次；按件費為 2n。",
+     "en": "The fixed fee is paid once; the item charge is 2n."
+    },
+    {
+     "zh": "C（5）＝2×5＋6＝16。",
+     "en": "C(5)=2×5+6=16."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-linear-functions-models:guided:fee-plan-crossing",
+   "number": 2,
+   "lessonId": "g8-linear-functions-models",
+   "chapter": "g8-19",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "使用次數 n 為非負整數時，方案 A 收 2n 元，B 收 n＋6 元。求同價點並說明兩個坐標的意義。\n同價關係：$2n=\\square+6$。\n兩邊減 n：$n=\\square$；費用＝$2\\times\\square=\\square$。\n交點（使用次數，費用）＝（____，____）。\n圖示 0–8 範圍的連續比較線；實際使用次數為非負整數。",
+    "en": "For a nonnegative whole-number count n of uses, plan A costs 2n dollars and plan B costs n+6 dollars. Find the equal-cost point and explain its two coordinates.\nEqual costs: $2n=\\square+6$.\nSubtract n: $n=\\square$; cost = $2\\times\\square=\\square$.\nIntersection (number of uses, cost) = (____, ____).\nContinuous comparison lines over the displayed window 0–8; actual numbers of uses are nonnegative whole numbers."
+   },
+   "answer": {
+    "zh": "$(6,12)$",
+    "en": "$(6,12)$"
+   },
+   "steps": [
+    {
+     "zh": "同價時 $2n=n+6$，得 $n=6$。",
+     "en": "Equal costs give $2n=n+6$, so $n=6$."
+    },
+    {
+     "zh": "6 是非負整數，符合使用次數條件；兩方案費用均為 12 元。",
+     "en": "6 is a nonnegative whole number, so it is an allowed count. Both plans cost 12 dollars."
+    },
+    {
+     "zh": "交點表示使用 6 次、費用 12 元，不是 12 次、6 元。",
+     "en": "The crossing means 6 uses and a 12-dollar cost, not 12 uses and 6 dollars."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "交點表示兩方案同價，不是把兩個價錢相加。",
+     "en": "At the crossing, the two plans have equal costs; do not add their prices."
+    },
+    {
+     "zh": "列 2n＝n＋6，再把兩邊同減 n。",
+     "en": "Set 2n=n+6, then subtract n from both sides."
+    },
+    {
+     "zh": "把所得 n＝6 代入 2n 及 n＋6，兩個費用必須相同。",
+     "en": "Use the resulting n=6 in both 2n and n+6; the two costs must agree."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "令兩個原費用式相等，並核對共同費用。",
+     "en": "Equate the two original cost expressions and verify the common cost."
+    },
+    {
+     "zh": "檢查次數為非負整數，並附單位解釋兩個坐標。",
+     "en": "Check that the count is a nonnegative whole number and interpret both coordinates with units."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIyMiIgeDI9IjQwIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iNDAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIxMTEuMjUiIHkxPSIyMiIgeDI9IjExMS4yNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjExMS4yNSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjE4Mi41IiB5MT0iMjIiIHgyPSIxODIuNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjE4Mi41IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQ8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMjUzLjc1IiB5MT0iMjIiIHgyPSIyNTMuNzUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIyNTMuNzUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NjwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIzMjUiIHkxPSIyMiIgeDI9IjMyNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMyNSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj44PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTkwIiB4Mj0iMzI1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjE5NSIgdGV4dC1hbmNob3I9ImVuZCI+MDwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjE2MiIgeDI9IjMyNSIgeTI9IjE2MiI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxNjciIHRleHQtYW5jaG9yPSJlbmQiPjM8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxMzQiIHgyPSIzMjUiIHkyPSIxMzQiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTM5IiB0ZXh0LWFuY2hvcj0iZW5kIj42PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTA2IiB4Mj0iMzI1IiB5Mj0iMTA2Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjExMSIgdGV4dC1hbmNob3I9ImVuZCI+OTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9Ijc4IiB4Mj0iMzI1IiB5Mj0iNzgiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iODMiIHRleHQtYW5jaG9yPSJlbmQiPjEyPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iNTAiIHgyPSIzMjUiIHkyPSI1MCI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSI1NSIgdGV4dC1hbmNob3I9ImVuZCI+MTU8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIyMiIgeDI9IjMyNSIgeTI9IjIyIj48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjI3IiB0ZXh0LWFuY2hvcj0iZW5kIj4xODwvdGV4dD48L2c+PHJlY3QgY2xhc3M9ImdyYXBoLWZyYW1lIiB4PSI0MCIgeT0iMjIiIHdpZHRoPSIyODUiIGhlaWdodD0iMTY4Ij48L3JlY3Q+PGxpbmUgY2xhc3M9ImdyYXBoLWF4aXMiIHgxPSI0MCIgeDI9IjMzMyIgeTE9IjE5MCIgeTI9IjE5MCI+PC9saW5lPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iNDAiIHgyPSI0MCIgeTE9IjE0IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzM1IiB5PSIyMTAiPng8L3RleHQ+PHRleHQgeD0iMTgiIHk9IjE0Ij55PC90ZXh0PjxsaW5lIGNsYXNzPSJmdW5jdGlvbi1saW5lIiBkYXRhLWxpbmUtaWQ9ImYiIGRhdGEtaz0iMiIgZGF0YS1iPSIwIiB4MT0iNDAiIHkxPSIxOTAiIHgyPSIzMjUiIHkyPSI0MC42NjY2NjY2NjY2NjY2ODYiPjwvbGluZT48bGluZSBjbGFzcz0iZnVuY3Rpb24tbGluZSIgZGF0YS1saW5lLWlkPSJnIiBkYXRhLWs9IjEiIGRhdGEtYj0iNiIgeDE9IjQwIiB5MT0iMTM0IiB4Mj0iMzI1IiB5Mj0iNTkuMzMzMzMzMzMzMzMzMzQiPjwvbGluZT48Y2lyY2xlIGRhdGEtbGluZS1lbmRwb2ludD0iZiIgZGF0YS14PSIwIiBkYXRhLXk9IjAiIGRhdGEtY2xvc2VkPSJ0cnVlIiBjeD0iNDAiIGN5PSIxOTAiIHI9IjQiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBkYXRhLWxpbmUtZW5kcG9pbnQ9ImYiIGRhdGEteD0iOCIgZGF0YS15PSIxNiIgZGF0YS1jbG9zZWQ9InRydWUiIGN4PSIzMjUiIGN5PSI0MC42NjY2NjY2NjY2NjY2ODYiIHI9IjQiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBkYXRhLWxpbmUtZW5kcG9pbnQ9ImciIGRhdGEteD0iMCIgZGF0YS15PSI2IiBkYXRhLWNsb3NlZD0idHJ1ZSIgY3g9IjQwIiBjeT0iMTM0IiByPSI0IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgZGF0YS1saW5lLWVuZHBvaW50PSJnIiBkYXRhLXg9IjgiIGRhdGEteT0iMTQiIGRhdGEtY2xvc2VkPSJ0cnVlIiBjeD0iMzI1IiBjeT0iNTkuMzMzMzMzMzMzMzMzMzQiIHI9IjQiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PC9nPjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMjIiIHgyPSI0MCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjQwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMTExLjI1IiB5MT0iMjIiIHgyPSIxMTEuMjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxMTEuMjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIxODIuNSIgeTE9IjIyIiB4Mj0iMTgyLjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxODIuNSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj40PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjI1My43NSIgeTE9IjIyIiB4Mj0iMjUzLjc1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMjUzLjc1IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjY8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMzI1IiB5MT0iMjIiIHgyPSIzMjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+ODwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjE5MCIgeDI9IjMyNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxOTUiIHRleHQtYW5jaG9yPSJlbmQiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxNjIiIHgyPSIzMjUiIHkyPSIxNjIiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTY3IiB0ZXh0LWFuY2hvcj0iZW5kIj4zPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTM0IiB4Mj0iMzI1IiB5Mj0iMTM0Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjEzOSIgdGV4dC1hbmNob3I9ImVuZCI+NjwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjEwNiIgeDI9IjMyNSIgeTI9IjEwNiI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxMTEiIHRleHQtYW5jaG9yPSJlbmQiPjk8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSI3OCIgeDI9IjMyNSIgeTI9Ijc4Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjgzIiB0ZXh0LWFuY2hvcj0iZW5kIj4xMjwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjUwIiB4Mj0iMzI1IiB5Mj0iNTAiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iNTUiIHRleHQtYW5jaG9yPSJlbmQiPjE1PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMjIiIHgyPSIzMjUiIHkyPSIyMiI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIyNyIgdGV4dC1hbmNob3I9ImVuZCI+MTg8L3RleHQ+PC9nPjxyZWN0IGNsYXNzPSJncmFwaC1mcmFtZSIgeD0iNDAiIHk9IjIyIiB3aWR0aD0iMjg1IiBoZWlnaHQ9IjE2OCI+PC9yZWN0PjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iNDAiIHgyPSIzMzMiIHkxPSIxOTAiIHkyPSIxOTAiPjwvbGluZT48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjQwIiB4Mj0iNDAiIHkxPSIxNCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMzNSIgeT0iMjEwIj54PC90ZXh0Pjx0ZXh0IHg9IjE4IiB5PSIxNCI+eTwvdGV4dD48bGluZSBjbGFzcz0iZnVuY3Rpb24tbGluZSIgZGF0YS1saW5lLWlkPSJmIiBkYXRhLWs9IjIiIGRhdGEtYj0iMCIgeDE9IjQwIiB5MT0iMTkwIiB4Mj0iMzI1IiB5Mj0iNDAuNjY2NjY2NjY2NjY2Njg2Ij48L2xpbmU+PGxpbmUgY2xhc3M9ImZ1bmN0aW9uLWxpbmUiIGRhdGEtbGluZS1pZD0iZyIgZGF0YS1rPSIxIiBkYXRhLWI9IjYiIHgxPSI0MCIgeTE9IjEzNCIgeDI9IjMyNSIgeTI9IjU5LjMzMzMzMzMzMzMzMzM0Ij48L2xpbmU+PGNpcmNsZSBkYXRhLWxpbmUtZW5kcG9pbnQ9ImYiIGRhdGEteD0iMCIgZGF0YS15PSIwIiBkYXRhLWNsb3NlZD0idHJ1ZSIgY3g9IjQwIiBjeT0iMTkwIiByPSI0IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgZGF0YS1saW5lLWVuZHBvaW50PSJmIiBkYXRhLXg9IjgiIGRhdGEteT0iMTYiIGRhdGEtY2xvc2VkPSJ0cnVlIiBjeD0iMzI1IiBjeT0iNDAuNjY2NjY2NjY2NjY2Njg2IiByPSI0IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgZGF0YS1saW5lLWVuZHBvaW50PSJnIiBkYXRhLXg9IjAiIGRhdGEteT0iNiIgZGF0YS1jbG9zZWQ9InRydWUiIGN4PSI0MCIgY3k9IjEzNCIgcj0iNCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGRhdGEtbGluZS1lbmRwb2ludD0iZyIgZGF0YS14PSI4IiBkYXRhLXk9IjE0IiBkYXRhLWNsb3NlZD0idHJ1ZSIgY3g9IjMyNSIgY3k9IjU5LjMzMzMzMzMzMzMzMzM0IiByPSI0IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjwvZz48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-linear-functions-models:prior:equation-zero",
+   "number": 3,
+   "lessonId": "g8-linear-functions-models",
+   "chapter": "g8-19",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "求與 x 軸交點的橫坐標，說明為何令 y 為零。\n$y=3x-6$",
+    "en": "Find the x-intercept and explain why y is set to zero.\n$y=3x-6$"
+   },
+   "answer": {
+    "zh": "$x=2$",
+    "en": "$x=2$"
+   },
+   "steps": [
+    {
+     "zh": "x 軸上的點均有 y＝0。",
+     "en": "Every point on the x-axis has y=0."
+    },
+    {
+     "zh": "解 $3x-6=0$，得 $x=2$。",
+     "en": "Solve $3x-6=0$ to obtain $x=2$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-linear-functions-models:prior:positive-part",
+   "number": 4,
+   "lessonId": "g8-linear-functions-models",
+   "chapter": "g8-19",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "按所給函數，解 $y>0$，說明所需圖象部分。\n$y=2x-4$",
+    "en": "For the given function, solve $y>0$. Explain the required part of the graph.\n$y=2x-4$"
+   },
+   "answer": {
+    "zh": "$x>2$",
+    "en": "$x>2$"
+   },
+   "steps": [
+    {
+     "zh": "零點為 $x=2$。",
+     "en": "The zero is $x=2$."
+    },
+    {
+     "zh": "按斜率正負選正確一側；只有非嚴格不等式才包括零點。",
+     "en": "Use the slope sign to select the correct side, and include the zero only for a non-strict inequality."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-linear-functions-models:independent:profit-nonnegative",
+   "number": 5,
+   "lessonId": "g8-linear-functions-models",
+   "chapter": "g8-19",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "整數銷量 n≥0 時，利潤 P＝3n−12 元。求不虧損的全部銷量。\n$y=3x-12$",
+    "en": "Profit P=3n−12 dollars for a whole-number sales count n≥0. Find all counts with no loss.\n$y=3x-12$"
+   },
+   "answer": {
+    "zh": "$n\\in\\{4,5,6,\\ldots\\}$",
+    "en": "$n\\in\\{4,5,6,\\ldots\\}$"
+   },
+   "steps": [
+    {
+     "zh": "零點為 $x=4$。",
+     "en": "The zero is $x=4$."
+    },
+    {
+     "zh": "按斜率正負選正確一側；只有非嚴格不等式才包括零點。",
+     "en": "Use the slope sign to select the correct side, and include the zero only for a non-strict inequality."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-linear-functions-models:independent:two-line-system",
+   "number": 6,
+   "lessonId": "g8-linear-functions-models",
+   "chapter": "g8-19",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "求兩條所給直線的共同點；若沒有或有無限多個，須說明。",
+    "en": "Find the common point of the two given lines, or explain why there is none or there are infinitely many."
+   },
+   "answer": {
+    "zh": "$(2,5)$",
+    "en": "$(2,5)$"
+   },
+   "steps": [
+    {
+     "zh": "令兩個 y 的式子相等。",
+     "en": "Equate the two expressions for y."
+    },
+    {
+     "zh": "求 x，再代入兩條直線核對 y。",
+     "en": "Solve for x, then substitute into both lines to verify y."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIyMiIgeDI9IjQwIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iNDAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+LTQ8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iODcuNSIgeTE9IjIyIiB4Mj0iODcuNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9Ijg3LjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+LTI8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMTM1IiB5MT0iMjIiIHgyPSIxMzUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxMzUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIxODIuNSIgeTE9IjIyIiB4Mj0iMTgyLjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxODIuNSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjIzMCIgeTE9IjIyIiB4Mj0iMjMwIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMjMwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQ8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMjc3LjUiIHkxPSIyMiIgeDI9IjI3Ny41IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMjc3LjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NjwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIzMjUiIHkxPSIyMiIgeDI9IjMyNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMyNSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj44PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTkwIiB4Mj0iMzI1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjE5NSIgdGV4dC1hbmNob3I9ImVuZCI+LTQ8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxNTguNSIgeDI9IjMyNSIgeTI9IjE1OC41Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjE2My41IiB0ZXh0LWFuY2hvcj0iZW5kIj4tMTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjEyNyIgeDI9IjMyNSIgeTI9IjEyNyI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxMzIiIHRleHQtYW5jaG9yPSJlbmQiPjI8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSI5NS41IiB4Mj0iMzI1IiB5Mj0iOTUuNSI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxMDAuNSIgdGV4dC1hbmNob3I9ImVuZCI+NTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjY0IiB4Mj0iMzI1IiB5Mj0iNjQiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iNjkiIHRleHQtYW5jaG9yPSJlbmQiPjg8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIzMi41IiB4Mj0iMzI1IiB5Mj0iMzIuNSI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIzNy41IiB0ZXh0LWFuY2hvcj0iZW5kIj4xMTwvdGV4dD48L2c+PHJlY3QgY2xhc3M9ImdyYXBoLWZyYW1lIiB4PSI0MCIgeT0iMjIiIHdpZHRoPSIyODUiIGhlaWdodD0iMTY4Ij48L3JlY3Q+PGxpbmUgY2xhc3M9ImdyYXBoLWF4aXMiIHgxPSI0MCIgeDI9IjMzMyIgeTE9IjE0OCIgeTI9IjE0OCI+PC9saW5lPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iMTM1IiB4Mj0iMTM1IiB5MT0iMTQiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMzUiIHk9IjIxMCI+eDwvdGV4dD48dGV4dCB4PSIxOCIgeT0iMTQiPnk8L3RleHQ+PGxpbmUgY2xhc3M9ImZ1bmN0aW9uLWxpbmUiIGRhdGEtbGluZS1pZD0iZiIgZGF0YS1rPSIyIiBkYXRhLWI9IjEiIHgxPSI3NS42MjUiIHkxPSIxOTAiIHgyPSIyNjUuNjI1IiB5Mj0iMjIiPjwvbGluZT48bGluZSBjbGFzcz0iZnVuY3Rpb24tbGluZSIgZGF0YS1saW5lLWlkPSJnIiBkYXRhLWs9Ii0xIiBkYXRhLWI9IjciIHgxPSI0MCIgeTE9IjMyLjUiIHgyPSIzMjUiIHkyPSIxNTguNSI+PC9saW5lPjwvZz48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMjIiIHgyPSI0MCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjQwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi00PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9Ijg3LjUiIHkxPSIyMiIgeDI9Ijg3LjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSI4Ny41IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjEzNSIgeTE9IjIyIiB4Mj0iMTM1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMTM1IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMTgyLjUiIHkxPSIyMiIgeDI9IjE4Mi41IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMTgyLjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIyMzAiIHkxPSIyMiIgeDI9IjIzMCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjIzMCIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj40PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjI3Ny41IiB5MT0iMjIiIHgyPSIyNzcuNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjI3Ny41IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjY8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMzI1IiB5MT0iMjIiIHgyPSIzMjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+ODwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjE5MCIgeDI9IjMyNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxOTUiIHRleHQtYW5jaG9yPSJlbmQiPi00PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTU4LjUiIHgyPSIzMjUiIHkyPSIxNTguNSI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxNjMuNSIgdGV4dC1hbmNob3I9ImVuZCI+LTE8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxMjciIHgyPSIzMjUiIHkyPSIxMjciPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTMyIiB0ZXh0LWFuY2hvcj0iZW5kIj4yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iOTUuNSIgeDI9IjMyNSIgeTI9Ijk1LjUiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTAwLjUiIHRleHQtYW5jaG9yPSJlbmQiPjU8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSI2NCIgeDI9IjMyNSIgeTI9IjY0Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjY5IiB0ZXh0LWFuY2hvcj0iZW5kIj44PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMzIuNSIgeDI9IjMyNSIgeTI9IjMyLjUiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMzcuNSIgdGV4dC1hbmNob3I9ImVuZCI+MTE8L3RleHQ+PC9nPjxyZWN0IGNsYXNzPSJncmFwaC1mcmFtZSIgeD0iNDAiIHk9IjIyIiB3aWR0aD0iMjg1IiBoZWlnaHQ9IjE2OCI+PC9yZWN0PjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iNDAiIHgyPSIzMzMiIHkxPSIxNDgiIHkyPSIxNDgiPjwvbGluZT48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjEzNSIgeDI9IjEzNSIgeTE9IjE0IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzM1IiB5PSIyMTAiPng8L3RleHQ+PHRleHQgeD0iMTgiIHk9IjE0Ij55PC90ZXh0PjxsaW5lIGNsYXNzPSJmdW5jdGlvbi1saW5lIiBkYXRhLWxpbmUtaWQ9ImYiIGRhdGEtaz0iMiIgZGF0YS1iPSIxIiB4MT0iNzUuNjI1IiB5MT0iMTkwIiB4Mj0iMjY1LjYyNSIgeTI9IjIyIj48L2xpbmU+PGxpbmUgY2xhc3M9ImZ1bmN0aW9uLWxpbmUiIGRhdGEtbGluZS1pZD0iZyIgZGF0YS1rPSItMSIgZGF0YS1iPSI3IiB4MT0iNDAiIHkxPSIzMi41IiB4Mj0iMzI1IiB5Mj0iMTU4LjUiPjwvbGluZT48L2c+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-linear-functions-models:independent:decreasing-zero",
+   "number": 7,
+   "lessonId": "g8-linear-functions-models",
+   "chapter": "g8-19",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "求與 x 軸交點的橫坐標，說明為何令 y 為零。\n$y=-2x+6$",
+    "en": "Find the x-intercept and explain why y is set to zero.\n$y=-2x+6$"
+   },
+   "answer": {
+    "zh": "$x=3$",
+    "en": "$x=3$"
+   },
+   "steps": [
+    {
+     "zh": "x 軸上的點均有 y＝0。",
+     "en": "Every point on the x-axis has y=0."
+    },
+    {
+     "zh": "解 $-2x+6=0$，得 $x=3$。",
+     "en": "Solve $-2x+6=0$ to obtain $x=3$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-linear-functions-models:independent:bounded-tank",
+   "number": 8,
+   "lessonId": "g8-linear-functions-models",
+   "chapter": "g8-19",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "水箱起初有 5 L，每分鐘增加 2 L，持續 10 分鐘。寫 V（t）、指定時間範圍及 V（10）。",
+    "en": "A tank starts with 5 L and gains 2 L/min for 10 minutes. Write V(t), its stated time domain, and V(10)."
+   },
+   "answer": {
+    "zh": "$V=2t+5,\\quad0\\leq t\\leq10,\\quad V(10)=25$ L。",
+    "en": "$V=2t+5,\\quad0\\leq t\\leq10,\\quad V(10)=25$ L."
+   },
+   "steps": [
+    {
+     "zh": "保留原有 5 L；時間限於指定 10 分鐘階段。",
+     "en": "Include the initial 5 L; time is restricted to the stated 10-minute stage."
+    },
+    {
+     "zh": "代入 t＝10，得 25 L。",
+     "en": "Substitute t=10 to obtain 25 L."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-linear-functions-models:exit:decreasing-nonnegative",
+   "number": 9,
+   "lessonId": "g8-linear-functions-models",
+   "chapter": "g8-19",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "按所給函數，解 $y\\geq0$，說明所需圖象部分。\n$y=-1x+4$",
+    "en": "For the given function, solve $y\\geq0$. Explain the required part of the graph.\n$y=-1x+4$"
+   },
+   "answer": {
+    "zh": "$x\\leq4$",
+    "en": "$x\\leq4$"
+   },
+   "steps": [
+    {
+     "zh": "零點為 $x=4$。",
+     "en": "The zero is $x=4$."
+    },
+    {
+     "zh": "按斜率正負選正確一側；只有非嚴格不等式才包括零點。",
+     "en": "Use the slope sign to select the correct side, and include the zero only for a non-strict inequality."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-linear-functions-models:exit:equation-check",
+   "number": 10,
+   "lessonId": "g8-linear-functions-models",
+   "chapter": "g8-19",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "求與 x 軸交點的橫坐標，說明為何令 y 為零。\n$y=4x-8$",
+    "en": "Find the x-intercept and explain why y is set to zero.\n$y=4x-8$"
+   },
+   "answer": {
+    "zh": "$x=2$",
+    "en": "$x=2$"
+   },
+   "steps": [
+    {
+     "zh": "x 軸上的點均有 y＝0。",
+     "en": "Every point on the x-axis has y=0."
+    },
+    {
+     "zh": "解 $4x-8=0$，得 $x=2$。",
+     "en": "Solve $4x-8=0$ to obtain $x=2$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-linear-functions-models:supplement:cheaper-plan",
+   "number": 11,
+   "lessonId": "g8-linear-functions-models",
+   "chapter": "g8-19",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "整數使用次數 n≥0 時，A 收 2n＋5 元，B 收 3n 元。何時 A 嚴格較便宜？",
+    "en": "For whole-number uses n≥0, plan A costs 2n+5 and B costs 3n. When is A strictly cheaper?"
+   },
+   "answer": {
+    "zh": "$n\\in\\{6,7,8,\\ldots\\}$",
+    "en": "$n\\in\\{6,7,8,\\ldots\\}$"
+   },
+   "steps": [
+    {
+     "zh": "A−B＝5−n；須 5−n＜0。",
+     "en": "A−B=5−n; require 5−n<0."
+    },
+    {
+     "zh": "所以 n＞5；整數條件令最小值為 6。",
+     "en": "Thus n>5, and the whole-number restriction starts at 6."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-linear-functions-models:supplement:second-system",
+   "number": 12,
+   "lessonId": "g8-linear-functions-models",
+   "chapter": "g8-19",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "求兩條所給直線的共同點；若沒有或有無限多個，須說明。",
+    "en": "Find the common point of the two given lines, or explain why there is none or there are infinitely many."
+   },
+   "answer": {
+    "zh": "$(3,7)$",
+    "en": "$(3,7)$"
+   },
+   "steps": [
+    {
+     "zh": "令兩個 y 的式子相等。",
+     "en": "Equate the two expressions for y."
+    },
+    {
+     "zh": "求 x，再代入兩條直線核對 y。",
+     "en": "Solve for x, then substitute into both lines to verify y."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIyMiIgeDI9IjQwIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iNDAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+LTQ8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iODcuNSIgeTE9IjIyIiB4Mj0iODcuNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9Ijg3LjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+LTI8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMTM1IiB5MT0iMjIiIHgyPSIxMzUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxMzUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIxODIuNSIgeTE9IjIyIiB4Mj0iMTgyLjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxODIuNSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjIzMCIgeTE9IjIyIiB4Mj0iMjMwIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMjMwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQ8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMjc3LjUiIHkxPSIyMiIgeDI9IjI3Ny41IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMjc3LjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NjwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIzMjUiIHkxPSIyMiIgeDI9IjMyNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMyNSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj44PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTkwIiB4Mj0iMzI1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjE5NSIgdGV4dC1hbmNob3I9ImVuZCI+LTQ8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxNTguNSIgeDI9IjMyNSIgeTI9IjE1OC41Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjE2My41IiB0ZXh0LWFuY2hvcj0iZW5kIj4tMTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjEyNyIgeDI9IjMyNSIgeTI9IjEyNyI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxMzIiIHRleHQtYW5jaG9yPSJlbmQiPjI8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSI5NS41IiB4Mj0iMzI1IiB5Mj0iOTUuNSI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxMDAuNSIgdGV4dC1hbmNob3I9ImVuZCI+NTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjY0IiB4Mj0iMzI1IiB5Mj0iNjQiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iNjkiIHRleHQtYW5jaG9yPSJlbmQiPjg8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIzMi41IiB4Mj0iMzI1IiB5Mj0iMzIuNSI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIzNy41IiB0ZXh0LWFuY2hvcj0iZW5kIj4xMTwvdGV4dD48L2c+PHJlY3QgY2xhc3M9ImdyYXBoLWZyYW1lIiB4PSI0MCIgeT0iMjIiIHdpZHRoPSIyODUiIGhlaWdodD0iMTY4Ij48L3JlY3Q+PGxpbmUgY2xhc3M9ImdyYXBoLWF4aXMiIHgxPSI0MCIgeDI9IjMzMyIgeTE9IjE0OCIgeTI9IjE0OCI+PC9saW5lPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iMTM1IiB4Mj0iMTM1IiB5MT0iMTQiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMzUiIHk9IjIxMCI+eDwvdGV4dD48dGV4dCB4PSIxOCIgeT0iMTQiPnk8L3RleHQ+PGxpbmUgY2xhc3M9ImZ1bmN0aW9uLWxpbmUiIGRhdGEtbGluZS1pZD0iZiIgZGF0YS1rPSIzIiBkYXRhLWI9Ii0yIiB4MT0iMTE5LjE2NjY2NjY2NjY2NjY3IiB5MT0iMTkwIiB4Mj0iMjQ1LjgzMzMzMzMzMzMzMzM3IiB5Mj0iMjIiPjwvbGluZT48bGluZSBjbGFzcz0iZnVuY3Rpb24tbGluZSIgZGF0YS1saW5lLWlkPSJnIiBkYXRhLWs9IjEiIGRhdGEtYj0iNCIgeDE9IjQwIiB5MT0iMTQ4IiB4Mj0iMzI1IiB5Mj0iMjIiPjwvbGluZT48L2c+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMjIiIHgyPSI0MCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjQwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi00PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9Ijg3LjUiIHkxPSIyMiIgeDI9Ijg3LjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSI4Ny41IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjEzNSIgeTE9IjIyIiB4Mj0iMTM1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMTM1IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMTgyLjUiIHkxPSIyMiIgeDI9IjE4Mi41IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMTgyLjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIyMzAiIHkxPSIyMiIgeDI9IjIzMCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjIzMCIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj40PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjI3Ny41IiB5MT0iMjIiIHgyPSIyNzcuNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjI3Ny41IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjY8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMzI1IiB5MT0iMjIiIHgyPSIzMjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+ODwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjE5MCIgeDI9IjMyNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxOTUiIHRleHQtYW5jaG9yPSJlbmQiPi00PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTU4LjUiIHgyPSIzMjUiIHkyPSIxNTguNSI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxNjMuNSIgdGV4dC1hbmNob3I9ImVuZCI+LTE8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxMjciIHgyPSIzMjUiIHkyPSIxMjciPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTMyIiB0ZXh0LWFuY2hvcj0iZW5kIj4yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iOTUuNSIgeDI9IjMyNSIgeTI9Ijk1LjUiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTAwLjUiIHRleHQtYW5jaG9yPSJlbmQiPjU8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSI2NCIgeDI9IjMyNSIgeTI9IjY0Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjY5IiB0ZXh0LWFuY2hvcj0iZW5kIj44PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMzIuNSIgeDI9IjMyNSIgeTI9IjMyLjUiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMzcuNSIgdGV4dC1hbmNob3I9ImVuZCI+MTE8L3RleHQ+PC9nPjxyZWN0IGNsYXNzPSJncmFwaC1mcmFtZSIgeD0iNDAiIHk9IjIyIiB3aWR0aD0iMjg1IiBoZWlnaHQ9IjE2OCI+PC9yZWN0PjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iNDAiIHgyPSIzMzMiIHkxPSIxNDgiIHkyPSIxNDgiPjwvbGluZT48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjEzNSIgeDI9IjEzNSIgeTE9IjE0IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzM1IiB5PSIyMTAiPng8L3RleHQ+PHRleHQgeD0iMTgiIHk9IjE0Ij55PC90ZXh0PjxsaW5lIGNsYXNzPSJmdW5jdGlvbi1saW5lIiBkYXRhLWxpbmUtaWQ9ImYiIGRhdGEtaz0iMyIgZGF0YS1iPSItMiIgeDE9IjExOS4xNjY2NjY2NjY2NjY2NyIgeTE9IjE5MCIgeDI9IjI0NS44MzMzMzMzMzMzMzMzNyIgeTI9IjIyIj48L2xpbmU+PGxpbmUgY2xhc3M9ImZ1bmN0aW9uLWxpbmUiIGRhdGEtbGluZS1pZD0iZyIgZGF0YS1rPSIxIiBkYXRhLWI9IjQiIHgxPSI0MCIgeTE9IjE0OCIgeDI9IjMyNSIgeTI9IjIyIj48L2xpbmU+PC9nPjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-linear-functions-models:supplement:nonpositive-part",
+   "number": 13,
+   "lessonId": "g8-linear-functions-models",
+   "chapter": "g8-19",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "按所給函數，解 $y\\leq0$，說明所需圖象部分。\n$y=2x-6$",
+    "en": "For the given function, solve $y\\leq0$. Explain the required part of the graph.\n$y=2x-6$"
+   },
+   "answer": {
+    "zh": "$x\\leq3$",
+    "en": "$x\\leq3$"
+   },
+   "steps": [
+    {
+     "zh": "零點為 $x=3$。",
+     "en": "The zero is $x=3$."
+    },
+    {
+     "zh": "按斜率正負選正確一側；只有非嚴格不等式才包括零點。",
+     "en": "Use the slope sign to select the correct side, and include the zero only for a non-strict inequality."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-linear-functions-models:supplement:strict-integer-endpoint",
+   "number": 14,
+   "lessonId": "g8-linear-functions-models",
+   "chapter": "g8-19",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "整數輸入 n≥0 時 y＝n−3，求使 y＞0 的最小輸入。\n$y=1x-3$",
+    "en": "For a whole-number input n≥0, y=n−3. Find the smallest input giving y>0.\n$y=1x-3$"
+   },
+   "answer": {
+    "zh": "4。",
+    "en": "4."
+   },
+   "steps": [
+    {
+     "zh": "零點為 $x=3$。",
+     "en": "The zero is $x=3$."
+    },
+    {
+     "zh": "按斜率正負選正確一側；只有非嚴格不等式才包括零點。",
+     "en": "Use the slope sign to select the correct side, and include the zero only for a non-strict inequality."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-linear-functions-models:extension:parallel-no-solution",
+   "number": 15,
+   "lessonId": "g8-linear-functions-models",
+   "chapter": "g8-19",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "求兩條所給直線的共同點；若沒有或有無限多個，須說明。",
+    "en": "Find the common point of the two given lines, or explain why there is none or there are infinitely many."
+   },
+   "answer": {
+    "zh": "沒有共同點：兩條不同直線平行。",
+    "en": "No common point: the distinct lines are parallel."
+   },
+   "steps": [
+    {
+     "zh": "令兩個 y 的式子相等。",
+     "en": "Equate the two expressions for y."
+    },
+    {
+     "zh": "化簡後比較斜率及截距。",
+     "en": "Compare slopes and intercepts after simplifying."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIyMiIgeDI9IjQwIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iNDAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+LTQ8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iODcuNSIgeTE9IjIyIiB4Mj0iODcuNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9Ijg3LjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+LTI8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMTM1IiB5MT0iMjIiIHgyPSIxMzUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxMzUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIxODIuNSIgeTE9IjIyIiB4Mj0iMTgyLjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxODIuNSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjIzMCIgeTE9IjIyIiB4Mj0iMjMwIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMjMwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQ8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMjc3LjUiIHkxPSIyMiIgeDI9IjI3Ny41IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMjc3LjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NjwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIzMjUiIHkxPSIyMiIgeDI9IjMyNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMyNSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj44PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTkwIiB4Mj0iMzI1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjE5NSIgdGV4dC1hbmNob3I9ImVuZCI+LTQ8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxNTguNSIgeDI9IjMyNSIgeTI9IjE1OC41Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjE2My41IiB0ZXh0LWFuY2hvcj0iZW5kIj4tMTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjEyNyIgeDI9IjMyNSIgeTI9IjEyNyI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxMzIiIHRleHQtYW5jaG9yPSJlbmQiPjI8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSI5NS41IiB4Mj0iMzI1IiB5Mj0iOTUuNSI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxMDAuNSIgdGV4dC1hbmNob3I9ImVuZCI+NTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjY0IiB4Mj0iMzI1IiB5Mj0iNjQiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iNjkiIHRleHQtYW5jaG9yPSJlbmQiPjg8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIzMi41IiB4Mj0iMzI1IiB5Mj0iMzIuNSI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIzNy41IiB0ZXh0LWFuY2hvcj0iZW5kIj4xMTwvdGV4dD48L2c+PHJlY3QgY2xhc3M9ImdyYXBoLWZyYW1lIiB4PSI0MCIgeT0iMjIiIHdpZHRoPSIyODUiIGhlaWdodD0iMTY4Ij48L3JlY3Q+PGxpbmUgY2xhc3M9ImdyYXBoLWF4aXMiIHgxPSI0MCIgeDI9IjMzMyIgeTE9IjE0OCIgeTI9IjE0OCI+PC9saW5lPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iMTM1IiB4Mj0iMTM1IiB5MT0iMTQiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMzUiIHk9IjIxMCI+eDwvdGV4dD48dGV4dCB4PSIxOCIgeT0iMTQiPnk8L3RleHQ+PGxpbmUgY2xhc3M9ImZ1bmN0aW9uLWxpbmUiIGRhdGEtbGluZS1pZD0iZiIgZGF0YS1rPSIyIiBkYXRhLWI9IjEiIHgxPSI3NS42MjUiIHkxPSIxOTAiIHgyPSIyNjUuNjI1IiB5Mj0iMjIiPjwvbGluZT48bGluZSBjbGFzcz0iZnVuY3Rpb24tbGluZSIgZGF0YS1saW5lLWlkPSJnIiBkYXRhLWs9IjIiIGRhdGEtYj0iLTMiIHgxPSIxMjMuMTI1IiB5MT0iMTkwIiB4Mj0iMzEzLjEyNSIgeTI9IjIyIj48L2xpbmU+PC9nPjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMjIiIHgyPSI0MCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjQwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi00PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9Ijg3LjUiIHkxPSIyMiIgeDI9Ijg3LjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSI4Ny41IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjEzNSIgeTE9IjIyIiB4Mj0iMTM1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMTM1IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMTgyLjUiIHkxPSIyMiIgeDI9IjE4Mi41IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMTgyLjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIyMzAiIHkxPSIyMiIgeDI9IjIzMCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjIzMCIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj40PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjI3Ny41IiB5MT0iMjIiIHgyPSIyNzcuNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjI3Ny41IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjY8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMzI1IiB5MT0iMjIiIHgyPSIzMjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+ODwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjE5MCIgeDI9IjMyNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxOTUiIHRleHQtYW5jaG9yPSJlbmQiPi00PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTU4LjUiIHgyPSIzMjUiIHkyPSIxNTguNSI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxNjMuNSIgdGV4dC1hbmNob3I9ImVuZCI+LTE8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxMjciIHgyPSIzMjUiIHkyPSIxMjciPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTMyIiB0ZXh0LWFuY2hvcj0iZW5kIj4yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iOTUuNSIgeDI9IjMyNSIgeTI9Ijk1LjUiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTAwLjUiIHRleHQtYW5jaG9yPSJlbmQiPjU8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSI2NCIgeDI9IjMyNSIgeTI9IjY0Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjY5IiB0ZXh0LWFuY2hvcj0iZW5kIj44PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMzIuNSIgeDI9IjMyNSIgeTI9IjMyLjUiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMzcuNSIgdGV4dC1hbmNob3I9ImVuZCI+MTE8L3RleHQ+PC9nPjxyZWN0IGNsYXNzPSJncmFwaC1mcmFtZSIgeD0iNDAiIHk9IjIyIiB3aWR0aD0iMjg1IiBoZWlnaHQ9IjE2OCI+PC9yZWN0PjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iNDAiIHgyPSIzMzMiIHkxPSIxNDgiIHkyPSIxNDgiPjwvbGluZT48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjEzNSIgeDI9IjEzNSIgeTE9IjE0IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzM1IiB5PSIyMTAiPng8L3RleHQ+PHRleHQgeD0iMTgiIHk9IjE0Ij55PC90ZXh0PjxsaW5lIGNsYXNzPSJmdW5jdGlvbi1saW5lIiBkYXRhLWxpbmUtaWQ9ImYiIGRhdGEtaz0iMiIgZGF0YS1iPSIxIiB4MT0iNzUuNjI1IiB5MT0iMTkwIiB4Mj0iMjY1LjYyNSIgeTI9IjIyIj48L2xpbmU+PGxpbmUgY2xhc3M9ImZ1bmN0aW9uLWxpbmUiIGRhdGEtbGluZS1pZD0iZyIgZGF0YS1rPSIyIiBkYXRhLWI9Ii0zIiB4MT0iMTIzLjEyNSIgeTE9IjE5MCIgeDI9IjMxMy4xMjUiIHkyPSIyMiI+PC9saW5lPjwvZz48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-linear-functions-models:extension:coincident-infinitely-many",
+   "number": 16,
+   "lessonId": "g8-linear-functions-models",
+   "chapter": "g8-19",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "求兩條所給直線的共同點；若沒有或有無限多個，須說明。",
+    "en": "Find the common point of the two given lines, or explain why there is none or there are infinitely many."
+   },
+   "answer": {
+    "zh": "同一直線上的每個點都是共同點。",
+    "en": "Every point on the same line is common."
+   },
+   "steps": [
+    {
+     "zh": "令兩個 y 的式子相等。",
+     "en": "Equate the two expressions for y."
+    },
+    {
+     "zh": "化簡後比較斜率及截距。",
+     "en": "Compare slopes and intercepts after simplifying."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIyMiIgeDI9IjQwIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iNDAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+LTQ8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iODcuNSIgeTE9IjIyIiB4Mj0iODcuNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9Ijg3LjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+LTI8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMTM1IiB5MT0iMjIiIHgyPSIxMzUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxMzUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIxODIuNSIgeTE9IjIyIiB4Mj0iMTgyLjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxODIuNSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjIzMCIgeTE9IjIyIiB4Mj0iMjMwIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMjMwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQ8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMjc3LjUiIHkxPSIyMiIgeDI9IjI3Ny41IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMjc3LjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NjwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIzMjUiIHkxPSIyMiIgeDI9IjMyNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMyNSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj44PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTkwIiB4Mj0iMzI1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjE5NSIgdGV4dC1hbmNob3I9ImVuZCI+LTQ8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxNTguNSIgeDI9IjMyNSIgeTI9IjE1OC41Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjE2My41IiB0ZXh0LWFuY2hvcj0iZW5kIj4tMTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjEyNyIgeDI9IjMyNSIgeTI9IjEyNyI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxMzIiIHRleHQtYW5jaG9yPSJlbmQiPjI8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSI5NS41IiB4Mj0iMzI1IiB5Mj0iOTUuNSI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxMDAuNSIgdGV4dC1hbmNob3I9ImVuZCI+NTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjY0IiB4Mj0iMzI1IiB5Mj0iNjQiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iNjkiIHRleHQtYW5jaG9yPSJlbmQiPjg8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIzMi41IiB4Mj0iMzI1IiB5Mj0iMzIuNSI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIzNy41IiB0ZXh0LWFuY2hvcj0iZW5kIj4xMTwvdGV4dD48L2c+PHJlY3QgY2xhc3M9ImdyYXBoLWZyYW1lIiB4PSI0MCIgeT0iMjIiIHdpZHRoPSIyODUiIGhlaWdodD0iMTY4Ij48L3JlY3Q+PGxpbmUgY2xhc3M9ImdyYXBoLWF4aXMiIHgxPSI0MCIgeDI9IjMzMyIgeTE9IjE0OCIgeTI9IjE0OCI+PC9saW5lPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iMTM1IiB4Mj0iMTM1IiB5MT0iMTQiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMzUiIHk9IjIxMCI+eDwvdGV4dD48dGV4dCB4PSIxOCIgeT0iMTQiPnk8L3RleHQ+PGxpbmUgY2xhc3M9ImZ1bmN0aW9uLWxpbmUiIGRhdGEtbGluZS1pZD0iZiIgZGF0YS1rPSIyIiBkYXRhLWI9IjEiIHgxPSI3NS42MjUiIHkxPSIxOTAiIHgyPSIyNjUuNjI1IiB5Mj0iMjIiPjwvbGluZT48bGluZSBjbGFzcz0iZnVuY3Rpb24tbGluZSIgZGF0YS1saW5lLWlkPSJnIiBkYXRhLWs9IjIiIGRhdGEtYj0iMSIgeDE9Ijc1LjYyNSIgeTE9IjE5MCIgeDI9IjI2NS42MjUiIHkyPSIyMiI+PC9saW5lPjwvZz48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMjIiIHgyPSI0MCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjQwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi00PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9Ijg3LjUiIHkxPSIyMiIgeDI9Ijg3LjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSI4Ny41IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjEzNSIgeTE9IjIyIiB4Mj0iMTM1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMTM1IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMTgyLjUiIHkxPSIyMiIgeDI9IjE4Mi41IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMTgyLjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIyMzAiIHkxPSIyMiIgeDI9IjIzMCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjIzMCIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj40PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjI3Ny41IiB5MT0iMjIiIHgyPSIyNzcuNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjI3Ny41IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjY8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMzI1IiB5MT0iMjIiIHgyPSIzMjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+ODwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjE5MCIgeDI9IjMyNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxOTUiIHRleHQtYW5jaG9yPSJlbmQiPi00PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTU4LjUiIHgyPSIzMjUiIHkyPSIxNTguNSI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxNjMuNSIgdGV4dC1hbmNob3I9ImVuZCI+LTE8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxMjciIHgyPSIzMjUiIHkyPSIxMjciPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTMyIiB0ZXh0LWFuY2hvcj0iZW5kIj4yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iOTUuNSIgeDI9IjMyNSIgeTI9Ijk1LjUiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTAwLjUiIHRleHQtYW5jaG9yPSJlbmQiPjU8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSI2NCIgeDI9IjMyNSIgeTI9IjY0Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjY5IiB0ZXh0LWFuY2hvcj0iZW5kIj44PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMzIuNSIgeDI9IjMyNSIgeTI9IjMyLjUiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMzcuNSIgdGV4dC1hbmNob3I9ImVuZCI+MTE8L3RleHQ+PC9nPjxyZWN0IGNsYXNzPSJncmFwaC1mcmFtZSIgeD0iNDAiIHk9IjIyIiB3aWR0aD0iMjg1IiBoZWlnaHQ9IjE2OCI+PC9yZWN0PjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iNDAiIHgyPSIzMzMiIHkxPSIxNDgiIHkyPSIxNDgiPjwvbGluZT48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjEzNSIgeDI9IjEzNSIgeTE9IjE0IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzM1IiB5PSIyMTAiPng8L3RleHQ+PHRleHQgeD0iMTgiIHk9IjE0Ij55PC90ZXh0PjxsaW5lIGNsYXNzPSJmdW5jdGlvbi1saW5lIiBkYXRhLWxpbmUtaWQ9ImYiIGRhdGEtaz0iMiIgZGF0YS1iPSIxIiB4MT0iNzUuNjI1IiB5MT0iMTkwIiB4Mj0iMjY1LjYyNSIgeTI9IjIyIj48L2xpbmU+PGxpbmUgY2xhc3M9ImZ1bmN0aW9uLWxpbmUiIGRhdGEtbGluZS1pZD0iZyIgZGF0YS1rPSIyIiBkYXRhLWI9IjEiIHgxPSI3NS42MjUiIHkxPSIxOTAiIHgyPSIyNjUuNjI1IiB5Mj0iMjIiPjwvbGluZT48L2c+PC9zdmc+"
+   }
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "一次函數模型：方程、不等式與交點",
+    "en": "Linear models: equations, inequalities and intersections"
+   },
+   "body": {
+    "zh": "把情境條件轉成數學關係，聯繫圖象解法與精確代數。",
+    "en": "Translate contextual conditions and connect graphical solutions with exact algebra."
+   },
+   "steps": [
+    {
+     "zh": "一次函數、方程、不等式及方程組。",
+     "en": "Linear functions, equations, inequalities and simultaneous equations."
+    }
+   ],
+   "notes": {
+    "zh": "八下第19章 一次函數・第34–37課時\n以兩題先備判斷支援需要；投影示範及帶做，再收集八題紙筆核心作答。補練及進階按需要選用，接受其他完整正確方法；本頁不保存學生紙筆答案。",
+    "en": "Year 8, lower volume · Chapter 19: Linear functions · lessons 34–37\nUse the two prerequisite checks to choose support. Project the worked and guided tasks, then collect the eight paper core questions. Follow-ups and extensions are optional; accept other complete valid methods. This page does not save learners’ paper answers."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-linear-functions-models:prior:equation-zero"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-linear-functions-models:prior:positive-part"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "比較費用 A = 2n 與 B = n + 6。n = 4、6、8 時各選哪個？",
+    "en": "Compare A = 2n and B = n + 6. Which would you choose at n = 4, 6, 8?"
+   },
+   "steps": [
+    {
+     "zh": "費用依次是 (8,10)、(12,12)、(16,14)。先選 A，再平手，最後選 B。",
+     "en": "Costs are (8,10), (12,12), (16,14). Prefer A, then a tie, then B."
+    }
+   ],
+   "notes": {
+    "zh": "3分鐘：預測收費 A＝2n、B＝n＋6 何時相同，以及整數用量較少時哪個便宜。 8分鐘：使用現有雙方案 tariffs 探究：固定費6、每次費1、最低用量0、預算100；或紙上畫兩條已知直線。記錄 n＝4、6、8 及費用 (8,10)、(12,12)、(16,14)。單一直線探究不能同時顯示兩方案，其截距控制亦未到6。 5分鐘：解釋交點 (6,12)、兩側的費用不等式，以及 n 是非負整數；連線協助比較，分數次使用不符合計數情境。 2分鐘：獨立選 n＝7 時較便宜方案，列兩項費用及單位。",
+    "en": "3 min: Predict when plans A=2n and B=n+6 cost the same and which is cheaper for small whole-number usage. 8 min: Use the existing two-plan tariffs inquiry: fixed fee 6, rate 1, minimum usage 0 and budget 100; or draw both given lines on paper. Record n=4,6,8 and costs (8,10),(12,12),(16,14). The one-line inquiry cannot display both plans simultaneously and its intercept control does not reach 6. 5 min: Explain the crossing (6,12), the cost inequality on each side and n as a nonnegative whole number. Connecting lines help comparison; a fractional use is not a valid count. 2 min: Individually choose the cheaper plan at n=7, with both calculated costs and units."
+   }
+  },
+  {
+   "title": {
+    "zh": "動手驗證",
+    "en": "Explore"
+   },
+   "body": {
+    "zh": "把費用差 A − B 畫出來。哪邊對應 A 較便宜？",
+    "en": "Plot the cost difference A − B. Where is A cheaper?"
+   },
+   "steps": [
+    {
+     "zh": "橫軸下方表示費用差為負，對應 0 ≤ x < 6 的整數。",
+     "en": "Below the axis the difference is negative, giving integers 0 ≤ x < 6."
+    }
+   ],
+   "notes": {
+    "zh": "零點解相應方程；圖象在軸上方或下方對應不等式；共同點須同時滿足兩條原方程。",
+    "en": "A zero solves the corresponding equation. Graphs above or below an axis describe inequalities; a common point satisfies both original equations."
+   },
+   "interactive": {
+    "type": "graph",
+    "expr": "2*x-(x+6)",
+    "x": 6,
+    "probe": true,
+    "params": [],
+    "xmin": 0,
+    "xmax": 10,
+    "ymin": -7,
+    "ymax": 4
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-linear-functions-models:worked:fixed-plus-rate"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "交點表示兩方案同價，不是把兩個價錢相加。",
+    "en": "At the crossing, the two plans have equal costs; do not add their prices."
+   },
+   "questionId": "g8-linear-functions-models:guided:fee-plan-crossing"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-linear-functions-models:independent:profit-nonnegative"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-linear-functions-models:independent:two-line-system"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-linear-functions-models:independent:decreasing-zero"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-linear-functions-models:independent:bounded-tank"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "交點 (6,12) 表示用量 12 時兩者收費都是 6 元。",
+    "en": "Intersection (6,12) means 12 uses cost 6 in either plan."
+   },
+   "steps": [
+    {
+     "zh": "橫軸是用量，縱軸是費用。6 次才是 12 元。",
+     "en": "The horizontal axis counts uses. Six uses cost 12."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 橫軸是用量，縱軸是費用。6 次才是 12 元。\n先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "False · The horizontal axis counts uses. Six uses cost 12.\nRead the variables, axes and domain before using a formula."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 橫軸是用量，縱軸是費用。6 次才是 12 元。",
+      "en": "Check the conditions again. The horizontal axis counts uses. Six uses cost 12."
+     },
+     {
+      "zh": "判斷正確。 橫軸是用量，縱軸是費用。6 次才是 12 元。",
+      "en": "Correct. The horizontal axis counts uses. Six uses cost 12."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-linear-functions-models:exit:decreasing-nonnegative"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-linear-functions-models:exit:equation-check"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-linear-functions-models:supplement:cheaper-plan"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-linear-functions-models:supplement:second-system"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-linear-functions-models:supplement:nonpositive-part"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-linear-functions-models:supplement:strict-integer-endpoint"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-linear-functions-models:extension:parallel-no-solution"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-linear-functions-models:extension:coincident-infinitely-many"
+  }
+ ]
+}

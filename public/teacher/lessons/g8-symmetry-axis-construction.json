@@ -1,0 +1,1394 @@
+{
+ "id": "g8-symmetry-axis-construction",
+ "chapter": "g8-13",
+ "kind": "pack",
+ "title": {
+  "zh": "用尺規畫圖形的對稱軸",
+  "en": "Constructing symmetry axes with ruler and compass"
+ },
+ "path": "teaching/classroom-packs/g8-symmetry-axis-construction/",
+ "count": 16,
+ "summary": {
+  "zh": "作垂直平分線，把同一條軸與全部已給對應點核對，再畫熟悉圖形的完整對稱軸。",
+  "en": "Construct perpendicular bisectors, check one common axis against all supplied pairs, and draw complete axes of familiar figures."
+ },
+ "questions": [
+  {
+   "id": "g8-symmetry-axis-construction:worked:horizontal-model",
+   "number": 1,
+   "lessonId": "g8-symmetry-axis-construction",
+   "chapter": "g8-13",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "A、B 是一對對應點。用尺規作其對稱軸，保留弧的交點。",
+    "en": "A and B are a pair of corresponding points. Construct their symmetry axis with ruler and compass. Keep the arc intersections."
+   },
+   "answer": {
+    "zh": "經 AB 中點、垂直 AB 的完整直線；以兩組同半徑弧的交點作出。",
+    "en": "The full line through the midpoint of AB, perpendicular to AB. Construct it with two equal-radius arc intersections."
+   },
+   "steps": [
+    {
+     "zh": "選同一圓規半徑，大於圖上 AB 長的一半。",
+     "en": "Choose one compass radius greater than half the drawn segment AB."
+    },
+    {
+     "zh": "分別以 A、B 為圓心，在兩側畫弧，得兩個不同交點 X、Y。",
+     "en": "With centres A and B, draw arcs on both sides to obtain two distinct intersections X and Y."
+    },
+    {
+     "zh": "畫完整直線 XY，即 AB 的垂直平分線。",
+     "en": "Draw the full line XY. It is the perpendicular bisector of AB."
+    },
+    {
+     "zh": "標出線段中點與直角，再核對反射能交換兩端點。",
+     "en": "Mark the segment midpoint and the right angle, then check that the two endpoints exchange under reflection."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "一對不同對應點的對稱軸，是其垂直平分線。",
+     "en": "The symmetry axis of a pair of distinct corresponding points is their perpendicular bisector."
+    },
+    {
+     "zh": "兩端用相同圓規半徑，且須足夠大以取得兩個交點。",
+     "en": "Use the same compass radius from both endpoints, large enough for two arc intersections."
+    },
+    {
+     "zh": "連接兩個弧交點，而非原來兩端點。",
+     "en": "Join the two arc intersections, not the original endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "保留同半徑弧及兩個不同交點。",
+     "en": "Show equal-radius arcs with two distinct intersections."
+    },
+    {
+     "zh": "畫出經中點且垂直線段的完整直線。",
+     "en": "Draw a full line through the midpoint and perpendicular to the segment."
+    },
+    {
+     "zh": "保留作圖痕跡並核對對應端點。",
+     "en": "Retain construction traces and check the corresponding endpoints."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjE0NSIgeDI9IjMwMCIgeTI9IjE0NSI+PC9saW5lPjxjaXJjbGUgY3g9IjgwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iODciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMwNyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMTQ1IiB4Mj0iMzAwIiB5Mj0iMTQ1Ij48L2xpbmU+PGNpcmNsZSBjeD0iODAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMDAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI4NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMzA3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4="
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjE0NSIgeDI9IjMwMCIgeTI9IjE0NSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIyMCIgeDI9IjE5MCIgeTI9IjI3MCIgY2xhc3M9ImF4aXMiPjwvbGluZT48bGluZSB4MT0iMTM1IiB5MT0iMTUwIiB4Mj0iMTM1IiB5Mj0iMTQwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIyNDUiIHkxPSIxNTAiIHgyPSIyNDUiIHkyPSIxNDAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTE3OSwxNDUgTDE3OSwxNTYgTDE5MCwxNTYiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNDkuODUzODAyNjk5NTM4OSw3Ljc1NDA2NjU1MDUzODkzNyBBMTU0LDE1NCAwIDAsMSAxNDkuODUzODAyNjk5NTM4OSwyODIuMjQ1OTMzNDQ5NDYxMDYiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjMwLjE0NjE5NzMwMDQ2MTEsMjgyLjI0NTkzMzQ0OTQ2MTA2IEExNTQsMTU0IDAgMCwxIDIzMC4xNDYxOTczMDA0NjEsNy43NTQwNjY1NTA1Mzg5OTQiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI4MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijg3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMDciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMTQ1IiB4Mj0iMzAwIiB5Mj0iMTQ1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjIwIiB4Mj0iMTkwIiB5Mj0iMjcwIiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxMzUiIHkxPSIxNTAiIHgyPSIxMzUiIHkyPSIxNDAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjI0NSIgeTE9IjE1MCIgeDI9IjI0NSIgeTI9IjE0MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNMTc5LDE0NSBMMTc5LDE1NiBMMTkwLDE1NiIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE0OS44NTM4MDI2OTk1Mzg5LDcuNzU0MDY2NTUwNTM4OTM3IEExNTQsMTU0IDAgMCwxIDE0OS44NTM4MDI2OTk1Mzg5LDI4Mi4yNDU5MzM0NDk0NjEwNiIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yMzAuMTQ2MTk3MzAwNDYxMSwyODIuMjQ1OTMzNDQ5NDYxMDYgQTE1NCwxNTQgMCAwLDEgMjMwLjE0NjE5NzMwMDQ2MSw3Ljc1NDA2NjU1MDUzODk5NCIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjgwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iODciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMwNyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-symmetry-axis-construction:guided:slanted-fill",
+   "number": 2,
+   "lessonId": "g8-symmetry-axis-construction",
+   "chapter": "g8-13",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "斜放線段上的 C、D 是不同對應點。按支架完成作圖，不可只憑目測估計對稱軸。\n取半徑大於 CD 的___。\n以___和___為圓心，用同一半徑得 X、Y。\n畫直線___；檢查它與 CD ___，並經過 CD 的___。",
+    "en": "C and D are distinct corresponding points on the slanted segment. Complete the construction using the scaffold, without estimating the axis by eye.\nChoose radius greater than ___ of CD.\nUse centres ___ and ___ with the same radius to obtain X and Y.\nDraw line ___; check it is ___ to CD and passes through its ___."
+   },
+   "answer": {
+    "zh": "以兩組同半徑弧交點作出的 CD 垂直平分線。",
+    "en": "The perpendicular bisector of CD, formed by the two equal-radius arc intersections."
+   },
+   "steps": [
+    {
+     "zh": "取共同半徑大於 CD 的一半。",
+     "en": "Take a common radius greater than half CD."
+    },
+    {
+     "zh": "由 C、D 在兩側畫弧，交於 X、Y。",
+     "en": "Draw arcs from C and D on both sides, meeting at X and Y."
+    },
+    {
+     "zh": "直線 XY 經中點並垂直 CD。",
+     "en": "Line XY passes through the midpoint and is perpendicular to CD."
+    },
+    {
+     "zh": "延伸直線，並保留弧痕作為作圖依據。",
+     "en": "Extend the line and leave the arcs as evidence of the construction."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "斜線段與水平線段使用同一作法。",
+     "en": "A slanted segment uses the same construction as a horizontal one."
+    },
+    {
+     "zh": "轉換兩個圓心時不可改半徑。",
+     "en": "The radius must remain unchanged between the two centres."
+    },
+    {
+     "zh": "對稱軸連接弧交點 X、Y。",
+     "en": "The axis joins the arc intersections X and Y."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用同半徑弧，並畫完整垂直平分線。",
+     "en": "Use equal-radius arcs and draw the perpendicular bisector as a full line."
+    },
+    {
+     "zh": "保留作圖痕跡，不只依賴看似對稱。",
+     "en": "Keep traces rather than relying on apparent symmetry."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjIwMCIgeDI9IjMwMCIgeTI9IjkwIj48L2xpbmU+PGNpcmNsZSBjeD0iODAiIGN5PSIyMDAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMDAiIGN5PSI5MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijg3IiB5PSIxOTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIzMDciIHk9IjgzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMjAwIiB4Mj0iMzAwIiB5Mj0iOTAiPjwvbGluZT48Y2lyY2xlIGN4PSI4MCIgY3k9IjIwMCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjkwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iODciIHk9IjE5MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjMwNyIgeT0iODMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48L3N2Zz4="
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjIwMCIgeDI9IjMwMCIgeTI9IjkwIj48L2xpbmU+PGxpbmUgeDE9IjEzNC4wOTgzMDA1NjI1MDUyNCIgeTE9IjMzLjE5NjYwMTEyNTAxMDUyIiB4Mj0iMjQ1LjkwMTY5OTQzNzQ5NDc2IiB5Mj0iMjU2LjgwMzM5ODg3NDk4OTUiIGNsYXNzPSJheGlzIj48L2xpbmU+PGxpbmUgeDE9IjEzNy4yMzYwNjc5Nzc0OTk4IiB5MT0iMTc2Ljk3MjEzNTk1NDk5OTU3IiB4Mj0iMTMyLjc2MzkzMjAyMjUwMDIiIHkyPSIxNjguMDI3ODY0MDQ1MDAwNDMiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjI0Ny4yMzYwNjc5Nzc0OTk4IiB5MT0iMTIxLjk3MjEzNTk1NDk5OTU3IiB4Mj0iMjQyLjc2MzkzMjAyMjUwMDIiIHkyPSIxMTMuMDI3ODY0MDQ1MDAwNDMiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTE4MC4xNjEzMDA4OTkwMDA5MywxNDkuOTE5MzQ5NTUwNDk5NTMgTDE4NS4wODA2NTA0NDk1MDA0NywxNTkuNzU4MDQ4NjUxNDk4NiBMMTk0LjkxOTM0OTU1MDQ5OTUzLDE1NC44Mzg2OTkxMDA5OTkwNyIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTgxLjIzMDgzNTk3NDgwODM3LDI3LjgyNzE2NTIwMDc2OTQ4NSBBMTcyLjE3NzIzNDI2NzQ4MzgsMTcyLjE3NzIzNDI2NzQ4MzggMCAwLDEgMjE4LjQ3Njc2OTQyNDI2OTQzLDMwMi4zMTkwMzIwOTk2OTE2IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTI5OC43NjkxNjQwMjUxOTE2LDI2Mi4xNzI4MzQ3OTkyMzA1IEExNzIuMTc3MjM0MjY3NDgzOCwxNzIuMTc3MjM0MjY3NDgzOCAwIDAsMSAxNjEuNTIzMjMwNTc1NzMwNTQsLTEyLjMxOTAzMjA5OTY5MTU4MyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjgwIiBjeT0iMjAwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzAwIiBjeT0iOTAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI4NyIgeT0iMTkzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMzA3IiB5PSI4MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMjAwIiB4Mj0iMzAwIiB5Mj0iOTAiPjwvbGluZT48bGluZSB4MT0iMTM0LjA5ODMwMDU2MjUwNTI0IiB5MT0iMzMuMTk2NjAxMTI1MDEwNTIiIHgyPSIyNDUuOTAxNjk5NDM3NDk0NzYiIHkyPSIyNTYuODAzMzk4ODc0OTg5NSIgY2xhc3M9ImF4aXMiPjwvbGluZT48bGluZSB4MT0iMTM3LjIzNjA2Nzk3NzQ5OTgiIHkxPSIxNzYuOTcyMTM1OTU0OTk5NTciIHgyPSIxMzIuNzYzOTMyMDIyNTAwMiIgeTI9IjE2OC4wMjc4NjQwNDUwMDA0MyIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjQ3LjIzNjA2Nzk3NzQ5OTgiIHkxPSIxMjEuOTcyMTM1OTU0OTk5NTciIHgyPSIyNDIuNzYzOTMyMDIyNTAwMiIgeTI9IjExMy4wMjc4NjQwNDUwMDA0MyIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNMTgwLjE2MTMwMDg5OTAwMDkzLDE0OS45MTkzNDk1NTA0OTk1MyBMMTg1LjA4MDY1MDQ0OTUwMDQ3LDE1OS43NTgwNDg2NTE0OTg2IEwxOTQuOTE5MzQ5NTUwNDk5NTMsMTU0LjgzODY5OTEwMDk5OTA3IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNODEuMjMwODM1OTc0ODA4MzcsMjcuODI3MTY1MjAwNzY5NDg1IEExNzIuMTc3MjM0MjY3NDgzOCwxNzIuMTc3MjM0MjY3NDgzOCAwIDAsMSAyMTguNDc2NzY5NDI0MjY5NDMsMzAyLjMxOTAzMjA5OTY5MTYiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjk4Ljc2OTE2NDAyNTE5MTYsMjYyLjE3MjgzNDc5OTIzMDUgQTE3Mi4xNzcyMzQyNjc0ODM4LDE3Mi4xNzcyMzQyNjc0ODM4IDAgMCwxIDE2MS41MjMyMzA1NzU3MzA1NCwtMTIuMzE5MDMyMDk5NjkxNTgzIiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iODAiIGN5PSIyMDAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMDAiIGN5PSI5MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijg3IiB5PSIxOTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIzMDciIHk9IjgzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-symmetry-axis-construction:prior:two-definition-tests",
+   "number": 3,
+   "lessonId": "g8-symmetry-axis-construction",
+   "chapter": "g8-13",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "哪兩項檢查能確定一直線是交換不同點 A、A′ 的對稱軸？\nA. 它在任意位置垂直 AA′。\nB. 它只須經中點。\nC. 它經 AA′ 中點，且垂直 AA′。\nD. 它經 A 及 A′。",
+    "en": "Which two checks certify that a line is the axis exchanging distinct A and A′?\nA. It is perpendicular to AA′ somewhere.\nB. It only passes through the midpoint.\nC. It passes through the midpoint of AA′ and is perpendicular to AA′.\nD. It passes through A and A′."
+   },
+   "answer": {
+    "zh": "C. 中點與垂直兩項均須成立。",
+    "en": "C. Both midpoint and perpendicularity are required."
+   },
+   "steps": [
+    {
+     "zh": "反射軸平分不同對應點的連線。",
+     "en": "A reflection axis bisects the segment joining distinct corresponding points."
+    },
+    {
+     "zh": "它亦垂直於該連線。",
+     "en": "It is also perpendicular to that joining segment."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "回想垂直平分線的完整定義。",
+     "en": "Recall the complete definition of perpendicular bisector."
+    },
+    {
+     "zh": "一項涉及位置，另一項涉及角度。",
+     "en": "One condition concerns position; the other concerns angle."
+    },
+    {
+     "zh": "同時要求中點及直角。",
+     "en": "Require both the midpoint and a right angle."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "同時寫出兩個條件。",
+     "en": "State both conditions together."
+    }
+   ]
+  },
+  {
+   "id": "g8-symmetry-axis-construction:prior:compass-radius",
+   "number": 4,
+   "lessonId": "g8-symmetry-axis-construction",
+   "chapter": "g8-13",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "要使以 A、B 為圓心的同半徑圓有兩個不同交點，半徑應與 AB 的一半有甚麼關係？\nA. 必須等於 AB 的一半。\nB. 必須小於 AB 的一半。\nC. 必須是零。\nD. 必須大於 AB 的一半。",
+    "en": "To obtain two distinct intersections of equal-radius circles centred at A and B, how should the radius compare with half AB?\nA. It must equal half AB.\nB. It must be smaller than half AB.\nC. It must be zero.\nD. It must be greater than half AB."
+   },
+   "answer": {
+    "zh": "D. 大於 AB 的一半；等於一半只得一個相切點。",
+    "en": "D. Greater than half AB; equality gives only one touching point."
+   },
+   "steps": [
+    {
+     "zh": "同半徑為 r 時，兩交點要求 AB<2r。",
+     "en": "With equal radii r, two intersections require AB<2r."
+    },
+    {
+     "zh": "所以 r>AB/2；等號時兩圓在中點相切。",
+     "en": "Hence r>AB/2. At equality the circles touch at the midpoint."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "想像兩圓剛好相切的情況。",
+     "en": "Imagine two circles that are just touching."
+    },
+    {
+     "zh": "相切只有一點，並非兩點。",
+     "en": "Just touching supplies one point, not two."
+    },
+    {
+     "zh": "把圓規張開至大於兩端距離的一半。",
+     "en": "Open the compass beyond half the endpoint separation."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用嚴格大於，並解釋等號為何不足夠。",
+     "en": "Use a strict greater-than condition and explain why equality is insufficient."
+    }
+   ]
+  },
+  {
+   "id": "g8-symmetry-axis-construction:independent:horizontal-offset",
+   "number": 5,
+   "lessonId": "g8-symmetry-axis-construction",
+   "chapter": "g8-13",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "E、F 是對應點。用尺規作出完整對稱軸。",
+    "en": "E and F are corresponding points. Construct their full symmetry axis with ruler and compass."
+   },
+   "answer": {
+    "zh": "經 EF 中點、垂直 EF 的完整直線；以兩組同半徑弧的交點作出。",
+    "en": "The full line through the midpoint of EF, perpendicular to EF. Construct it with two equal-radius arc intersections."
+   },
+   "steps": [
+    {
+     "zh": "選同一圓規半徑，大於圖上 EF 長的一半。",
+     "en": "Choose one compass radius greater than half the drawn segment EF."
+    },
+    {
+     "zh": "分別以 E、F 為圓心，在兩側畫弧，得兩個不同交點 X、Y。",
+     "en": "With centres E and F, draw arcs on both sides to obtain two distinct intersections X and Y."
+    },
+    {
+     "zh": "畫完整直線 XY，即 EF 的垂直平分線。",
+     "en": "Draw the full line XY. It is the perpendicular bisector of EF."
+    },
+    {
+     "zh": "標出線段中點與直角，再核對反射能交換兩端點。",
+     "en": "Mark the segment midpoint and the right angle, then check that the two endpoints exchange under reflection."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "一對不同對應點的對稱軸，是其垂直平分線。",
+     "en": "The symmetry axis of a pair of distinct corresponding points is their perpendicular bisector."
+    },
+    {
+     "zh": "兩端用相同圓規半徑，且須足夠大以取得兩個交點。",
+     "en": "Use the same compass radius from both endpoints, large enough for two arc intersections."
+    },
+    {
+     "zh": "連接兩個弧交點，而非原來兩端點。",
+     "en": "Join the two arc intersections, not the original endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "保留同半徑弧及兩個不同交點。",
+     "en": "Show equal-radius arcs with two distinct intersections."
+    },
+    {
+     "zh": "畫出經中點且垂直線段的完整直線。",
+     "en": "Draw a full line through the midpoint and perpendicular to the segment."
+    },
+    {
+     "zh": "保留作圖痕跡並核對對應端點。",
+     "en": "Retain construction traces and check the corresponding endpoints."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjE0NSIgeDI9IjMwMCIgeTI9IjE0NSI+PC9saW5lPjxjaXJjbGUgY3g9IjgwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iODciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5FPC90ZXh0Pjx0ZXh0IHg9IjMwNyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMTQ1IiB4Mj0iMzAwIiB5Mj0iMTQ1Ij48L2xpbmU+PGNpcmNsZSBjeD0iODAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMDAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI4NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iMzA3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RjwvdGV4dD48L3N2Zz4="
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjE0NSIgeDI9IjMwMCIgeTI9IjE0NSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIyMCIgeDI9IjE5MCIgeTI9IjI3MCIgY2xhc3M9ImF4aXMiPjwvbGluZT48bGluZSB4MT0iMTM1IiB5MT0iMTUwIiB4Mj0iMTM1IiB5Mj0iMTQwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIyNDUiIHkxPSIxNTAiIHgyPSIyNDUiIHkyPSIxNDAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTE3OSwxNDUgTDE3OSwxNTYgTDE5MCwxNTYiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNDkuODUzODAyNjk5NTM4OSw3Ljc1NDA2NjU1MDUzODkzNyBBMTU0LDE1NCAwIDAsMSAxNDkuODUzODAyNjk5NTM4OSwyODIuMjQ1OTMzNDQ5NDYxMDYiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjMwLjE0NjE5NzMwMDQ2MTEsMjgyLjI0NTkzMzQ0OTQ2MTA2IEExNTQsMTU0IDAgMCwxIDIzMC4xNDYxOTczMDA0NjEsNy43NTQwNjY1NTA1Mzg5OTQiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI4MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijg3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RTwvdGV4dD48dGV4dCB4PSIzMDciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5GPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMTQ1IiB4Mj0iMzAwIiB5Mj0iMTQ1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjIwIiB4Mj0iMTkwIiB5Mj0iMjcwIiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxMzUiIHkxPSIxNTAiIHgyPSIxMzUiIHkyPSIxNDAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjI0NSIgeTE9IjE1MCIgeDI9IjI0NSIgeTI9IjE0MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNMTc5LDE0NSBMMTc5LDE1NiBMMTkwLDE1NiIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE0OS44NTM4MDI2OTk1Mzg5LDcuNzU0MDY2NTUwNTM4OTM3IEExNTQsMTU0IDAgMCwxIDE0OS44NTM4MDI2OTk1Mzg5LDI4Mi4yNDU5MzM0NDk0NjEwNiIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yMzAuMTQ2MTk3MzAwNDYxMSwyODIuMjQ1OTMzNDQ5NDYxMDYgQTE1NCwxNTQgMCAwLDEgMjMwLjE0NjE5NzMwMDQ2MSw3Ljc1NDA2NjU1MDUzODk5NCIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjgwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iODciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5FPC90ZXh0Pjx0ZXh0IHg9IjMwNyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-symmetry-axis-construction:independent:vertical-pair",
+   "number": 6,
+   "lessonId": "g8-symmetry-axis-construction",
+   "chapter": "g8-13",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "垂直線段上的 G、H 是對應點。作出其對稱軸，並標出直角。",
+    "en": "G and H are corresponding points on the vertical segment. Construct their symmetry axis and mark the right angle."
+   },
+   "answer": {
+    "zh": "經 GH 中點、垂直 GH 的完整直線；以兩組同半徑弧的交點作出。",
+    "en": "The full line through the midpoint of GH, perpendicular to GH. Construct it with two equal-radius arc intersections."
+   },
+   "steps": [
+    {
+     "zh": "選同一圓規半徑，大於圖上 GH 長的一半。",
+     "en": "Choose one compass radius greater than half the drawn segment GH."
+    },
+    {
+     "zh": "分別以 G、H 為圓心，在兩側畫弧，得兩個不同交點 X、Y。",
+     "en": "With centres G and H, draw arcs on both sides to obtain two distinct intersections X and Y."
+    },
+    {
+     "zh": "畫完整直線 XY，即 GH 的垂直平分線。",
+     "en": "Draw the full line XY. It is the perpendicular bisector of GH."
+    },
+    {
+     "zh": "標出線段中點與直角，再核對反射能交換兩端點。",
+     "en": "Mark the segment midpoint and the right angle, then check that the two endpoints exchange under reflection."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "一對不同對應點的對稱軸，是其垂直平分線。",
+     "en": "The symmetry axis of a pair of distinct corresponding points is their perpendicular bisector."
+    },
+    {
+     "zh": "兩端用相同圓規半徑，且須足夠大以取得兩個交點。",
+     "en": "Use the same compass radius from both endpoints, large enough for two arc intersections."
+    },
+    {
+     "zh": "連接兩個弧交點，而非原來兩端點。",
+     "en": "Join the two arc intersections, not the original endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "保留同半徑弧及兩個不同交點。",
+     "en": "Show equal-radius arcs with two distinct intersections."
+    },
+    {
+     "zh": "畫出經中點且垂直線段的完整直線。",
+     "en": "Draw a full line through the midpoint and perpendicular to the segment."
+    },
+    {
+     "zh": "保留作圖痕跡並核對對應端點。",
+     "en": "Retain construction traces and check the corresponding endpoints."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSIxOTAiIHkxPSIyMjAiIHgyPSIxOTAiIHkyPSI3MCI+PC9saW5lPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjIyMCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjcwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTk3IiB5PSIyMTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RzwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjYzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkg8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjE5MCIgeTE9IjIyMCIgeDI9IjE5MCIgeTI9IjcwIj48L2xpbmU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMjIwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iNzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxOTciIHk9IjIxMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5HPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iNjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+SDwvdGV4dD48L3N2Zz4="
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSIxOTAiIHkxPSIyMjAiIHgyPSIxOTAiIHkyPSI3MCI+PC9saW5lPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMxNSIgeTI9IjE0NSIgY2xhc3M9ImF4aXMiPjwvbGluZT48bGluZSB4MT0iMTk1IiB5MT0iMTgyLjUiIHgyPSIxODUiIHkyPSIxODIuNSIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMTk1IiB5MT0iMTA3LjUiIHgyPSIxODUiIHkyPSIxMDcuNSIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNMTkwLDE1NiBMMjAxLDE1NiBMMjAxLDE0NSIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTk2LjQyMzIyNzE5MzU0OTMsMTcyLjM3MjQwNzI1MDMxNDM4IEExMDUsMTA1IDAgMCwxIDI4My41NzY3NzI4MDY0NTA3LDE3Mi4zNzI0MDcyNTAzMTQzOCIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yODMuNTc2NzcyODA2NDUwNywxMTcuNjI3NTkyNzQ5Njg1NjIgQTEwNSwxMDUgMCAwLDEgOTYuNDIzMjI3MTkzNTQ5MywxMTcuNjI3NTkyNzQ5Njg1NjIiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSIxOTAiIGN5PSIyMjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSI3MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjE5NyIgeT0iMjEzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkc8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSI2MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5IPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjE5MCIgeTE9IjIyMCIgeDI9IjE5MCIgeTI9IjcwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzE1IiB5Mj0iMTQ1IiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxOTUiIHkxPSIxODIuNSIgeDI9IjE4NSIgeTI9IjE4Mi41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxOTUiIHkxPSIxMDcuNSIgeDI9IjE4NSIgeTI9IjEwNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xOTAsMTU2IEwyMDEsMTU2IEwyMDEsMTQ1IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTYuNDIzMjI3MTkzNTQ5MywxNzIuMzcyNDA3MjUwMzE0MzggQTEwNSwxMDUgMCAwLDEgMjgzLjU3Njc3MjgwNjQ1MDcsMTcyLjM3MjQwNzI1MDMxNDM4IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTI4My41NzY3NzI4MDY0NTA3LDExNy42Mjc1OTI3NDk2ODU2MiBBMTA1LDEwNSAwIDAsMSA5Ni40MjMyMjcxOTM1NDkzLDExNy42Mjc1OTI3NDk2ODU2MiIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjIyMCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjcwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTk3IiB5PSIyMTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RzwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjYzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkg8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-symmetry-axis-construction:independent:two-consistent-pairs",
+   "number": 7,
+   "lessonId": "g8-symmetry-axis-construction",
+   "chapter": "g8-13",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "A 對應 A′，B 對應 B′。作一條能交換兩對點的直線，並說明如何用第二對點核對第一步作圖。",
+    "en": "A corresponds to A′ and B corresponds to B′. Construct one line that exchanges both pairs, and show how the second pair checks your first construction."
+   },
+   "answer": {
+    "zh": "AA′ 與 BB′ 的共同垂直平分線；分別作出的兩條垂直平分線重合。",
+    "en": "The common perpendicular bisector of AA′ and BB′. The two constructed perpendicular bisectors coincide."
+   },
+   "steps": [
+    {
+     "zh": "用同半徑弧作 AA′ 的垂直平分線。",
+     "en": "Construct the perpendicular bisector of AA′ with equal-radius arcs."
+    },
+    {
+     "zh": "檢查該線亦經 BB′ 中點並垂直 BB′。",
+     "en": "Check that the line also passes through the midpoint of BB′ and is perpendicular to BB′."
+    },
+    {
+     "zh": "亦可另作第二條垂直平分線，兩線重合。",
+     "en": "Alternatively construct the second perpendicular bisector; it coincides with the first."
+    },
+    {
+     "zh": "延伸這條共同直線，不重複計算。",
+     "en": "Extend this one common line; do not count it twice."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先用一對不同對應點。",
+     "en": "Start with one distinct corresponding pair."
+    },
+    {
+     "zh": "同一條線須對兩對點均符合中點及直角檢查。",
+     "en": "One line must satisfy the midpoint and right-angle checks for both pairs."
+    },
+    {
+     "zh": "第二對的垂直平分線應與第一條重合。",
+     "en": "The second pair’s perpendicular bisector should coincide with the first."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "作出有效軸，並明確核對另一對點。",
+     "en": "Construct a valid axis and explicitly verify the other pair."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjE4MS42NjY2NjY2NjY2NjY2NiIgeDI9IjMwMCIgeTI9IjE4MS42NjY2NjY2NjY2NjY2NiIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxsaW5lIHgxPSIxMTYuNjY2NjY2NjY2NjY2NjciIHkxPSIxMDguMzMzMzMzMzMzMzMzMzQiIHgyPSIyNjMuMzMzMzMzMzMzMzMzMyIgeTI9IjEwOC4zMzMzMzMzMzMzMzMzNCIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxjaXJjbGUgY3g9IjgwIiBjeT0iMTgxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTgxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTE2LjY2NjY2NjY2NjY2NjY3IiBjeT0iMTA4LjMzMzMzMzMzMzMzMzM0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjYzLjMzMzMzMzMzMzMzMzMiIGN5PSIxMDguMzMzMzMzMzMzMzMzMzQiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI4NyIgeT0iMTc0LjY2NjY2NjY2NjY2NjY2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMzA3IiB5PSIxNzQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QeKAsjwvdGV4dD48dGV4dCB4PSIxMjMuNjY2NjY2NjY2NjY2NjciIHk9IjEwMS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjI3MC4zMzMzMzMzMzMzMzMzIiB5PSIxMDEuMzMzMzMzMzMzMzMzMzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QuKAsjwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMTgxLjY2NjY2NjY2NjY2NjY2IiB4Mj0iMzAwIiB5Mj0iMTgxLjY2NjY2NjY2NjY2NjY2IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjExNi42NjY2NjY2NjY2NjY2NyIgeTE9IjEwOC4zMzMzMzMzMzMzMzMzNCIgeDI9IjI2My4zMzMzMzMzMzMzMzMzIiB5Mj0iMTA4LjMzMzMzMzMzMzMzMzM0IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGNpcmNsZSBjeD0iODAiIGN5PSIxODEuNjY2NjY2NjY2NjY2NjYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMDAiIGN5PSIxODEuNjY2NjY2NjY2NjY2NjYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMTYuNjY2NjY2NjY2NjY2NjciIGN5PSIxMDguMzMzMzMzMzMzMzMzMzQiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNjMuMzMzMzMzMzMzMzMzMyIgY3k9IjEwOC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijg3IiB5PSIxNzQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMDciIHk9IjE3NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5B4oCyPC90ZXh0Pjx0ZXh0IHg9IjEyMy42NjY2NjY2NjY2NjY2NyIgeT0iMTAxLjMzMzMzMzMzMzMzMzM0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMjcwLjMzMzMzMzMzMzMzMzMiIHk9IjEwMS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5C4oCyPC90ZXh0Pjwvc3ZnPg=="
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjE4MS42NjY2NjY2NjY2NjY2NiIgeDI9IjMwMCIgeTI9IjE4MS42NjY2NjY2NjY2NjY2NiIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxsaW5lIHgxPSIxMTYuNjY2NjY2NjY2NjY2NjciIHkxPSIxMDguMzMzMzMzMzMzMzMzMzQiIHgyPSIyNjMuMzMzMzMzMzMzMzMzMyIgeTI9IjEwOC4zMzMzMzMzMzMzMzMzNCIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSI1Ni42NjY2NjY2NjY2NjY2NiIgeDI9IjE5MCIgeTI9IjMwNi42NjY2NjY2NjY2NjY2MyIgY2xhc3M9ImF4aXMiPjwvbGluZT48bGluZSB4MT0iMTM1IiB5MT0iMTg2LjY2NjY2NjY2NjY2NjY2IiB4Mj0iMTM1IiB5Mj0iMTc2LjY2NjY2NjY2NjY2NjY2IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIyNDUiIHkxPSIxODYuNjY2NjY2NjY2NjY2NjYiIHgyPSIyNDUiIHkyPSIxNzYuNjY2NjY2NjY2NjY2NjYiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTE3OSwxODEuNjY2NjY2NjY2NjY2NjYgTDE3OSwxOTIuNjY2NjY2NjY2NjY2NjYgTDE5MCwxOTIuNjY2NjY2NjY2NjY2NjYiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNDkuODUzODAyNjk5NTM4OSw0NC40MjA3MzMyMTcyMDU1OTQgQTE1NCwxNTQgMCAwLDEgMTQ5Ljg1MzgwMjY5OTUzODksMzE4LjkxMjYwMDExNjEyNzciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjMwLjE0NjE5NzMwMDQ2MTEsMzE4LjkxMjYwMDExNjEyNzcgQTE1NCwxNTQgMCAwLDEgMjMwLjE0NjE5NzMwMDQ2MSw0NC40MjA3MzMyMTcyMDU2NSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjgwIiBjeT0iMTgxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTgxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTE2LjY2NjY2NjY2NjY2NjY3IiBjeT0iMTA4LjMzMzMzMzMzMzMzMzM0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjYzLjMzMzMzMzMzMzMzMzMiIGN5PSIxMDguMzMzMzMzMzMzMzMzMzQiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI4NyIgeT0iMTc0LjY2NjY2NjY2NjY2NjY2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMzA3IiB5PSIxNzQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QeKAsjwvdGV4dD48dGV4dCB4PSIxMjMuNjY2NjY2NjY2NjY2NjciIHk9IjEwMS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjI3MC4zMzMzMzMzMzMzMzMzIiB5PSIxMDEuMzMzMzMzMzMzMzMzMzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QuKAsjwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMTgxLjY2NjY2NjY2NjY2NjY2IiB4Mj0iMzAwIiB5Mj0iMTgxLjY2NjY2NjY2NjY2NjY2IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjExNi42NjY2NjY2NjY2NjY2NyIgeTE9IjEwOC4zMzMzMzMzMzMzMzMzNCIgeDI9IjI2My4zMzMzMzMzMzMzMzMzIiB5Mj0iMTA4LjMzMzMzMzMzMzMzMzM0IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU2LjY2NjY2NjY2NjY2NjY2IiB4Mj0iMTkwIiB5Mj0iMzA2LjY2NjY2NjY2NjY2NjYzIiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxMzUiIHkxPSIxODYuNjY2NjY2NjY2NjY2NjYiIHgyPSIxMzUiIHkyPSIxNzYuNjY2NjY2NjY2NjY2NjYiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjI0NSIgeTE9IjE4Ni42NjY2NjY2NjY2NjY2NiIgeDI9IjI0NSIgeTI9IjE3Ni42NjY2NjY2NjY2NjY2NiIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNMTc5LDE4MS42NjY2NjY2NjY2NjY2NiBMMTc5LDE5Mi42NjY2NjY2NjY2NjY2NiBMMTkwLDE5Mi42NjY2NjY2NjY2NjY2NiIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE0OS44NTM4MDI2OTk1Mzg5LDQ0LjQyMDczMzIxNzIwNTU5NCBBMTU0LDE1NCAwIDAsMSAxNDkuODUzODAyNjk5NTM4OSwzMTguOTEyNjAwMTE2MTI3NyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yMzAuMTQ2MTk3MzAwNDYxMSwzMTguOTEyNjAwMTE2MTI3NyBBMTU0LDE1NCAwIDAsMSAyMzAuMTQ2MTk3MzAwNDYxLDQ0LjQyMDczMzIxNzIwNTY1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iODAiIGN5PSIxODEuNjY2NjY2NjY2NjY2NjYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMDAiIGN5PSIxODEuNjY2NjY2NjY2NjY2NjYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMTYuNjY2NjY2NjY2NjY2NjciIGN5PSIxMDguMzMzMzMzMzMzMzMzMzQiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNjMuMzMzMzMzMzMzMzMzMyIgY3k9IjEwOC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijg3IiB5PSIxNzQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMDciIHk9IjE3NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5B4oCyPC90ZXh0Pjx0ZXh0IHg9IjEyMy42NjY2NjY2NjY2NjY2NyIgeT0iMTAxLjMzMzMzMzMzMzMzMzM0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMjcwLjMzMzMzMzMzMzMzMzMiIHk9IjEwMS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5C4oCyPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-symmetry-axis-construction:independent:isosceles-axis",
+   "number": 8,
+   "lessonId": "g8-symmetry-axis-construction",
+   "chapter": "g8-13",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "非等邊的等腰三角形中，AB=AC。用尺規作其對稱軸，並說明所作直線為何經過 A。",
+    "en": "In the non-equilateral isosceles triangle, AB=AC. Use ruler and compass to construct the symmetry axis. Explain why the line you construct passes through A."
+   },
+   "answer": {
+    "zh": "作 BC 的垂直平分線；因 AB=AC，由逆命題得 A 在該線上，它是三角形唯一的對稱軸。",
+    "en": "Construct the perpendicular bisector of BC. Since AB=AC, the converse puts A on that line; it is the triangle’s only axis."
+   },
+   "steps": [
+    {
+     "zh": "由 B、C 作同半徑弧，作出 BC 的垂直平分線。",
+     "en": "Use equal-radius arcs from B and C to construct the perpendicular bisector of BC."
+    },
+    {
+     "zh": "AB=AC 表示 A 到 B、C 等距，所以 A 在所作直線上。",
+     "en": "AB=AC means A is equidistant from B and C, so A lies on the constructed line."
+    },
+    {
+     "zh": "反射固定 A 並交換 B、C，整個三角形重合。",
+     "en": "Reflection fixes A and exchanges B and C; the entire triangle matches."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "哪兩個頂點須由該軸交換？",
+     "en": "Which two vertices must exchange under the axis?"
+    },
+    {
+     "zh": "作底邊 BC 的垂直平分線。",
+     "en": "Construct the perpendicular bisector of the base BC."
+    },
+    {
+     "zh": "用 AB=AC 及垂直平分線逆命題說明 A 的位置。",
+     "en": "Use AB=AC and the perpendicular-bisector converse to locate A."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "保留作底邊垂直平分線的圓規痕跡。",
+     "en": "Retain compass traces for the base perpendicular bisector."
+    },
+    {
+     "zh": "以端點等距說明軸經過 A。",
+     "en": "Use equal endpoint distances to justify that the axis passes through A."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMTkwLDM1IDc1LDI0NSAzMDUsMjQ1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI3NSIgY3k9IjI0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMwNSIgY3k9IjI0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjE5NyIgeT0iMjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSI4MiIgeT0iMjM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzEyIiB5PSIyMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIxOTAsMzUgNzUsMjQ1IDMwNSwyNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48Y2lyY2xlIGN4PSIxOTAiIGN5PSIzNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9Ijc1IiBjeT0iMjQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzA1IiBjeT0iMjQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTk3IiB5PSIyOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjgyIiB5PSIyMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIzMTIiIHk9IjIzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjwvc3ZnPg=="
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMTkwLDM1IDc1LDI0NSAzMDUsMjQ1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjE5MCIgeTE9IjIwIiB4Mj0iMTkwIiB5Mj0iMjYwIiBjbGFzcz0iYXhpcyI+PC9saW5lPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjM1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNzUiIGN5PSIyNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMDUiIGN5PSIyNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxOTciIHk9IjI4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iODIiIHk9IjIzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMxMiIgeT0iMjM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIxOTAsMzUgNzUsMjQ1IDMwNSwyNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTkwIiB5MT0iMjAiIHgyPSIxOTAiIHkyPSIyNjAiIGNsYXNzPSJheGlzIj48L2xpbmU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI3NSIgY3k9IjI0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMwNSIgY3k9IjI0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjE5NyIgeT0iMjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSI4MiIgeT0iMjM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzEyIiB5PSIyMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-symmetry-axis-construction:exit:joining-is-not-axis",
+   "number": 9,
+   "lessonId": "g8-symmetry-axis-construction",
+   "chapter": "g8-13",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "同學連接不同對應點 A、A′，並把連線標成「對稱軸」。說明錯誤，並指出應作哪條線。",
+    "en": "A pupil joins distinct corresponding points A and A′ and labels the joining line “axis”. Explain the error and state the line that should be constructed."
+   },
+   "answer": {
+    "zh": "該連線會固定 A、A′，而非交換兩點；應作其垂直平分線。",
+    "en": "The joining line would fix A and A′ instead of exchanging them. Construct its perpendicular bisector."
+   },
+   "steps": [
+    {
+     "zh": "反射軸上的每一點保持不動。",
+     "en": "Every point on a reflection axis remains fixed."
+    },
+    {
+     "zh": "A、A′ 是要交換的不同點，故其連線不能是軸。",
+     "en": "A and A′ are distinct points to be exchanged, so their joining line cannot be the axis."
+    },
+    {
+     "zh": "正確直線經兩點連線中點，並與它成直角。",
+     "en": "The correct line passes through their midpoint at a right angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "問反射會怎樣處理軸上點。",
+     "en": "Ask what reflection does to a point on the axis."
+    },
+    {
+     "zh": "A、A′ 要交換，並非同時固定。",
+     "en": "A and A′ must exchange, not both stay fixed."
+    },
+    {
+     "zh": "應用 AA′ 的垂直平分線。",
+     "en": "Use the perpendicular bisector of AA′."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明固定點的錯誤，並指出垂直平分線。",
+     "en": "Explain the fixed-point error and name the perpendicular bisector."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjE0NSIgeDI9IjMwMCIgeTI9IjE0NSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxjaXJjbGUgY3g9IjgwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iODciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMwNyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkHigLI8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMTQ1IiB4Mj0iMzAwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGNpcmNsZSBjeD0iODAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMDAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI4NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMzA3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QeKAsjwvdGV4dD48L3N2Zz4="
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjE0NSIgeDI9IjMwMCIgeTI9IjE0NSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIyMCIgeDI9IjE5MCIgeTI9IjI3MCIgY2xhc3M9ImF4aXMiPjwvbGluZT48bGluZSB4MT0iMTM1IiB5MT0iMTUwIiB4Mj0iMTM1IiB5Mj0iMTQwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIyNDUiIHkxPSIxNTAiIHgyPSIyNDUiIHkyPSIxNDAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTE3OSwxNDUgTDE3OSwxNTYgTDE5MCwxNTYiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNDkuODUzODAyNjk5NTM4OSw3Ljc1NDA2NjU1MDUzODkzNyBBMTU0LDE1NCAwIDAsMSAxNDkuODUzODAyNjk5NTM4OSwyODIuMjQ1OTMzNDQ5NDYxMDYiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjMwLjE0NjE5NzMwMDQ2MTEsMjgyLjI0NTkzMzQ0OTQ2MTA2IEExNTQsMTU0IDAgMCwxIDIzMC4xNDYxOTczMDA0NjEsNy43NTQwNjY1NTA1Mzg5OTQiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI4MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijg3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMDciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5B4oCyPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMTQ1IiB4Mj0iMzAwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjIwIiB4Mj0iMTkwIiB5Mj0iMjcwIiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxMzUiIHkxPSIxNTAiIHgyPSIxMzUiIHkyPSIxNDAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjI0NSIgeTE9IjE1MCIgeDI9IjI0NSIgeTI9IjE0MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNMTc5LDE0NSBMMTc5LDE1NiBMMTkwLDE1NiIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE0OS44NTM4MDI2OTk1Mzg5LDcuNzU0MDY2NTUwNTM4OTM3IEExNTQsMTU0IDAgMCwxIDE0OS44NTM4MDI2OTk1Mzg5LDI4Mi4yNDU5MzM0NDk0NjEwNiIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yMzAuMTQ2MTk3MzAwNDYxMSwyODIuMjQ1OTMzNDQ5NDYxMDYgQTE1NCwxNTQgMCAwLDEgMjMwLjE0NjE5NzMwMDQ2MSw3Ljc1NDA2NjU1MDUzODk5NCIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjgwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iODciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMwNyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkHigLI8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-symmetry-axis-construction:exit:quick-axis-check",
+   "number": 10,
+   "lessonId": "g8-symmetry-axis-construction",
+   "chapter": "g8-13",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "J、J′ 是一對對應點。畫完整對稱軸，並標出中點及直角兩項檢查；保留使用過的圓規痕跡。",
+    "en": "J and J′ are a corresponding pair. Draw their full axis, and mark both the midpoint and right-angle checks. Keep any compass traces used."
+   },
+   "answer": {
+    "zh": "經 JJ′ 中點、垂直 JJ′ 並向兩端延伸的直線。",
+    "en": "The line through the midpoint of JJ′ perpendicular to JJ′, extended in both directions."
+   },
+   "steps": [
+    {
+     "zh": "以同半徑弧作出或核對 JJ′ 的中點。",
+     "en": "Construct or verify the midpoint of JJ′ with equal-radius arcs."
+    },
+    {
+     "zh": "通過兩弧交點的直線垂直 JJ′。",
+     "en": "The line through the two arc intersections is perpendicular to JJ′."
+    },
+    {
+     "zh": "延伸直線，並標示兩項必要檢查。",
+     "en": "Extend the line and mark both required checks."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用與例題相同的作法。",
+     "en": "Use the same construction as in the worked example."
+    },
+    {
+     "zh": "對稱軸需要中點及直角兩項條件。",
+     "en": "An axis needs both the midpoint and a right angle."
+    },
+    {
+     "zh": "連接同半徑弧交點並延伸直線。",
+     "en": "Join the equal-radius arc intersections and extend the line."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "畫完整垂直平分線，並有中點及直角依據。",
+     "en": "Show a full perpendicular bisector with midpoint and right-angle evidence."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjE0NSIgeDI9IjMwMCIgeTI9IjE0NSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxjaXJjbGUgY3g9IjgwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iODciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5KPC90ZXh0Pjx0ZXh0IHg9IjMwNyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkrigLI8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMTQ1IiB4Mj0iMzAwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGNpcmNsZSBjeD0iODAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMDAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI4NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPko8L3RleHQ+PHRleHQgeD0iMzA3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+SuKAsjwvdGV4dD48L3N2Zz4="
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjE0NSIgeDI9IjMwMCIgeTI9IjE0NSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIyMCIgeDI9IjE5MCIgeTI9IjI3MCIgY2xhc3M9ImF4aXMiPjwvbGluZT48bGluZSB4MT0iMTM1IiB5MT0iMTUwIiB4Mj0iMTM1IiB5Mj0iMTQwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIyNDUiIHkxPSIxNTAiIHgyPSIyNDUiIHkyPSIxNDAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTE3OSwxNDUgTDE3OSwxNTYgTDE5MCwxNTYiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNDkuODUzODAyNjk5NTM4OSw3Ljc1NDA2NjU1MDUzODkzNyBBMTU0LDE1NCAwIDAsMSAxNDkuODUzODAyNjk5NTM4OSwyODIuMjQ1OTMzNDQ5NDYxMDYiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjMwLjE0NjE5NzMwMDQ2MTEsMjgyLjI0NTkzMzQ0OTQ2MTA2IEExNTQsMTU0IDAgMCwxIDIzMC4xNDYxOTczMDA0NjEsNy43NTQwNjY1NTA1Mzg5OTQiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI4MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijg3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+SjwvdGV4dD48dGV4dCB4PSIzMDciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5K4oCyPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMTQ1IiB4Mj0iMzAwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjIwIiB4Mj0iMTkwIiB5Mj0iMjcwIiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxMzUiIHkxPSIxNTAiIHgyPSIxMzUiIHkyPSIxNDAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjI0NSIgeTE9IjE1MCIgeDI9IjI0NSIgeTI9IjE0MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNMTc5LDE0NSBMMTc5LDE1NiBMMTkwLDE1NiIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE0OS44NTM4MDI2OTk1Mzg5LDcuNzU0MDY2NTUwNTM4OTM3IEExNTQsMTU0IDAgMCwxIDE0OS44NTM4MDI2OTk1Mzg5LDI4Mi4yNDU5MzM0NDk0NjEwNiIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yMzAuMTQ2MTk3MzAwNDYxMSwyODIuMjQ1OTMzNDQ5NDYxMDYgQTE1NCwxNTQgMCAwLDEgMjMwLjE0NjE5NzMwMDQ2MSw3Ljc1NDA2NjU1MDUzODk5NCIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjgwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iODciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5KPC90ZXh0Pjx0ZXh0IHg9IjMwNyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkrigLI8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-symmetry-axis-construction:supplement:second-slanted-pair",
+   "number": 11,
+   "lessonId": "g8-symmetry-axis-construction",
+   "chapter": "g8-13",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "K、L 是斜線段上的對應點。不量角，用尺規作對稱軸。",
+    "en": "K and L are corresponding points on a slanted segment. Construct the axis without measuring its angle."
+   },
+   "answer": {
+    "zh": "經 KL 中點、垂直 KL 的完整直線；以兩組同半徑弧的交點作出。",
+    "en": "The full line through the midpoint of KL, perpendicular to KL. Construct it with two equal-radius arc intersections."
+   },
+   "steps": [
+    {
+     "zh": "選同一圓規半徑，大於圖上 KL 長的一半。",
+     "en": "Choose one compass radius greater than half the drawn segment KL."
+    },
+    {
+     "zh": "分別以 K、L 為圓心，在兩側畫弧，得兩個不同交點 X、Y。",
+     "en": "With centres K and L, draw arcs on both sides to obtain two distinct intersections X and Y."
+    },
+    {
+     "zh": "畫完整直線 XY，即 KL 的垂直平分線。",
+     "en": "Draw the full line XY. It is the perpendicular bisector of KL."
+    },
+    {
+     "zh": "標出線段中點與直角，再核對反射能交換兩端點。",
+     "en": "Mark the segment midpoint and the right angle, then check that the two endpoints exchange under reflection."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "一對不同對應點的對稱軸，是其垂直平分線。",
+     "en": "The symmetry axis of a pair of distinct corresponding points is their perpendicular bisector."
+    },
+    {
+     "zh": "兩端用相同圓規半徑，且須足夠大以取得兩個交點。",
+     "en": "Use the same compass radius from both endpoints, large enough for two arc intersections."
+    },
+    {
+     "zh": "連接兩個弧交點，而非原來兩端點。",
+     "en": "Join the two arc intersections, not the original endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "保留同半徑弧及兩個不同交點。",
+     "en": "Show equal-radius arcs with two distinct intersections."
+    },
+    {
+     "zh": "畫出經中點且垂直線段的完整直線。",
+     "en": "Draw a full line through the midpoint and perpendicular to the segment."
+    },
+    {
+     "zh": "保留作圖痕跡並核對對應端點。",
+     "en": "Retain construction traces and check the corresponding endpoints."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjE4MS42NjY2NjY2NjY2NjY2NiIgeDI9IjMwMCIgeTI9IjEwOC4zMzMzMzMzMzMzMzMzNCI+PC9saW5lPjxjaXJjbGUgY3g9IjgwIiBjeT0iMTgxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTA4LjMzMzMzMzMzMzMzMzM0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iODciIHk9IjE3NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5LPC90ZXh0Pjx0ZXh0IHg9IjMwNyIgeT0iMTAxLjMzMzMzMzMzMzMzMzM0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkw8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMTgxLjY2NjY2NjY2NjY2NjY2IiB4Mj0iMzAwIiB5Mj0iMTA4LjMzMzMzMzMzMzMzMzM0Ij48L2xpbmU+PGNpcmNsZSBjeD0iODAiIGN5PSIxODEuNjY2NjY2NjY2NjY2NjYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMDAiIGN5PSIxMDguMzMzMzMzMzMzMzMzMzQiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI4NyIgeT0iMTc0LjY2NjY2NjY2NjY2NjY2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPks8L3RleHQ+PHRleHQgeD0iMzA3IiB5PSIxMDEuMzMzMzMzMzMzMzMzMzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TDwvdGV4dD48L3N2Zz4="
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjE4MS42NjY2NjY2NjY2NjY2NiIgeDI9IjMwMCIgeTI9IjEwOC4zMzMzMzMzMzMzMzMzNCI+PC9saW5lPjxsaW5lIHgxPSIxNTAuNDcxNTI5MjQ3ODk1MjYiIHkxPSIyNi40MTQ1ODc3NDM2ODU3ODYiIHgyPSIyMjkuNTI4NDcwNzUyMTA0NzQiIHkyPSIyNjMuNTg1NDEyMjU2MzE0MiIgY2xhc3M9ImF4aXMiPjwvbGluZT48bGluZSB4MT0iMTM2LjU4MTEzODgzMDA4NDIiIHkxPSIxNjguMDc2NzQ5ODIzNTg1ODkiIHgyPSIxMzMuNDE4ODYxMTY5OTE1OCIgeTI9IjE1OC41ODk5MTY4NDMwODA3NCIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjQ2LjU4MTEzODgzMDA4NDIiIHkxPSIxMzEuNDEwMDgzMTU2OTE5MjMiIHgyPSIyNDMuNDE4ODYxMTY5OTE1OCIgeTI9IjEyMS45MjMyNTAxNzY0MTQxIiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNzkuNTY0NDgzNzIxNDQ0MzYsMTQ4LjQ3ODUwNTQyNjE4NTIyIEwxODMuMDQyOTg5MTQ3NjI5NTgsMTU4LjkxNDAyMTcwNDc0MDkgTDE5My40Nzg1MDU0MjYxODUyMiwxNTUuNDM1NTE2Mjc4NTU1NjciIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xMDQuMTA1MTU4MjE2Mzg1MjMsMjEuMTM2MTMyMzE3MzU5MzQgQTE2Mi4zMzAyNTMyMjE5NzY4LDE2Mi4zMzAyNTMyMjE5NzY4IDAgMCwxIDE5NS42MDI0NDcxODI2OTI1NywyOTUuNjI3OTk5MjE2MjgxNCIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yNzUuODk0ODQxNzgzNjE0NzcsMjY4Ljg2Mzg2NzY4MjY0MDY2IEExNjIuMzMwMjUzMjIxOTc2OCwxNjIuMzMwMjUzMjIxOTc2OCAwIDAsMSAxODQuMzk3NTUyODE3MzA3NDMsLTUuNjI3OTk5MjE2MjgxMzgxIiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iODAiIGN5PSIxODEuNjY2NjY2NjY2NjY2NjYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMDAiIGN5PSIxMDguMzMzMzMzMzMzMzMzMzQiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI4NyIgeT0iMTc0LjY2NjY2NjY2NjY2NjY2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPks8L3RleHQ+PHRleHQgeD0iMzA3IiB5PSIxMDEuMzMzMzMzMzMzMzMzMzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TDwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMTgxLjY2NjY2NjY2NjY2NjY2IiB4Mj0iMzAwIiB5Mj0iMTA4LjMzMzMzMzMzMzMzMzM0Ij48L2xpbmU+PGxpbmUgeDE9IjE1MC40NzE1MjkyNDc4OTUyNiIgeTE9IjI2LjQxNDU4Nzc0MzY4NTc4NiIgeDI9IjIyOS41Mjg0NzA3NTIxMDQ3NCIgeTI9IjI2My41ODU0MTIyNTYzMTQyIiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxMzYuNTgxMTM4ODMwMDg0MiIgeTE9IjE2OC4wNzY3NDk4MjM1ODU4OSIgeDI9IjEzMy40MTg4NjExNjk5MTU4IiB5Mj0iMTU4LjU4OTkxNjg0MzA4MDc0IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIyNDYuNTgxMTM4ODMwMDg0MiIgeTE9IjEzMS40MTAwODMxNTY5MTkyMyIgeDI9IjI0My40MTg4NjExNjk5MTU4IiB5Mj0iMTIxLjkyMzI1MDE3NjQxNDEiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTE3OS41NjQ0ODM3MjE0NDQzNiwxNDguNDc4NTA1NDI2MTg1MjIgTDE4My4wNDI5ODkxNDc2Mjk1OCwxNTguOTE0MDIxNzA0NzQwOSBMMTkzLjQ3ODUwNTQyNjE4NTIyLDE1NS40MzU1MTYyNzg1NTU2NyIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTEwNC4xMDUxNTgyMTYzODUyMywyMS4xMzYxMzIzMTczNTkzNCBBMTYyLjMzMDI1MzIyMTk3NjgsMTYyLjMzMDI1MzIyMTk3NjggMCAwLDEgMTk1LjYwMjQ0NzE4MjY5MjU3LDI5NS42Mjc5OTkyMTYyODE0IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTI3NS44OTQ4NDE3ODM2MTQ3NywyNjguODYzODY3NjgyNjQwNjYgQTE2Mi4zMzAyNTMyMjE5NzY4LDE2Mi4zMzAyNTMyMjE5NzY4IDAgMCwxIDE4NC4zOTc1NTI4MTczMDc0MywtNS42Mjc5OTkyMTYyODEzODEiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI4MCIgY3k9IjE4MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjEwOC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijg3IiB5PSIxNzQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+SzwvdGV4dD48dGV4dCB4PSIzMDciIHk9IjEwMS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5MPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-symmetry-axis-construction:supplement:second-vertical-pair",
+   "number": 12,
+   "lessonId": "g8-symmetry-axis-construction",
+   "chapter": "g8-13",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "R、S 是對應點。兩個圓心使用同一圓規半徑，作出對稱軸。",
+    "en": "R and S are corresponding points. Construct the axis, preserving the same compass radius from both centres."
+   },
+   "answer": {
+    "zh": "經 RS 中點、垂直 RS 的完整直線；以兩組同半徑弧的交點作出。",
+    "en": "The full line through the midpoint of RS, perpendicular to RS. Construct it with two equal-radius arc intersections."
+   },
+   "steps": [
+    {
+     "zh": "選同一圓規半徑，大於圖上 RS 長的一半。",
+     "en": "Choose one compass radius greater than half the drawn segment RS."
+    },
+    {
+     "zh": "分別以 R、S 為圓心，在兩側畫弧，得兩個不同交點 X、Y。",
+     "en": "With centres R and S, draw arcs on both sides to obtain two distinct intersections X and Y."
+    },
+    {
+     "zh": "畫完整直線 XY，即 RS 的垂直平分線。",
+     "en": "Draw the full line XY. It is the perpendicular bisector of RS."
+    },
+    {
+     "zh": "標出線段中點與直角，再核對反射能交換兩端點。",
+     "en": "Mark the segment midpoint and the right angle, then check that the two endpoints exchange under reflection."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "一對不同對應點的對稱軸，是其垂直平分線。",
+     "en": "The symmetry axis of a pair of distinct corresponding points is their perpendicular bisector."
+    },
+    {
+     "zh": "兩端用相同圓規半徑，且須足夠大以取得兩個交點。",
+     "en": "Use the same compass radius from both endpoints, large enough for two arc intersections."
+    },
+    {
+     "zh": "連接兩個弧交點，而非原來兩端點。",
+     "en": "Join the two arc intersections, not the original endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "保留同半徑弧及兩個不同交點。",
+     "en": "Show equal-radius arcs with two distinct intersections."
+    },
+    {
+     "zh": "畫出經中點且垂直線段的完整直線。",
+     "en": "Draw a full line through the midpoint and perpendicular to the segment."
+    },
+    {
+     "zh": "保留作圖痕跡並核對對應端點。",
+     "en": "Retain construction traces and check the corresponding endpoints."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSIxOTAiIHkxPSIyMjAiIHgyPSIxOTAiIHkyPSI3MCI+PC9saW5lPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjIyMCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjcwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTk3IiB5PSIyMTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UjwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjYzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlM8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjE5MCIgeTE9IjIyMCIgeDI9IjE5MCIgeTI9IjcwIj48L2xpbmU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMjIwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iNzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxOTciIHk9IjIxMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5SPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iNjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UzwvdGV4dD48L3N2Zz4="
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSIxOTAiIHkxPSIyMjAiIHgyPSIxOTAiIHkyPSI3MCI+PC9saW5lPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMxNSIgeTI9IjE0NSIgY2xhc3M9ImF4aXMiPjwvbGluZT48bGluZSB4MT0iMTk1IiB5MT0iMTgyLjUiIHgyPSIxODUiIHkyPSIxODIuNSIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMTk1IiB5MT0iMTA3LjUiIHgyPSIxODUiIHkyPSIxMDcuNSIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNMTkwLDE1NiBMMjAxLDE1NiBMMjAxLDE0NSIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTk2LjQyMzIyNzE5MzU0OTMsMTcyLjM3MjQwNzI1MDMxNDM4IEExMDUsMTA1IDAgMCwxIDI4My41NzY3NzI4MDY0NTA3LDE3Mi4zNzI0MDcyNTAzMTQzOCIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yODMuNTc2NzcyODA2NDUwNywxMTcuNjI3NTkyNzQ5Njg1NjIgQTEwNSwxMDUgMCAwLDEgOTYuNDIzMjI3MTkzNTQ5MywxMTcuNjI3NTkyNzQ5Njg1NjIiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSIxOTAiIGN5PSIyMjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSI3MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjE5NyIgeT0iMjEzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSI2MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5TPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjE5MCIgeTE9IjIyMCIgeDI9IjE5MCIgeTI9IjcwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzE1IiB5Mj0iMTQ1IiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxOTUiIHkxPSIxODIuNSIgeDI9IjE4NSIgeTI9IjE4Mi41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxOTUiIHkxPSIxMDcuNSIgeDI9IjE4NSIgeTI9IjEwNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xOTAsMTU2IEwyMDEsMTU2IEwyMDEsMTQ1IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTYuNDIzMjI3MTkzNTQ5MywxNzIuMzcyNDA3MjUwMzE0MzggQTEwNSwxMDUgMCAwLDEgMjgzLjU3Njc3MjgwNjQ1MDcsMTcyLjM3MjQwNzI1MDMxNDM4IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTI4My41NzY3NzI4MDY0NTA3LDExNy42Mjc1OTI3NDk2ODU2MiBBMTA1LDEwNSAwIDAsMSA5Ni40MjMyMjcxOTM1NDkzLDExNy42Mjc1OTI3NDk2ODU2MiIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjIyMCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjcwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTk3IiB5PSIyMTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UjwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjYzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlM8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-symmetry-axis-construction:supplement:square-all-axes",
+   "number": 13,
+   "lessonId": "g8-symmetry-axis-construction",
+   "chapter": "g8-13",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "用尺規畫出正方形所有對稱軸，須包括經邊中點的軸及經頂點的軸。",
+    "en": "Use ruler and compass to draw all axes of a square. Include both side-midpoint axes and vertex axes."
+   },
+   "answer": {
+    "zh": "四條：兩條相鄰邊的垂直平分線及兩條對角線。",
+    "en": "Four lines: the perpendicular bisectors of two adjacent sides and the two diagonals."
+   },
+   "steps": [
+    {
+     "zh": "以同半徑弧作兩條相鄰邊的垂直平分線。",
+     "en": "Construct the perpendicular bisectors of two adjacent sides with equal-radius arcs."
+    },
+    {
+     "zh": "用直尺畫兩條對角線。",
+     "en": "Draw the two diagonals using the ruler."
+    },
+    {
+     "zh": "延伸四條不同直線，並核對整個正方形的反射重合。",
+     "en": "Extend the four different lines and verify the whole-square reflection test."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "想像沿候選直線摺合，檢查每個頂點，不只看直線附近的輪廓。",
+     "en": "Imagine folding along a candidate line and check every vertex, not just the outline near the line."
+    },
+    {
+     "zh": "對稱軸必須使整個圖形重合；每條不同的完整直線只計一次。",
+     "en": "A symmetry axis must map the entire figure onto itself. Count different full lines only once."
+    },
+    {
+     "zh": "兩條連接對邊中點的直線及兩條對角線。",
+     "en": "Two lines through opposite side midpoints and the two diagonals."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "列出或畫出全部有效的完整直線，沒有重複計算同一直線。",
+     "en": "List or draw all valid full lines without counting one line twice."
+    },
+    {
+     "zh": "說明摺合檢查，並排除無效候選線。",
+     "en": "Explain the fold test and exclude invalid candidates."
+    },
+    {
+     "zh": "保留垂直平分線的作圖痕跡。",
+     "en": "Retain traces for the perpendicular-bisector constructions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMTA1LDYwIDI3NSw2MCAyNzUsMjMwIDEwNSwyMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48Y2lyY2xlIGN4PSIxMDUiIGN5PSI2MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI3NSIgY3k9IjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjc1IiBjeT0iMjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTA1IiBjeT0iMjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTEyIiB5PSI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjI4MiIgeT0iNTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIyODIiIHk9IjIyMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjExMiIgeT0iMjIzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIxMDUsNjAgMjc1LDYwIDI3NSwyMzAgMTA1LDIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxjaXJjbGUgY3g9IjEwNSIgY3k9IjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjc1IiBjeT0iNjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNzUiIGN5PSIyMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMDUiIGN5PSIyMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxMTIiIHk9IjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMjgyIiB5PSI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjI4MiIgeT0iMjIzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTEyIiB5PSIyMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48L3N2Zz4="
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMTA1LDYwIDI3NSw2MCAyNzUsMjMwIDEwNSwyMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTkwIiB5MT0iMzUiIHgyPSIxOTAiIHkyPSIyNTUiIGNsYXNzPSJheGlzIj48L2xpbmU+PGxpbmUgeDE9IjgwIiB5MT0iMTQ1IiB4Mj0iMzAwIiB5Mj0iMTQ1IiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSI5MCIgeTE9IjQ1IiB4Mj0iMjkwIiB5Mj0iMjQ1IiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSI5MCIgeTE9IjI0NSIgeDI9IjI5MCIgeTI9IjQ1IiBjbGFzcz0iYXhpcyI+PC9saW5lPjxjaXJjbGUgY3g9IjEwNSIgY3k9IjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjc1IiBjeT0iNjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNzUiIGN5PSIyMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMDUiIGN5PSIyMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxMTIiIHk9IjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMjgyIiB5PSI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjI4MiIgeT0iMjIzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTEyIiB5PSIyMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIxMDUsNjAgMjc1LDYwIDI3NSwyMzAgMTA1LDIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxsaW5lIHgxPSIxOTAiIHkxPSIzNSIgeDI9IjE5MCIgeTI9IjI1NSIgY2xhc3M9ImF4aXMiPjwvbGluZT48bGluZSB4MT0iODAiIHkxPSIxNDUiIHgyPSIzMDAiIHkyPSIxNDUiIGNsYXNzPSJheGlzIj48L2xpbmU+PGxpbmUgeDE9IjkwIiB5MT0iNDUiIHgyPSIyOTAiIHkyPSIyNDUiIGNsYXNzPSJheGlzIj48L2xpbmU+PGxpbmUgeDE9IjkwIiB5MT0iMjQ1IiB4Mj0iMjkwIiB5Mj0iNDUiIGNsYXNzPSJheGlzIj48L2xpbmU+PGNpcmNsZSBjeD0iMTA1IiBjeT0iNjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNzUiIGN5PSI2MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI3NSIgY3k9IjIzMCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEwNSIgY3k9IjIzMCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjExMiIgeT0iNTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyODIiIHk9IjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMjgyIiB5PSIyMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIxMTIiIHk9IjIyMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-symmetry-axis-construction:supplement:rectangle-all-axes",
+   "number": 14,
+   "lessonId": "g8-symmetry-axis-construction",
+   "chapter": "g8-13",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "用尺規作非正方形長方形全部對稱軸，並說明為何不畫對角線作軸。",
+    "en": "Use ruler and compass to construct all axes of a non-square rectangle. Give a reason for leaving out the diagonals."
+   },
+   "answer": {
+    "zh": "兩條：兩條相鄰邊的垂直平分線；因鄰邊不等長，沿對角線摺合不成立。",
+    "en": "Two lines: the perpendicular bisectors of two adjacent sides. Diagonal folds fail because the adjacent side lengths differ."
+   },
+   "steps": [
+    {
+     "zh": "作兩條相鄰邊的垂直平分線。",
+     "en": "Construct the perpendicular bisectors of two adjacent sides."
+    },
+    {
+     "zh": "兩線經長方形中心及相應對邊中點。",
+     "en": "They pass through the rectangle centre and the opposite side midpoints."
+    },
+    {
+     "zh": "核對兩條完整軸，再以鄰邊不等長排除對角線。",
+     "en": "Check the two full axes; reject diagonal candidates using unequal adjacent sides."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "想像沿候選直線摺合，檢查每個頂點，不只看直線附近的輪廓。",
+     "en": "Imagine folding along a candidate line and check every vertex, not just the outline near the line."
+    },
+    {
+     "zh": "對稱軸必須使整個圖形重合；每條不同的完整直線只計一次。",
+     "en": "A symmetry axis must map the entire figure onto itself. Count different full lines only once."
+    },
+    {
+     "zh": "兩條經中心、連接對邊中點的直線；非正方形長方形的對角線不符合摺合要求。",
+     "en": "The two lines through the centre joining opposite side midpoints. The diagonals fail for a non-square rectangle."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "列出或畫出全部有效的完整直線，沒有重複計算同一直線。",
+     "en": "List or draw all valid full lines without counting one line twice."
+    },
+    {
+     "zh": "說明摺合檢查，並排除無效候選線。",
+     "en": "Explain the fold test and exclude invalid candidates."
+    },
+    {
+     "zh": "保留兩條中點軸的圓規作圖痕跡。",
+     "en": "Show compass traces for both midpoint axes."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iNzAsNzUgMzEwLDc1IDMxMCwyMTUgNzAsMjE1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGNpcmNsZSBjeD0iNzAiIGN5PSI3NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMCIgY3k9Ijc1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEwIiBjeT0iMjE1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNzAiIGN5PSIyMTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NyIgeT0iNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzE3IiB5PSIyMDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSI3NyIgeT0iMjA4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI3MCw3NSAzMTAsNzUgMzEwLDIxNSA3MCwyMTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48Y2lyY2xlIGN4PSI3MCIgY3k9Ijc1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEwIiBjeT0iNzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSIyMTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI3MCIgY3k9IjIxNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc3IiB5PSI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMxNyIgeT0iNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjIwOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9Ijc3IiB5PSIyMDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48L3N2Zz4="
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iNzAsNzUgMzEwLDc1IDMxMCwyMTUgNzAsMjE1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjE5MCIgeTE9IjQ1IiB4Mj0iMTkwIiB5Mj0iMjQ1IiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSI0NSIgeTE9IjE0NSIgeDI9IjMzNSIgeTI9IjE0NSIgY2xhc3M9ImF4aXMiPjwvbGluZT48Y2lyY2xlIGN4PSI3MCIgY3k9Ijc1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEwIiBjeT0iNzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSIyMTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI3MCIgY3k9IjIxNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc3IiB5PSI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMxNyIgeT0iNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjIwOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9Ijc3IiB5PSIyMDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI3MCw3NSAzMTAsNzUgMzEwLDIxNSA3MCwyMTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTkwIiB5MT0iNDUiIHgyPSIxOTAiIHkyPSIyNDUiIGNsYXNzPSJheGlzIj48L2xpbmU+PGxpbmUgeDE9IjQ1IiB5MT0iMTQ1IiB4Mj0iMzM1IiB5Mj0iMTQ1IiBjbGFzcz0iYXhpcyI+PC9saW5lPjxjaXJjbGUgY3g9IjcwIiBjeT0iNzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSI3NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjIxNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjcwIiBjeT0iMjE1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzciIHk9IjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMzE3IiB5PSI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMxNyIgeT0iMjA4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iNzciIHk9IjIwOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-symmetry-axis-construction:extension:angle-figure-axis",
+   "number": 15,
+   "lessonId": "g8-symmetry-axis-construction",
+   "chapter": "g8-13",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "OA、OB 是形成直角的兩條射線。用尺規作這個兩射線圖形的對稱軸，並說明反射如何交換兩邊。",
+    "en": "OA and OB are two rays forming a right angle. Construct the symmetry axis of this two-ray figure using ruler and compass, and explain which ray each side reflects to."
+   },
+   "answer": {
+    "zh": "經 O、沿內角平分線方向的完整直線；它交換 OA 與 OB。",
+    "en": "The full line through O along the internal angle bisector; it exchanges OA and OB."
+   },
+   "steps": [
+    {
+     "zh": "以 O 為圓心畫弧交兩射線於 C、D，得 OC=OD。",
+     "en": "Draw an arc centred at O meeting the rays at C and D, so OC=OD."
+    },
+    {
+     "zh": "分別以 C、D 為圓心，用同半徑弧得角內且不同於 O 的交點 E。",
+     "en": "Use equal-radius arcs centred at C and D to obtain an intersection E inside the angle, different from O."
+    },
+    {
+     "zh": "畫完整直線 OE；等邊作圖使它平分該角。",
+     "en": "Draw the full line OE; the equal-side construction bisects the angle."
+    },
+    {
+     "zh": "關於該線反射固定 O，並交換兩射線。",
+     "en": "Reflection in this line fixes O and exchanges the two rays."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩邊須交換，而頂點保持固定。",
+     "en": "The two sides must exchange while the vertex stays fixed."
+    },
+    {
+     "zh": "回想尺規作角平分線的方法。",
+     "en": "Recall the ruler-and-compass construction of an angle bisector."
+    },
+    {
+     "zh": "取角內 E，並把 OE 延伸成完整對稱軸。",
+     "en": "Choose E inside the angle and extend OE as a full symmetry axis."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用同半徑弧作圖並找出內角平分方向。",
+     "en": "Use equal-radius arc construction and identify the internal-bisector direction."
+    },
+    {
+     "zh": "畫完整軸並說明兩射線交換。",
+     "en": "Draw a full axis and explain the exchanged rays."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSIxMTUiIHkxPSIyMjAiIHgyPSIyNjUiIHkyPSIyMjAiPjwvbGluZT48bGluZSB4MT0iMTE1IiB5MT0iMjIwIiB4Mj0iMTE1IiB5Mj0iNzAiPjwvbGluZT48cGF0aCBkPSJNMTI2LDIyMCBMMTI2LDIwOSBMMTE1LDIwOSIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iMTE1IiBjeT0iMjIwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjY1IiBjeT0iMjIwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTE1IiBjeT0iNzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxMjIiIHk9IjIxMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjI3MiIgeT0iMjEzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMTIyIiB5PSI2MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjExNSIgeTE9IjIyMCIgeDI9IjI2NSIgeTI9IjIyMCI+PC9saW5lPjxsaW5lIHgxPSIxMTUiIHkxPSIyMjAiIHgyPSIxMTUiIHkyPSI3MCI+PC9saW5lPjxwYXRoIGQ9Ik0xMjYsMjIwIEwxMjYsMjA5IEwxMTUsMjA5IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSIxMTUiIGN5PSIyMjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNjUiIGN5PSIyMjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMTUiIGN5PSI3MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjEyMiIgeT0iMjEzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMjcyIiB5PSIyMTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxMjIiIHk9IjYzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PC9zdmc+"
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSIxMTUiIHkxPSIyMjAiIHgyPSIyNjUiIHkyPSIyMjAiPjwvbGluZT48bGluZSB4MT0iMTE1IiB5MT0iMjIwIiB4Mj0iMTE1IiB5Mj0iNzAiPjwvbGluZT48bGluZSB4MT0iMzcuMjE4MjU0MDY5NDc5Nzg0IiB5MT0iMjk3Ljc4MTc0NTkzMDUyMDIzIiB4Mj0iMjg0LjcwNTYyNzQ4NDc3MTQiIHkyPSI1MC4yOTQzNzI1MTUyMjg2MTYiIGNsYXNzPSJheGlzIj48L2xpbmU+PHBhdGggZD0iTTEyNiwyMjAgTDEyNiwyMDkgTDExNSwyMDkiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xMTUsMTM3LjUgQTgyLjUsODIuNSAwIDAsMSAxOTcuNSwyMjAiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTQ0LjI1MTUxMDAyMzI0NDI0LDE1OC4wNzQ4NTcxNjQ1MTQwMSBBODEuNjcwODMzMjI3MDQ2MjMsODEuNjcwODMzMjI3MDQ2MjMgMCAwLDEgMjQ5LjQ3MzYyMTU4MTYyNTIsMTU3LjAwMTA1MDMyODY3NTk0IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE3Ny45OTg5NDk2NzEzMjQwNiw4NS41MjYzNzg0MTgzNzQ4IEE4MS42NzA4MzMyMjcwNDYyMyw4MS42NzA4MzMyMjcwNDYyMyAwIDAsMSAxNzYuOTI1MTQyODM1NDg1OTksMTkwLjc0ODQ4OTk3Njc1NTc0IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iMTE1IiBjeT0iMjIwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjY1IiBjeT0iMjIwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTE1IiBjeT0iNzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTcuNSIgY3k9IjIyMCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjExNSIgY3k9IjEzNy41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTk2LjY2NjU4MDc1NTkyMjQ0IiBjeT0iMTM4LjMzMzQxOTI0NDA3NzU2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTIyIiB5PSIyMTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TzwvdGV4dD48dGV4dCB4PSIyNzIiIHk9IjIxMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjEyMiIgeT0iNjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIyMDQuNSIgeT0iMjEzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTIyIiB5PSIxMzAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjIwMy42NjY1ODA3NTU5MjI0NCIgeT0iMTMxLjMzMzQxOTI0NDA3NzU2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjExNSIgeTE9IjIyMCIgeDI9IjI2NSIgeTI9IjIyMCI+PC9saW5lPjxsaW5lIHgxPSIxMTUiIHkxPSIyMjAiIHgyPSIxMTUiIHkyPSI3MCI+PC9saW5lPjxsaW5lIHgxPSIzNy4yMTgyNTQwNjk0Nzk3ODQiIHkxPSIyOTcuNzgxNzQ1OTMwNTIwMjMiIHgyPSIyODQuNzA1NjI3NDg0NzcxNCIgeTI9IjUwLjI5NDM3MjUxNTIyODYxNiIgY2xhc3M9ImF4aXMiPjwvbGluZT48cGF0aCBkPSJNMTI2LDIyMCBMMTI2LDIwOSBMMTE1LDIwOSIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTExNSwxMzcuNSBBODIuNSw4Mi41IDAgMCwxIDE5Ny41LDIyMCIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNDQuMjUxNTEwMDIzMjQ0MjQsMTU4LjA3NDg1NzE2NDUxNDAxIEE4MS42NzA4MzMyMjcwNDYyMyw4MS42NzA4MzMyMjcwNDYyMyAwIDAsMSAyNDkuNDczNjIxNTgxNjI1MiwxNTcuMDAxMDUwMzI4Njc1OTQiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTc3Ljk5ODk0OTY3MTMyNDA2LDg1LjUyNjM3ODQxODM3NDggQTgxLjY3MDgzMzIyNzA0NjIzLDgxLjY3MDgzMzIyNzA0NjIzIDAgMCwxIDE3Ni45MjUxNDI4MzU0ODU5OSwxOTAuNzQ4NDg5OTc2NzU1NzQiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSIxMTUiIGN5PSIyMjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNjUiIGN5PSIyMjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMTUiIGN5PSI3MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5Ny41IiBjeT0iMjIwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTE1IiBjeT0iMTM3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTYuNjY2NTgwNzU1OTIyNDQiIGN5PSIxMzguMzMzNDE5MjQ0MDc3NTYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxMjIiIHk9IjIxMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjI3MiIgeT0iMjEzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMTIyIiB5PSI2MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjIwNC41IiB5PSIyMTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIxMjIiIHk9IjEzMC41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PHRleHQgeD0iMjAzLjY2NjU4MDc1NTkyMjQ0IiB5PSIxMzEuMzMzNDE5MjQ0MDc3NTYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RTwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-symmetry-axis-construction:extension:inconsistent-pairs",
+   "number": 16,
+   "lessonId": "g8-symmetry-axis-construction",
+   "chapter": "g8-13",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "A 對應 A′，B 對應 B′。有沒有一條直線可同時交換圖中兩對點？用尺規比較兩對點所需的軸，不可取兩軸中間一線代替。",
+    "en": "A corresponds to A′ and B corresponds to B′. Can one line exchange both supplied pairs? Use ruler and compass to compare their required axes, rather than choosing a line halfway between them."
+   },
+   "answer": {
+    "zh": "沒有；兩對點所需的垂直平分線互相平行但不同，不能有同時滿足兩對點的共同軸。",
+    "en": "No. The two required perpendicular bisectors are parallel but distinct; a common axis cannot satisfy both pairs."
+   },
+   "steps": [
+    {
+     "zh": "作 AA′ 的垂直平分線，它是交換該對不同點的唯一軸。",
+     "en": "Construct the perpendicular bisector of AA′; it is the unique axis for that distinct pair."
+    },
+    {
+     "zh": "另作 BB′ 的垂直平分線。",
+     "en": "Construct the perpendicular bisector of BB′."
+    },
+    {
+     "zh": "兩線平行而不重合，因此沒有單一直線同時適用。",
+     "en": "The two lines are parallel and do not coincide, so no single line works for both pairs."
+    },
+    {
+     "zh": "取中間一線會至少對一對點失效，不能代替所需共同軸。",
+     "en": "An averaged line would fail at least one pair and is not a substitute."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "每對不同對應點決定唯一垂直平分線。",
+     "en": "Each distinct corresponding pair determines a unique perpendicular bisector."
+    },
+    {
+     "zh": "分別作兩條所需直線，再比較位置。",
+     "en": "Construct both required lines and compare their positions."
+    },
+    {
+     "zh": "它們是兩條不同平行線，不能成為同一條共同軸。",
+     "en": "They are different parallel lines, so they cannot be one common axis."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "作出或辨認兩條垂直平分線。",
+     "en": "Construct or identify both perpendicular bisectors."
+    },
+    {
+     "zh": "說明所需軸不同，故沒有共同軸。",
+     "en": "Explain why distinct required axes rule out a common axis."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjE4MS42NjY2NjY2NjY2NjY2NiIgeDI9IjMwMCIgeTI9IjE4MS42NjY2NjY2NjY2NjY2NiIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxsaW5lIHgxPSIxNTMuMzMzMzMzMzMzMzMzMzQiIHkxPSIxMDguMzMzMzMzMzMzMzMzMzQiIHgyPSIzMDAiIHkyPSIxMDguMzMzMzMzMzMzMzMzMzQiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48Y2lyY2xlIGN4PSI4MCIgY3k9IjE4MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjE4MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE1My4zMzMzMzMzMzMzMzMzNCIgY3k9IjEwOC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjEwOC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijg3IiB5PSIxNzQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMDciIHk9IjE3NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5B4oCyPC90ZXh0Pjx0ZXh0IHg9IjE2MC4zMzMzMzMzMzMzMzMzNCIgeT0iMTAxLjMzMzMzMzMzMzMzMzM0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzA3IiB5PSIxMDEuMzMzMzMzMzMzMzMzMzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QuKAsjwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMTgxLjY2NjY2NjY2NjY2NjY2IiB4Mj0iMzAwIiB5Mj0iMTgxLjY2NjY2NjY2NjY2NjY2IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE1My4zMzMzMzMzMzMzMzMzNCIgeTE9IjEwOC4zMzMzMzMzMzMzMzMzNCIgeDI9IjMwMCIgeTI9IjEwOC4zMzMzMzMzMzMzMzMzNCIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxjaXJjbGUgY3g9IjgwIiBjeT0iMTgxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTgxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTUzLjMzMzMzMzMzMzMzMzM0IiBjeT0iMTA4LjMzMzMzMzMzMzMzMzM0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTA4LjMzMzMzMzMzMzMzMzM0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iODciIHk9IjE3NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMwNyIgeT0iMTc0LjY2NjY2NjY2NjY2NjY2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkHigLI8L3RleHQ+PHRleHQgeD0iMTYwLjMzMzMzMzMzMzMzMzM0IiB5PSIxMDEuMzMzMzMzMzMzMzMzMzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIzMDciIHk9IjEwMS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5C4oCyPC90ZXh0Pjwvc3ZnPg=="
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjE4MS42NjY2NjY2NjY2NjY2NiIgeDI9IjMwMCIgeTI9IjE4MS42NjY2NjY2NjY2NjY2NiIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxsaW5lIHgxPSIxNTMuMzMzMzMzMzMzMzMzMzQiIHkxPSIxMDguMzMzMzMzMzMzMzMzMzQiIHgyPSIzMDAiIHkyPSIxMDguMzMzMzMzMzMzMzMzMzQiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iNTYuNjY2NjY2NjY2NjY2NjYiIHgyPSIxOTAiIHkyPSIzMDYuNjY2NjY2NjY2NjY2NjMiIGNsYXNzPSJheGlzIj48L2xpbmU+PGxpbmUgeDE9IjEzNSIgeTE9IjE4Ni42NjY2NjY2NjY2NjY2NiIgeDI9IjEzNSIgeTI9IjE3Ni42NjY2NjY2NjY2NjY2NiIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjQ1IiB5MT0iMTg2LjY2NjY2NjY2NjY2NjY2IiB4Mj0iMjQ1IiB5Mj0iMTc2LjY2NjY2NjY2NjY2NjY2IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNzksMTgxLjY2NjY2NjY2NjY2NjY2IEwxNzksMTkyLjY2NjY2NjY2NjY2NjY2IEwxOTAsMTkyLjY2NjY2NjY2NjY2NjY2IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTQ5Ljg1MzgwMjY5OTUzODksNDQuNDIwNzMzMjE3MjA1NTk0IEExNTQsMTU0IDAgMCwxIDE0OS44NTM4MDI2OTk1Mzg5LDMxOC45MTI2MDAxMTYxMjc3IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTIzMC4xNDYxOTczMDA0NjExLDMxOC45MTI2MDAxMTYxMjc3IEExNTQsMTU0IDAgMCwxIDIzMC4xNDYxOTczMDA0NjEsNDQuNDIwNzMzMjE3MjA1NjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI4MCIgY3k9IjE4MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjE4MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE1My4zMzMzMzMzMzMzMzMzNCIgY3k9IjEwOC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjEwOC4zMzMzMzMzMzMzMzMzNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijg3IiB5PSIxNzQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMDciIHk9IjE3NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5B4oCyPC90ZXh0Pjx0ZXh0IHg9IjE2MC4zMzMzMzMzMzMzMzMzNCIgeT0iMTAxLjMzMzMzMzMzMzMzMzM0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzA3IiB5PSIxMDEuMzMzMzMzMzMzMzMzMzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QuKAsjwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMTgxLjY2NjY2NjY2NjY2NjY2IiB4Mj0iMzAwIiB5Mj0iMTgxLjY2NjY2NjY2NjY2NjY2IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE1My4zMzMzMzMzMzMzMzMzNCIgeTE9IjEwOC4zMzMzMzMzMzMzMzMzNCIgeDI9IjMwMCIgeTI9IjEwOC4zMzMzMzMzMzMzMzMzNCIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSI1Ni42NjY2NjY2NjY2NjY2NiIgeDI9IjE5MCIgeTI9IjMwNi42NjY2NjY2NjY2NjY2MyIgY2xhc3M9ImF4aXMiPjwvbGluZT48bGluZSB4MT0iMTM1IiB5MT0iMTg2LjY2NjY2NjY2NjY2NjY2IiB4Mj0iMTM1IiB5Mj0iMTc2LjY2NjY2NjY2NjY2NjY2IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIyNDUiIHkxPSIxODYuNjY2NjY2NjY2NjY2NjYiIHgyPSIyNDUiIHkyPSIxNzYuNjY2NjY2NjY2NjY2NjYiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTE3OSwxODEuNjY2NjY2NjY2NjY2NjYgTDE3OSwxOTIuNjY2NjY2NjY2NjY2NjYgTDE5MCwxOTIuNjY2NjY2NjY2NjY2NjYiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNDkuODUzODAyNjk5NTM4OSw0NC40MjA3MzMyMTcyMDU1OTQgQTE1NCwxNTQgMCAwLDEgMTQ5Ljg1MzgwMjY5OTUzODksMzE4LjkxMjYwMDExNjEyNzciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjMwLjE0NjE5NzMwMDQ2MTEsMzE4LjkxMjYwMDExNjEyNzcgQTE1NCwxNTQgMCAwLDEgMjMwLjE0NjE5NzMwMDQ2MSw0NC40MjA3MzMyMTcyMDU2NSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjgwIiBjeT0iMTgxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTgxLjY2NjY2NjY2NjY2NjY2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTUzLjMzMzMzMzMzMzMzMzM0IiBjeT0iMTA4LjMzMzMzMzMzMzMzMzM0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTA4LjMzMzMzMzMzMzMzMzM0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iODciIHk9IjE3NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMwNyIgeT0iMTc0LjY2NjY2NjY2NjY2NjY2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkHigLI8L3RleHQ+PHRleHQgeD0iMTYwLjMzMzMzMzMzMzMzMzM0IiB5PSIxMDEuMzMzMzMzMzMzMzMzMzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIzMDciIHk9IjEwMS4zMzMzMzMzMzMzMzMzNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5C4oCyPC90ZXh0Pjwvc3ZnPg=="
+   }
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "用尺規畫圖形的對稱軸",
+    "en": "Constructing symmetry axes with ruler and compass"
+   },
+   "body": {
+    "zh": "作垂直平分線，把同一條軸與全部已給對應點核對，再畫熟悉圖形的完整對稱軸。",
+    "en": "Construct perpendicular bisectors, check one common axis against all supplied pairs, and draw complete axes of familiar figures."
+   },
+   "steps": [
+    {
+     "zh": "先備：垂直平分線性質、對應點、同半徑圓規弧及完整直線。圖的內部坐標只供繪圖，本課不要求坐標方法。",
+     "en": "The perpendicular-bisector property, corresponding points, equal-radius compass arcs and full straight lines. Coordinates are internal diagram data, not a required method."
+    }
+   ],
+   "notes": {
+    "zh": "八上軸對稱\n用直尺與圓規並保留弧痕；只在教師答案顯示完成軸。分開核對中點與垂直。本課作對稱軸，不提前加入後續坐標規則或整個鏡像多邊形。",
+    "en": "Year 8, upper volume · reflection symmetry\nUse a ruler and compass; keep arcs visible. Show the solution axis only in the teacher answer. Check midpoint and perpendicularity separately. This lesson constructs axes, not later coordinate rules or whole reflected polygons."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "回想垂直平分線的完整定義。",
+    "en": "Recall the complete definition of perpendicular bisector."
+   },
+   "questionId": "g8-symmetry-axis-construction:prior:two-definition-tests"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "想像兩圓剛好相切的情況。",
+    "en": "Imagine two circles that are just touching."
+   },
+   "questionId": "g8-symmetry-axis-construction:prior:compass-radius"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "A 和 A′ 是相異對應點。怎樣用兩個等半徑的圓找反射軸？",
+    "en": "A and A′ are distinct mirror partners. How can two circles of equal radius locate the axis?"
+   },
+   "steps": [
+    {
+     "zh": "以 A、A′ 為圓心，半徑大於距離的一半。連接兩交點便得垂直平分線。",
+     "en": "Centre circles at A and A′ with radius greater than half their distance. Join the intersections."
+    }
+   ],
+   "notes": {
+    "zh": "比較「連接一對對應點」與「作該連線的垂直平分線」：哪一條線才真正交換兩端點？",
+    "en": "Compare joining a corresponding point pair with constructing its perpendicular bisector. Which line actually exchanges the endpoints?"
+   }
+  },
+  {
+   "title": {
+    "zh": "動手驗證",
+    "en": "Explore"
+   },
+   "body": {
+    "zh": "把 P 移到不同位置，連接 PA、PB，找出反射軸。",
+    "en": "Move P, trace PA and PB, then identify the mirror line."
+   },
+   "steps": [
+    {
+     "zh": "垂直平分線交換 A、B 並固定 P。P 在中點時，三點不再形成三角形。",
+     "en": "The perpendicular bisector swaps A and B and fixes P. At the midpoint the triangle degenerates."
+    }
+   ],
+   "notes": {
+    "zh": "交換兩個不同點的軸，是兩點連線的垂直平分線。多對點須使用同一條有效軸；圖形的軸亦須使整圖映回自身。",
+    "en": "The axis exchanging two distinct points is their perpendicular bisector. For several pairs, the same line must work for every pair; a figure’s axis must also map the whole figure onto itself."
+   },
+   "interactive": {
+    "type": "geometry"
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "一對不同對應點的對稱軸，是其垂直平分線。",
+    "en": "The symmetry axis of a pair of distinct corresponding points is their perpendicular bisector."
+   },
+   "questionId": "g8-symmetry-axis-construction:worked:horizontal-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "斜線段與水平線段使用同一作法。",
+    "en": "A slanted segment uses the same construction as a horizontal one."
+   },
+   "questionId": "g8-symmetry-axis-construction:guided:slanted-fill"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "一對不同對應點的對稱軸，是其垂直平分線。",
+    "en": "The symmetry axis of a pair of distinct corresponding points is their perpendicular bisector."
+   },
+   "questionId": "g8-symmetry-axis-construction:independent:horizontal-offset"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "一對不同對應點的對稱軸，是其垂直平分線。",
+    "en": "The symmetry axis of a pair of distinct corresponding points is their perpendicular bisector."
+   },
+   "questionId": "g8-symmetry-axis-construction:independent:vertical-pair"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先用一對不同對應點。",
+    "en": "Start with one distinct corresponding pair."
+   },
+   "questionId": "g8-symmetry-axis-construction:independent:two-consistent-pairs"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "哪兩個頂點須由該軸交換？",
+    "en": "Which two vertices must exchange under the axis?"
+   },
+   "questionId": "g8-symmetry-axis-construction:independent:isosceles-axis"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "半徑剛好是兩點距離的一半，也可連接兩個交點。",
+    "en": "A radius of exactly half the distance also gives two intersections."
+   },
+   "steps": [
+    {
+     "zh": "兩圓只在中點相切，只得一個交點。",
+     "en": "The circles touch only at the midpoint."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 兩圓只在中點相切，只得一個交點。\n一對不同對應點的對稱軸，是其垂直平分線。",
+    "en": "False · The circles touch only at the midpoint.\nThe symmetry axis of a pair of distinct corresponding points is their perpendicular bisector."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 兩圓只在中點相切，只得一個交點。",
+      "en": "Check the conditions again. The circles touch only at the midpoint."
+     },
+     {
+      "zh": "判斷正確。 兩圓只在中點相切，只得一個交點。",
+      "en": "Correct. The circles touch only at the midpoint."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "問反射會怎樣處理軸上點。",
+    "en": "Ask what reflection does to a point on the axis."
+   },
+   "questionId": "g8-symmetry-axis-construction:exit:joining-is-not-axis"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用與例題相同的作法。",
+    "en": "Use the same construction as in the worked example."
+   },
+   "questionId": "g8-symmetry-axis-construction:exit:quick-axis-check"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "一對不同對應點的對稱軸，是其垂直平分線。",
+    "en": "The symmetry axis of a pair of distinct corresponding points is their perpendicular bisector."
+   },
+   "questionId": "g8-symmetry-axis-construction:supplement:second-slanted-pair"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "一對不同對應點的對稱軸，是其垂直平分線。",
+    "en": "The symmetry axis of a pair of distinct corresponding points is their perpendicular bisector."
+   },
+   "questionId": "g8-symmetry-axis-construction:supplement:second-vertical-pair"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "想像沿候選直線摺合，檢查每個頂點，不只看直線附近的輪廓。",
+    "en": "Imagine folding along a candidate line and check every vertex, not just the outline near the line."
+   },
+   "questionId": "g8-symmetry-axis-construction:supplement:square-all-axes"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "想像沿候選直線摺合，檢查每個頂點，不只看直線附近的輪廓。",
+    "en": "Imagine folding along a candidate line and check every vertex, not just the outline near the line."
+   },
+   "questionId": "g8-symmetry-axis-construction:supplement:rectangle-all-axes"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩邊須交換，而頂點保持固定。",
+    "en": "The two sides must exchange while the vertex stays fixed."
+   },
+   "questionId": "g8-symmetry-axis-construction:extension:angle-figure-axis"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "每對不同對應點決定唯一垂直平分線。",
+    "en": "Each distinct corresponding pair determines a unique perpendicular bisector."
+   },
+   "questionId": "g8-symmetry-axis-construction:extension:inconsistent-pairs"
+  }
+ ]
+}

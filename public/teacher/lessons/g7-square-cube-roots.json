@@ -1,0 +1,1159 @@
+{
+ "id": "g7-square-cube-roots",
+ "chapter": "g7-6",
+ "kind": "pack",
+ "title": {
+  "zh": "平方根與立方根：意義及符號",
+  "en": "Square roots and cube roots: meanings and signs"
+ },
+ "path": "teaching/classroom-packs/g7-square-cube-roots/",
+ "count": 16,
+ "summary": {
+  "zh": "分清兩個平方根與一個算術平方根，並理解負數立方根。",
+  "en": "Distinguish two square roots from one principal square root, and allow negative cube roots."
+ },
+ "questions": [
+  {
+   "id": "g7-square-cube-roots:worked:two-square-roots",
+   "number": 1,
+   "lessonId": "g7-square-cube-roots",
+   "chapter": "g7-6",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "求 $81$ 的全部平方根。",
+    "en": "Find all square roots of $81$."
+   },
+   "answer": {
+    "zh": "$\\pm 9$。",
+    "en": "$\\pm 9$."
+   },
+   "steps": [
+    {
+     "zh": "正數的兩個互為相反數的值，平方都等於被開方數。",
+     "en": "For a positive radicand, both opposite values have the required square."
+    },
+    {
+     "zh": "核對 $(9)^{2}=81$。 該非零根的相反數平方也相同。",
+     "en": "Check $(9)^{2}=81$. The negative of this nonzero root has the same square."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+     "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+    },
+    {
+     "zh": "正數有兩個互為相反數的平方根。",
+     "en": "A positive number has two opposite square roots."
+    },
+    {
+     "zh": "把各候選答案乘方，核對原被開方數。",
+     "en": "Raise each proposed answer to the required power and check the original radicand."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-square-cube-roots:guided:negative-cube",
+   "number": 2,
+   "lessonId": "g7-square-cube-roots",
+   "chapter": "g7-6",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "計算 $\\sqrt[3]{-64}$。\n找 r 使 $r^{3}=-64$；r 的符號是 ____。\n完成 $(-\\square)^{3}=-64$。\n所以 $\\sqrt[3]{-64}=\\square$；再取立方核對。",
+    "en": "Evaluate $\\sqrt[3]{-64}$.\nFind r with $r^{3}=-64$; its sign is ____.\nComplete $(-\\square)^{3}=-64$.\nTherefore $\\sqrt[3]{-64}=\\square$; cube it to check."
+   },
+   "answer": {
+    "zh": "$-4$。",
+    "en": "$-4$."
+   },
+   "steps": [
+    {
+     "zh": "立方根的立方等於被開方數。",
+     "en": "A cube root cubes to the given number."
+    },
+    {
+     "zh": "核對 $(-4)^{3}=-64$。",
+     "en": "Check $(-4)^{3}=-64$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "本題是立方根，允許負被開方數。",
+     "en": "This is a cube root, so a negative radicand is allowed."
+    },
+    {
+     "zh": "負數立方為負；先找立方為 64 的正整數。",
+     "en": "A negative number cubed is negative; find a positive integer whose cube is 64."
+    },
+    {
+     "zh": "試 3 至 5 之間的整數，加負號後核對三個因數。",
+     "en": "Try the integers between 3 and 5, attach the negative sign and verify all three factors."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-square-cube-roots:prior:positive-square",
+   "number": 3,
+   "lessonId": "g7-square-cube-roots",
+   "chapter": "g7-6",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "計算 $\\sqrt{49}$。",
+    "en": "Evaluate $\\sqrt{49}$."
+   },
+   "answer": {
+    "zh": "$7$。",
+    "en": "$7$."
+   },
+   "steps": [
+    {
+     "zh": "平方根號表示非負算術平方根。",
+     "en": "The radical symbol denotes the nonnegative square root."
+    },
+    {
+     "zh": "核對 $(7)^{2}=49$。",
+     "en": "Check $(7)^{2}=49$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+     "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+    },
+    {
+     "zh": "算術平方根不能是負數。",
+     "en": "The principal square root cannot be negative."
+    },
+    {
+     "zh": "把各候選答案乘方，核對原被開方數。",
+     "en": "Raise each proposed answer to the required power and check the original radicand."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-square-cube-roots:prior:zero-root",
+   "number": 4,
+   "lessonId": "g7-square-cube-roots",
+   "chapter": "g7-6",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "計算 $\\sqrt{0}$。",
+    "en": "Evaluate $\\sqrt{0}$."
+   },
+   "answer": {
+    "zh": "$0$。",
+    "en": "$0$."
+   },
+   "steps": [
+    {
+     "zh": "平方根號表示非負算術平方根。",
+     "en": "The radical symbol denotes the nonnegative square root."
+    },
+    {
+     "zh": "核對 $(0)^{2}=0$。",
+     "en": "Check $(0)^{2}=0$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+     "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+    },
+    {
+     "zh": "算術平方根不能是負數。",
+     "en": "The principal square root cannot be negative."
+    },
+    {
+     "zh": "把各候選答案乘方，核對原被開方數。",
+     "en": "Raise each proposed answer to the required power and check the original radicand."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-square-cube-roots:independent:fraction-principal",
+   "number": 5,
+   "lessonId": "g7-square-cube-roots",
+   "chapter": "g7-6",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "計算 $\\sqrt{\\frac{25}{36}}$。",
+    "en": "Evaluate $\\sqrt{\\frac{25}{36}}$."
+   },
+   "answer": {
+    "zh": "$\\frac{5}{6}$。",
+    "en": "$\\frac{5}{6}$."
+   },
+   "steps": [
+    {
+     "zh": "平方根號表示非負算術平方根。",
+     "en": "The radical symbol denotes the nonnegative square root."
+    },
+    {
+     "zh": "核對 $(\\frac{5}{6})^{2}=\\frac{25}{36}$。",
+     "en": "Check $(\\frac{5}{6})^{2}=\\frac{25}{36}$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+     "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+    },
+    {
+     "zh": "算術平方根不能是負數。",
+     "en": "The principal square root cannot be negative."
+    },
+    {
+     "zh": "把各候選答案乘方，核對原被開方數。",
+     "en": "Raise each proposed answer to the required power and check the original radicand."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-square-cube-roots:independent:decimal-square-roots",
+   "number": 6,
+   "lessonId": "g7-square-cube-roots",
+   "chapter": "g7-6",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "求 $\\frac{9}{100}$ 的全部平方根。",
+    "en": "Find all square roots of $\\frac{9}{100}$."
+   },
+   "answer": {
+    "zh": "$\\pm \\frac{3}{10}$。",
+    "en": "$\\pm \\frac{3}{10}$."
+   },
+   "steps": [
+    {
+     "zh": "正數的兩個互為相反數的值，平方都等於被開方數。",
+     "en": "For a positive radicand, both opposite values have the required square."
+    },
+    {
+     "zh": "核對 $(\\frac{3}{10})^{2}=\\frac{9}{100}$。 該非零根的相反數平方也相同。",
+     "en": "Check $(\\frac{3}{10})^{2}=\\frac{9}{100}$. The negative of this nonzero root has the same square."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+     "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+    },
+    {
+     "zh": "正數有兩個互為相反數的平方根。",
+     "en": "A positive number has two opposite square roots."
+    },
+    {
+     "zh": "把各候選答案乘方，核對原被開方數。",
+     "en": "Raise each proposed answer to the required power and check the original radicand."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-square-cube-roots:independent:negative-fraction-cube",
+   "number": 7,
+   "lessonId": "g7-square-cube-roots",
+   "chapter": "g7-6",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "計算 $\\sqrt[3]{\\frac{-27}{125}}$。",
+    "en": "Evaluate $\\sqrt[3]{\\frac{-27}{125}}$."
+   },
+   "answer": {
+    "zh": "$\\frac{-3}{5}$。",
+    "en": "$\\frac{-3}{5}$."
+   },
+   "steps": [
+    {
+     "zh": "立方根的立方等於被開方數。",
+     "en": "A cube root cubes to the given number."
+    },
+    {
+     "zh": "核對 $(\\frac{-3}{5})^{3}=\\frac{-27}{125}$。",
+     "en": "Check $(\\frac{-3}{5})^{3}=\\frac{-27}{125}$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+     "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+    },
+    {
+     "zh": "負數的立方根是負數。",
+     "en": "A negative radicand has a negative cube root."
+    },
+    {
+     "zh": "把各候選答案乘方，核對原被開方數。",
+     "en": "Raise each proposed answer to the required power and check the original radicand."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-square-cube-roots:independent:square-of-negative",
+   "number": 8,
+   "lessonId": "g7-square-cube-roots",
+   "chapter": "g7-6",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "計算 $\\sqrt{(-8)^{2}}$，並解釋為何不是 −8。",
+    "en": "Evaluate $\\sqrt{(-8)^{2}}$. Explain why the result is not −8."
+   },
+   "answer": {
+    "zh": "$8$；算術平方根非負。",
+    "en": "$8$; a principal square root is nonnegative."
+   },
+   "steps": [
+    {
+     "zh": "先算 (−8)²＝64。",
+     "en": "First (−8)²=64."
+    },
+    {
+     "zh": "64 的非負平方根是 8；一般有 √(a²)＝|a|。",
+     "en": "The nonnegative square root of 64 is 8; in general √(a²)=|a|."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-square-cube-roots:exit:negative-square-root",
+   "number": 9,
+   "lessonId": "g7-square-cube-roots",
+   "chapter": "g7-6",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "−9 有實數平方根嗎？\nA. 有，−3。\nB. 有，3 與 −3。\nC. 沒有；實數的平方不會是負數。",
+    "en": "Does −9 have a real square root?\nA. Yes, −3.\nB. Yes, both 3 and −3.\nC. No; a real square cannot be negative."
+   },
+   "answer": {
+    "zh": "C. 沒有；實數的平方不會是負數。",
+    "en": "C. No; a real square cannot be negative."
+   },
+   "steps": [
+    {
+     "zh": "3²、(−3)² 都是正的 9。",
+     "en": "Both 3² and (−3)² are positive 9."
+    },
+    {
+     "zh": "沒有實數的平方是 −9。",
+     "en": "No real number has square −9."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-square-cube-roots:exit:cube-check",
+   "number": 10,
+   "lessonId": "g7-square-cube-roots",
+   "chapter": "g7-6",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "計算 $\\sqrt[3]{-8}$。",
+    "en": "Evaluate $\\sqrt[3]{-8}$."
+   },
+   "answer": {
+    "zh": "$-2$。",
+    "en": "$-2$."
+   },
+   "steps": [
+    {
+     "zh": "立方根的立方等於被開方數。",
+     "en": "A cube root cubes to the given number."
+    },
+    {
+     "zh": "核對 $(-2)^{3}=-8$。",
+     "en": "Check $(-2)^{3}=-8$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+     "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+    },
+    {
+     "zh": "負數的立方根是負數。",
+     "en": "A negative radicand has a negative cube root."
+    },
+    {
+     "zh": "把各候選答案乘方，核對原被開方數。",
+     "en": "Raise each proposed answer to the required power and check the original radicand."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-square-cube-roots:supplement:principal-hundred",
+   "number": 11,
+   "lessonId": "g7-square-cube-roots",
+   "chapter": "g7-6",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "計算 $\\sqrt{100}$。",
+    "en": "Evaluate $\\sqrt{100}$."
+   },
+   "answer": {
+    "zh": "$10$。",
+    "en": "$10$."
+   },
+   "steps": [
+    {
+     "zh": "平方根號表示非負算術平方根。",
+     "en": "The radical symbol denotes the nonnegative square root."
+    },
+    {
+     "zh": "核對 $(10)^{2}=100$。",
+     "en": "Check $(10)^{2}=100$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+     "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+    },
+    {
+     "zh": "算術平方根不能是負數。",
+     "en": "The principal square root cannot be negative."
+    },
+    {
+     "zh": "把各候選答案乘方，核對原被開方數。",
+     "en": "Raise each proposed answer to the required power and check the original radicand."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-square-cube-roots:supplement:two-fraction-roots",
+   "number": 12,
+   "lessonId": "g7-square-cube-roots",
+   "chapter": "g7-6",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "求 $\\frac{4}{49}$ 的全部平方根。",
+    "en": "Find all square roots of $\\frac{4}{49}$."
+   },
+   "answer": {
+    "zh": "$\\pm \\frac{2}{7}$。",
+    "en": "$\\pm \\frac{2}{7}$."
+   },
+   "steps": [
+    {
+     "zh": "正數的兩個互為相反數的值，平方都等於被開方數。",
+     "en": "For a positive radicand, both opposite values have the required square."
+    },
+    {
+     "zh": "核對 $(\\frac{2}{7})^{2}=\\frac{4}{49}$。 該非零根的相反數平方也相同。",
+     "en": "Check $(\\frac{2}{7})^{2}=\\frac{4}{49}$. The negative of this nonzero root has the same square."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+     "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+    },
+    {
+     "zh": "正數有兩個互為相反數的平方根。",
+     "en": "A positive number has two opposite square roots."
+    },
+    {
+     "zh": "把各候選答案乘方，核對原被開方數。",
+     "en": "Raise each proposed answer to the required power and check the original radicand."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-square-cube-roots:supplement:positive-cube",
+   "number": 13,
+   "lessonId": "g7-square-cube-roots",
+   "chapter": "g7-6",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "計算 $\\sqrt[3]{216}$。",
+    "en": "Evaluate $\\sqrt[3]{216}$."
+   },
+   "answer": {
+    "zh": "$6$。",
+    "en": "$6$."
+   },
+   "steps": [
+    {
+     "zh": "立方根的立方等於被開方數。",
+     "en": "A cube root cubes to the given number."
+    },
+    {
+     "zh": "核對 $(6)^{3}=216$。",
+     "en": "Check $(6)^{3}=216$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+     "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+    },
+    {
+     "zh": "負數的立方根是負數。",
+     "en": "A negative radicand has a negative cube root."
+    },
+    {
+     "zh": "把各候選答案乘方，核對原被開方數。",
+     "en": "Raise each proposed answer to the required power and check the original radicand."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-square-cube-roots:supplement:fraction-cube",
+   "number": 14,
+   "lessonId": "g7-square-cube-roots",
+   "chapter": "g7-6",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "計算 $\\sqrt[3]{\\frac{1}{64}}$。",
+    "en": "Evaluate $\\sqrt[3]{\\frac{1}{64}}$."
+   },
+   "answer": {
+    "zh": "$\\frac{1}{4}$。",
+    "en": "$\\frac{1}{4}$."
+   },
+   "steps": [
+    {
+     "zh": "立方根的立方等於被開方數。",
+     "en": "A cube root cubes to the given number."
+    },
+    {
+     "zh": "核對 $(\\frac{1}{4})^{3}=\\frac{1}{64}$。",
+     "en": "Check $(\\frac{1}{4})^{3}=\\frac{1}{64}$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+     "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+    },
+    {
+     "zh": "負數的立方根是負數。",
+     "en": "A negative radicand has a negative cube root."
+    },
+    {
+     "zh": "把各候選答案乘方，核對原被開方數。",
+     "en": "Raise each proposed answer to the required power and check the original radicand."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-square-cube-roots:extension:radical-domain",
+   "number": 15,
+   "lessonId": "g7-square-cube-roots",
+   "chapter": "g7-6",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "實數 x 滿足甚麼條件時 $\\sqrt{x-3}$ 有意義？保留端點。",
+    "en": "For which real x is $\\sqrt{x-3}$ defined? Include the endpoint."
+   },
+   "answer": {
+    "zh": "$x\\geq3$。",
+    "en": "$x\\geq3$."
+   },
+   "steps": [
+    {
+     "zh": "實平方根的被開方數須非負：x−3≥0。",
+     "en": "A real square-root radicand must be nonnegative: x−3≥0."
+    },
+    {
+     "zh": "因此 x≥3；相等時為 √0＝0。",
+     "en": "Thus x≥3; equality gives √0=0."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-square-cube-roots:extension:square-root-equation",
+   "number": 16,
+   "lessonId": "g7-square-cube-roots",
+   "chapter": "g7-6",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "精確解 $x^{2}=12$，並說明與寫 $\\sqrt{12}$ 的分別。",
+    "en": "Solve $x^{2}=12$ exactly. Explain how this differs from writing $\\sqrt{12}$."
+   },
+   "answer": {
+    "zh": "$x=\\pm\\sqrt{12}$；單獨根號只表示非負根。",
+    "en": "$x=\\pm\\sqrt{12}$; the radical alone is the nonnegative root."
+   },
+   "steps": [
+    {
+     "zh": "正、負平方根的平方都為 12。",
+     "en": "Both the positive and negative square roots square to 12."
+    },
+    {
+     "zh": "方程有兩個解；√12 只指其中一個。",
+     "en": "The equation has two solutions; √12 names just one of them."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "平方根與立方根：意義及符號",
+    "en": "Square roots and cube roots: meanings and signs"
+   },
+   "body": {
+    "zh": "分清兩個平方根與一個算術平方根，並理解負數立方根。",
+    "en": "Distinguish two square roots from one principal square root, and allow negative cube roots."
+   },
+   "steps": [
+    {
+     "zh": "計算正負數及簡單分數的平方、立方。",
+     "en": "Calculate squares and cubes, including signed numbers and simple fractions."
+    }
+   ],
+   "notes": {
+    "zh": "七下第6章 實數・正文第15–17課時\n按需要選示範與帶做。八題學生核心為先備、獨立及離堂題；補練與延伸按程度選用。",
+    "en": "Year 7 lower · Chapter 6 Real numbers · text lessons 15–17\nUse the worked and guided tasks selectively. The eight core paper tasks are prerequisites, independent tasks and exits; further practice and extensions are optional."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+    "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+   },
+   "questionId": "g7-square-cube-roots:prior:positive-square"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+    "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+   },
+   "questionId": "g7-square-cube-roots:prior:zero-root"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "面積 9 的正方形邊長，與方程 $x^2=9$ 的解有何不同？",
+    "en": "Compare the side of a square of area 9 with the solutions of $x^2=9$."
+   },
+   "steps": [
+    {
+     "zh": "長度取 3。方程另有解 −3，因為兩數平方都是 9。",
+     "en": "The length is 3. The equation also allows −3 because both squares equal 9."
+    }
+   ],
+   "notes": {
+    "zh": "18 分鐘：在 roots 探究比較正方形面積 9、2、0，核對前先預測實際邊長的允許範圍（預測 3 分、試驗 6 分）。面積 9 時比較邊長 3 與 x²＝9 的全部解，面積 0 時解釋為何只有一值（4 分）。紙上只改成 x³＝−8，找負立方根，解釋這不是負的正方形邊長（3 分）。最後分類「平方根、算術平方根、立方根」三種要求及符號規則（2 分）。該引擎本身只模擬非負平方根。",
+    "en": "18 minutes: in the roots lab compare square areas 9, 2 and 0, predicting the allowed physical side lengths before checking (3 min prediction, 6 min trials). For area 9, contrast side length 3 with both solutions of x²=9; for area 0 explain why there is one value (4 min). On paper change the equation to x³=−8: find a negative cube root, and explain why this is not a negative square side (3 min). Sort the three requests “square roots”, “principal square root”, “cube root” and state the sign rules (2 min). The lab itself models only nonnegative square roots."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+    "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+   },
+   "questionId": "g7-square-cube-roots:worked:two-square-roots"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "本題是立方根，允許負被開方數。",
+    "en": "This is a cube root, so a negative radicand is allowed."
+   },
+   "questionId": "g7-square-cube-roots:guided:negative-cube"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+    "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+   },
+   "questionId": "g7-square-cube-roots:independent:fraction-principal"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+    "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+   },
+   "questionId": "g7-square-cube-roots:independent:decimal-square-roots"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+    "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+   },
+   "questionId": "g7-square-cube-roots:independent:negative-fraction-cube"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-square-cube-roots:independent:square-of-negative"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "負數沒有實數立方根。",
+    "en": "Negative numbers have no real cube roots."
+   },
+   "steps": [
+    {
+     "zh": "例如 $(-2)^3=-8$，所以 −8 的立方根是 −2。",
+     "en": "For example, $(-2)^3=-8$, so the cube root of −8 is −2."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 例如 $(-2)^3=-8$，所以 −8 的立方根是 −2。\n辨認題目問平方根、算術平方根，還是立方根。",
+    "en": "False · For example, $(-2)^3=-8$, so the cube root of −8 is −2.\nIdentify whether the task asks for square roots, a principal square root, or a cube root."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 例如 $(-2)^3=-8$，所以 −8 的立方根是 −2。",
+      "en": "Check the conditions again. For example, $(-2)^3=-8$, so the cube root of −8 is −2."
+     },
+     {
+      "zh": "判斷正確。 例如 $(-2)^3=-8$，所以 −8 的立方根是 −2。",
+      "en": "Correct. For example, $(-2)^3=-8$, so the cube root of −8 is −2."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-square-cube-roots:exit:negative-square-root"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+    "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+   },
+   "questionId": "g7-square-cube-roots:exit:cube-check"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+    "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+   },
+   "questionId": "g7-square-cube-roots:supplement:principal-hundred"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+    "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+   },
+   "questionId": "g7-square-cube-roots:supplement:two-fraction-roots"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+    "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+   },
+   "questionId": "g7-square-cube-roots:supplement:positive-cube"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認題目問平方根、算術平方根，還是立方根。",
+    "en": "Identify whether the task asks for square roots, a principal square root, or a cube root."
+   },
+   "questionId": "g7-square-cube-roots:supplement:fraction-cube"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-square-cube-roots:extension:radical-domain"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-square-cube-roots:extension:square-root-equation"
+  }
+ ]
+}

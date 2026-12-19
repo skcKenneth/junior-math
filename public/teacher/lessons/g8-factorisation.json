@@ -1,0 +1,1316 @@
+{
+ "id": "g8-factorisation",
+ "chapter": "g8-14",
+ "kind": "pack",
+ "title": {
+  "zh": "因式分解：公因式與平方結構",
+  "en": "Factorisation: common factors and square patterns"
+ },
+ "path": "teaching/classroom-packs/g8-factorisation/",
+ "count": 16,
+ "summary": {
+  "zh": "選擇方法，在整數範圍完全分解，再展開核對。",
+  "en": "Choose a method, factor completely over integers and check by expanding."
+ },
+ "questions": [
+  {
+   "id": "g8-factorisation:worked:common-then-difference",
+   "number": 1,
+   "lessonId": "g8-factorisation",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "在整數範圍內完全因式分解，並展開核對。\n$2x^3-18x$",
+    "en": "Factorise completely over the integers. Verify by expansion.\n$2x^3-18x$"
+   },
+   "answer": {
+    "zh": "2x(x-3)(x+3)。",
+    "en": "2x(x-3)(x+3)."
+   },
+   "steps": [
+    {
+     "zh": "先提出2x；餘下 x²−9 是平方差。",
+     "en": "Extract 2x first; the remaining x²−9 is a difference of squares."
+    },
+    {
+     "zh": "2x³-18x = 2x(x²-9)。",
+     "en": "2x³-18x = 2x(x²-9)."
+    },
+    {
+     "zh": "完整乘積為 2x(x-3)(x+3)。",
+     "en": "The complete product is 2x(x-3)(x+3)."
+    },
+    {
+     "zh": "展開所得乘積回到原式 2x³-18x。",
+     "en": "Expanding the product gives 2x³-18x, the original expression."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "套公式前先找公因式。",
+     "en": "Look for a common factor before choosing a formula."
+    },
+    {
+     "zh": "先提出2x；餘下 x²−9 是平方差。",
+     "en": "Extract 2x first; the remaining x²−9 is a difference of squares."
+    },
+    {
+     "zh": "寫成 2x(x-3)(x+3)，再展開核對。",
+     "en": "Write 2x(x-3)(x+3), then expand it to check."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "最後寫成整係數因式的乘積。",
+     "en": "Finish as a product of integer-coefficient factors."
+    },
+    {
+     "zh": "可再分解時須繼續，並以展開核對。",
+     "en": "Continue factoring when possible and verify the expansion."
+    }
+   ]
+  },
+  {
+   "id": "g8-factorisation:guided:perfect-square-fill",
+   "number": 2,
+   "lessonId": "g8-factorisation",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "在整數範圍內完全因式分解，並展開核對。\n$x^2-6x+9$\n9=___²；−6x=−2·x·___。\n所以乘積為(___−___)²。",
+    "en": "Factorise completely over the integers. Verify by expansion.\n$x^2-6x+9$\n9=___²; −6x=−2·x·___.\nTherefore the product is (___−___)²."
+   },
+   "answer": {
+    "zh": "(x-3)²。",
+    "en": "(x-3)²."
+   },
+   "steps": [
+    {
+     "zh": "檢查兩端平方及中間項 ±2ab，再寫成 (a±b)²。",
+     "en": "Check the two end squares and the middle term ±2ab before using (a±b)²."
+    },
+    {
+     "zh": "x²-6x+9 = x²-2×x×3+3²。",
+     "en": "x²-6x+9 = x²-2×x×3+3²."
+    },
+    {
+     "zh": "完整乘積為 (x-3)²。",
+     "en": "The complete product is (x-3)²."
+    },
+    {
+     "zh": "展開所得乘積回到原式 x²-6x+9。",
+     "en": "Expanding the product gives x²-6x+9, the original expression."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "套公式前先找公因式。",
+     "en": "Look for a common factor before choosing a formula."
+    },
+    {
+     "zh": "檢查兩端平方及中間項 ±2ab，再寫成 (a±b)²。",
+     "en": "Check the two end squares and the middle term ±2ab before using (a±b)²."
+    },
+    {
+     "zh": "寫成 (x-3)²，再展開核對。",
+     "en": "Write (x-3)², then expand it to check."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "最後寫成整係數因式的乘積。",
+     "en": "Finish as a product of integer-coefficient factors."
+    },
+    {
+     "zh": "可再分解時須繼續，並以展開核對。",
+     "en": "Continue factoring when possible and verify the expansion."
+    }
+   ]
+  },
+  {
+   "id": "g8-factorisation:prior:common-factor",
+   "number": 3,
+   "lessonId": "g8-factorisation",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "在整數範圍內完全因式分解，並展開核對。\n$6x^2+9x$",
+    "en": "Factorise completely over the integers. Verify by expansion.\n$6x^2+9x$"
+   },
+   "answer": {
+    "zh": "3x(2x+3)。",
+    "en": "3x(2x+3)."
+   },
+   "steps": [
+    {
+     "zh": "提出各項共有的數因數及字母的最低次冪。",
+     "en": "Extract the common numerical factor and each common variable to its smallest exponent."
+    },
+    {
+     "zh": "6x²+9x = 3x(2x+3)。",
+     "en": "6x²+9x = 3x(2x+3)."
+    },
+    {
+     "zh": "完整乘積為 3x(2x+3)。",
+     "en": "The complete product is 3x(2x+3)."
+    },
+    {
+     "zh": "展開所得乘積回到原式 6x²+9x。",
+     "en": "Expanding the product gives 6x²+9x, the original expression."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "套公式前先找公因式。",
+     "en": "Look for a common factor before choosing a formula."
+    },
+    {
+     "zh": "提出各項共有的數因數及字母的最低次冪。",
+     "en": "Extract the common numerical factor and each common variable to its smallest exponent."
+    },
+    {
+     "zh": "寫成 3x(2x+3)，再展開核對。",
+     "en": "Write 3x(2x+3), then expand it to check."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "最後寫成整係數因式的乘積。",
+     "en": "Finish as a product of integer-coefficient factors."
+    },
+    {
+     "zh": "可再分解時須繼續，並以展開核對。",
+     "en": "Continue factoring when possible and verify the expansion."
+    }
+   ]
+  },
+  {
+   "id": "g8-factorisation:prior:difference-four",
+   "number": 4,
+   "lessonId": "g8-factorisation",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "在整數範圍內完全因式分解，並展開核對。\n$x^2-16$",
+    "en": "Factorise completely over the integers. Verify by expansion.\n$x^2-16$"
+   },
+   "answer": {
+    "zh": "(x-4)(x+4)。",
+    "en": "(x-4)(x+4)."
+   },
+   "steps": [
+    {
+     "zh": "辨認兩個平方相減，再寫成兩底數的和乘兩底數的差。",
+     "en": "Recognise two squares with a subtraction, then write their sum times their difference."
+    },
+    {
+     "zh": "x²-16 = x²-4²。",
+     "en": "x²-16 = x²-4²."
+    },
+    {
+     "zh": "完整乘積為 (x-4)(x+4)。",
+     "en": "The complete product is (x-4)(x+4)."
+    },
+    {
+     "zh": "展開所得乘積回到原式 x²-16。",
+     "en": "Expanding the product gives x²-16, the original expression."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "套公式前先找公因式。",
+     "en": "Look for a common factor before choosing a formula."
+    },
+    {
+     "zh": "辨認兩個平方相減，再寫成兩底數的和乘兩底數的差。",
+     "en": "Recognise two squares with a subtraction, then write their sum times their difference."
+    },
+    {
+     "zh": "寫成 (x-4)(x+4)，再展開核對。",
+     "en": "Write (x-4)(x+4), then expand it to check."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "最後寫成整係數因式的乘積。",
+     "en": "Finish as a product of integer-coefficient factors."
+    },
+    {
+     "zh": "可再分解時須繼續，並以展開核對。",
+     "en": "Continue factoring when possible and verify the expansion."
+    }
+   ]
+  },
+  {
+   "id": "g8-factorisation:independent:common-eight",
+   "number": 5,
+   "lessonId": "g8-factorisation",
+   "chapter": "g8-14",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "在整數範圍內完全因式分解，並展開核對。\n$8x^2-12x$",
+    "en": "Factorise completely over the integers. Verify by expansion.\n$8x^2-12x$"
+   },
+   "answer": {
+    "zh": "4x(2x-3)。",
+    "en": "4x(2x-3)."
+   },
+   "steps": [
+    {
+     "zh": "提出各項共有的數因數及字母的最低次冪。",
+     "en": "Extract the common numerical factor and each common variable to its smallest exponent."
+    },
+    {
+     "zh": "8x²-12x = 4x(2x-3)。",
+     "en": "8x²-12x = 4x(2x-3)."
+    },
+    {
+     "zh": "完整乘積為 4x(2x-3)。",
+     "en": "The complete product is 4x(2x-3)."
+    },
+    {
+     "zh": "展開所得乘積回到原式 8x²-12x。",
+     "en": "Expanding the product gives 8x²-12x, the original expression."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "套公式前先找公因式。",
+     "en": "Look for a common factor before choosing a formula."
+    },
+    {
+     "zh": "提出各項共有的數因數及字母的最低次冪。",
+     "en": "Extract the common numerical factor and each common variable to its smallest exponent."
+    },
+    {
+     "zh": "寫成 4x(2x-3)，再展開核對。",
+     "en": "Write 4x(2x-3), then expand it to check."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "最後寫成整係數因式的乘積。",
+     "en": "Finish as a product of integer-coefficient factors."
+    },
+    {
+     "zh": "可再分解時須繼續，並以展開核對。",
+     "en": "Continue factoring when possible and verify the expansion."
+    }
+   ]
+  },
+  {
+   "id": "g8-factorisation:independent:difference-coefficients",
+   "number": 6,
+   "lessonId": "g8-factorisation",
+   "chapter": "g8-14",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "在整數範圍內完全因式分解，並展開核對。\n$9x^2-25$",
+    "en": "Factorise completely over the integers. Verify by expansion.\n$9x^2-25$"
+   },
+   "answer": {
+    "zh": "(3x-5)(3x+5)。",
+    "en": "(3x-5)(3x+5)."
+   },
+   "steps": [
+    {
+     "zh": "辨認兩個平方相減，再寫成兩底數的和乘兩底數的差。",
+     "en": "Recognise two squares with a subtraction, then write their sum times their difference."
+    },
+    {
+     "zh": "9x²-25 = (3x)²-5²。",
+     "en": "9x²-25 = (3x)²-5²."
+    },
+    {
+     "zh": "完整乘積為 (3x-5)(3x+5)。",
+     "en": "The complete product is (3x-5)(3x+5)."
+    },
+    {
+     "zh": "展開所得乘積回到原式 9x²-25。",
+     "en": "Expanding the product gives 9x²-25, the original expression."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "套公式前先找公因式。",
+     "en": "Look for a common factor before choosing a formula."
+    },
+    {
+     "zh": "辨認兩個平方相減，再寫成兩底數的和乘兩底數的差。",
+     "en": "Recognise two squares with a subtraction, then write their sum times their difference."
+    },
+    {
+     "zh": "寫成 (3x-5)(3x+5)，再展開核對。",
+     "en": "Write (3x-5)(3x+5), then expand it to check."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "最後寫成整係數因式的乘積。",
+     "en": "Finish as a product of integer-coefficient factors."
+    },
+    {
+     "zh": "可再分解時須繼續，並以展開核對。",
+     "en": "Continue factoring when possible and verify the expansion."
+    }
+   ]
+  },
+  {
+   "id": "g8-factorisation:independent:square-plus-ten",
+   "number": 7,
+   "lessonId": "g8-factorisation",
+   "chapter": "g8-14",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "在整數範圍內完全因式分解，並展開核對。\n$x^2+10x+25$",
+    "en": "Factorise completely over the integers. Verify by expansion.\n$x^2+10x+25$"
+   },
+   "answer": {
+    "zh": "(x+5)²。",
+    "en": "(x+5)²."
+   },
+   "steps": [
+    {
+     "zh": "檢查兩端平方及中間項 ±2ab，再寫成 (a±b)²。",
+     "en": "Check the two end squares and the middle term ±2ab before using (a±b)²."
+    },
+    {
+     "zh": "x²+10x+25 = x²+2×x×5+5²。",
+     "en": "x²+10x+25 = x²+2×x×5+5²."
+    },
+    {
+     "zh": "完整乘積為 (x+5)²。",
+     "en": "The complete product is (x+5)²."
+    },
+    {
+     "zh": "展開所得乘積回到原式 x²+10x+25。",
+     "en": "Expanding the product gives x²+10x+25, the original expression."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "套公式前先找公因式。",
+     "en": "Look for a common factor before choosing a formula."
+    },
+    {
+     "zh": "檢查兩端平方及中間項 ±2ab，再寫成 (a±b)²。",
+     "en": "Check the two end squares and the middle term ±2ab before using (a±b)²."
+    },
+    {
+     "zh": "寫成 (x+5)²，再展開核對。",
+     "en": "Write (x+5)², then expand it to check."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "最後寫成整係數因式的乘積。",
+     "en": "Finish as a product of integer-coefficient factors."
+    },
+    {
+     "zh": "可再分解時須繼續，並以展開核對。",
+     "en": "Continue factoring when possible and verify the expansion."
+    }
+   ]
+  },
+  {
+   "id": "g8-factorisation:independent:complete-two-stages",
+   "number": 8,
+   "lessonId": "g8-factorisation",
+   "chapter": "g8-14",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "在整數範圍內完全因式分解，並展開核對。\n$3x^2-12$",
+    "en": "Factorise completely over the integers. Verify by expansion.\n$3x^2-12$"
+   },
+   "answer": {
+    "zh": "3(x-2)(x+2)。",
+    "en": "3(x-2)(x+2)."
+   },
+   "steps": [
+    {
+     "zh": "提出3，再把 x²−4 用平方差分解。",
+     "en": "Extract 3, then factor x²−4 by difference of squares."
+    },
+    {
+     "zh": "3x²-12 = 3(x²-4)。",
+     "en": "3x²-12 = 3(x²-4)."
+    },
+    {
+     "zh": "完整乘積為 3(x-2)(x+2)。",
+     "en": "The complete product is 3(x-2)(x+2)."
+    },
+    {
+     "zh": "展開所得乘積回到原式 3x²-12。",
+     "en": "Expanding the product gives 3x²-12, the original expression."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "套公式前先找公因式。",
+     "en": "Look for a common factor before choosing a formula."
+    },
+    {
+     "zh": "提出3，再把 x²−4 用平方差分解。",
+     "en": "Extract 3, then factor x²−4 by difference of squares."
+    },
+    {
+     "zh": "寫成 3(x-2)(x+2)，再展開核對。",
+     "en": "Write 3(x-2)(x+2), then expand it to check."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "最後寫成整係數因式的乘積。",
+     "en": "Finish as a product of integer-coefficient factors."
+    },
+    {
+     "zh": "可再分解時須繼續，並以展開核對。",
+     "en": "Continue factoring when possible and verify the expansion."
+    }
+   ]
+  },
+  {
+   "id": "g8-factorisation:exit:square-minus-four",
+   "number": 9,
+   "lessonId": "g8-factorisation",
+   "chapter": "g8-14",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "在整數範圍內完全因式分解，並展開核對。\n$x^2-4x+4$",
+    "en": "Factorise completely over the integers. Verify by expansion.\n$x^2-4x+4$"
+   },
+   "answer": {
+    "zh": "(x-2)²。",
+    "en": "(x-2)²."
+   },
+   "steps": [
+    {
+     "zh": "檢查兩端平方及中間項 ±2ab，再寫成 (a±b)²。",
+     "en": "Check the two end squares and the middle term ±2ab before using (a±b)²."
+    },
+    {
+     "zh": "x²-4x+4 = x²-2×x×2+2²。",
+     "en": "x²-4x+4 = x²-2×x×2+2²."
+    },
+    {
+     "zh": "完整乘積為 (x-2)²。",
+     "en": "The complete product is (x-2)²."
+    },
+    {
+     "zh": "展開所得乘積回到原式 x²-4x+4。",
+     "en": "Expanding the product gives x²-4x+4, the original expression."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "套公式前先找公因式。",
+     "en": "Look for a common factor before choosing a formula."
+    },
+    {
+     "zh": "檢查兩端平方及中間項 ±2ab，再寫成 (a±b)²。",
+     "en": "Check the two end squares and the middle term ±2ab before using (a±b)²."
+    },
+    {
+     "zh": "寫成 (x-2)²，再展開核對。",
+     "en": "Write (x-2)², then expand it to check."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "最後寫成整係數因式的乘積。",
+     "en": "Finish as a product of integer-coefficient factors."
+    },
+    {
+     "zh": "可再分解時須繼續，並以展開核對。",
+     "en": "Continue factoring when possible and verify the expansion."
+    }
+   ]
+  },
+  {
+   "id": "g8-factorisation:exit:product-form",
+   "number": 10,
+   "lessonId": "g8-factorisation",
+   "chapter": "g8-14",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "在整數範圍內完全因式分解，並展開核對。\n$2x^2+6x$",
+    "en": "Factorise completely over the integers. Verify by expansion.\n$2x^2+6x$"
+   },
+   "answer": {
+    "zh": "2x(x+3)。",
+    "en": "2x(x+3)."
+   },
+   "steps": [
+    {
+     "zh": "提出各項共有的數因數及字母的最低次冪。",
+     "en": "Extract the common numerical factor and each common variable to its smallest exponent."
+    },
+    {
+     "zh": "2x²+6x = 2x(x+3)。",
+     "en": "2x²+6x = 2x(x+3)."
+    },
+    {
+     "zh": "完整乘積為 2x(x+3)。",
+     "en": "The complete product is 2x(x+3)."
+    },
+    {
+     "zh": "展開所得乘積回到原式 2x²+6x。",
+     "en": "Expanding the product gives 2x²+6x, the original expression."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "套公式前先找公因式。",
+     "en": "Look for a common factor before choosing a formula."
+    },
+    {
+     "zh": "提出各項共有的數因數及字母的最低次冪。",
+     "en": "Extract the common numerical factor and each common variable to its smallest exponent."
+    },
+    {
+     "zh": "寫成 2x(x+3)，再展開核對。",
+     "en": "Write 2x(x+3), then expand it to check."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "最後寫成整係數因式的乘積。",
+     "en": "Finish as a product of integer-coefficient factors."
+    },
+    {
+     "zh": "可再分解時須繼續，並以展開核對。",
+     "en": "Continue factoring when possible and verify the expansion."
+    }
+   ]
+  },
+  {
+   "id": "g8-factorisation:supplement:difference-y",
+   "number": 11,
+   "lessonId": "g8-factorisation",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "在整數範圍內完全因式分解，並展開核對。\n$y^2-49$",
+    "en": "Factorise completely over the integers. Verify by expansion.\n$y^2-49$"
+   },
+   "answer": {
+    "zh": "(y-7)(y+7)。",
+    "en": "(y-7)(y+7)."
+   },
+   "steps": [
+    {
+     "zh": "辨認兩個平方相減，再寫成兩底數的和乘兩底數的差。",
+     "en": "Recognise two squares with a subtraction, then write their sum times their difference."
+    },
+    {
+     "zh": "y²-49 = y²-7²。",
+     "en": "y²-49 = y²-7²."
+    },
+    {
+     "zh": "完整乘積為 (y-7)(y+7)。",
+     "en": "The complete product is (y-7)(y+7)."
+    },
+    {
+     "zh": "展開所得乘積回到原式 y²-49。",
+     "en": "Expanding the product gives y²-49, the original expression."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "套公式前先找公因式。",
+     "en": "Look for a common factor before choosing a formula."
+    },
+    {
+     "zh": "辨認兩個平方相減，再寫成兩底數的和乘兩底數的差。",
+     "en": "Recognise two squares with a subtraction, then write their sum times their difference."
+    },
+    {
+     "zh": "寫成 (y-7)(y+7)，再展開核對。",
+     "en": "Write (y-7)(y+7), then expand it to check."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "最後寫成整係數因式的乘積。",
+     "en": "Finish as a product of integer-coefficient factors."
+    },
+    {
+     "zh": "可再分解時須繼續，並以展開核對。",
+     "en": "Continue factoring when possible and verify the expansion."
+    }
+   ]
+  },
+  {
+   "id": "g8-factorisation:supplement:square-even-coefficient",
+   "number": 12,
+   "lessonId": "g8-factorisation",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "在整數範圍內完全因式分解，並展開核對。\n$4x^2+12x+9$",
+    "en": "Factorise completely over the integers. Verify by expansion.\n$4x^2+12x+9$"
+   },
+   "answer": {
+    "zh": "(2x+3)²。",
+    "en": "(2x+3)²."
+   },
+   "steps": [
+    {
+     "zh": "檢查兩端平方及中間項 ±2ab，再寫成 (a±b)²。",
+     "en": "Check the two end squares and the middle term ±2ab before using (a±b)²."
+    },
+    {
+     "zh": "4x²+12x+9 = (2x)²+2×(2x)×3+3²。",
+     "en": "4x²+12x+9 = (2x)²+2×(2x)×3+3²."
+    },
+    {
+     "zh": "完整乘積為 (2x+3)²。",
+     "en": "The complete product is (2x+3)²."
+    },
+    {
+     "zh": "展開所得乘積回到原式 4x²+12x+9。",
+     "en": "Expanding the product gives 4x²+12x+9, the original expression."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "套公式前先找公因式。",
+     "en": "Look for a common factor before choosing a formula."
+    },
+    {
+     "zh": "檢查兩端平方及中間項 ±2ab，再寫成 (a±b)²。",
+     "en": "Check the two end squares and the middle term ±2ab before using (a±b)²."
+    },
+    {
+     "zh": "寫成 (2x+3)²，再展開核對。",
+     "en": "Write (2x+3)², then expand it to check."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "最後寫成整係數因式的乘積。",
+     "en": "Finish as a product of integer-coefficient factors."
+    },
+    {
+     "zh": "可再分解時須繼續，並以展開核對。",
+     "en": "Continue factoring when possible and verify the expansion."
+    }
+   ]
+  },
+  {
+   "id": "g8-factorisation:supplement:compound-difference",
+   "number": 13,
+   "lessonId": "g8-factorisation",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "在整數範圍內完全因式分解，並展開核對。\n$(x+1)^2-9$",
+    "en": "Factorise completely over the integers. Verify by expansion.\n$(x+1)^2-9$"
+   },
+   "answer": {
+    "zh": "(x-2)(x+4)。",
+    "en": "(x-2)(x+4)."
+   },
+   "steps": [
+    {
+     "zh": "辨認兩個平方相減，再寫成兩底數的和乘兩底數的差。",
+     "en": "Recognise two squares with a subtraction, then write their sum times their difference."
+    },
+    {
+     "zh": "(x+1)²-9 = ((x+1)-3)((x+1)+3)。",
+     "en": "(x+1)²-9 = ((x+1)-3)((x+1)+3)."
+    },
+    {
+     "zh": "完整乘積為 (x-2)(x+4)。",
+     "en": "The complete product is (x-2)(x+4)."
+    },
+    {
+     "zh": "展開所得乘積回到原式 (x+1)²-9。",
+     "en": "Expanding the product gives (x+1)²-9, the original expression."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "套公式前先找公因式。",
+     "en": "Look for a common factor before choosing a formula."
+    },
+    {
+     "zh": "辨認兩個平方相減，再寫成兩底數的和乘兩底數的差。",
+     "en": "Recognise two squares with a subtraction, then write their sum times their difference."
+    },
+    {
+     "zh": "寫成 (x-2)(x+4)，再展開核對。",
+     "en": "Write (x-2)(x+4), then expand it to check."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "最後寫成整係數因式的乘積。",
+     "en": "Finish as a product of integer-coefficient factors."
+    },
+    {
+     "zh": "可再分解時須繼續，並以展開核對。",
+     "en": "Continue factoring when possible and verify the expansion."
+    }
+   ]
+  },
+  {
+   "id": "g8-factorisation:supplement:two-variables",
+   "number": 14,
+   "lessonId": "g8-factorisation",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "在整數範圍內完全因式分解，並展開核對。\n$a^2b-ab^2$",
+    "en": "Factorise completely over the integers. Verify by expansion.\n$a^2b-ab^2$"
+   },
+   "answer": {
+    "zh": "ab(a-b)。",
+    "en": "ab(a-b)."
+   },
+   "steps": [
+    {
+     "zh": "提出各項共有的數因數及字母的最低次冪。",
+     "en": "Extract the common numerical factor and each common variable to its smallest exponent."
+    },
+    {
+     "zh": "a²b-ab² = ab(a-b)。",
+     "en": "a²b-ab² = ab(a-b)."
+    },
+    {
+     "zh": "完整乘積為 ab(a-b)。",
+     "en": "The complete product is ab(a-b)."
+    },
+    {
+     "zh": "展開所得乘積回到原式 a²b-ab²。",
+     "en": "Expanding the product gives a²b-ab², the original expression."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "套公式前先找公因式。",
+     "en": "Look for a common factor before choosing a formula."
+    },
+    {
+     "zh": "提出各項共有的數因數及字母的最低次冪。",
+     "en": "Extract the common numerical factor and each common variable to its smallest exponent."
+    },
+    {
+     "zh": "寫成 ab(a-b)，再展開核對。",
+     "en": "Write ab(a-b), then expand it to check."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "最後寫成整係數因式的乘積。",
+     "en": "Finish as a product of integer-coefficient factors."
+    },
+    {
+     "zh": "可再分解時須繼續，並以展開核對。",
+     "en": "Continue factoring when possible and verify the expansion."
+    }
+   ]
+  },
+  {
+   "id": "g8-factorisation:extension:repeat-difference",
+   "number": 15,
+   "lessonId": "g8-factorisation",
+   "chapter": "g8-14",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "在整數範圍內完全因式分解，並展開核對。\n$x^4-16$",
+    "en": "Factorise completely over the integers. Verify by expansion.\n$x^4-16$"
+   },
+   "answer": {
+    "zh": "(x-2)(x+2)(x²+4)。",
+    "en": "(x-2)(x+2)(x²+4)."
+   },
+   "steps": [
+    {
+     "zh": "兩次使用平方差；在整係數範圍，x²+4 不能再分成一次因式。",
+     "en": "Apply difference of squares twice. Over integer coefficients, x²+4 has no further linear factors."
+    },
+    {
+     "zh": "x⁴-16 = (x²-4)(x²+4)。",
+     "en": "x⁴-16 = (x²-4)(x²+4)."
+    },
+    {
+     "zh": "完整乘積為 (x-2)(x+2)(x²+4)。",
+     "en": "The complete product is (x-2)(x+2)(x²+4)."
+    },
+    {
+     "zh": "展開所得乘積回到原式 x⁴-16。",
+     "en": "Expanding the product gives x⁴-16, the original expression."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "套公式前先找公因式。",
+     "en": "Look for a common factor before choosing a formula."
+    },
+    {
+     "zh": "兩次使用平方差；在整係數範圍，x²+4 不能再分成一次因式。",
+     "en": "Apply difference of squares twice. Over integer coefficients, x²+4 has no further linear factors."
+    },
+    {
+     "zh": "寫成 (x-2)(x+2)(x²+4)，再展開核對。",
+     "en": "Write (x-2)(x+2)(x²+4), then expand it to check."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "最後寫成整係數因式的乘積。",
+     "en": "Finish as a product of integer-coefficient factors."
+    },
+    {
+     "zh": "可再分解時須繼續，並以展開核對。",
+     "en": "Continue factoring when possible and verify the expansion."
+    }
+   ]
+  },
+  {
+   "id": "g8-factorisation:extension:common-negative-pattern",
+   "number": 16,
+   "lessonId": "g8-factorisation",
+   "chapter": "g8-14",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "在整數範圍內完全因式分解，並展開核對。\n$8x^3-32x$",
+    "en": "Factorise completely over the integers. Verify by expansion.\n$8x^3-32x$"
+   },
+   "answer": {
+    "zh": "8x(x-2)(x+2)。",
+    "en": "8x(x-2)(x+2)."
+   },
+   "steps": [
+    {
+     "zh": "先提出8x，再完成餘下的平方差因式。",
+     "en": "Extract 8x, then finish the difference-of-squares factor."
+    },
+    {
+     "zh": "8x³-32x = 8x(x²-4)。",
+     "en": "8x³-32x = 8x(x²-4)."
+    },
+    {
+     "zh": "完整乘積為 8x(x-2)(x+2)。",
+     "en": "The complete product is 8x(x-2)(x+2)."
+    },
+    {
+     "zh": "展開所得乘積回到原式 8x³-32x。",
+     "en": "Expanding the product gives 8x³-32x, the original expression."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "套公式前先找公因式。",
+     "en": "Look for a common factor before choosing a formula."
+    },
+    {
+     "zh": "先提出8x，再完成餘下的平方差因式。",
+     "en": "Extract 8x, then finish the difference-of-squares factor."
+    },
+    {
+     "zh": "寫成 8x(x-2)(x+2)，再展開核對。",
+     "en": "Write 8x(x-2)(x+2), then expand it to check."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "最後寫成整係數因式的乘積。",
+     "en": "Finish as a product of integer-coefficient factors."
+    },
+    {
+     "zh": "可再分解時須繼續，並以展開核對。",
+     "en": "Continue factoring when possible and verify the expansion."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "因式分解：公因式與平方結構",
+    "en": "Factorisation: common factors and square patterns"
+   },
+   "body": {
+    "zh": "選擇方法，在整數範圍完全分解，再展開核對。",
+    "en": "Choose a method, factor completely over integers and check by expanding."
+   },
+   "steps": [
+    {
+     "zh": "整式乘法、平方差及完全平方公式。",
+     "en": "Polynomial multiplication, difference of squares and complete squares."
+    }
+   ],
+   "notes": {
+    "zh": "八上第十四章 整式的乘除與因式分解・第37–39課時\n按需要使用示範及帶做，再完成八題核心；補練及進階按程度選用。要求學生交代理由，並驗算原方程或展開核對。",
+    "en": "Year 8, upper · Chapter 14: polynomial operations and factorisation · lessons 37–39\nUse the worked model and guided attempt selectively, then the eight core questions. Keep further practice and extensions optional. Ask for a reason and an original-equation or expansion check."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "套公式前先找公因式。",
+    "en": "Look for a common factor before choosing a formula."
+   },
+   "questionId": "g8-factorisation:prior:common-factor"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "套公式前先找公因式。",
+    "en": "Look for a common factor before choosing a formula."
+   },
+   "questionId": "g8-factorisation:prior:difference-four"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "比較 $x^2-9$ 和 $x^2-6x+9$。哪一個是完全平方？",
+    "en": "Compare $x^2-9$ and $x^2-6x+9$. Which is a perfect square?"
+   },
+   "steps": [
+    {
+     "zh": "前者為 $(x-3)(x+3)$。後者是 $(x-3)^2$，中間項是兩個 −3x 的和。",
+     "en": "The first is $(x-3)(x+3)$. The second is $(x-3)^2$, with two −3x terms."
+    }
+   ],
+   "notes": {
+    "zh": "把展開式與乘積卡配對：哪些特徵可分辨平方差與完全平方？",
+    "en": "Match an expansion card to its factorised product. Which features distinguish a difference of squares from a complete square?"
+   }
+  },
+  {
+   "title": {
+    "zh": "動手驗證",
+    "en": "Explore"
+   },
+   "body": {
+    "zh": "找出橫軸上的兩個零點。",
+    "en": "Locate both zeros on the horizontal axis."
+   },
+   "steps": [
+    {
+     "zh": "任一因式為零都使乘積為零，故 x = 3 或 −3。",
+     "en": "Either zero factor makes the product zero, giving x = 3 or −3."
+    }
+   ],
+   "notes": {
+    "zh": "因式分解最後寫成乘積；先提公因式，再檢查每個餘下因式的平方結構。",
+    "en": "Factorisation ends as a product. Extract common factors first, then inspect each remaining factor for a square pattern."
+   },
+   "interactive": {
+    "type": "graph",
+    "expr": "(x-3)*(x+3)",
+    "x": 3,
+    "probe": true,
+    "params": [],
+    "ymin": -10,
+    "ymax": 8
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "套公式前先找公因式。",
+    "en": "Look for a common factor before choosing a formula."
+   },
+   "questionId": "g8-factorisation:worked:common-then-difference"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "套公式前先找公因式。",
+    "en": "Look for a common factor before choosing a formula."
+   },
+   "questionId": "g8-factorisation:guided:perfect-square-fill"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "套公式前先找公因式。",
+    "en": "Look for a common factor before choosing a formula."
+   },
+   "questionId": "g8-factorisation:independent:common-eight"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "套公式前先找公因式。",
+    "en": "Look for a common factor before choosing a formula."
+   },
+   "questionId": "g8-factorisation:independent:difference-coefficients"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "套公式前先找公因式。",
+    "en": "Look for a common factor before choosing a formula."
+   },
+   "questionId": "g8-factorisation:independent:square-plus-ten"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "套公式前先找公因式。",
+    "en": "Look for a common factor before choosing a formula."
+   },
+   "questionId": "g8-factorisation:independent:complete-two-stages"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "$2x^2-18$ 只需提出 2 就已完全分解。",
+    "en": "Factoring out 2 completely factorises $2x^2-18$."
+   },
+   "steps": [
+    {
+     "zh": "餘下的平方差還可分解，得到 2(x−3)(x+3)。",
+     "en": "A difference of squares remains, giving 2(x−3)(x+3)."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 餘下的平方差還可分解，得到 2(x−3)(x+3)。\n套公式前先找公因式。",
+    "en": "False · A difference of squares remains, giving 2(x−3)(x+3).\nLook for a common factor before choosing a formula."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 餘下的平方差還可分解，得到 2(x−3)(x+3)。",
+      "en": "Check the conditions again. A difference of squares remains, giving 2(x−3)(x+3)."
+     },
+     {
+      "zh": "判斷正確。 餘下的平方差還可分解，得到 2(x−3)(x+3)。",
+      "en": "Correct. A difference of squares remains, giving 2(x−3)(x+3)."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "套公式前先找公因式。",
+    "en": "Look for a common factor before choosing a formula."
+   },
+   "questionId": "g8-factorisation:exit:square-minus-four"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "套公式前先找公因式。",
+    "en": "Look for a common factor before choosing a formula."
+   },
+   "questionId": "g8-factorisation:exit:product-form"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "套公式前先找公因式。",
+    "en": "Look for a common factor before choosing a formula."
+   },
+   "questionId": "g8-factorisation:supplement:difference-y"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "套公式前先找公因式。",
+    "en": "Look for a common factor before choosing a formula."
+   },
+   "questionId": "g8-factorisation:supplement:square-even-coefficient"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "套公式前先找公因式。",
+    "en": "Look for a common factor before choosing a formula."
+   },
+   "questionId": "g8-factorisation:supplement:compound-difference"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "套公式前先找公因式。",
+    "en": "Look for a common factor before choosing a formula."
+   },
+   "questionId": "g8-factorisation:supplement:two-variables"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "套公式前先找公因式。",
+    "en": "Look for a common factor before choosing a formula."
+   },
+   "questionId": "g8-factorisation:extension:repeat-difference"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "套公式前先找公因式。",
+    "en": "Look for a common factor before choosing a formula."
+   },
+   "questionId": "g8-factorisation:extension:common-negative-pattern"
+  }
+ ]
+}

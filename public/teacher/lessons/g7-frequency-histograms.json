@@ -1,0 +1,1199 @@
+{
+ "id": "g7-frequency-histograms",
+ "chapter": "g7-10",
+ "kind": "pack",
+ "title": {
+  "zh": "分組與直方圖：頻數及面積",
+  "en": "Grouped data and histograms: frequency and area"
+ },
+ "path": "teaching/classroom-packs/g7-frequency-histograms/",
+ "count": 16,
+ "summary": {
+  "zh": "邊界值恰記一次，標清縱軸量，不等組距用頻數除以組距。",
+  "en": "Count boundary values once, label the vertical measure, and use frequency per class width for unequal classes."
+ },
+ "questions": [
+  {
+   "id": "g7-frequency-histograms:worked:histogram-model",
+   "number": 1,
+   "lessonId": "g7-frequency-histograms",
+   "chapter": "g7-10",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "把數據 $1,1,1,1,2,2,3,3,3,3,4,5$ 分入 $0\\leq x<2$、$2\\leq x<4$、$4\\leq x\\leq6$，求頻數及密度柱高（頻數÷組距）。\n組別  |  頻數  |  頻數密度\n[0,2)  |  ____  |  ____\n[2,4)  |  ____  |  ____\n[4,6]  |  ____  |  ____",
+    "en": "Group the data $1,1,1,1,2,2,3,3,3,3,4,5$ into $0\\leq x<2$, $2\\leq x<4$, $4\\leq x\\leq6$. Give frequencies and density heights (frequency ÷ class width).\nInterval  |  Frequency  |  Density\n[0,2)  |  ____  |  ____\n[2,4)  |  ____  |  ____\n[4,6]  |  ____  |  ____"
+   },
+   "answer": {
+    "zh": "頻數 4、6、2；各組距 2；柱高 2、3、1。\n組別  |  頻數  |  頻數密度\n[0,2)  |  4  |  2\n[2,4)  |  6  |  3\n[4,6]  |  2  |  1",
+    "en": "Frequencies 4,6,2; width 2 each; heights 2,3,1.\nInterval  |  Frequency  |  Density\n[0,2)  |  4  |  2\n[2,4)  |  6  |  3\n[4,6]  |  2  |  1"
+   },
+   "steps": [
+    {
+     "zh": "每個邊界值按指定不等號入組。",
+     "en": "Place each boundary in the class indicated by its inequality."
+    },
+    {
+     "zh": "頻數為 4、6、2，和為 12。",
+     "en": "Counts are 4,6,2 and sum to 12."
+    },
+    {
+     "zh": "各頻數除以組距 2，柱面積即等於頻數。",
+     "en": "Divide each frequency by width 2; bar area then equals frequency."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-frequency-histograms:guided:draw-histogram-guided",
+   "number": 2,
+   "lessonId": "g7-frequency-histograms",
+   "chapter": "g7-10",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "為 $0\\leq x<2$: 4; $2\\leq x<4$: 6; $4\\leq x\\leq6$: 2 畫密度直方圖，縱軸標示每單位的頻數。\n各組距都是 $2-0=\\square$。\n完成柱高 $h_1=\\frac{4}{2}=\\square,\\ h_2=\\frac{6}{2}=\\square,\\ h_3=\\frac{2}{2}=\\square$。\n在三組界畫相接柱，縱軸標每單位頻數，核對面積總和 ____。",
+    "en": "Draw a density histogram for $0\\leq x<2$: 4; $2\\leq x<4$: 6; $4\\leq x\\leq6$: 2. Label frequency per unit on the vertical axis.\nAll class widths equal $2-0=\\square$.\nComplete heights $h_1=\\frac{4}{2}=\\square,\\ h_2=\\frac{6}{2}=\\square,\\ h_3=\\frac{2}{2}=\\square$.\nDraw touching bars over the three intervals; label y as frequency per unit and check area total ____."
+   },
+   "answer": {
+    "zh": "相鄰三柱分別跨 [0,2)、[2,4)、[4,6]，柱高為 2、3、1。",
+    "en": "Adjacent bars on [0,2),[2,4),[4,6] have heights 2,3,1."
+   },
+   "steps": [
+    {
+     "zh": "各組距均為 2。",
+     "en": "The class widths are all 2."
+    },
+    {
+     "zh": "柱高為 4/2＝2、6/2＝3、2/2＝1。",
+     "en": "Heights are 4/2=2, 6/2=3, 2/2=1."
+    },
+    {
+     "zh": "柱與柱相接，保留組界。",
+     "en": "Use touching bars and retain the class boundaries."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用組距 2，不能用組數 3。",
+     "en": "Use class width 2, not the number of classes 3."
+    },
+    {
+     "zh": "縱軸是密度，頻數 4、6、2 分別除以所屬組距。",
+     "en": "The vertical measure is density: divide frequencies 4,6,2 by their own widths."
+    },
+    {
+     "zh": "三柱面積須還原為 4、6、2，總和是 12 次觀察。",
+     "en": "The three bar areas must recover 4,6,2 and sum to 12 observations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iNDAiIHgyPSIzMzAiIHkxPSIxODUiIHkyPSIxODUiPjwvbGluZT48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjQ1IiB4Mj0iNDUiIHkxPSIyNSIgeTI9IjE4NSI+PC9saW5lPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDUiIHgyPSIzMjAiIHkxPSIxODUiIHkyPSIxODUiPjwvbGluZT48dGV4dCB4PSIzOCIgeT0iMTkwIiB0ZXh0LWFuY2hvcj0iZW5kIj4wPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQ1IiB4Mj0iMzIwIiB5MT0iMTQ4Ljc1IiB5Mj0iMTQ4Ljc1Ij48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjE1My43NSIgdGV4dC1hbmNob3I9ImVuZCI+MC43NTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0NSIgeDI9IjMyMCIgeTE9IjExMi41IiB5Mj0iMTEyLjUiPjwvbGluZT48dGV4dCB4PSIzOCIgeT0iMTE3LjUiIHRleHQtYW5jaG9yPSJlbmQiPjEuNTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0NSIgeDI9IjMyMCIgeTE9Ijc2LjI1IiB5Mj0iNzYuMjUiPjwvbGluZT48dGV4dCB4PSIzOCIgeT0iODEuMjUiIHRleHQtYW5jaG9yPSJlbmQiPjIuMjU8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDUiIHgyPSIzMjAiIHkxPSI0MCIgeTI9IjQwIj48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjQ1IiB0ZXh0LWFuY2hvcj0iZW5kIj4zPC90ZXh0PjwvZz48Zz48Zz48bGluZSB4MT0iNDUiIHgyPSI0NSIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjQ1IiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSI5MC44MzMzMzMzMzMzMzMzMyIgeDI9IjkwLjgzMzMzMzMzMzMzMzMzIiB5MT0iMTg1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iOTAuODMzMzMzMzMzMzMzMzMiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjEzNi42NjY2NjY2NjY2NjY2NiIgeDI9IjEzNi42NjY2NjY2NjY2NjY2NiIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjEzNi42NjY2NjY2NjY2NjY2NiIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTgyLjUiIHgyPSIxODIuNSIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjE4Mi41IiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjM8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyMjguMzMzMzMzMzMzMzMzMzEiIHgyPSIyMjguMzMzMzMzMzMzMzMzMzEiIHkxPSIxODUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIyMjguMzMzMzMzMzMzMzMzMzEiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjI3NC4xNjY2NjY2NjY2NjY3IiB4Mj0iMjc0LjE2NjY2NjY2NjY2NjciIHkxPSIxODUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIyNzQuMTY2NjY2NjY2NjY2NyIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMzIwIiB4Mj0iMzIwIiB5MT0iMTg1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzIwIiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjY8L3RleHQ+PC9nPjwvZz48dGV4dCB4PSI0NSIgeT0iMTciPuavj+WWruS9jemgu+aVuDwvdGV4dD48dGV4dCB4PSIzMjAiIHk9IjIyNSIgdGV4dC1hbmNob3I9ImVuZCI+5pW45YC8PC90ZXh0PjwvZz48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjQwIiB4Mj0iMzMwIiB5MT0iMTg1IiB5Mj0iMTg1Ij48L2xpbmU+PGxpbmUgY2xhc3M9ImdyYXBoLWF4aXMiIHgxPSI0NSIgeDI9IjQ1IiB5MT0iMjUiIHkyPSIxODUiPjwvbGluZT48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQ1IiB4Mj0iMzIwIiB5MT0iMTg1IiB5Mj0iMTg1Ij48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjE5MCIgdGV4dC1hbmNob3I9ImVuZCI+MDwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0NSIgeDI9IjMyMCIgeTE9IjE0OC43NSIgeTI9IjE0OC43NSI+PC9saW5lPjx0ZXh0IHg9IjM4IiB5PSIxNTMuNzUiIHRleHQtYW5jaG9yPSJlbmQiPjAuNzU8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDUiIHgyPSIzMjAiIHkxPSIxMTIuNSIgeTI9IjExMi41Ij48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjExNy41IiB0ZXh0LWFuY2hvcj0iZW5kIj4xLjU8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDUiIHgyPSIzMjAiIHkxPSI3Ni4yNSIgeTI9Ijc2LjI1Ij48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjgxLjI1IiB0ZXh0LWFuY2hvcj0iZW5kIj4yLjI1PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQ1IiB4Mj0iMzIwIiB5MT0iNDAiIHkyPSI0MCI+PC9saW5lPjx0ZXh0IHg9IjM4IiB5PSI0NSIgdGV4dC1hbmNob3I9ImVuZCI+MzwvdGV4dD48L2c+PGc+PGc+PGxpbmUgeDE9IjQ1IiB4Mj0iNDUiIHkxPSIxODUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSI0NSIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iOTAuODMzMzMzMzMzMzMzMzMiIHgyPSI5MC44MzMzMzMzMzMzMzMzMyIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjkwLjgzMzMzMzMzMzMzMzMzIiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIxMzYuNjY2NjY2NjY2NjY2NjYiIHgyPSIxMzYuNjY2NjY2NjY2NjY2NjYiIHkxPSIxODUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxMzYuNjY2NjY2NjY2NjY2NjYiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjE4Mi41IiB4Mj0iMTgyLjUiIHkxPSIxODUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxODIuNSIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4zPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjI4LjMzMzMzMzMzMzMzMzMxIiB4Mj0iMjI4LjMzMzMzMzMzMzMzMzMxIiB5MT0iMTg1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMjI4LjMzMzMzMzMzMzMzMzMxIiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQ8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyNzQuMTY2NjY2NjY2NjY2NyIgeDI9IjI3NC4xNjY2NjY2NjY2NjY3IiB5MT0iMTg1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMjc0LjE2NjY2NjY2NjY2NjciIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjMyMCIgeDI9IjMyMCIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMyMCIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj42PC90ZXh0PjwvZz48L2c+PHRleHQgeD0iNDUiIHk9IjE3Ij5GcmVxdWVuY3kgcGVyIHVuaXQ8L3RleHQ+PHRleHQgeD0iMzIwIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJlbmQiPlZhbHVlPC90ZXh0PjwvZz48L3N2Zz4="
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iNDAiIHgyPSIzMzAiIHkxPSIxODUiIHkyPSIxODUiPjwvbGluZT48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjQ1IiB4Mj0iNDUiIHkxPSIyNSIgeTI9IjE4NSI+PC9saW5lPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDUiIHgyPSIzMjAiIHkxPSIxODUiIHkyPSIxODUiPjwvbGluZT48dGV4dCB4PSIzOCIgeT0iMTkwIiB0ZXh0LWFuY2hvcj0iZW5kIj4wPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQ1IiB4Mj0iMzIwIiB5MT0iMTQ4Ljc1IiB5Mj0iMTQ4Ljc1Ij48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjE1My43NSIgdGV4dC1hbmNob3I9ImVuZCI+MC43NTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0NSIgeDI9IjMyMCIgeTE9IjExMi41IiB5Mj0iMTEyLjUiPjwvbGluZT48dGV4dCB4PSIzOCIgeT0iMTE3LjUiIHRleHQtYW5jaG9yPSJlbmQiPjEuNTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0NSIgeDI9IjMyMCIgeTE9Ijc2LjI1IiB5Mj0iNzYuMjUiPjwvbGluZT48dGV4dCB4PSIzOCIgeT0iODEuMjUiIHRleHQtYW5jaG9yPSJlbmQiPjIuMjU8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDUiIHgyPSIzMjAiIHkxPSI0MCIgeTI9IjQwIj48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjQ1IiB0ZXh0LWFuY2hvcj0iZW5kIj4zPC90ZXh0PjwvZz48Zz48cmVjdCBjbGFzcz0iY2hhcnQtZmlsbCIgeD0iNDUiIHk9Ijg4LjMzMzMzMzMzMzMzMzM0IiB3aWR0aD0iOTEuNjY2NjY2NjY2NjY2NjYiIGhlaWdodD0iOTYuNjY2NjY2NjY2NjY2NjYiIGRhdGEtYmluLWxvPSIwIiBkYXRhLWJpbi1oaT0iMiIgZGF0YS1mcmVxdWVuY3k9IjQiIGRhdGEtaGVpZ2h0PSIyIiBkYXRhLWhlaWdodC1raW5kPSJkZW5zaXR5IiBkYXRhLXNvbHV0aW9uLWxheWVyPSJ0cnVlIj48L3JlY3Q+PHJlY3QgY2xhc3M9ImNoYXJ0LWZpbGwiIHg9IjEzNi42NjY2NjY2NjY2NjY2NiIgeT0iNDAiIHdpZHRoPSI5MS42NjY2NjY2NjY2NjY2NiIgaGVpZ2h0PSIxNDUiIGRhdGEtYmluLWxvPSIyIiBkYXRhLWJpbi1oaT0iNCIgZGF0YS1mcmVxdWVuY3k9IjYiIGRhdGEtaGVpZ2h0PSIzIiBkYXRhLWhlaWdodC1raW5kPSJkZW5zaXR5IiBkYXRhLXNvbHV0aW9uLWxheWVyPSJ0cnVlIj48L3JlY3Q+PHJlY3QgY2xhc3M9ImNoYXJ0LWZpbGwiIHg9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeT0iMTM2LjY2NjY2NjY2NjY2NjY5IiB3aWR0aD0iOTEuNjY2NjY2NjY2NjY2NjkiIGhlaWdodD0iNDguMzMzMzMzMzMzMzMzMzE0IiBkYXRhLWJpbi1sbz0iNCIgZGF0YS1iaW4taGk9IjYiIGRhdGEtZnJlcXVlbmN5PSIyIiBkYXRhLWhlaWdodD0iMSIgZGF0YS1oZWlnaHQta2luZD0iZGVuc2l0eSIgZGF0YS1zb2x1dGlvbi1sYXllcj0idHJ1ZSI+PC9yZWN0PjxnPjxsaW5lIHgxPSI0NSIgeDI9IjQ1IiB5MT0iMTg1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iNDUiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjEzNi42NjY2NjY2NjY2NjY2NiIgeDI9IjEzNi42NjY2NjY2NjY2NjY2NiIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjEzNi42NjY2NjY2NjY2NjY2NiIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjI4LjMzMzMzMzMzMzMzMzMxIiB4Mj0iMjI4LjMzMzMzMzMzMzMzMzMxIiB5MT0iMTg1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMjI4LjMzMzMzMzMzMzMzMzMxIiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQ8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIzMjAiIHgyPSIzMjAiIHkxPSIxODUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMjAiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NjwvdGV4dD48L2c+PC9nPjx0ZXh0IHg9IjQ1IiB5PSIxNyI+5q+P5Zau5L2N6aC75pW4PC90ZXh0Pjx0ZXh0IHg9IjMyMCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0iZW5kIj7mlbjlgLw8L3RleHQ+PC9nPjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjQwIiB4Mj0iMzMwIiB5MT0iMTg1IiB5Mj0iMTg1Ij48L2xpbmU+PGxpbmUgY2xhc3M9ImdyYXBoLWF4aXMiIHgxPSI0NSIgeDI9IjQ1IiB5MT0iMjUiIHkyPSIxODUiPjwvbGluZT48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQ1IiB4Mj0iMzIwIiB5MT0iMTg1IiB5Mj0iMTg1Ij48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjE5MCIgdGV4dC1hbmNob3I9ImVuZCI+MDwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0NSIgeDI9IjMyMCIgeTE9IjE0OC43NSIgeTI9IjE0OC43NSI+PC9saW5lPjx0ZXh0IHg9IjM4IiB5PSIxNTMuNzUiIHRleHQtYW5jaG9yPSJlbmQiPjAuNzU8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDUiIHgyPSIzMjAiIHkxPSIxMTIuNSIgeTI9IjExMi41Ij48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjExNy41IiB0ZXh0LWFuY2hvcj0iZW5kIj4xLjU8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDUiIHgyPSIzMjAiIHkxPSI3Ni4yNSIgeTI9Ijc2LjI1Ij48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjgxLjI1IiB0ZXh0LWFuY2hvcj0iZW5kIj4yLjI1PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQ1IiB4Mj0iMzIwIiB5MT0iNDAiIHkyPSI0MCI+PC9saW5lPjx0ZXh0IHg9IjM4IiB5PSI0NSIgdGV4dC1hbmNob3I9ImVuZCI+MzwvdGV4dD48L2c+PGc+PHJlY3QgY2xhc3M9ImNoYXJ0LWZpbGwiIHg9IjQ1IiB5PSI4OC4zMzMzMzMzMzMzMzMzNCIgd2lkdGg9IjkxLjY2NjY2NjY2NjY2NjY2IiBoZWlnaHQ9Ijk2LjY2NjY2NjY2NjY2NjY2IiBkYXRhLWJpbi1sbz0iMCIgZGF0YS1iaW4taGk9IjIiIGRhdGEtZnJlcXVlbmN5PSI0IiBkYXRhLWhlaWdodD0iMiIgZGF0YS1oZWlnaHQta2luZD0iZGVuc2l0eSIgZGF0YS1zb2x1dGlvbi1sYXllcj0idHJ1ZSI+PC9yZWN0PjxyZWN0IGNsYXNzPSJjaGFydC1maWxsIiB4PSIxMzYuNjY2NjY2NjY2NjY2NjYiIHk9IjQwIiB3aWR0aD0iOTEuNjY2NjY2NjY2NjY2NjYiIGhlaWdodD0iMTQ1IiBkYXRhLWJpbi1sbz0iMiIgZGF0YS1iaW4taGk9IjQiIGRhdGEtZnJlcXVlbmN5PSI2IiBkYXRhLWhlaWdodD0iMyIgZGF0YS1oZWlnaHQta2luZD0iZGVuc2l0eSIgZGF0YS1zb2x1dGlvbi1sYXllcj0idHJ1ZSI+PC9yZWN0PjxyZWN0IGNsYXNzPSJjaGFydC1maWxsIiB4PSIyMjguMzMzMzMzMzMzMzMzMzEiIHk9IjEzNi42NjY2NjY2NjY2NjY2OSIgd2lkdGg9IjkxLjY2NjY2NjY2NjY2NjY5IiBoZWlnaHQ9IjQ4LjMzMzMzMzMzMzMzMzMxNCIgZGF0YS1iaW4tbG89IjQiIGRhdGEtYmluLWhpPSI2IiBkYXRhLWZyZXF1ZW5jeT0iMiIgZGF0YS1oZWlnaHQ9IjEiIGRhdGEtaGVpZ2h0LWtpbmQ9ImRlbnNpdHkiIGRhdGEtc29sdXRpb24tbGF5ZXI9InRydWUiPjwvcmVjdD48Zz48bGluZSB4MT0iNDUiIHgyPSI0NSIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjQ1IiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIxMzYuNjY2NjY2NjY2NjY2NjYiIHgyPSIxMzYuNjY2NjY2NjY2NjY2NjYiIHkxPSIxODUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxMzYuNjY2NjY2NjY2NjY2NjYiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeDI9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj40PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMzIwIiB4Mj0iMzIwIiB5MT0iMTg1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzIwIiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjY8L3RleHQ+PC9nPjwvZz48dGV4dCB4PSI0NSIgeT0iMTciPkZyZXF1ZW5jeSBwZXIgdW5pdDwvdGV4dD48dGV4dCB4PSIzMjAiIHk9IjIyNSIgdGV4dC1hbmNob3I9ImVuZCI+VmFsdWU8L3RleHQ+PC9nPjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g7-frequency-histograms:prior:range",
+   "number": 3,
+   "lessonId": "g7-frequency-histograms",
+   "chapter": "g7-10",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "數據為 4、7、9、12，求最大值與最小值之差。",
+    "en": "For data 4,7,9,12, find the maximum minus minimum."
+   },
+   "answer": {
+    "zh": "$8$。",
+    "en": "$8$."
+   },
+   "steps": [
+    {
+     "zh": "最大值是 12，最小值是 4。",
+     "en": "The maximum is 12 and minimum 4."
+    },
+    {
+     "zh": "差為 8。",
+     "en": "The difference is 8."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-frequency-histograms:prior:frequency-check",
+   "number": 4,
+   "lessonId": "g7-frequency-histograms",
+   "chapter": "g7-10",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "一組包含 12 次觀察中的 3 次，求其頻率。",
+    "en": "A class contains 3 of 12 observations. Find its relative frequency."
+   },
+   "answer": {
+    "zh": "$\\frac{1}{4}$。",
+    "en": "$\\frac{1}{4}$."
+   },
+   "steps": [
+    {
+     "zh": "所給類別把每次觀察恰好記錄一次。",
+     "en": "The given categories account for every observation exactly once."
+    },
+    {
+     "zh": "用 $\\frac{3}{12}$ 表示頻率。",
+     "en": "Use $\\frac{3}{12}$ as the relative frequency."
+    },
+    {
+     "zh": "所求為 $\\frac{1}{4}$。",
+     "en": "The requested result is $\\frac{1}{4}$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-frequency-histograms:independent:count-boundaries",
+   "number": 5,
+   "lessonId": "g7-frequency-histograms",
+   "chapter": "g7-10",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "數據為 $0,1,2,2,3,4,5,6$，組界為 $0\\leq x<2$、$2\\leq x<4$、$4\\leq x\\leq6$。求三組頻數。",
+    "en": "Data are $0,1,2,2,3,4,5,6$. Use classes $0\\leq x<2$, $2\\leq x<4$, $4\\leq x\\leq6$. Give all three frequencies."
+   },
+   "answer": {
+    "zh": "2、3、3。",
+    "en": "2,3,3."
+   },
+   "steps": [
+    {
+     "zh": "兩個 2 歸第二組，4 歸第三組。",
+     "en": "The two 2s go in the second class; 4 goes in the third."
+    },
+    {
+     "zh": "末組包含 6；2＋3＋3＝8，每次觀察恰記一次。",
+     "en": "The final class includes 6. Counts 2+3+3=8 retain every observation exactly once."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-frequency-histograms:independent:read-area-frequency",
+   "number": 6,
+   "lessonId": "g7-frequency-histograms",
+   "chapter": "g7-10",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "所給密度直方圖各組距為 2，柱高為 1、2、1。數值至少為 2 的觀察佔幾分之幾？",
+    "en": "The given density histogram has class width 2 throughout and heights 1,2,1. What fraction of the observations have value at least 2?"
+   },
+   "answer": {
+    "zh": "$\\frac{3}{4}$",
+    "en": "$\\frac{3}{4}$"
+   },
+   "steps": [
+    {
+     "zh": "柱高乘組距得頻數 2、4、2。",
+     "en": "Multiply heights by widths to recover frequencies 2,4,2."
+    },
+    {
+     "zh": "最後兩組有 6 次，共 8 次，6/8＝3/4。",
+     "en": "The final two classes contain 6 of the total 8, so 6/8=3/4."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iNDAiIHgyPSIzMzAiIHkxPSIxODUiIHkyPSIxODUiPjwvbGluZT48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjQ1IiB4Mj0iNDUiIHkxPSIyNSIgeTI9IjE4NSI+PC9saW5lPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDUiIHgyPSIzMjAiIHkxPSIxODUiIHkyPSIxODUiPjwvbGluZT48dGV4dCB4PSIzOCIgeT0iMTkwIiB0ZXh0LWFuY2hvcj0iZW5kIj4wPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQ1IiB4Mj0iMzIwIiB5MT0iMTQ4Ljc1IiB5Mj0iMTQ4Ljc1Ij48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjE1My43NSIgdGV4dC1hbmNob3I9ImVuZCI+MC41PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQ1IiB4Mj0iMzIwIiB5MT0iMTEyLjUiIHkyPSIxMTIuNSI+PC9saW5lPjx0ZXh0IHg9IjM4IiB5PSIxMTcuNSIgdGV4dC1hbmNob3I9ImVuZCI+MTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0NSIgeDI9IjMyMCIgeTE9Ijc2LjI1IiB5Mj0iNzYuMjUiPjwvbGluZT48dGV4dCB4PSIzOCIgeT0iODEuMjUiIHRleHQtYW5jaG9yPSJlbmQiPjEuNTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0NSIgeDI9IjMyMCIgeTE9IjQwIiB5Mj0iNDAiPjwvbGluZT48dGV4dCB4PSIzOCIgeT0iNDUiIHRleHQtYW5jaG9yPSJlbmQiPjI8L3RleHQ+PC9nPjxnPjxyZWN0IGNsYXNzPSJjaGFydC1maWxsIiB4PSI0NSIgeT0iMTEyLjUiIHdpZHRoPSI5MS42NjY2NjY2NjY2NjY2NiIgaGVpZ2h0PSI3Mi41IiBkYXRhLWJpbi1sbz0iMCIgZGF0YS1iaW4taGk9IjIiIGRhdGEtZnJlcXVlbmN5PSIyIiBkYXRhLWhlaWdodD0iMSIgZGF0YS1oZWlnaHQta2luZD0iZGVuc2l0eSI+PC9yZWN0PjxyZWN0IGNsYXNzPSJjaGFydC1maWxsIiB4PSIxMzYuNjY2NjY2NjY2NjY2NjYiIHk9IjQwIiB3aWR0aD0iOTEuNjY2NjY2NjY2NjY2NjYiIGhlaWdodD0iMTQ1IiBkYXRhLWJpbi1sbz0iMiIgZGF0YS1iaW4taGk9IjQiIGRhdGEtZnJlcXVlbmN5PSI0IiBkYXRhLWhlaWdodD0iMiIgZGF0YS1oZWlnaHQta2luZD0iZGVuc2l0eSI+PC9yZWN0PjxyZWN0IGNsYXNzPSJjaGFydC1maWxsIiB4PSIyMjguMzMzMzMzMzMzMzMzMzEiIHk9IjExMi41IiB3aWR0aD0iOTEuNjY2NjY2NjY2NjY2NjkiIGhlaWdodD0iNzIuNSIgZGF0YS1iaW4tbG89IjQiIGRhdGEtYmluLWhpPSI2IiBkYXRhLWZyZXF1ZW5jeT0iMiIgZGF0YS1oZWlnaHQ9IjEiIGRhdGEtaGVpZ2h0LWtpbmQ9ImRlbnNpdHkiPjwvcmVjdD48Zz48bGluZSB4MT0iNDUiIHgyPSI0NSIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjQ1IiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIxMzYuNjY2NjY2NjY2NjY2NjYiIHgyPSIxMzYuNjY2NjY2NjY2NjY2NjYiIHkxPSIxODUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxMzYuNjY2NjY2NjY2NjY2NjYiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeDI9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj40PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMzIwIiB4Mj0iMzIwIiB5MT0iMTg1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzIwIiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjY8L3RleHQ+PC9nPjwvZz48dGV4dCB4PSI0NSIgeT0iMTciPuavj+WWruS9jemgu+aVuDwvdGV4dD48dGV4dCB4PSIzMjAiIHk9IjIyNSIgdGV4dC1hbmNob3I9ImVuZCI+5pW45YC8PC90ZXh0PjwvZz48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjQwIiB4Mj0iMzMwIiB5MT0iMTg1IiB5Mj0iMTg1Ij48L2xpbmU+PGxpbmUgY2xhc3M9ImdyYXBoLWF4aXMiIHgxPSI0NSIgeDI9IjQ1IiB5MT0iMjUiIHkyPSIxODUiPjwvbGluZT48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQ1IiB4Mj0iMzIwIiB5MT0iMTg1IiB5Mj0iMTg1Ij48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjE5MCIgdGV4dC1hbmNob3I9ImVuZCI+MDwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0NSIgeDI9IjMyMCIgeTE9IjE0OC43NSIgeTI9IjE0OC43NSI+PC9saW5lPjx0ZXh0IHg9IjM4IiB5PSIxNTMuNzUiIHRleHQtYW5jaG9yPSJlbmQiPjAuNTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0NSIgeDI9IjMyMCIgeTE9IjExMi41IiB5Mj0iMTEyLjUiPjwvbGluZT48dGV4dCB4PSIzOCIgeT0iMTE3LjUiIHRleHQtYW5jaG9yPSJlbmQiPjE8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDUiIHgyPSIzMjAiIHkxPSI3Ni4yNSIgeTI9Ijc2LjI1Ij48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjgxLjI1IiB0ZXh0LWFuY2hvcj0iZW5kIj4xLjU8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDUiIHgyPSIzMjAiIHkxPSI0MCIgeTI9IjQwIj48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjQ1IiB0ZXh0LWFuY2hvcj0iZW5kIj4yPC90ZXh0PjwvZz48Zz48cmVjdCBjbGFzcz0iY2hhcnQtZmlsbCIgeD0iNDUiIHk9IjExMi41IiB3aWR0aD0iOTEuNjY2NjY2NjY2NjY2NjYiIGhlaWdodD0iNzIuNSIgZGF0YS1iaW4tbG89IjAiIGRhdGEtYmluLWhpPSIyIiBkYXRhLWZyZXF1ZW5jeT0iMiIgZGF0YS1oZWlnaHQ9IjEiIGRhdGEtaGVpZ2h0LWtpbmQ9ImRlbnNpdHkiPjwvcmVjdD48cmVjdCBjbGFzcz0iY2hhcnQtZmlsbCIgeD0iMTM2LjY2NjY2NjY2NjY2NjY2IiB5PSI0MCIgd2lkdGg9IjkxLjY2NjY2NjY2NjY2NjY2IiBoZWlnaHQ9IjE0NSIgZGF0YS1iaW4tbG89IjIiIGRhdGEtYmluLWhpPSI0IiBkYXRhLWZyZXF1ZW5jeT0iNCIgZGF0YS1oZWlnaHQ9IjIiIGRhdGEtaGVpZ2h0LWtpbmQ9ImRlbnNpdHkiPjwvcmVjdD48cmVjdCBjbGFzcz0iY2hhcnQtZmlsbCIgeD0iMjI4LjMzMzMzMzMzMzMzMzMxIiB5PSIxMTIuNSIgd2lkdGg9IjkxLjY2NjY2NjY2NjY2NjY5IiBoZWlnaHQ9IjcyLjUiIGRhdGEtYmluLWxvPSI0IiBkYXRhLWJpbi1oaT0iNiIgZGF0YS1mcmVxdWVuY3k9IjIiIGRhdGEtaGVpZ2h0PSIxIiBkYXRhLWhlaWdodC1raW5kPSJkZW5zaXR5Ij48L3JlY3Q+PGc+PGxpbmUgeDE9IjQ1IiB4Mj0iNDUiIHkxPSIxODUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSI0NSIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTM2LjY2NjY2NjY2NjY2NjY2IiB4Mj0iMTM2LjY2NjY2NjY2NjY2NjY2IiB5MT0iMTg1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMTM2LjY2NjY2NjY2NjY2NjY2IiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjI8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyMjguMzMzMzMzMzMzMzMzMzEiIHgyPSIyMjguMzMzMzMzMzMzMzMzMzEiIHkxPSIxODUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIyMjguMzMzMzMzMzMzMzMzMzEiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjMyMCIgeDI9IjMyMCIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMyMCIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj42PC90ZXh0PjwvZz48L2c+PHRleHQgeD0iNDUiIHk9IjE3Ij5GcmVxdWVuY3kgcGVyIHVuaXQ8L3RleHQ+PHRleHQgeD0iMzIwIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJlbmQiPlZhbHVlPC90ZXh0PjwvZz48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g7-frequency-histograms:independent:unequal-width-core",
+   "number": 7,
+   "lessonId": "g7-frequency-histograms",
+   "chapter": "g7-10",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "A 組跨 0 至 10，頻數 20；B 組跨 10 至 30，頻數 30。求密度直方圖的兩柱高，指出哪組觀察較多。",
+    "en": "Class A spans 0 to 10 with frequency 20. Class B spans 10 to 30 with frequency 30. Find density heights for a histogram. Which class has more observations?"
+   },
+   "answer": {
+    "zh": "柱高為 2、3/2；B 觀察較多，但柱較矮。",
+    "en": "Heights 2 and 3/2; B has more observations although its bar is shorter."
+   },
+   "steps": [
+    {
+     "zh": "組距為 10、20。",
+     "en": "Widths are 10 and 20."
+    },
+    {
+     "zh": "柱高是 20/10＝2、30/20＝3/2；比較觀察數要用頻數 20、30。",
+     "en": "Heights are 20/10=2 and 30/20=3/2; compare frequencies 20 and 30 for counts."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-frequency-histograms:independent:draw-core-histogram",
+   "number": 8,
+   "lessonId": "g7-frequency-histograms",
+   "chapter": "g7-10",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "為 $0\\leq x<2$：2、$2\\leq x<4$：4、$4\\leq x\\leq6$：2 畫密度直方圖，標清兩軸。",
+    "en": "Draw a density histogram for $0\\leq x<2$: 2, $2\\leq x<4$: 4, $4\\leq x\\leq6$: 2. Label both axes."
+   },
+   "answer": {
+    "zh": "相接三柱高為 1、2、1；橫軸是數值，縱軸是每單位頻數。",
+    "en": "Three touching bars have heights 1,2,1; horizontal axis is value, vertical axis frequency per unit."
+   },
+   "steps": [
+    {
+     "zh": "組距均為 2，所以頻數除以 2。",
+     "en": "All widths are 2, so divide frequencies by 2."
+    },
+    {
+     "zh": "按指定組界畫高 1、2、1，面積總和為 8。",
+     "en": "Draw heights 1,2,1 on their stated intervals; their areas sum to 8."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iNDAiIHgyPSIzMzAiIHkxPSIxODUiIHkyPSIxODUiPjwvbGluZT48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjQ1IiB4Mj0iNDUiIHkxPSIyNSIgeTI9IjE4NSI+PC9saW5lPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDUiIHgyPSIzMjAiIHkxPSIxODUiIHkyPSIxODUiPjwvbGluZT48dGV4dCB4PSIzOCIgeT0iMTkwIiB0ZXh0LWFuY2hvcj0iZW5kIj4wPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQ1IiB4Mj0iMzIwIiB5MT0iMTQ4Ljc1IiB5Mj0iMTQ4Ljc1Ij48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjE1My43NSIgdGV4dC1hbmNob3I9ImVuZCI+MC41PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQ1IiB4Mj0iMzIwIiB5MT0iMTEyLjUiIHkyPSIxMTIuNSI+PC9saW5lPjx0ZXh0IHg9IjM4IiB5PSIxMTcuNSIgdGV4dC1hbmNob3I9ImVuZCI+MTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0NSIgeDI9IjMyMCIgeTE9Ijc2LjI1IiB5Mj0iNzYuMjUiPjwvbGluZT48dGV4dCB4PSIzOCIgeT0iODEuMjUiIHRleHQtYW5jaG9yPSJlbmQiPjEuNTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0NSIgeDI9IjMyMCIgeTE9IjQwIiB5Mj0iNDAiPjwvbGluZT48dGV4dCB4PSIzOCIgeT0iNDUiIHRleHQtYW5jaG9yPSJlbmQiPjI8L3RleHQ+PC9nPjxnPjxnPjxsaW5lIHgxPSI0NSIgeDI9IjQ1IiB5MT0iMTg1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iNDUiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjkwLjgzMzMzMzMzMzMzMzMzIiB4Mj0iOTAuODMzMzMzMzMzMzMzMzMiIHkxPSIxODUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSI5MC44MzMzMzMzMzMzMzMzMyIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTM2LjY2NjY2NjY2NjY2NjY2IiB4Mj0iMTM2LjY2NjY2NjY2NjY2NjY2IiB5MT0iMTg1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMTM2LjY2NjY2NjY2NjY2NjY2IiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjI8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIxODIuNSIgeDI9IjE4Mi41IiB5MT0iMTg1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMTgyLjUiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MzwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeDI9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj40PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjc0LjE2NjY2NjY2NjY2NjciIHgyPSIyNzQuMTY2NjY2NjY2NjY2NyIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjI3NC4xNjY2NjY2NjY2NjY3IiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjU8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIzMjAiIHgyPSIzMjAiIHkxPSIxODUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMjAiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NjwvdGV4dD48L2c+PC9nPjx0ZXh0IHg9IjQ1IiB5PSIxNyI+6aC75pW45a+G5bqmPC90ZXh0Pjx0ZXh0IHg9IjMyMCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0iZW5kIj48L3RleHQ+PC9nPjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjQwIiB4Mj0iMzMwIiB5MT0iMTg1IiB5Mj0iMTg1Ij48L2xpbmU+PGxpbmUgY2xhc3M9ImdyYXBoLWF4aXMiIHgxPSI0NSIgeDI9IjQ1IiB5MT0iMjUiIHkyPSIxODUiPjwvbGluZT48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQ1IiB4Mj0iMzIwIiB5MT0iMTg1IiB5Mj0iMTg1Ij48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjE5MCIgdGV4dC1hbmNob3I9ImVuZCI+MDwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0NSIgeDI9IjMyMCIgeTE9IjE0OC43NSIgeTI9IjE0OC43NSI+PC9saW5lPjx0ZXh0IHg9IjM4IiB5PSIxNTMuNzUiIHRleHQtYW5jaG9yPSJlbmQiPjAuNTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0NSIgeDI9IjMyMCIgeTE9IjExMi41IiB5Mj0iMTEyLjUiPjwvbGluZT48dGV4dCB4PSIzOCIgeT0iMTE3LjUiIHRleHQtYW5jaG9yPSJlbmQiPjE8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDUiIHgyPSIzMjAiIHkxPSI3Ni4yNSIgeTI9Ijc2LjI1Ij48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjgxLjI1IiB0ZXh0LWFuY2hvcj0iZW5kIj4xLjU8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDUiIHgyPSIzMjAiIHkxPSI0MCIgeTI9IjQwIj48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjQ1IiB0ZXh0LWFuY2hvcj0iZW5kIj4yPC90ZXh0PjwvZz48Zz48Zz48bGluZSB4MT0iNDUiIHgyPSI0NSIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjQ1IiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSI5MC44MzMzMzMzMzMzMzMzMyIgeDI9IjkwLjgzMzMzMzMzMzMzMzMzIiB5MT0iMTg1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iOTAuODMzMzMzMzMzMzMzMzMiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjEzNi42NjY2NjY2NjY2NjY2NiIgeDI9IjEzNi42NjY2NjY2NjY2NjY2NiIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjEzNi42NjY2NjY2NjY2NjY2NiIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTgyLjUiIHgyPSIxODIuNSIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjE4Mi41IiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjM8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyMjguMzMzMzMzMzMzMzMzMzEiIHgyPSIyMjguMzMzMzMzMzMzMzMzMzEiIHkxPSIxODUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIyMjguMzMzMzMzMzMzMzMzMzEiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjI3NC4xNjY2NjY2NjY2NjY3IiB4Mj0iMjc0LjE2NjY2NjY2NjY2NjciIHkxPSIxODUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIyNzQuMTY2NjY2NjY2NjY2NyIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMzIwIiB4Mj0iMzIwIiB5MT0iMTg1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzIwIiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjY8L3RleHQ+PC9nPjwvZz48dGV4dCB4PSI0NSIgeT0iMTciPkZyZXF1ZW5jeSBkZW5zaXR5PC90ZXh0Pjx0ZXh0IHg9IjMyMCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0iZW5kIj48L3RleHQ+PC9nPjwvc3ZnPg=="
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iNDAiIHgyPSIzMzAiIHkxPSIxODUiIHkyPSIxODUiPjwvbGluZT48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjQ1IiB4Mj0iNDUiIHkxPSIyNSIgeTI9IjE4NSI+PC9saW5lPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDUiIHgyPSIzMjAiIHkxPSIxODUiIHkyPSIxODUiPjwvbGluZT48dGV4dCB4PSIzOCIgeT0iMTkwIiB0ZXh0LWFuY2hvcj0iZW5kIj4wPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQ1IiB4Mj0iMzIwIiB5MT0iMTQ4Ljc1IiB5Mj0iMTQ4Ljc1Ij48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjE1My43NSIgdGV4dC1hbmNob3I9ImVuZCI+MC41PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQ1IiB4Mj0iMzIwIiB5MT0iMTEyLjUiIHkyPSIxMTIuNSI+PC9saW5lPjx0ZXh0IHg9IjM4IiB5PSIxMTcuNSIgdGV4dC1hbmNob3I9ImVuZCI+MTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0NSIgeDI9IjMyMCIgeTE9Ijc2LjI1IiB5Mj0iNzYuMjUiPjwvbGluZT48dGV4dCB4PSIzOCIgeT0iODEuMjUiIHRleHQtYW5jaG9yPSJlbmQiPjEuNTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0NSIgeDI9IjMyMCIgeTE9IjQwIiB5Mj0iNDAiPjwvbGluZT48dGV4dCB4PSIzOCIgeT0iNDUiIHRleHQtYW5jaG9yPSJlbmQiPjI8L3RleHQ+PC9nPjxnPjxyZWN0IGNsYXNzPSJjaGFydC1maWxsIiB4PSI0NSIgeT0iMTEyLjUiIHdpZHRoPSI5MS42NjY2NjY2NjY2NjY2NiIgaGVpZ2h0PSI3Mi41IiBkYXRhLWJpbi1sbz0iMCIgZGF0YS1iaW4taGk9IjIiIGRhdGEtZnJlcXVlbmN5PSIyIiBkYXRhLWhlaWdodD0iMSIgZGF0YS1oZWlnaHQta2luZD0iZGVuc2l0eSIgZGF0YS1zb2x1dGlvbi1sYXllcj0idHJ1ZSI+PC9yZWN0PjxyZWN0IGNsYXNzPSJjaGFydC1maWxsIiB4PSIxMzYuNjY2NjY2NjY2NjY2NjYiIHk9IjQwIiB3aWR0aD0iOTEuNjY2NjY2NjY2NjY2NjYiIGhlaWdodD0iMTQ1IiBkYXRhLWJpbi1sbz0iMiIgZGF0YS1iaW4taGk9IjQiIGRhdGEtZnJlcXVlbmN5PSI0IiBkYXRhLWhlaWdodD0iMiIgZGF0YS1oZWlnaHQta2luZD0iZGVuc2l0eSIgZGF0YS1zb2x1dGlvbi1sYXllcj0idHJ1ZSI+PC9yZWN0PjxyZWN0IGNsYXNzPSJjaGFydC1maWxsIiB4PSIyMjguMzMzMzMzMzMzMzMzMzEiIHk9IjExMi41IiB3aWR0aD0iOTEuNjY2NjY2NjY2NjY2NjkiIGhlaWdodD0iNzIuNSIgZGF0YS1iaW4tbG89IjQiIGRhdGEtYmluLWhpPSI2IiBkYXRhLWZyZXF1ZW5jeT0iMiIgZGF0YS1oZWlnaHQ9IjEiIGRhdGEtaGVpZ2h0LWtpbmQ9ImRlbnNpdHkiIGRhdGEtc29sdXRpb24tbGF5ZXI9InRydWUiPjwvcmVjdD48Zz48bGluZSB4MT0iNDUiIHgyPSI0NSIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjQ1IiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIxMzYuNjY2NjY2NjY2NjY2NjYiIHgyPSIxMzYuNjY2NjY2NjY2NjY2NjYiIHkxPSIxODUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxMzYuNjY2NjY2NjY2NjY2NjYiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeDI9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj40PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMzIwIiB4Mj0iMzIwIiB5MT0iMTg1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzIwIiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjY8L3RleHQ+PC9nPjwvZz48dGV4dCB4PSI0NSIgeT0iMTciPumgu+aVuOWvhuW6pjwvdGV4dD48dGV4dCB4PSIzMjAiIHk9IjIyNSIgdGV4dC1hbmNob3I9ImVuZCI+PC90ZXh0PjwvZz48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjQwIiB4Mj0iMzMwIiB5MT0iMTg1IiB5Mj0iMTg1Ij48L2xpbmU+PGxpbmUgY2xhc3M9ImdyYXBoLWF4aXMiIHgxPSI0NSIgeDI9IjQ1IiB5MT0iMjUiIHkyPSIxODUiPjwvbGluZT48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQ1IiB4Mj0iMzIwIiB5MT0iMTg1IiB5Mj0iMTg1Ij48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjE5MCIgdGV4dC1hbmNob3I9ImVuZCI+MDwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0NSIgeDI9IjMyMCIgeTE9IjE0OC43NSIgeTI9IjE0OC43NSI+PC9saW5lPjx0ZXh0IHg9IjM4IiB5PSIxNTMuNzUiIHRleHQtYW5jaG9yPSJlbmQiPjAuNTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0NSIgeDI9IjMyMCIgeTE9IjExMi41IiB5Mj0iMTEyLjUiPjwvbGluZT48dGV4dCB4PSIzOCIgeT0iMTE3LjUiIHRleHQtYW5jaG9yPSJlbmQiPjE8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDUiIHgyPSIzMjAiIHkxPSI3Ni4yNSIgeTI9Ijc2LjI1Ij48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjgxLjI1IiB0ZXh0LWFuY2hvcj0iZW5kIj4xLjU8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDUiIHgyPSIzMjAiIHkxPSI0MCIgeTI9IjQwIj48L2xpbmU+PHRleHQgeD0iMzgiIHk9IjQ1IiB0ZXh0LWFuY2hvcj0iZW5kIj4yPC90ZXh0PjwvZz48Zz48cmVjdCBjbGFzcz0iY2hhcnQtZmlsbCIgeD0iNDUiIHk9IjExMi41IiB3aWR0aD0iOTEuNjY2NjY2NjY2NjY2NjYiIGhlaWdodD0iNzIuNSIgZGF0YS1iaW4tbG89IjAiIGRhdGEtYmluLWhpPSIyIiBkYXRhLWZyZXF1ZW5jeT0iMiIgZGF0YS1oZWlnaHQ9IjEiIGRhdGEtaGVpZ2h0LWtpbmQ9ImRlbnNpdHkiIGRhdGEtc29sdXRpb24tbGF5ZXI9InRydWUiPjwvcmVjdD48cmVjdCBjbGFzcz0iY2hhcnQtZmlsbCIgeD0iMTM2LjY2NjY2NjY2NjY2NjY2IiB5PSI0MCIgd2lkdGg9IjkxLjY2NjY2NjY2NjY2NjY2IiBoZWlnaHQ9IjE0NSIgZGF0YS1iaW4tbG89IjIiIGRhdGEtYmluLWhpPSI0IiBkYXRhLWZyZXF1ZW5jeT0iNCIgZGF0YS1oZWlnaHQ9IjIiIGRhdGEtaGVpZ2h0LWtpbmQ9ImRlbnNpdHkiIGRhdGEtc29sdXRpb24tbGF5ZXI9InRydWUiPjwvcmVjdD48cmVjdCBjbGFzcz0iY2hhcnQtZmlsbCIgeD0iMjI4LjMzMzMzMzMzMzMzMzMxIiB5PSIxMTIuNSIgd2lkdGg9IjkxLjY2NjY2NjY2NjY2NjY5IiBoZWlnaHQ9IjcyLjUiIGRhdGEtYmluLWxvPSI0IiBkYXRhLWJpbi1oaT0iNiIgZGF0YS1mcmVxdWVuY3k9IjIiIGRhdGEtaGVpZ2h0PSIxIiBkYXRhLWhlaWdodC1raW5kPSJkZW5zaXR5IiBkYXRhLXNvbHV0aW9uLWxheWVyPSJ0cnVlIj48L3JlY3Q+PGc+PGxpbmUgeDE9IjQ1IiB4Mj0iNDUiIHkxPSIxODUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSI0NSIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTM2LjY2NjY2NjY2NjY2NjY2IiB4Mj0iMTM2LjY2NjY2NjY2NjY2NjY2IiB5MT0iMTg1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMTM2LjY2NjY2NjY2NjY2NjY2IiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjI8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyMjguMzMzMzMzMzMzMzMzMzEiIHgyPSIyMjguMzMzMzMzMzMzMzMzMzEiIHkxPSIxODUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIyMjguMzMzMzMzMzMzMzMzMzEiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjMyMCIgeDI9IjMyMCIgeTE9IjE4NSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMyMCIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj42PC90ZXh0PjwvZz48L2c+PHRleHQgeD0iNDUiIHk9IjE3Ij5GcmVxdWVuY3kgZGVuc2l0eTwvdGV4dD48dGV4dCB4PSIzMjAiIHk9IjIyNSIgdGV4dC1hbmNob3I9ImVuZCI+PC90ZXh0PjwvZz48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g7-frequency-histograms:exit:boundary-once",
+   "number": 9,
+   "lessonId": "g7-frequency-histograms",
+   "chapter": "g7-10",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "組界為 $0\\leq x<2$、$2\\leq x<4$，x＝2 應記在哪組？\nA. 兩組都記。\nB. 兩組都不記。\nC. 只記第二組。",
+    "en": "For classes $0\\leq x<2$ and $2\\leq x<4$, where is x=2 counted?\nA. Both classes.\nB. Neither class.\nC. Only the second class."
+   },
+   "answer": {
+    "zh": "C. 只記第二組。",
+    "en": "C. Only the second class."
+   },
+   "steps": [
+    {
+     "zh": "第一組不包含上界 2。",
+     "en": "The first class excludes its upper boundary 2."
+    },
+    {
+     "zh": "第二組包含下界，所以只在第二組記一次。",
+     "en": "The second includes its lower boundary, so count 2 once there."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-frequency-histograms:exit:area-recovers-frequency",
+   "number": 10,
+   "lessonId": "g7-frequency-histograms",
+   "chapter": "g7-10",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "密度直方圖一柱組距為 4，高為每單位 3 次觀察，求頻數。",
+    "en": "A density histogram bar has width 4 and height 3 observations per unit. Find its frequency."
+   },
+   "answer": {
+    "zh": "$12$。",
+    "en": "$12$."
+   },
+   "steps": [
+    {
+     "zh": "頻數等於組距乘密度柱高。",
+     "en": "Frequency equals width times density height."
+    },
+    {
+     "zh": "4×3＝12 次觀察。",
+     "en": "4×3=12 observations."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-frequency-histograms:supplement:sum-frequencies",
+   "number": 11,
+   "lessonId": "g7-frequency-histograms",
+   "chapter": "g7-10",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "三個不重疊組的頻數為 4、7、5，求樣本容量。",
+    "en": "Three nonoverlapping classes have frequencies 4,7,5. Find the total sample size."
+   },
+   "answer": {
+    "zh": "$16$。",
+    "en": "$16$."
+   },
+   "steps": [
+    {
+     "zh": "所給類別把每次觀察恰好記錄一次。",
+     "en": "The given categories account for every observation exactly once."
+    },
+    {
+     "zh": "把互斥類別的頻數相加：$4+7+5$。",
+     "en": "Add the mutually exclusive category counts: $4+7+5$."
+    },
+    {
+     "zh": "所求為 $16$。",
+     "en": "The requested result is $16$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-frequency-histograms:supplement:percentage",
+   "number": 12,
+   "lessonId": "g7-frequency-histograms",
+   "chapter": "g7-10",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "20 次觀察中 6 次在某組，求該組百分率。",
+    "en": "6 of 20 observations fall in one class. Find its percentage."
+   },
+   "answer": {
+    "zh": "$30$ %。",
+    "en": "$30$ %."
+   },
+   "steps": [
+    {
+     "zh": "所給類別把每次觀察恰好記錄一次。",
+     "en": "The given categories account for every observation exactly once."
+    },
+    {
+     "zh": "用 $\\frac{6}{20}$ 乘 100% 表示百分率。",
+     "en": "Use $\\frac{6}{20}$ ×100% to express a percentage."
+    },
+    {
+     "zh": "所求為 $30$。",
+     "en": "The requested result is $30$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-frequency-histograms:supplement:frequency-polygon",
+   "number": 13,
+   "lessonId": "g7-frequency-histograms",
+   "chapter": "g7-10",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "[0,2)、[2,4)、[4,6] 三組頻數為 2、4、2。畫頻數分布折線時，寫出依次連接的三個「組中點、頻數」坐標。",
+    "en": "Classes [0,2), [2,4), [4,6] have frequencies 2,4,2. For the frequency-distribution line graph, give the three class-midpoint/frequency points to connect in order."
+   },
+   "answer": {
+    "zh": "$(1,2),(3,4),(5,2)$",
+    "en": "$(1,2),(3,4),(5,2)$"
+   },
+   "steps": [
+    {
+     "zh": "組中點為 (0＋2)/2＝1、(2＋4)/2＝3、(4＋6)/2＝5。",
+     "en": "Class midpoints are (0+2)/2=1, (2+4)/2=3, (4+6)/2=5."
+    },
+    {
+     "zh": "配上頻數 2、4、2，按組次序連接。",
+     "en": "Pair them with frequencies 2,4,2 and connect in class order."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-frequency-histograms:supplement:group-count",
+   "number": 14,
+   "lessonId": "g7-frequency-histograms",
+   "chapter": "g7-10",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "對 1 至 18 的數據，選 [0,5)、[5,10)、[10,15)、[15,20] 為組界，共幾組？共同組距多少？",
+    "en": "Choose the classes [0,5), [5,10), [10,15), [15,20] for values between 1 and 18. How many classes are there, and what is the common class width?"
+   },
+   "answer": {
+    "zh": "四組，各組距 5。",
+    "en": "Four classes, each width 5."
+   },
+   "steps": [
+    {
+     "zh": "依次組界是 0、5、10、15、20。",
+     "en": "Read successive boundaries 0,5,10,15,20."
+    },
+    {
+     "zh": "共有四個區間，相鄰組界之差均為 5。",
+     "en": "There are four intervals and every adjacent boundary difference is 5."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-frequency-histograms:extension:shorter-bar-more-data",
+   "number": 15,
+   "lessonId": "g7-frequency-histograms",
+   "chapter": "g7-10",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "一密度柱跨 0–10，高 1；另一柱跨 10–40，高 1/2。哪柱觀察較多？解釋為何不能只比柱高。",
+    "en": "One density bar spans 0–10 with height 1. A second spans 10–40 with height 1/2. Which contains more observations? Explain why comparing height alone fails."
+   },
+   "answer": {
+    "zh": "第二柱較多；面積／頻數分別 10、15。",
+    "en": "The second: areas/frequencies are 10 and 15."
+   },
+   "steps": [
+    {
+     "zh": "各柱高乘其組距：1×10＝10、(1/2)×30＝15。",
+     "en": "Multiply each height by its own width: 1×10=10 and (1/2)×30=15."
+    },
+    {
+     "zh": "不等組距時不能把密度柱高直接當頻數比較。",
+     "en": "Density heights alone are not comparable as frequencies when widths differ."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-frequency-histograms:extension:regroup-same-data",
+   "number": 16,
+   "lessonId": "g7-frequency-histograms",
+   "chapter": "g7-10",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "同一組數據 $1,1,1,1,2,2,3,3,3,3,4,5$ 改分為 $0\\leq x<3$、$3\\leq x\\leq6$。求頻數，說明哪個總數不變。",
+    "en": "Use the same data $1,1,1,1,2,2,3,3,3,3,4,5$. Regroup into $0\\leq x<3$ and $3\\leq x\\leq6$. Find frequencies and explain what total is preserved."
+   },
+   "answer": {
+    "zh": "6、6；觀察總數仍為 12，但分布外觀改變。",
+    "en": "6 and 6; total observations remain 12, while the distribution’s appearance changes."
+   },
+   "steps": [
+    {
+     "zh": "第一組包含四個 1、兩個 2。",
+     "en": "The first class contains four 1s and two 2s."
+    },
+    {
+     "zh": "餘下六個值歸第二組，6＋6＝12。",
+     "en": "The remaining six values form the second class; 6+6=12."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "分組與直方圖：頻數及面積",
+    "en": "Grouped data and histograms: frequency and area"
+   },
+   "body": {
+    "zh": "邊界值恰記一次，標清縱軸量，不等組距用頻數除以組距。",
+    "en": "Count boundary values once, label the vertical measure, and use frequency per class width for unequal classes."
+   },
+   "steps": [
+    {
+     "zh": "讀頻數、比較區間邊界，計組距、比例及長方形面積。",
+     "en": "Read frequencies, compare interval boundaries and calculate widths, ratios and rectangle areas."
+    }
+   ],
+   "notes": {
+    "zh": "七下第10章 數據的收集、整理與描述・正文第48–49課時\n按需要選示範與帶做。八題學生核心為先備、獨立及離堂題；補練與延伸按程度選用。",
+    "en": "Year 7 lower · Chapter 10 Collecting, organising and displaying data · text lessons 48–49\nUse the worked and guided tasks selectively. The eight core paper tasks are prerequisites, independent tasks and exits; further practice and extensions are optional."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-frequency-histograms:prior:range"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-frequency-histograms:prior:frequency-check"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "組距分別是 10 和 20，頻數是 20 和 30。用頻數密度作柱高，哪柱較高？",
+    "en": "Two classes have widths 10 and 20 and frequencies 20 and 30. Which density bar is taller?"
+   },
+   "steps": [
+    {
+     "zh": "柱高依次是 20 ÷ 10 = 2 和 30 ÷ 20 = 1.5。第一柱較高。",
+     "en": "Heights are 20 ÷ 10 = 2 and 30 ÷ 20 = 1.5. The first is taller."
+    }
+   ],
+   "notes": {
+    "zh": "18 分鐘固定數據紙筆探究：用 1、1、1、1、2、2、3、3、3、3、4、5，預測改分組會否改樣本容量（3 分）。先按組距 2 分 [0,2)、[2,4)、[4,6]，再按組距 3 分 [0,3)、[3,6]，比較頻數 4、6、2 與 6、6，以及密度柱高（7 分）。第二個所給表用組距 10、20、頻數 20、30，算高 2、3/2，再以面積還原頻數（5 分）。總結哪些總數不變，為何較矮密度柱可以包含較多觀察（3 分）。",
+    "en": "18 minutes, fixed data on paper: use 1,1,1,1,2,2,3,3,3,3,4,5. Predict whether regrouping changes the sample size (3 min). Tally widths 2 over [0,2),[2,4),[4,6], then widths 3 over [0,3),[3,6]; compare frequencies 4,6,2 versus 6,6 and density heights (7 min). For a second given table, compare widths 10 and 20 with frequencies 20 and 30: calculate heights 2 and 3/2 and recover counts through areas (5 min). Conclude which totals stay fixed and why a shorter density bar can contain more observations (3 min)."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-frequency-histograms:worked:histogram-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用組距 2，不能用組數 3。",
+    "en": "Use class width 2, not the number of classes 3."
+   },
+   "questionId": "g7-frequency-histograms:guided:draw-histogram-guided"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-frequency-histograms:independent:count-boundaries"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-frequency-histograms:independent:read-area-frequency"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-frequency-histograms:independent:unequal-width-core"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-frequency-histograms:independent:draw-core-histogram"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "第二柱面積較大。",
+    "en": "The second bar has greater area."
+   },
+   "steps": [
+    {
+     "zh": "面積等於組距乘頻數密度，兩柱面積分別為 20 和 30。",
+     "en": "Width times density gives frequency. The areas are 20 and 30."
+    }
+   ],
+   "notes": {
+    "zh": "成立 · 面積等於組距乘頻數密度，兩柱面積分別為 20 和 30。\n分清已知資料與所求。",
+    "en": "True · Width times density gives frequency. The areas are 20 and 30.\nSeparate the given information from what you must find."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "判斷正確。 面積等於組距乘頻數密度，兩柱面積分別為 20 和 30。",
+      "en": "Correct. Width times density gives frequency. The areas are 20 and 30."
+     },
+     {
+      "zh": "再檢查條件。 面積等於組距乘頻數密度，兩柱面積分別為 20 和 30。",
+      "en": "Check the conditions again. Width times density gives frequency. The areas are 20 and 30."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-frequency-histograms:exit:boundary-once"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-frequency-histograms:exit:area-recovers-frequency"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-frequency-histograms:supplement:sum-frequencies"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-frequency-histograms:supplement:percentage"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-frequency-histograms:supplement:frequency-polygon"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-frequency-histograms:supplement:group-count"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-frequency-histograms:extension:shorter-bar-more-data"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-frequency-histograms:extension:regroup-same-data"
+  }
+ ]
+}

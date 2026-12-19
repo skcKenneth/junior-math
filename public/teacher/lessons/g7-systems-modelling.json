@@ -1,0 +1,1351 @@
+{
+ "id": "g7-systems-modelling",
+ "chapter": "g7-8",
+ "kind": "pack",
+ "title": {
+  "zh": "二元方程組：數量與建模",
+  "en": "Two-variable systems: quantities and models"
+ },
+ "path": "teaching/classroom-packs/g7-systems-modelling/",
+ "count": 16,
+ "summary": {
+  "zh": "說明未知數、統一單位、列獨立條件，再檢查情境可行性。",
+  "en": "Name unknowns, keep units consistent, build independent conditions and check contextual feasibility."
+ },
+ "questions": [
+  {
+   "id": "g7-systems-modelling:worked:unit-price-model",
+   "number": 1,
+   "lessonId": "g7-systems-modelling",
+   "chapter": "g7-8",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "筆記簿每本 x 元，筆每支 y 元。2 本筆記簿及 3 支筆共 16 元；4 本及 1 支共 12 元。求兩種單價。",
+    "en": "A notebook costs x dollars and a pen y dollars. 2 notebooks and 3 pens cost 16 dollars; 4 notebooks and 1 pens cost 12 dollars. Find both unit prices."
+   },
+   "answer": {
+    "zh": "$x=2,\\quad y=4$。",
+    "en": "$x=2,\\quad y=4$."
+   },
+   "steps": [
+    {
+     "zh": "依所設未知數，兩個獨立條件給 $\\begin{cases}(2)x+(3)y=16\\\\(4)x+(1)y=12\\end{cases}$。",
+     "en": "With the stated variable meanings, the two independent conditions give $\\begin{cases}(2)x+(3)y=16\\\\(4)x+(1)y=12\\end{cases}$."
+    },
+    {
+     "zh": "第 2 式減去第 1 式的 $2$ 倍，得 $(0)x+(-5)y=-20$。",
+     "en": "Equation 2 minus $2$ times equation 1 gives $(0)x+(-5)y=-20$."
+    },
+    {
+     "zh": "回代得 $y=4$。",
+     "en": "Back-substitute to obtain $y=4$."
+    },
+    {
+     "zh": "回代得 $x=2$。",
+     "en": "Back-substitute to obtain $x=2$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    },
+    {
+     "zh": "按題意解釋兩值及單位，核對非負或整數限制。",
+     "en": "Interpret both values in the stated units and check any nonnegative or integer restrictions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-systems-modelling:guided:count-and-cost",
+   "number": 2,
+   "lessonId": "g7-systems-modelling",
+   "chapter": "g7-8",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "A 票每張 2 元，B 票每張 5 元。共 10 張，收入 32 元。設 x、y 分別為 A、B 票張數，列方程組求解，核對非負整數限制。\n張數條件：$x+y=\\square$；收入：$2x+5y=\\square$。\n使用 $x=10-y$：$2(10-y)+5y=32$。\n所以 $3y=32-20=\\square$；求 y＝____、x＝____，兩者須為非負整數。",
+    "en": "A tickets cost 2 dollars each and B tickets 5 dollars each. 10 tickets cost 32 dollars. Let x and y be the numbers of A and B tickets. Form and solve a system; check whole nonnegative counts.\nCount condition: $x+y=\\square$; revenue: $2x+5y=\\square$.\nUse $x=10-y$: $2(10-y)+5y=32$.\nThen $3y=32-20=\\square$; find y=____ and x=____, both whole nonnegative counts."
+   },
+   "answer": {
+    "zh": "$x=6,\\quad y=4$。",
+    "en": "$x=6,\\quad y=4$."
+   },
+   "steps": [
+    {
+     "zh": "依所設未知數，兩個獨立條件給 $\\begin{cases}(1)x+(1)y=10\\\\(2)x+(5)y=32\\end{cases}$。",
+     "en": "With the stated variable meanings, the two independent conditions give $\\begin{cases}(1)x+(1)y=10\\\\(2)x+(5)y=32\\end{cases}$."
+    },
+    {
+     "zh": "第 2 式減去第 1 式的 $2$ 倍，得 $(0)x+(3)y=12$。",
+     "en": "Equation 2 minus $2$ times equation 1 gives $(0)x+(3)y=12$."
+    },
+    {
+     "zh": "回代得 $y=4$。",
+     "en": "Back-substitute to obtain $y=4$."
+    },
+    {
+     "zh": "回代得 $x=6$。",
+     "en": "Back-substitute to obtain $x=6$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    },
+    {
+     "zh": "按題意解釋兩值及單位，核對非負或整數限制。",
+     "en": "Interpret both values in the stated units and check any nonnegative or integer restrictions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "10 是張數，32 是元數。",
+     "en": "The total 10 is a count; 32 is revenue in dollars."
+    },
+    {
+     "zh": "每張 A 票貢獻 2 元、B 票 5 元，要用兩個獨立條件。",
+     "en": "Each A ticket contributes 2 dollars and each B contributes 5; use both independent conditions."
+    },
+    {
+     "zh": "把 x＝10−y 代入 2x＋5y＝32，求解後核對張數及收入。",
+     "en": "Substitute x=10−y into 2x+5y=32, then check count and revenue after solving."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-systems-modelling:prior:quantity-meaning",
+   "number": 3,
+   "lessonId": "g7-systems-modelling",
+   "chapter": "g7-8",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "有 x 名成人、y 名兒童參觀，寫出總人數；不能把票價加進人數。",
+    "en": "x adults and y children visit a museum. Write their total number. Do not add ticket prices to a count."
+   },
+   "answer": {
+    "zh": "$x+y$ 人。",
+    "en": "$x+y$ people."
+   },
+   "steps": [
+    {
+     "zh": "兩個未知數都是人數，單位一致。",
+     "en": "Both variables count people, so their units match."
+    },
+    {
+     "zh": "總人數為 x＋y。",
+     "en": "The total is x+y."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-systems-modelling:prior:hours-and-minutes",
+   "number": 4,
+   "lessonId": "g7-systems-modelling",
+   "chapter": "g7-8",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "速度用 km/h 時，把 1 小時 30 分換成小時。",
+    "en": "Convert 1 hour 30 minutes to hours before using a speed in km/h."
+   },
+   "answer": {
+    "zh": "$\\frac{3}{2}$ h。",
+    "en": "$\\frac{3}{2}$ h."
+   },
+   "steps": [
+    {
+     "zh": "30 分鐘是 30/60 小時。",
+     "en": "30 minutes is 30/60 hour."
+    },
+    {
+     "zh": "共 3/2 小時。",
+     "en": "The total is 3/2 hours."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-systems-modelling:independent:ticket-practice",
+   "number": 5,
+   "lessonId": "g7-systems-modelling",
+   "chapter": "g7-8",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "A 票每張 3 元，B 票每張 5 元。共 12 張，收入 44 元。設 x、y 分別為 A、B 票張數，列方程組求解，核對非負整數限制。",
+    "en": "A tickets cost 3 dollars each and B tickets 5 dollars each. 12 tickets cost 44 dollars. Let x and y be the numbers of A and B tickets. Form and solve a system; check whole nonnegative counts."
+   },
+   "answer": {
+    "zh": "$x=8,\\quad y=4$。",
+    "en": "$x=8,\\quad y=4$."
+   },
+   "steps": [
+    {
+     "zh": "依所設未知數，兩個獨立條件給 $\\begin{cases}(1)x+(1)y=12\\\\(3)x+(5)y=44\\end{cases}$。",
+     "en": "With the stated variable meanings, the two independent conditions give $\\begin{cases}(1)x+(1)y=12\\\\(3)x+(5)y=44\\end{cases}$."
+    },
+    {
+     "zh": "第 2 式減去第 1 式的 $3$ 倍，得 $(0)x+(2)y=8$。",
+     "en": "Equation 2 minus $3$ times equation 1 gives $(0)x+(2)y=8$."
+    },
+    {
+     "zh": "回代得 $y=4$。",
+     "en": "Back-substitute to obtain $y=4$."
+    },
+    {
+     "zh": "回代得 $x=8$。",
+     "en": "Back-substitute to obtain $x=8$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    },
+    {
+     "zh": "按題意解釋兩值及單位，核對非負或整數限制。",
+     "en": "Interpret both values in the stated units and check any nonnegative or integer restrictions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-systems-modelling:independent:two-purchases",
+   "number": 6,
+   "lessonId": "g7-systems-modelling",
+   "chapter": "g7-8",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "筆記簿每本 x 元，筆每支 y 元。3 本筆記簿及 2 支筆共 19 元；2 本及 5 支共 31 元。求兩種單價。",
+    "en": "A notebook costs x dollars and a pen y dollars. 3 notebooks and 2 pens cost 19 dollars; 2 notebooks and 5 pens cost 31 dollars. Find both unit prices."
+   },
+   "answer": {
+    "zh": "$x=3,\\quad y=5$。",
+    "en": "$x=3,\\quad y=5$."
+   },
+   "steps": [
+    {
+     "zh": "依所設未知數，兩個獨立條件給 $\\begin{cases}(3)x+(2)y=19\\\\(2)x+(5)y=31\\end{cases}$。",
+     "en": "With the stated variable meanings, the two independent conditions give $\\begin{cases}(3)x+(2)y=19\\\\(2)x+(5)y=31\\end{cases}$."
+    },
+    {
+     "zh": "第 2 式減去第 1 式的 $\\frac{2}{3}$ 倍，得 $(0)x+(\\frac{11}{3})y=\\frac{55}{3}$。",
+     "en": "Equation 2 minus $\\frac{2}{3}$ times equation 1 gives $(0)x+(\\frac{11}{3})y=\\frac{55}{3}$."
+    },
+    {
+     "zh": "回代得 $y=5$。",
+     "en": "Back-substitute to obtain $y=5$."
+    },
+    {
+     "zh": "回代得 $x=3$。",
+     "en": "Back-substitute to obtain $x=3$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    },
+    {
+     "zh": "按題意解釋兩值及單位，核對非負或整數限制。",
+     "en": "Interpret both values in the stated units and check any nonnegative or integer restrictions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-systems-modelling:independent:boat-speeds",
+   "number": 7,
+   "lessonId": "g7-systems-modelling",
+   "chapter": "g7-8",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "船順流速度為 28 km/h，逆流速度為 20 km/h。設靜水船速為 x、水流速度為 y，單位均為 km/h，求 x、y。",
+    "en": "A boat travels downstream at 28 km/h and upstream at 20 km/h. Let x be its still-water speed and y the current speed, both in km/h. Find x and y."
+   },
+   "answer": {
+    "zh": "$x=24,\\quad y=4$。",
+    "en": "$x=24,\\quad y=4$."
+   },
+   "steps": [
+    {
+     "zh": "依所設未知數，兩個獨立條件給 $\\begin{cases}(1)x+(1)y=28\\\\(1)x+(-1)y=20\\end{cases}$。",
+     "en": "With the stated variable meanings, the two independent conditions give $\\begin{cases}(1)x+(1)y=28\\\\(1)x+(-1)y=20\\end{cases}$."
+    },
+    {
+     "zh": "第 2 式減去第 1 式的 $1$ 倍，得 $(0)x+(-2)y=-8$。",
+     "en": "Equation 2 minus $1$ times equation 1 gives $(0)x+(-2)y=-8$."
+    },
+    {
+     "zh": "回代得 $y=4$。",
+     "en": "Back-substitute to obtain $y=4$."
+    },
+    {
+     "zh": "回代得 $x=24$。",
+     "en": "Back-substitute to obtain $x=24$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    },
+    {
+     "zh": "按題意解釋兩值及單位，核對非負或整數限制。",
+     "en": "Interpret both values in the stated units and check any nonnegative or integer restrictions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-systems-modelling:independent:ratio-and-total",
+   "number": 8,
+   "lessonId": "g7-systems-modelling",
+   "chapter": "g7-8",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "一組共 18 人，成人數是兒童數兩倍。設成人 x 人、兒童 y 人，求兩種人數。",
+    "en": "A group has 18 people. Adults number twice the children. Let x and y be adult and child counts. Find both counts."
+   },
+   "answer": {
+    "zh": "$x=12,\\quad y=6$。",
+    "en": "$x=12,\\quad y=6$."
+   },
+   "steps": [
+    {
+     "zh": "依所設未知數，兩個獨立條件給 $\\begin{cases}(1)x+(-2)y=0\\\\(1)x+(1)y=18\\end{cases}$。",
+     "en": "With the stated variable meanings, the two independent conditions give $\\begin{cases}(1)x+(-2)y=0\\\\(1)x+(1)y=18\\end{cases}$."
+    },
+    {
+     "zh": "第 2 式減去第 1 式的 $1$ 倍，得 $(0)x+(3)y=18$。",
+     "en": "Equation 2 minus $1$ times equation 1 gives $(0)x+(3)y=18$."
+    },
+    {
+     "zh": "回代得 $y=6$。",
+     "en": "Back-substitute to obtain $y=6$."
+    },
+    {
+     "zh": "回代得 $x=12$。",
+     "en": "Back-substitute to obtain $x=12$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    },
+    {
+     "zh": "按題意解釋兩值及單位，核對非負或整數限制。",
+     "en": "Interpret both values in the stated units and check any nonnegative or integer restrictions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-systems-modelling:exit:check-model-units",
+   "number": 9,
+   "lessonId": "g7-systems-modelling",
+   "chapter": "g7-8",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "x 是票數，p 是每張票的元數，px 表示甚麼？\nA. 總票數，單位張。\nB. 速度。\nC. 總票價，單位元。",
+    "en": "If x is a ticket count and p is dollars per ticket, what is px?\nA. The total count in tickets.\nB. A speed.\nC. The total price in dollars."
+   },
+   "answer": {
+    "zh": "C. 總票價，單位元。",
+    "en": "C. The total price in dollars."
+   },
+   "steps": [
+    {
+     "zh": "每張元數乘票數。",
+     "en": "Multiply dollars per ticket by ticket count."
+    },
+    {
+     "zh": "張的單位抵消，餘下元。",
+     "en": "Ticket units cancel and dollars remain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-systems-modelling:exit:no-rounded-ticket-count",
+   "number": 10,
+   "lessonId": "g7-systems-modelling",
+   "chapter": "g7-8",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "售票模型解得 x＝11/3、y＝7/3，能否四捨五入為 4、2，當作精確解？說明。",
+    "en": "Solving a ticket model gives x=11/3, y=7/3. May these be rounded to 4 and 2 and reported as the exact solution? Explain."
+   },
+   "answer": {
+    "zh": "不能。票數須為整數，四捨五入可能破壞原收入條件。",
+    "en": "No. Ticket counts must be integers and rounding can break the original revenue condition."
+   },
+   "steps": [
+    {
+     "zh": "6 張票分別每張 2、5 元時，該分數解的收入是 19 元。",
+     "en": "For 6 tickets priced 2 and 5 dollars, the fractional pair gives revenue 19."
+    },
+    {
+     "zh": "取整成 (4,2) 的收入是 18 元，並非原解。",
+     "en": "The rounded pair (4,2) gives 18 dollars, so it is not a solution."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-systems-modelling:supplement:rectangle-perimeter",
+   "number": 11,
+   "lessonId": "g7-systems-modelling",
+   "chapter": "g7-8",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "長方形周長 30 cm，長 x 比寬 y 多 3 cm，求長、寬。",
+    "en": "A rectangle has perimeter 30 cm. Its length x is 3 cm greater than its width y. Find both dimensions."
+   },
+   "answer": {
+    "zh": "$x=9,\\quad y=6$。",
+    "en": "$x=9,\\quad y=6$."
+   },
+   "steps": [
+    {
+     "zh": "依所設未知數，兩個獨立條件給 $\\begin{cases}(1)x+(1)y=15\\\\(1)x+(-1)y=3\\end{cases}$。",
+     "en": "With the stated variable meanings, the two independent conditions give $\\begin{cases}(1)x+(1)y=15\\\\(1)x+(-1)y=3\\end{cases}$."
+    },
+    {
+     "zh": "第 2 式減去第 1 式的 $1$ 倍，得 $(0)x+(-2)y=-12$。",
+     "en": "Equation 2 minus $1$ times equation 1 gives $(0)x+(-2)y=-12$."
+    },
+    {
+     "zh": "回代得 $y=6$。",
+     "en": "Back-substitute to obtain $y=6$."
+    },
+    {
+     "zh": "回代得 $x=9$。",
+     "en": "Back-substitute to obtain $x=9$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    },
+    {
+     "zh": "按題意解釋兩值及單位，核對非負或整數限制。",
+     "en": "Interpret both values in the stated units and check any nonnegative or integer restrictions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-systems-modelling:supplement:prices-retry",
+   "number": 12,
+   "lessonId": "g7-systems-modelling",
+   "chapter": "g7-8",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "筆記簿每本 x 元，筆每支 y 元。4 本筆記簿及 3 支筆共 27 元；2 本及 5 支共 31 元。求兩種單價。",
+    "en": "A notebook costs x dollars and a pen y dollars. 4 notebooks and 3 pens cost 27 dollars; 2 notebooks and 5 pens cost 31 dollars. Find both unit prices."
+   },
+   "answer": {
+    "zh": "$x=3,\\quad y=5$。",
+    "en": "$x=3,\\quad y=5$."
+   },
+   "steps": [
+    {
+     "zh": "依所設未知數，兩個獨立條件給 $\\begin{cases}(4)x+(3)y=27\\\\(2)x+(5)y=31\\end{cases}$。",
+     "en": "With the stated variable meanings, the two independent conditions give $\\begin{cases}(4)x+(3)y=27\\\\(2)x+(5)y=31\\end{cases}$."
+    },
+    {
+     "zh": "第 2 式減去第 1 式的 $\\frac{1}{2}$ 倍，得 $(0)x+(\\frac{7}{2})y=\\frac{35}{2}$。",
+     "en": "Equation 2 minus $\\frac{1}{2}$ times equation 1 gives $(0)x+(\\frac{7}{2})y=\\frac{35}{2}$."
+    },
+    {
+     "zh": "回代得 $y=5$。",
+     "en": "Back-substitute to obtain $y=5$."
+    },
+    {
+     "zh": "回代得 $x=3$。",
+     "en": "Back-substitute to obtain $x=3$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    },
+    {
+     "zh": "按題意解釋兩值及單位，核對非負或整數限制。",
+     "en": "Interpret both values in the stated units and check any nonnegative or integer restrictions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-systems-modelling:supplement:boat-retry",
+   "number": 13,
+   "lessonId": "g7-systems-modelling",
+   "chapter": "g7-8",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "船順流速度為 34 km/h，逆流速度為 26 km/h。設靜水船速為 x、水流速度為 y，單位均為 km/h，求 x、y。",
+    "en": "A boat travels downstream at 34 km/h and upstream at 26 km/h. Let x be its still-water speed and y the current speed, both in km/h. Find x and y."
+   },
+   "answer": {
+    "zh": "$x=30,\\quad y=4$。",
+    "en": "$x=30,\\quad y=4$."
+   },
+   "steps": [
+    {
+     "zh": "依所設未知數，兩個獨立條件給 $\\begin{cases}(1)x+(1)y=34\\\\(1)x+(-1)y=26\\end{cases}$。",
+     "en": "With the stated variable meanings, the two independent conditions give $\\begin{cases}(1)x+(1)y=34\\\\(1)x+(-1)y=26\\end{cases}$."
+    },
+    {
+     "zh": "第 2 式減去第 1 式的 $1$ 倍，得 $(0)x+(-2)y=-8$。",
+     "en": "Equation 2 minus $1$ times equation 1 gives $(0)x+(-2)y=-8$."
+    },
+    {
+     "zh": "回代得 $y=4$。",
+     "en": "Back-substitute to obtain $y=4$."
+    },
+    {
+     "zh": "回代得 $x=30$。",
+     "en": "Back-substitute to obtain $x=30$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    },
+    {
+     "zh": "按題意解釋兩值及單位，核對非負或整數限制。",
+     "en": "Interpret both values in the stated units and check any nonnegative or integer restrictions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-systems-modelling:supplement:machine-output",
+   "number": 14,
+   "lessonId": "g7-systems-modelling",
+   "chapter": "g7-8",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "機器 A 每小時製 x 件，B 製 y 件。A 工作 2 小時加 B 工作 1 小時共製 26 件；A 工作 1 小時加 B 工作 3 小時共製 33 件。求兩機每小時產量。",
+    "en": "Machine A makes x items per hour and B y items per hour. Two hours of A plus one hour of B make 26 items; one hour of A plus three hours of B make 33 items. Find both hourly outputs."
+   },
+   "answer": {
+    "zh": "$x=9,\\quad y=8$。",
+    "en": "$x=9,\\quad y=8$."
+   },
+   "steps": [
+    {
+     "zh": "依所設未知數，兩個獨立條件給 $\\begin{cases}(2)x+(1)y=26\\\\(1)x+(3)y=33\\end{cases}$。",
+     "en": "With the stated variable meanings, the two independent conditions give $\\begin{cases}(2)x+(1)y=26\\\\(1)x+(3)y=33\\end{cases}$."
+    },
+    {
+     "zh": "第 2 式減去第 1 式的 $\\frac{1}{2}$ 倍，得 $(0)x+(\\frac{5}{2})y=20$。",
+     "en": "Equation 2 minus $\\frac{1}{2}$ times equation 1 gives $(0)x+(\\frac{5}{2})y=20$."
+    },
+    {
+     "zh": "回代得 $y=8$。",
+     "en": "Back-substitute to obtain $y=8$."
+    },
+    {
+     "zh": "回代得 $x=9$。",
+     "en": "Back-substitute to obtain $x=9$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    },
+    {
+     "zh": "按題意解釋兩值及單位，核對非負或整數限制。",
+     "en": "Interpret both values in the stated units and check any nonnegative or integer restrictions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-systems-modelling:extension:area-and-yield",
+   "number": 15,
+   "lessonId": "g7-systems-modelling",
+   "chapter": "g7-8",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "兩作物種植面積為 x、y 公頃，共 100 公頃；每公頃產量分別 2、3 噸，總產量 260 噸。求兩面積，再核對單位。",
+    "en": "Two crops occupy x and y hectares, totalling 100 hectares. Their yields are 2 and 3 tonnes per hectare, with total yield 260 tonnes. Find each crop area, then check both units."
+   },
+   "answer": {
+    "zh": "$x=40,\\quad y=60$。",
+    "en": "$x=40,\\quad y=60$."
+   },
+   "steps": [
+    {
+     "zh": "依所設未知數，兩個獨立條件給 $\\begin{cases}(1)x+(1)y=100\\\\(2)x+(3)y=260\\end{cases}$。",
+     "en": "With the stated variable meanings, the two independent conditions give $\\begin{cases}(1)x+(1)y=100\\\\(2)x+(3)y=260\\end{cases}$."
+    },
+    {
+     "zh": "第 2 式減去第 1 式的 $2$ 倍，得 $(0)x+(1)y=60$。",
+     "en": "Equation 2 minus $2$ times equation 1 gives $(0)x+(1)y=60$."
+    },
+    {
+     "zh": "回代得 $y=60$。",
+     "en": "Back-substitute to obtain $y=60$."
+    },
+    {
+     "zh": "回代得 $x=40$。",
+     "en": "Back-substitute to obtain $x=40$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    },
+    {
+     "zh": "按題意解釋兩值及單位，核對非負或整數限制。",
+     "en": "Interpret both values in the stated units and check any nonnegative or integer restrictions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-systems-modelling:extension:impossible-revenue",
+   "number": 16,
+   "lessonId": "g7-systems-modelling",
+   "chapter": "g7-8",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "A 票每張 2 元，B 票每張 5 元。共 10 張，收入 60 元。設 x、y 分別為 A、B 票張數，列方程組求解，核對非負整數限制。",
+    "en": "A tickets cost 2 dollars each and B tickets 5 dollars each. 10 tickets cost 60 dollars. Let x and y be the numbers of A and B tickets. Form and solve a system; check whole nonnegative counts."
+   },
+   "answer": {
+    "zh": "沒有可行票數。實數解為 $x=-\\frac{10}{3},\\ y=\\frac{40}{3}$，而 60 元超過最高可能收入 50 元。",
+    "en": "No feasible ticket counts. The real solution is $x=-\\frac{10}{3},\\ y=\\frac{40}{3}$, and 60 dollars exceeds the maximum possible 50."
+   },
+   "steps": [
+    {
+     "zh": "依所設未知數，兩個獨立條件給 $\\begin{cases}(1)x+(1)y=10\\\\(2)x+(5)y=60\\end{cases}$。",
+     "en": "With the stated variable meanings, the two independent conditions give $\\begin{cases}(1)x+(1)y=10\\\\(2)x+(5)y=60\\end{cases}$."
+    },
+    {
+     "zh": "第 2 式減去第 1 式的 $2$ 倍，得 $(0)x+(3)y=40$。",
+     "en": "Equation 2 minus $2$ times equation 1 gives $(0)x+(3)y=40$."
+    },
+    {
+     "zh": "回代得 $y=\\frac{40}{3}$。",
+     "en": "Back-substitute to obtain $y=\\frac{40}{3}$."
+    },
+    {
+     "zh": "回代得 $x=\\frac{-10}{3}$。",
+     "en": "Back-substitute to obtain $x=\\frac{-10}{3}$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    },
+    {
+     "zh": "按題意解釋兩值及單位，核對非負或整數限制。",
+     "en": "Interpret both values in the stated units and check any nonnegative or integer restrictions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "二元方程組：數量與建模",
+    "en": "Two-variable systems: quantities and models"
+   },
+   "body": {
+    "zh": "說明未知數、統一單位、列獨立條件，再檢查情境可行性。",
+    "en": "Name unknowns, keep units consistent, build independent conditions and check contextual feasibility."
+   },
+   "steps": [
+    {
+     "zh": "會解二元方程組，分清數量、單價、總量、速度及統一時間單位。",
+     "en": "Solve a two-variable system and distinguish counts, unit prices, totals, speeds and consistent time units."
+    }
+   ],
+   "notes": {
+    "zh": "七下第8章 二元一次方程組・正文第31–33課時\n按需要選示範與帶做。八題學生核心為先備、獨立及離堂題；補練與延伸按程度選用。",
+    "en": "Year 7 lower · Chapter 8 Simultaneous linear equations · text lessons 31–33\nUse the worked and guided tasks selectively. The eight core paper tasks are prerequisites, independent tasks and exits; further practice and extensions are optional."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-systems-modelling:prior:quantity-meaning"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-systems-modelling:prior:hours-and-minutes"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "兩款票同售 3 元，售出 10 張，收入 30 元。能確定各售幾張嗎？",
+    "en": "Both ticket types cost 3. Ten tickets bring in 30. Can the separate counts be recovered?"
+   },
+   "steps": [
+    {
+     "zh": "收入式是張數式的 3 倍。由 0 和 10 到 10 和 0 共有 11 個非負整數配搭。",
+     "en": "The revenue equation is three times the count equation. There are 11 nonnegative integer pairs."
+    }
+   ],
+   "notes": {
+    "zh": "18 分鐘 tickets 探究：先設單價 2、5 元，共 10 張、收入 32 元，在顯示方程前說明兩未知數（3 分）。枚舉及求解，核對非負整數張數與收入（5 分）。保持共 10 張，把兩種單價都改成 3 元，比較收入 30、31 元（6 分）。解釋「獨立資料不足」與「資料矛盾」的分別，再分清實數解及可行票數（4 分）。既有引擎支援同價情況。",
+    "en": "18 minutes using tickets: first set prices 2 and 5, total 10, revenue 32; name both unknown counts before revealing equations (3 min). Enumerate and solve, checking nonnegative integer counts and revenue (5 min). Change both ticket prices to the same value 3 while holding total 10: compare revenues 30 and 31 (6 min). Explain “insufficient independent information” versus “contradictory information”, and separate real solutions from feasible ticket counts (4 min). Same-price controls are supported by this existing lab."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-systems-modelling:worked:unit-price-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "10 是張數，32 是元數。",
+    "en": "The total 10 is a count; 32 is revenue in dollars."
+   },
+   "questionId": "g7-systems-modelling:guided:count-and-cost"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-systems-modelling:independent:ticket-practice"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-systems-modelling:independent:two-purchases"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-systems-modelling:independent:boat-speeds"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-systems-modelling:independent:ratio-and-total"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "只把收入改為 31 元，問題變成無解。",
+    "en": "Changing only the revenue to 31 makes the problem impossible."
+   },
+   "steps": [
+    {
+     "zh": "任意 10 張票的總價固定為 30 元，不能得到 31 元。",
+     "en": "Every combination of 10 tickets costs 30 and cannot give 31."
+    }
+   ],
+   "notes": {
+    "zh": "成立 · 任意 10 張票的總價固定為 30 元，不能得到 31 元。\n選一個未知數，從其餘方程消去它。",
+    "en": "True · Every combination of 10 tickets costs 30 and cannot give 31.\nChoose one unknown to eliminate from the other equations."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "判斷正確。 任意 10 張票的總價固定為 30 元，不能得到 31 元。",
+      "en": "Correct. Every combination of 10 tickets costs 30 and cannot give 31."
+     },
+     {
+      "zh": "再檢查條件。 任意 10 張票的總價固定為 30 元，不能得到 31 元。",
+      "en": "Check the conditions again. Every combination of 10 tickets costs 30 and cannot give 31."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-systems-modelling:exit:check-model-units"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-systems-modelling:exit:no-rounded-ticket-count"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-systems-modelling:supplement:rectangle-perimeter"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-systems-modelling:supplement:prices-retry"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-systems-modelling:supplement:boat-retry"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-systems-modelling:supplement:machine-output"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-systems-modelling:extension:area-and-yield"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-systems-modelling:extension:impossible-revenue"
+  }
+ ]
+}

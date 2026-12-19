@@ -1,0 +1,1246 @@
+{
+ "id": "g7-linear-inequalities",
+ "chapter": "g7-9",
+ "kind": "pack",
+ "title": {
+  "zh": "一次不等式：方向與端點",
+  "en": "Linear inequalities: direction and endpoints"
+ },
+ "path": "teaching/classroom-packs/g7-linear-inequalities/",
+ "count": 16,
+ "summary": {
+  "zh": "保持等價條件，除以負數時反向，並表示完整解集。",
+  "en": "Keep equivalent conditions, reverse for negative division and show the complete solution set."
+ },
+ "questions": [
+  {
+   "id": "g7-linear-inequalities:worked:negative-model",
+   "number": 1,
+   "lessonId": "g7-linear-inequalities",
+   "chapter": "g7-9",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "解不等式。\n$3-2x\\geq7$",
+    "en": "Solve the inequality.\n$3-2x\\geq7$"
+   },
+   "answer": {
+    "zh": "$x\\leq-2$。",
+    "en": "$x\\leq-2$."
+   },
+   "steps": [
+    {
+     "zh": "把未知數項集中左邊、常數項右邊：$-2x\\geq4$。",
+     "en": "Collect variable terms on the left and constants on the right: $-2x\\geq4$."
+    },
+    {
+     "zh": "除以負係數，不等號反向。",
+     "en": "Divide by a negative coefficient and reverse the inequality."
+    },
+    {
+     "zh": "解集是 $x\\leq-2$。",
+     "en": "The solution set is $x\\leq-2$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩邊使用相同運算，集中未知數項及常數。",
+     "en": "Collect unknown terms and constants using the same operation on both sides."
+    },
+    {
+     "zh": "判斷所除係數是正還是負。",
+     "en": "Decide whether the coefficient you divide by is positive or negative."
+    },
+    {
+     "zh": "只在乘除負數時反向，再核對嚴格或包含端點。",
+     "en": "Reverse only for negative multiplication or division; then check strict versus included endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-linear-inequalities:guided:brackets-guided",
+   "number": 2,
+   "lessonId": "g7-linear-inequalities",
+   "chapter": "g7-9",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "解不等式。\n$2(x-1)<x+5$\n把 $2(x-1)<x+5$ 展開為 $2x-\\square<x+5$。\n兩邊減 x、加 2：$x<5+\\square$。\n所以 $x<\\square$；判斷是否包含邊界。",
+    "en": "Solve the inequality.\n$2(x-1)<x+5$\nExpand $2(x-1)<x+5$ to $2x-\\square<x+5$.\nSubtract x and add 2 on both sides: $x<5+\\square$.\nThus $x<\\square$; decide whether the boundary is included."
+   },
+   "answer": {
+    "zh": "$x<7$。",
+    "en": "$x<7$."
+   },
+   "steps": [
+    {
+     "zh": "把未知數項集中左邊、常數項右邊：$1x<7$。",
+     "en": "Collect variable terms on the left and constants on the right: $1x<7$."
+    },
+    {
+     "zh": "除以正係數，不等號方向不變。",
+     "en": "Divide by the positive coefficient; the direction stays the same."
+    },
+    {
+     "zh": "解集是 $x<7$。",
+     "en": "The solution set is $x<7$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "括號內兩項都要乘 2。",
+     "en": "Multiply 2 by both terms inside the bracket."
+    },
+    {
+     "zh": "兩邊減 x，再兩邊加 2。",
+     "en": "Subtract x from both sides, then add 2 to both sides."
+    },
+    {
+     "zh": "最後 x 係數為正，保留嚴格方向及空心端點。",
+     "en": "The remaining x coefficient is positive; keep the strict direction and an open endpoint."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-linear-inequalities:prior:test-a-value",
+   "number": 3,
+   "lessonId": "g7-linear-inequalities",
+   "chapter": "g7-9",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "x＝3 滿足 $2x+1>8$ 嗎？\nA. 不滿足；7 不大於 8。\nB. 滿足；所有正 x 都可以。",
+    "en": "Does x=3 satisfy $2x+1>8$?\nA. No; 7 is not greater than 8.\nB. Yes; all positive x work."
+   },
+   "answer": {
+    "zh": "A. 不滿足；7 不大於 8。",
+    "en": "A. No; 7 is not greater than 8."
+   },
+   "steps": [
+    {
+     "zh": "左邊代入 3：2×3＋1＝7。",
+     "en": "Substitute 3 into the left side: 2×3+1=7."
+    },
+    {
+     "zh": "7>8 不成立。",
+     "en": "7>8 is false."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-linear-inequalities:prior:negative-order",
+   "number": 4,
+   "lessonId": "g7-linear-inequalities",
+   "chapter": "g7-9",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "由 −3<1 出發，兩邊乘 −2，得到哪個真不等式？\nA. $6<-2$\nB. $6>-2$",
+    "en": "Start with −3<1. Multiplying both sides by −2 gives which true inequality?\nA. $6<-2$\nB. $6>-2$"
+   },
+   "answer": {
+    "zh": "B. $6>-2$",
+    "en": "B. $6>-2$"
+   },
+   "steps": [
+    {
+     "zh": "兩個積為 6、−2。",
+     "en": "Products are 6 and −2."
+    },
+    {
+     "zh": "乘負數時方向反轉。",
+     "en": "A negative multiplier reverses the direction."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-linear-inequalities:independent:negative-coefficient",
+   "number": 5,
+   "lessonId": "g7-linear-inequalities",
+   "chapter": "g7-9",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解不等式，並在空白數軸表示解集。\n$-3x>6$",
+    "en": "Solve the inequality and show its solution on the blank number line.\n$-3x>6$"
+   },
+   "answer": {
+    "zh": "$x<-2$。",
+    "en": "$x<-2$."
+   },
+   "steps": [
+    {
+     "zh": "把未知數項集中左邊、常數項右邊：$-3x>6$。",
+     "en": "Collect variable terms on the left and constants on the right: $-3x>6$."
+    },
+    {
+     "zh": "除以負係數，不等號反向。",
+     "en": "Divide by a negative coefficient and reverse the inequality."
+    },
+    {
+     "zh": "解集是 $x<-2$。",
+     "en": "The solution set is $x<-2$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩邊使用相同運算，集中未知數項及常數。",
+     "en": "Collect unknown terms and constants using the same operation on both sides."
+    },
+    {
+     "zh": "判斷所除係數是正還是負。",
+     "en": "Decide whether the coefficient you divide by is positive or negative."
+    },
+    {
+     "zh": "只在乘除負數時反向，再核對嚴格或包含端點。",
+     "en": "Reverse only for negative multiplication or division; then check strict versus included endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iMjgiIHkxPSIxNTUiIHgyPSIzMzUiIHkyPSIxNTUiPjwvbGluZT48cGF0aCBjbGFzcz0iZ3JhcGgtYXhpcyIgZD0iTTMyOCAxNTAgTDMzNSAxNTUgTDMyOCAxNjAiPjwvcGF0aD48Zz48bGluZSB4MT0iMzUiIHgyPSIzNSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjM1IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi01PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iNjQiIHgyPSI2NCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjY0IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi00PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iOTMiIHgyPSI5MyIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjkzIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0zPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTIyIiB4Mj0iMTIyIiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTIyIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0yPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTUxIiB4Mj0iMTUxIiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTUxIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0xPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTgwIiB4Mj0iMTgwIiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTgwIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyMDkiIHgyPSIyMDkiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIyMDkiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjIzOCIgeDI9IjIzOCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjIzOCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjY3IiB4Mj0iMjY3IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMjY3IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjM8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyOTYiIHgyPSIyOTYiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIyOTYiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjMyNSIgeDI9IjMyNSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjMyNSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41PC90ZXh0PjwvZz48L2c+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjI4IiB5MT0iMTU1IiB4Mj0iMzM1IiB5Mj0iMTU1Ij48L2xpbmU+PHBhdGggY2xhc3M9ImdyYXBoLWF4aXMiIGQ9Ik0zMjggMTUwIEwzMzUgMTU1IEwzMjggMTYwIj48L3BhdGg+PGc+PGxpbmUgeDE9IjM1IiB4Mj0iMzUiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIzNSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tNTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjY0IiB4Mj0iNjQiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSI2NCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tNDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjkzIiB4Mj0iOTMiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSI5MyIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMzwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjEyMiIgeDI9IjEyMiIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjEyMiIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjE1MSIgeDI9IjE1MSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjE1MSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjE4MCIgeDI9IjE4MCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjE4MCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjA5IiB4Mj0iMjA5IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMjA5IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyMzgiIHgyPSIyMzgiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIyMzgiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjI2NyIgeDI9IjI2NyIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjI2NyIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4zPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjk2IiB4Mj0iMjk2IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMjk2IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQ8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIzMjUiIHgyPSIzMjUiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIzMjUiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NTwvdGV4dD48L2c+PC9nPjwvc3ZnPg=="
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iMjgiIHkxPSIxNTUiIHgyPSIzMzUiIHkyPSIxNTUiPjwvbGluZT48cGF0aCBjbGFzcz0iZ3JhcGgtYXhpcyIgZD0iTTMyOCAxNTAgTDMzNSAxNTUgTDMyOCAxNjAiPjwvcGF0aD48Zz48bGluZSB4MT0iMzUiIHgyPSIzNSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjM1IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi01PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iNjQiIHgyPSI2NCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjY0IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi00PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iOTMiIHgyPSI5MyIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjkzIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0zPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTIyIiB4Mj0iMTIyIiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTIyIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0yPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTUxIiB4Mj0iMTUxIiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTUxIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0xPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTgwIiB4Mj0iMTgwIiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTgwIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyMDkiIHgyPSIyMDkiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIyMDkiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjIzOCIgeDI9IjIzOCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjIzOCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjY3IiB4Mj0iMjY3IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMjY3IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjM8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyOTYiIHgyPSIyOTYiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIyOTYiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjMyNSIgeDI9IjMyNSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjMyNSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41PC90ZXh0PjwvZz48ZyBkYXRhLWludGVydmFsLWxvPSItaW5maW5pdHkiIGRhdGEtaW50ZXJ2YWwtaGk9Ii0yIiBkYXRhLWxvLWNsb3NlZD0iZmFsc2UiIGRhdGEtaGktY2xvc2VkPSJmYWxzZSIgZGF0YS1zb2x1dGlvbi1sYXllcj0idHJ1ZSI+PGxpbmUgY2xhc3M9ImludGVydmFsLXNlZ21lbnQiIHgxPSIzNSIgeDI9IjEyMiIgeTE9IjY1IiB5Mj0iNjUiPjwvbGluZT4gPGNpcmNsZSBjbGFzcz0iaW50ZXJ2YWwtZW5kcG9pbnQiIGN4PSIxMjIiIGN5PSI2NSIgcj0iNCIgZmlsbD0id2hpdGUiPjwvY2lyY2xlPiA8cGF0aCBkPSJNNDIgNjAgTDM1IDY1IEw0MiA3MCIgZmlsbD0ibm9uZSI+PC9wYXRoPjwvZz48L2c+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjI4IiB5MT0iMTU1IiB4Mj0iMzM1IiB5Mj0iMTU1Ij48L2xpbmU+PHBhdGggY2xhc3M9ImdyYXBoLWF4aXMiIGQ9Ik0zMjggMTUwIEwzMzUgMTU1IEwzMjggMTYwIj48L3BhdGg+PGc+PGxpbmUgeDE9IjM1IiB4Mj0iMzUiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIzNSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tNTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjY0IiB4Mj0iNjQiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSI2NCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tNDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjkzIiB4Mj0iOTMiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSI5MyIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMzwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjEyMiIgeDI9IjEyMiIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjEyMiIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjE1MSIgeDI9IjE1MSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjE1MSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjE4MCIgeDI9IjE4MCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjE4MCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjA5IiB4Mj0iMjA5IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMjA5IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyMzgiIHgyPSIyMzgiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIyMzgiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjI2NyIgeDI9IjI2NyIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjI2NyIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4zPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjk2IiB4Mj0iMjk2IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMjk2IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQ8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIzMjUiIHgyPSIzMjUiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIzMjUiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NTwvdGV4dD48L2c+PGcgZGF0YS1pbnRlcnZhbC1sbz0iLWluZmluaXR5IiBkYXRhLWludGVydmFsLWhpPSItMiIgZGF0YS1sby1jbG9zZWQ9ImZhbHNlIiBkYXRhLWhpLWNsb3NlZD0iZmFsc2UiIGRhdGEtc29sdXRpb24tbGF5ZXI9InRydWUiPjxsaW5lIGNsYXNzPSJpbnRlcnZhbC1zZWdtZW50IiB4MT0iMzUiIHgyPSIxMjIiIHkxPSI2NSIgeTI9IjY1Ij48L2xpbmU+IDxjaXJjbGUgY2xhc3M9ImludGVydmFsLWVuZHBvaW50IiBjeD0iMTIyIiBjeT0iNjUiIHI9IjQiIGZpbGw9IndoaXRlIj48L2NpcmNsZT4gPHBhdGggZD0iTTQyIDYwIEwzNSA2NSBMNDIgNzAiIGZpbGw9Im5vbmUiPjwvcGF0aD48L2c+PC9nPjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g7-linear-inequalities:independent:closed-endpoint",
+   "number": 6,
+   "lessonId": "g7-linear-inequalities",
+   "chapter": "g7-9",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解不等式。\n$5x-4\\leq11$",
+    "en": "Solve the inequality.\n$5x-4\\leq11$"
+   },
+   "answer": {
+    "zh": "$x\\leq3$。",
+    "en": "$x\\leq3$."
+   },
+   "steps": [
+    {
+     "zh": "把未知數項集中左邊、常數項右邊：$5x\\leq15$。",
+     "en": "Collect variable terms on the left and constants on the right: $5x\\leq15$."
+    },
+    {
+     "zh": "除以正係數，不等號方向不變。",
+     "en": "Divide by the positive coefficient; the direction stays the same."
+    },
+    {
+     "zh": "解集是 $x\\leq3$。",
+     "en": "The solution set is $x\\leq3$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩邊使用相同運算，集中未知數項及常數。",
+     "en": "Collect unknown terms and constants using the same operation on both sides."
+    },
+    {
+     "zh": "判斷所除係數是正還是負。",
+     "en": "Decide whether the coefficient you divide by is positive or negative."
+    },
+    {
+     "zh": "只在乘除負數時反向，再核對嚴格或包含端點。",
+     "en": "Reverse only for negative multiplication or division; then check strict versus included endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-linear-inequalities:independent:constant-fractions",
+   "number": 7,
+   "lessonId": "g7-linear-inequalities",
+   "chapter": "g7-9",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解不等式。\n$\\frac{x+1}{2}>\\frac{x-2}{3}$",
+    "en": "Solve the inequality.\n$\\frac{x+1}{2}>\\frac{x-2}{3}$"
+   },
+   "answer": {
+    "zh": "$x>-7$。",
+    "en": "$x>-7$."
+   },
+   "steps": [
+    {
+     "zh": "把未知數項集中左邊、常數項右邊：$\\frac{1}{6}x>\\frac{-7}{6}$。",
+     "en": "Collect variable terms on the left and constants on the right: $\\frac{1}{6}x>\\frac{-7}{6}$."
+    },
+    {
+     "zh": "除以正係數，不等號方向不變。",
+     "en": "Divide by the positive coefficient; the direction stays the same."
+    },
+    {
+     "zh": "解集是 $x>-7$。",
+     "en": "The solution set is $x>-7$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩邊使用相同運算，集中未知數項及常數。",
+     "en": "Collect unknown terms and constants using the same operation on both sides."
+    },
+    {
+     "zh": "判斷所除係數是正還是負。",
+     "en": "Decide whether the coefficient you divide by is positive or negative."
+    },
+    {
+     "zh": "只在乘除負數時反向，再核對嚴格或包含端點。",
+     "en": "Reverse only for negative multiplication or division; then check strict versus included endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-linear-inequalities:independent:both-sides-variable",
+   "number": 8,
+   "lessonId": "g7-linear-inequalities",
+   "chapter": "g7-9",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解不等式。\n$4-2(x+1)\\geq x-7$",
+    "en": "Solve the inequality.\n$4-2(x+1)\\geq x-7$"
+   },
+   "answer": {
+    "zh": "$x\\leq3$。",
+    "en": "$x\\leq3$."
+   },
+   "steps": [
+    {
+     "zh": "把未知數項集中左邊、常數項右邊：$-3x\\geq-9$。",
+     "en": "Collect variable terms on the left and constants on the right: $-3x\\geq-9$."
+    },
+    {
+     "zh": "除以負係數，不等號反向。",
+     "en": "Divide by a negative coefficient and reverse the inequality."
+    },
+    {
+     "zh": "解集是 $x\\leq3$。",
+     "en": "The solution set is $x\\leq3$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩邊使用相同運算，集中未知數項及常數。",
+     "en": "Collect unknown terms and constants using the same operation on both sides."
+    },
+    {
+     "zh": "判斷所除係數是正還是負。",
+     "en": "Decide whether the coefficient you divide by is positive or negative."
+    },
+    {
+     "zh": "只在乘除負數時反向，再核對嚴格或包含端點。",
+     "en": "Reverse only for negative multiplication or division; then check strict versus included endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-linear-inequalities:exit:short-negative",
+   "number": 9,
+   "lessonId": "g7-linear-inequalities",
+   "chapter": "g7-9",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "解不等式。\n$-x\\leq4$",
+    "en": "Solve the inequality.\n$-x\\leq4$"
+   },
+   "answer": {
+    "zh": "$x\\geq-4$。",
+    "en": "$x\\geq-4$."
+   },
+   "steps": [
+    {
+     "zh": "把未知數項集中左邊、常數項右邊：$-1x\\leq4$。",
+     "en": "Collect variable terms on the left and constants on the right: $-1x\\leq4$."
+    },
+    {
+     "zh": "除以負係數，不等號反向。",
+     "en": "Divide by a negative coefficient and reverse the inequality."
+    },
+    {
+     "zh": "解集是 $x\\geq-4$。",
+     "en": "The solution set is $x\\geq-4$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩邊使用相同運算，集中未知數項及常數。",
+     "en": "Collect unknown terms and constants using the same operation on both sides."
+    },
+    {
+     "zh": "判斷所除係數是正還是負。",
+     "en": "Decide whether the coefficient you divide by is positive or negative."
+    },
+    {
+     "zh": "只在乘除負數時反向，再核對嚴格或包含端點。",
+     "en": "Reverse only for negative multiplication or division; then check strict versus included endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-linear-inequalities:exit:endpoint-included",
+   "number": 10,
+   "lessonId": "g7-linear-inequalities",
+   "chapter": "g7-9",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "$x\\leq3$ 的端點應怎樣標？\nA. 3 處實心點，向左延伸。\nB. 3 處空心點，向左延伸。\nC. 3 處實心點，向右延伸。",
+    "en": "For $x\\leq3$, which endpoint marking is correct?\nA. A filled point at 3, extending left.\nB. An open point at 3, extending left.\nC. A filled point at 3, extending right."
+   },
+   "answer": {
+    "zh": "A. 3 處實心點，向左延伸。",
+    "en": "A. A filled point at 3, extending left."
+   },
+   "steps": [
+    {
+     "zh": "允許相等，所以包含 3。",
+     "en": "Equality is allowed, so include 3."
+    },
+    {
+     "zh": "較小的數在左方。",
+     "en": "Smaller numbers lie to the left."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-linear-inequalities:supplement:positive-retry",
+   "number": 11,
+   "lessonId": "g7-linear-inequalities",
+   "chapter": "g7-9",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解不等式。\n$2x+3<7$",
+    "en": "Solve the inequality.\n$2x+3<7$"
+   },
+   "answer": {
+    "zh": "$x<2$。",
+    "en": "$x<2$."
+   },
+   "steps": [
+    {
+     "zh": "把未知數項集中左邊、常數項右邊：$2x<4$。",
+     "en": "Collect variable terms on the left and constants on the right: $2x<4$."
+    },
+    {
+     "zh": "除以正係數，不等號方向不變。",
+     "en": "Divide by the positive coefficient; the direction stays the same."
+    },
+    {
+     "zh": "解集是 $x<2$。",
+     "en": "The solution set is $x<2$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩邊使用相同運算，集中未知數項及常數。",
+     "en": "Collect unknown terms and constants using the same operation on both sides."
+    },
+    {
+     "zh": "判斷所除係數是正還是負。",
+     "en": "Decide whether the coefficient you divide by is positive or negative."
+    },
+    {
+     "zh": "只在乘除負數時反向，再核對嚴格或包含端點。",
+     "en": "Reverse only for negative multiplication or division; then check strict versus included endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-linear-inequalities:supplement:variable-on-right",
+   "number": 12,
+   "lessonId": "g7-linear-inequalities",
+   "chapter": "g7-9",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解不等式。\n$3x+2\\geq5x-6$",
+    "en": "Solve the inequality.\n$3x+2\\geq5x-6$"
+   },
+   "answer": {
+    "zh": "$x\\leq4$。",
+    "en": "$x\\leq4$."
+   },
+   "steps": [
+    {
+     "zh": "把未知數項集中左邊、常數項右邊：$-2x\\geq-8$。",
+     "en": "Collect variable terms on the left and constants on the right: $-2x\\geq-8$."
+    },
+    {
+     "zh": "除以負係數，不等號反向。",
+     "en": "Divide by a negative coefficient and reverse the inequality."
+    },
+    {
+     "zh": "解集是 $x\\leq4$。",
+     "en": "The solution set is $x\\leq4$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩邊使用相同運算，集中未知數項及常數。",
+     "en": "Collect unknown terms and constants using the same operation on both sides."
+    },
+    {
+     "zh": "判斷所除係數是正還是負。",
+     "en": "Decide whether the coefficient you divide by is positive or negative."
+    },
+    {
+     "zh": "只在乘除負數時反向，再核對嚴格或包含端點。",
+     "en": "Reverse only for negative multiplication or division; then check strict versus included endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-linear-inequalities:supplement:negative-bracket",
+   "number": 13,
+   "lessonId": "g7-linear-inequalities",
+   "chapter": "g7-9",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解不等式。\n$-4(x-2)>12$",
+    "en": "Solve the inequality.\n$-4(x-2)>12$"
+   },
+   "answer": {
+    "zh": "$x<-1$。",
+    "en": "$x<-1$."
+   },
+   "steps": [
+    {
+     "zh": "把未知數項集中左邊、常數項右邊：$-4x>4$。",
+     "en": "Collect variable terms on the left and constants on the right: $-4x>4$."
+    },
+    {
+     "zh": "除以負係數，不等號反向。",
+     "en": "Divide by a negative coefficient and reverse the inequality."
+    },
+    {
+     "zh": "解集是 $x<-1$。",
+     "en": "The solution set is $x<-1$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩邊使用相同運算，集中未知數項及常數。",
+     "en": "Collect unknown terms and constants using the same operation on both sides."
+    },
+    {
+     "zh": "判斷所除係數是正還是負。",
+     "en": "Decide whether the coefficient you divide by is positive or negative."
+    },
+    {
+     "zh": "只在乘除負數時反向，再核對嚴格或包含端點。",
+     "en": "Reverse only for negative multiplication or division; then check strict versus included endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-linear-inequalities:supplement:read-given-number-line",
+   "number": 14,
+   "lessonId": "g7-linear-inequalities",
+   "chapter": "g7-9",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "讀所給數軸，寫出解集；實心端點表示包含該值。",
+    "en": "Read the given number line and write its solution set. The filled endpoint is included."
+   },
+   "answer": {
+    "zh": "$x\\geq2$",
+    "en": "$x\\geq2$"
+   },
+   "steps": [
+    {
+     "zh": "標示部分由 2 向右延伸。",
+     "en": "The marked region begins at 2 and extends right."
+    },
+    {
+     "zh": "實心端點包含相等：x≥2。",
+     "en": "The filled endpoint includes equality: x≥2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iMjgiIHkxPSIxNTUiIHgyPSIzMzUiIHkyPSIxNTUiPjwvbGluZT48cGF0aCBjbGFzcz0iZ3JhcGgtYXhpcyIgZD0iTTMyOCAxNTAgTDMzNSAxNTUgTDMyOCAxNjAiPjwvcGF0aD48Zz48bGluZSB4MT0iMzUiIHgyPSIzNSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjM1IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0zPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iNjcuMjIyMjIyMjIyMjIyMjMiIHgyPSI2Ny4yMjIyMjIyMjIyMjIyMyIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjY3LjIyMjIyMjIyMjIyMjIzIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0yPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iOTkuNDQ0NDQ0NDQ0NDQ0NDQiIHgyPSI5OS40NDQ0NDQ0NDQ0NDQ0NCIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9Ijk5LjQ0NDQ0NDQ0NDQ0NDQ0IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0xPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTMxLjY2NjY2NjY2NjY2NjY2IiB4Mj0iMTMxLjY2NjY2NjY2NjY2NjY2IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTMxLjY2NjY2NjY2NjY2NjY2IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIxNjMuODg4ODg4ODg4ODg4ODkiIHgyPSIxNjMuODg4ODg4ODg4ODg4ODkiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIxNjMuODg4ODg4ODg4ODg4ODkiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjE5Ni4xMTExMTExMTExMTExMSIgeDI9IjE5Ni4xMTExMTExMTExMTExMSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjE5Ni4xMTExMTExMTExMTExMSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjI4LjMzMzMzMzMzMzMzMzMxIiB4Mj0iMjI4LjMzMzMzMzMzMzMzMzMxIiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMjI4LjMzMzMzMzMzMzMzMzMxIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjM8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyNjAuNTU1NTU1NTU1NTU1NTQiIHgyPSIyNjAuNTU1NTU1NTU1NTU1NTQiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIyNjAuNTU1NTU1NTU1NTU1NTQiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NDwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjI5Mi43Nzc3Nzc3Nzc3Nzc3NyIgeDI9IjI5Mi43Nzc3Nzc3Nzc3Nzc3NyIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjI5Mi43Nzc3Nzc3Nzc3Nzc3NyIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41PC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMzI1IiB4Mj0iMzI1IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMzI1IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjY8L3RleHQ+PC9nPjxnIGRhdGEtaW50ZXJ2YWwtbG89IjIiIGRhdGEtaW50ZXJ2YWwtaGk9ImluZmluaXR5IiBkYXRhLWxvLWNsb3NlZD0idHJ1ZSIgZGF0YS1oaS1jbG9zZWQ9ImZhbHNlIj48bGluZSBjbGFzcz0iaW50ZXJ2YWwtc2VnbWVudCIgeDE9IjE5Ni4xMTExMTExMTExMTExMSIgeDI9IjMyNSIgeTE9IjY1IiB5Mj0iNjUiPjwvbGluZT48Y2lyY2xlIGNsYXNzPSJpbnRlcnZhbC1lbmRwb2ludCIgY3g9IjE5Ni4xMTExMTExMTExMTExMSIgY3k9IjY1IiByPSI0IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPiAgPHBhdGggZD0iTTMxOCA2MCBMMzI1IDY1IEwzMTggNzAiIGZpbGw9Im5vbmUiPjwvcGF0aD48L2c+PC9nPjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjI4IiB5MT0iMTU1IiB4Mj0iMzM1IiB5Mj0iMTU1Ij48L2xpbmU+PHBhdGggY2xhc3M9ImdyYXBoLWF4aXMiIGQ9Ik0zMjggMTUwIEwzMzUgMTU1IEwzMjggMTYwIj48L3BhdGg+PGc+PGxpbmUgeDE9IjM1IiB4Mj0iMzUiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIzNSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMzwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjY3LjIyMjIyMjIyMjIyMjIzIiB4Mj0iNjcuMjIyMjIyMjIyMjIyMjMiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSI2Ny4yMjIyMjIyMjIyMjIyMyIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9Ijk5LjQ0NDQ0NDQ0NDQ0NDQ0IiB4Mj0iOTkuNDQ0NDQ0NDQ0NDQ0NDQiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSI5OS40NDQ0NDQ0NDQ0NDQ0NCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjEzMS42NjY2NjY2NjY2NjY2NiIgeDI9IjEzMS42NjY2NjY2NjY2NjY2NiIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjEzMS42NjY2NjY2NjY2NjY2NiIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMTYzLjg4ODg4ODg4ODg4ODg5IiB4Mj0iMTYzLjg4ODg4ODg4ODg4ODg5IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMTYzLjg4ODg4ODg4ODg4ODg5IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIxOTYuMTExMTExMTExMTExMTEiIHgyPSIxOTYuMTExMTExMTExMTExMTEiIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIxOTYuMTExMTExMTExMTExMTEiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeDI9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjIyOC4zMzMzMzMzMzMzMzMzMSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4zPC90ZXh0PjwvZz48Zz48bGluZSB4MT0iMjYwLjU1NTU1NTU1NTU1NTU0IiB4Mj0iMjYwLjU1NTU1NTU1NTU1NTU0IiB5MT0iMTUxIiB5Mj0iMTU5Ij48L2xpbmU+PHRleHQgeD0iMjYwLjU1NTU1NTU1NTU1NTU0IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQ8L3RleHQ+PC9nPjxnPjxsaW5lIHgxPSIyOTIuNzc3Nzc3Nzc3Nzc3NzciIHgyPSIyOTIuNzc3Nzc3Nzc3Nzc3NzciIHkxPSIxNTEiIHkyPSIxNTkiPjwvbGluZT48dGV4dCB4PSIyOTIuNzc3Nzc3Nzc3Nzc3NzciIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NTwvdGV4dD48L2c+PGc+PGxpbmUgeDE9IjMyNSIgeDI9IjMyNSIgeTE9IjE1MSIgeTI9IjE1OSI+PC9saW5lPjx0ZXh0IHg9IjMyNSIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj42PC90ZXh0PjwvZz48ZyBkYXRhLWludGVydmFsLWxvPSIyIiBkYXRhLWludGVydmFsLWhpPSJpbmZpbml0eSIgZGF0YS1sby1jbG9zZWQ9InRydWUiIGRhdGEtaGktY2xvc2VkPSJmYWxzZSI+PGxpbmUgY2xhc3M9ImludGVydmFsLXNlZ21lbnQiIHgxPSIxOTYuMTExMTExMTExMTExMTEiIHgyPSIzMjUiIHkxPSI2NSIgeTI9IjY1Ij48L2xpbmU+PGNpcmNsZSBjbGFzcz0iaW50ZXJ2YWwtZW5kcG9pbnQiIGN4PSIxOTYuMTExMTExMTExMTExMTEiIGN5PSI2NSIgcj0iNCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT4gIDxwYXRoIGQ9Ik0zMTggNjAgTDMyNSA2NSBMMzE4IDcwIiBmaWxsPSJub25lIj48L3BhdGg+PC9nPjwvZz48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g7-linear-inequalities:extension:all-real",
+   "number": 15,
+   "lessonId": "g7-linear-inequalities",
+   "chapter": "g7-9",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "解不等式。\n$2x+1<2x+3$",
+    "en": "Solve the inequality.\n$2x+1<2x+3$"
+   },
+   "answer": {
+    "zh": "$x\\in\\mathbb{R}$。",
+    "en": "$x\\in\\mathbb{R}$."
+   },
+   "steps": [
+    {
+     "zh": "把未知數項集中左邊、常數項右邊：$0x<2$。",
+     "en": "Collect variable terms on the left and constants on the right: $0x<2$."
+    },
+    {
+     "zh": "所得常數不等式恆真。",
+     "en": "The resulting constant statement is always true."
+    },
+    {
+     "zh": "解集是 $x\\in\\mathbb{R}$。",
+     "en": "The solution set is $x\\in\\mathbb{R}$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩邊使用相同運算，集中未知數項及常數。",
+     "en": "Collect unknown terms and constants using the same operation on both sides."
+    },
+    {
+     "zh": "判斷所除係數是正還是負。",
+     "en": "Decide whether the coefficient you divide by is positive or negative."
+    },
+    {
+     "zh": "只在乘除負數時反向，再核對嚴格或包含端點。",
+     "en": "Reverse only for negative multiplication or division; then check strict versus included endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-linear-inequalities:extension:empty-set",
+   "number": 16,
+   "lessonId": "g7-linear-inequalities",
+   "chapter": "g7-9",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "解不等式。\n$2x+5\\leq2x+1$",
+    "en": "Solve the inequality.\n$2x+5\\leq2x+1$"
+   },
+   "answer": {
+    "zh": "$\\varnothing$。",
+    "en": "$\\varnothing$."
+   },
+   "steps": [
+    {
+     "zh": "把未知數項集中左邊、常數項右邊：$0x\\leq-4$。",
+     "en": "Collect variable terms on the left and constants on the right: $0x\\leq-4$."
+    },
+    {
+     "zh": "所得常數不等式不成立。",
+     "en": "The resulting constant statement is false."
+    },
+    {
+     "zh": "解集是 $\\varnothing$。",
+     "en": "The solution set is $\\varnothing$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩邊使用相同運算，集中未知數項及常數。",
+     "en": "Collect unknown terms and constants using the same operation on both sides."
+    },
+    {
+     "zh": "判斷所除係數是正還是負。",
+     "en": "Decide whether the coefficient you divide by is positive or negative."
+    },
+    {
+     "zh": "只在乘除負數時反向，再核對嚴格或包含端點。",
+     "en": "Reverse only for negative multiplication or division; then check strict versus included endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "一次不等式：方向與端點",
+    "en": "Linear inequalities: direction and endpoints"
+   },
+   "body": {
+    "zh": "保持等價條件，除以負數時反向，並表示完整解集。",
+    "en": "Keep equivalent conditions, reverse for negative division and show the complete solution set."
+   },
+   "steps": [
+    {
+     "zh": "比較有向數、解簡單方程，辨認嚴格與非嚴格不等號。",
+     "en": "Compare signed numbers, solve simple equations and recognise strict versus non-strict inequality symbols."
+    }
+   ],
+   "notes": {
+    "zh": "七下第9章 不等式與不等式組・正文第36–39課時\n按需要選示範與帶做。八題學生核心為先備、獨立及離堂題；補練與延伸按程度選用。",
+    "en": "Year 7 lower · Chapter 9 Inequalities and systems of inequalities · text lessons 36–39\nUse the worked and guided tasks selectively. The eight core paper tasks are prerequisites, independent tasks and exits; further practice and extensions are optional."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-linear-inequalities:prior:test-a-value"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-linear-inequalities:prior:negative-order"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "由 −3 < 1 出發，分別在兩邊加 5、乘 2、乘 −2。哪次要反向？",
+    "en": "Start from −3 < 1. Add 5, multiply by 2, or multiply by −2 on both sides. Which reverses the order?"
+   },
+   "steps": [
+    {
+     "zh": "依次是 2 < 6、−6 < 2、6 > −2。負倍數把兩點左右次序反轉。",
+     "en": "The comparisons are 2 < 6, −6 < 2 and 6 > −2. A negative factor reverses left and right."
+    }
+   ],
+   "notes": {
+    "zh": "18 分鐘數軸紙卡：由 −3<1 出發，預測兩邊加 5、乘 2、乘 −2 時次序如何改變（3 分）。把結果數對標在共同數軸，比較哪種操作反轉位置（6 分）。分別解 3x>6、−3x>6，再把 x＝3、x＝−3 代回兩原不等式（6 分）。說明減法本身為何不反向，並畫嚴格不等式所需空心端點（3 分）。",
+    "en": "18 minutes with number-line cards: start from −3<1 and predict what adding 5, multiplying by 2, or multiplying by −2 does to the order (3 min). Place the resulting pairs on a common number line and compare which operation reverses the positions (6 min). Solve 3x>6 and −3x>6 separately, then test x=3 and x=−3 in both original inequalities (6 min). Explain why subtraction alone does not reverse the sign and show the open endpoint required by a strict inequality (3 min)."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩邊使用相同運算，集中未知數項及常數。",
+    "en": "Collect unknown terms and constants using the same operation on both sides."
+   },
+   "questionId": "g7-linear-inequalities:worked:negative-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "括號內兩項都要乘 2。",
+    "en": "Multiply 2 by both terms inside the bracket."
+   },
+   "questionId": "g7-linear-inequalities:guided:brackets-guided"
+  },
+  {
+   "title": {
+    "zh": "端點要留嗎？",
+    "en": "Keep the endpoint?"
+   },
+   "body": {
+    "zh": "解 $-x\\le 4$。先判斷 0 和 −4 是否符合原式。",
+    "en": "Solve $-x\\le 4$. Test 0 and −4 in the original statement."
+   },
+   "steps": [
+    {
+     "zh": "0 和 −4 都可取。除以 −1 後，方向反轉。",
+     "en": "Both work. Dividing by −1 reverses the inequality."
+    },
+    {
+     "zh": "右向實心射線表示 $x\\ge -4$。",
+     "en": "The closed ray to the right gives $x\\ge -4$."
+    }
+   ],
+   "notes": {
+    "zh": "若寫 x ≤ −4，用 0 反證，再看第 4、13 題。若漏了等號，重試第 10、14 題。",
+    "en": "For x ≤ −4 use 0 as a counterexample, then Q4 and Q13. For an open endpoint, try Q10 and Q14."
+   },
+   "interactive": {
+    "type": "number"
+   }
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩邊使用相同運算，集中未知數項及常數。",
+    "en": "Collect unknown terms and constants using the same operation on both sides."
+   },
+   "questionId": "g7-linear-inequalities:independent:negative-coefficient"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩邊使用相同運算，集中未知數項及常數。",
+    "en": "Collect unknown terms and constants using the same operation on both sides."
+   },
+   "questionId": "g7-linear-inequalities:independent:closed-endpoint"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩邊使用相同運算，集中未知數項及常數。",
+    "en": "Collect unknown terms and constants using the same operation on both sides."
+   },
+   "questionId": "g7-linear-inequalities:independent:constant-fractions"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩邊使用相同運算，集中未知數項及常數。",
+    "en": "Collect unknown terms and constants using the same operation on both sides."
+   },
+   "questionId": "g7-linear-inequalities:independent:both-sides-variable"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "兩邊同減 5 也要反向。",
+    "en": "Subtracting 5 on both sides also reverses order."
+   },
+   "steps": [
+    {
+     "zh": "兩點同向左移 5 格，−8 仍小於 −4。",
+     "en": "Both points shift 5 units left. −8 is still less than −4."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 兩點同向左移 5 格，−8 仍小於 −4。\n兩邊使用相同運算，集中未知數項及常數。",
+    "en": "False · Both points shift 5 units left. −8 is still less than −4.\nCollect unknown terms and constants using the same operation on both sides."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 兩點同向左移 5 格，−8 仍小於 −4。",
+      "en": "Check the conditions again. Both points shift 5 units left. −8 is still less than −4."
+     },
+     {
+      "zh": "判斷正確。 兩點同向左移 5 格，−8 仍小於 −4。",
+      "en": "Correct. Both points shift 5 units left. −8 is still less than −4."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩邊使用相同運算，集中未知數項及常數。",
+    "en": "Collect unknown terms and constants using the same operation on both sides."
+   },
+   "questionId": "g7-linear-inequalities:exit:short-negative"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-linear-inequalities:exit:endpoint-included"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩邊使用相同運算，集中未知數項及常數。",
+    "en": "Collect unknown terms and constants using the same operation on both sides."
+   },
+   "questionId": "g7-linear-inequalities:supplement:positive-retry"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩邊使用相同運算，集中未知數項及常數。",
+    "en": "Collect unknown terms and constants using the same operation on both sides."
+   },
+   "questionId": "g7-linear-inequalities:supplement:variable-on-right"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩邊使用相同運算，集中未知數項及常數。",
+    "en": "Collect unknown terms and constants using the same operation on both sides."
+   },
+   "questionId": "g7-linear-inequalities:supplement:negative-bracket"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-linear-inequalities:supplement:read-given-number-line"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩邊使用相同運算，集中未知數項及常數。",
+    "en": "Collect unknown terms and constants using the same operation on both sides."
+   },
+   "questionId": "g7-linear-inequalities:extension:all-real"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩邊使用相同運算，集中未知數項及常數。",
+    "en": "Collect unknown terms and constants using the same operation on both sides."
+   },
+   "questionId": "g7-linear-inequalities:extension:empty-set"
+  }
+ ]
+}

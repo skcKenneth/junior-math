@@ -1,0 +1,1182 @@
+{
+ "id": "g8-data-centres",
+ "chapter": "g8-20",
+ "kind": "pack",
+ "title": {
+  "zh": "數據中心：權重、排序與指標選擇",
+  "en": "Data centres: weights, ordering and choosing a summary"
+ },
+ "path": "teaching/classroom-packs/g8-data-centres/",
+ "count": 16,
+ "summary": {
+  "zh": "計算加權平均數、中位數及全部同頻眾數，分清分組估計與原數據結果。",
+  "en": "Calculate weighted means, medians and all tied modes; distinguish grouped estimates from raw-data answers."
+ },
+ "questions": [
+  {
+   "id": "g8-data-centres:worked:weight-model",
+   "number": 1,
+   "lessonId": "g8-data-centres",
+   "chapter": "g8-20",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "根據所列數值及權重求加權平均數，寫出總權重。\n數值  |  頻數／權重\n60  |  1\n80  |  3",
+    "en": "Use the given values and weights to find the weighted mean. State the total weight.\nValue  |  Frequency / weight\n60  |  1\n80  |  3"
+   },
+   "answer": {
+    "zh": "$75$",
+    "en": "$75$"
+   },
+   "steps": [
+    {
+     "zh": "每個數值乘權重，乘積相加後除以權重總和。",
+     "en": "Multiply each value by its weight, add all products, and divide by the sum of the weights."
+    },
+    {
+     "zh": "總權重＝4；加權平均數＝$75$。",
+     "en": "Total weight=4; weighted mean=$75$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Form a weighted total and divide by the total weight."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-centres:guided:even-median",
+   "number": 2,
+   "lessonId": "g8-data-centres",
+   "chapter": "g8-20",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "求 $\\{1,2,2,5\\}$ 的中位數，寫出所需排序或計算。\n排序數據：$1,2,2,5$；數據個數＝____。\n中央位置是第____及第____個；其值為____及____。\n中位數＝$\\frac{\\square+\\square}{2}=\\square$。",
+    "en": "Find the median of $\\{1,2,2,5\\}$. Show the relevant ordering or calculation.\nOrdered data: $1,2,2,5$; number of values = ____.\nThe central positions are ____ and ____; their values are ____ and ____.\nMedian = $\\frac{\\square+\\square}{2}=\\square$."
+   },
+   "answer": {
+    "zh": "$2$",
+    "en": "$2$"
+   },
+   "steps": [
+    {
+     "zh": "把原數據從小至大排列。",
+     "en": "Sort the original observations from smallest to largest."
+    },
+    {
+     "zh": "取中央值，或兩個中央值的平均，得 $2$。",
+     "en": "Use the middle observation, or the mean of the two middle observations, to obtain $2$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "共有四個觀察值，不能只選一個中央位置。",
+     "en": "There are four observations, so one middle position is not enough."
+    },
+    {
+     "zh": "取排序後第二、第三個值，不是最小與最大值。",
+     "en": "Choose the second and third values in the ordered list, rather than the smallest and largest."
+    },
+    {
+     "zh": "兩個中央值均為 2，計算其平均（2＋2）/2。",
+     "en": "Both central values are 2; calculate their average as (2+2)/2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-centres:prior:simple-mean",
+   "number": 3,
+   "lessonId": "g8-data-centres",
+   "chapter": "g8-20",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "求 $\\{2,4,6\\}$ 的平均數，寫出所需排序或計算。",
+    "en": "Find the mean of $\\{2,4,6\\}$. Show the relevant ordering or calculation."
+   },
+   "answer": {
+    "zh": "$4$",
+    "en": "$4$"
+   },
+   "steps": [
+    {
+     "zh": "把所有觀察值相加，再除以個數。",
+     "en": "Add every observation, then divide by the number of observations."
+    },
+    {
+     "zh": "結果為 $4$。",
+     "en": "The result is $4$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Form a weighted total and divide by the total weight."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-centres:prior:sort-before-median",
+   "number": 4,
+   "lessonId": "g8-data-centres",
+   "chapter": "g8-20",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "求 $\\{5,1,3\\}$ 的中位數，寫出所需排序或計算。",
+    "en": "Find the median of $\\{5,1,3\\}$. Show the relevant ordering or calculation."
+   },
+   "answer": {
+    "zh": "$3$",
+    "en": "$3$"
+   },
+   "steps": [
+    {
+     "zh": "把原數據從小至大排列。",
+     "en": "Sort the original observations from smallest to largest."
+    },
+    {
+     "zh": "取中央值，或兩個中央值的平均，得 $3$。",
+     "en": "Use the middle observation, or the mean of the two middle observations, to obtain $3$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Sort the data and locate the central position or positions."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-centres:independent:frequency-mean",
+   "number": 5,
+   "lessonId": "g8-data-centres",
+   "chapter": "g8-20",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "表列分數及頻數，求平均分及學生人數。\n數值  |  頻數／權重\n60  |  1\n80  |  2\n100  |  1",
+    "en": "The table shows marks and their frequencies. Find the mean mark and the number of learners.\nValue  |  Frequency / weight\n60  |  1\n80  |  2\n100  |  1"
+   },
+   "answer": {
+    "zh": "$80$",
+    "en": "$80$"
+   },
+   "steps": [
+    {
+     "zh": "每個數值乘權重，乘積相加後除以權重總和。",
+     "en": "Multiply each value by its weight, add all products, and divide by the sum of the weights."
+    },
+    {
+     "zh": "總權重＝4；加權平均數＝$80$。",
+     "en": "Total weight=4; weighted mean=$80$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Form a weighted total and divide by the total weight."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-centres:independent:tied-modes",
+   "number": 6,
+   "lessonId": "g8-data-centres",
+   "chapter": "g8-20",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "求 $\\{2,3,3,4,4\\}$ 的眾數，寫出所需排序或計算。",
+    "en": "Find the mode or modes of $\\{2,3,3,4,4\\}$. Show the relevant ordering or calculation."
+   },
+   "answer": {
+    "zh": "眾數：$\\{3,4\\}$。",
+    "en": "Modes: $\\{3,4\\}$."
+   },
+   "steps": [
+    {
+     "zh": "統計出現次數，保留全部同為最高頻數的值。",
+     "en": "Count all occurrences and retain every value tied for greatest frequency."
+    },
+    {
+     "zh": "所列眾數均達最高的重複頻數。",
+     "en": "The listed modes all attain the highest repeated frequency."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Compare all frequencies and retain every tied highest value."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-centres:independent:outlier-summary",
+   "number": 7,
+   "lessonId": "g8-data-centres",
+   "chapter": "g8-20",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "通學時間為 1、2、3、4、100 分鐘。求平均數、中位數；建議典型時間的摘要，同時保留長途個案資訊。",
+    "en": "Travel times are 1,2,3,4,100 minutes. Calculate the mean and median; recommend a typical-time summary while still reporting the long journey."
+   },
+   "answer": {
+    "zh": "平均數 22、中位數 3 分鐘。可用中位數描述中央的典型時間，同時須報告最長 100 分鐘；接受其他有理據摘要。",
+    "en": "Mean 22, median 3 minutes. The median can describe the central typical time, while the maximum 100 minutes must remain visible; another justified summary is accepted."
+   },
+   "steps": [
+    {
+     "zh": "總和 110，共 5 個值，平均數為 22。",
+     "en": "The total is 110 over 5 observations, so the mean is 22."
+    },
+    {
+     "zh": "排序中央值為 3；較小的中央摘要不應隱藏 100 分鐘個案。",
+     "en": "The middle ordered value is 3. A small central summary should not hide the 100-minute journey."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Form a weighted total and divide by the total weight."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-centres:independent:group-midpoint-estimate",
+   "number": 8,
+   "lessonId": "g8-data-centres",
+   "chapter": "g8-20",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "只知分組頻數，利用組中值估計平均數，說明為何不一定等於原始數據的精確平均數。\n組別（含下限、不含上限）  |  頻數\n[10,20)  |  2\n[20,30)  |  4\n[30,40)  |  2",
+    "en": "Only the grouped counts are known. Use group midpoints to estimate the mean, and explain why the answer is not necessarily the exact raw-data mean.\nGroup (lower inclusive, upper exclusive)  |  Frequency\n[10,20)  |  2\n[20,30)  |  4\n[30,40)  |  2"
+   },
+   "answer": {
+    "zh": "估計平均數為 $25$；各組內的原始觀察值未知。",
+    "en": "Estimated mean $25$; the observations inside each group are unknown."
+   },
+   "steps": [
+    {
+     "zh": "組中值為 $\\{15,25,35\\}$。",
+     "en": "Group midpoints are $\\{15,25,35\\}$."
+    },
+    {
+     "zh": "每個組中值乘該組頻數，再除以總個數。",
+     "en": "Weight each midpoint by its group frequency and divide by the total count."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Form a weighted total and divide by the total weight."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Group midpoints give an estimate; original observations are not known exactly."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-centres:exit:single-mode",
+   "number": 9,
+   "lessonId": "g8-data-centres",
+   "chapter": "g8-20",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "求 $\\{3,1,3,5\\}$ 的眾數，寫出所需排序或計算。",
+    "en": "Find the mode or modes of $\\{3,1,3,5\\}$. Show the relevant ordering or calculation."
+   },
+   "answer": {
+    "zh": "眾數：$\\{3\\}$。",
+    "en": "Modes: $\\{3\\}$."
+   },
+   "steps": [
+    {
+     "zh": "統計出現次數，保留全部同為最高頻數的值。",
+     "en": "Count all occurrences and retain every value tied for greatest frequency."
+    },
+    {
+     "zh": "所列眾數均達最高的重複頻數。",
+     "en": "The listed modes all attain the highest repeated frequency."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Compare all frequencies and retain every tied highest value."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-centres:exit:two-central-values",
+   "number": 10,
+   "lessonId": "g8-data-centres",
+   "chapter": "g8-20",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "求 $\\{2,6,8,10\\}$ 的中位數，寫出所需排序或計算。",
+    "en": "Find the median of $\\{2,6,8,10\\}$. Show the relevant ordering or calculation."
+   },
+   "answer": {
+    "zh": "$7$",
+    "en": "$7$"
+   },
+   "steps": [
+    {
+     "zh": "把原數據從小至大排列。",
+     "en": "Sort the original observations from smallest to largest."
+    },
+    {
+     "zh": "取中央值，或兩個中央值的平均，得 $7$。",
+     "en": "Use the middle observation, or the mean of the two middle observations, to obtain $7$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Sort the data and locate the central position or positions."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-centres:supplement:zero-frequency",
+   "number": 11,
+   "lessonId": "g8-data-centres",
+   "chapter": "g8-20",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "頻數包含零，求實際出現的觀察值平均數。\n數值  |  頻數／權重\n10  |  0\n20  |  2\n30  |  0",
+    "en": "The frequencies include zeros. Find the mean of the observations actually present.\nValue  |  Frequency / weight\n10  |  0\n20  |  2\n30  |  0"
+   },
+   "answer": {
+    "zh": "$20$",
+    "en": "$20$"
+   },
+   "steps": [
+    {
+     "zh": "每個數值乘權重，乘積相加後除以權重總和。",
+     "en": "Multiply each value by its weight, add all products, and divide by the sum of the weights."
+    },
+    {
+     "zh": "總權重＝2；加權平均數＝$20$。",
+     "en": "Total weight=2; weighted mean=$20$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Form a weighted total and divide by the total weight."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-centres:supplement:component-weights",
+   "number": 12,
+   "lessonId": "g8-data-centres",
+   "chapter": "g8-20",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "兩項評核得 80、90，權重為 3、2。求加權分數；這些權重不是已給百分比。\n數值  |  頻數／權重\n80  |  3\n90  |  2",
+    "en": "Two assessment components score 80 and 90 with weights 3 and 2. Find the weighted score; the weights are not already percentages.\nValue  |  Frequency / weight\n80  |  3\n90  |  2"
+   },
+   "answer": {
+    "zh": "$84$",
+    "en": "$84$"
+   },
+   "steps": [
+    {
+     "zh": "每個數值乘權重，乘積相加後除以權重總和。",
+     "en": "Multiply each value by its weight, add all products, and divide by the sum of the weights."
+    },
+    {
+     "zh": "總權重＝5；加權平均數＝$84$。",
+     "en": "Total weight=5; weighted mean=$84$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Form a weighted total and divide by the total weight."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-centres:supplement:no-mode-convention",
+   "number": 13,
+   "lessonId": "g8-data-centres",
+   "chapter": "g8-20",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "對 2、5、8，按「眾數須為重複出現的最高頻值」約定報告眾數。",
+    "en": "For 2,5,8, report the mode using the convention that a mode must be a repeated most-frequent value."
+   },
+   "answer": {
+    "zh": "沒有眾數：按本題須有重複值的約定，各值只出現一次。",
+    "en": "No mode: every value occurs only once under the repeated-value convention used here."
+   },
+   "steps": [
+    {
+     "zh": "統計出現次數，保留全部同為最高頻數的值。",
+     "en": "Count all occurrences and retain every value tied for greatest frequency."
+    },
+    {
+     "zh": "沒有重複值，按指定約定報告沒有眾數。",
+     "en": "No value is repeated; report no mode under the stated convention."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Compare all frequencies and retain every tied highest value."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-centres:supplement:unequal-group-widths",
+   "number": 14,
+   "lessonId": "g8-data-centres",
+   "chapter": "g8-20",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "只知分組頻數，利用組中值估計平均數，說明為何不一定等於原始數據的精確平均數。\n組別（含下限、不含上限）  |  頻數\n[0,10)  |  1\n[10,30)  |  2\n[30,60)  |  1",
+    "en": "Only the grouped counts are known. Use group midpoints to estimate the mean, and explain why the answer is not necessarily the exact raw-data mean.\nGroup (lower inclusive, upper exclusive)  |  Frequency\n[0,10)  |  1\n[10,30)  |  2\n[30,60)  |  1"
+   },
+   "answer": {
+    "zh": "估計平均數為 $45/2$；各組內的原始觀察值未知。",
+    "en": "Estimated mean $45/2$; the observations inside each group are unknown."
+   },
+   "steps": [
+    {
+     "zh": "組中值為 $\\{5,20,45\\}$。",
+     "en": "Group midpoints are $\\{5,20,45\\}$."
+    },
+    {
+     "zh": "每個組中值乘該組頻數，再除以總個數。",
+     "en": "Weight each midpoint by its group frequency and divide by the total count."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Form a weighted total and divide by the total weight."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Group midpoints give an estimate; original observations are not known exactly."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-centres:extension:combine-group-means",
+   "number": 15,
+   "lessonId": "g8-data-centres",
+   "chapter": "g8-20",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "3 人一組平均 10，另 2 人一組平均 20。求合併平均數，說明為何不能直接平均 10、20。\n數值  |  頻數／權重\n10  |  3\n20  |  2",
+    "en": "One group of 3 learners has mean 10 and another group of 2 has mean 20. Find the combined mean and explain why simply averaging 10 and 20 is wrong.\nValue  |  Frequency / weight\n10  |  3\n20  |  2"
+   },
+   "answer": {
+    "zh": "$14$",
+    "en": "$14$"
+   },
+   "steps": [
+    {
+     "zh": "兩組總量分別為 3×10＝30、2×20＝40。",
+     "en": "The group totals are 3×10=30 and 2×20=40."
+    },
+    {
+     "zh": "合併平均＝（30＋40）/5＝14；兩組人數不同。",
+     "en": "Combined mean=(30+40)/5=14; the group sizes differ."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Form a weighted total and divide by the total weight."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-data-centres:extension:median-robustness",
+   "number": 16,
+   "lessonId": "g8-data-centres",
+   "chapter": "g8-20",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "由 1、2、3、4、10 開始，只把最後一個值改成 1000。求新中位數，並說明為何不變。",
+    "en": "Starting with 1,2,3,4,10, replace only the last value by 1000. Find the new median and explain why it is unchanged."
+   },
+   "answer": {
+    "zh": "$3$",
+    "en": "$3$"
+   },
+   "steps": [
+    {
+     "zh": "排序後中央位置仍是第三個觀察值。",
+     "en": "The central ordered position is still the third observation."
+    },
+    {
+     "zh": "該值仍是 3，雖然平均數會大幅改變。",
+     "en": "That observation is 3, although the mean changes greatly."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認原數據及頻數或權重。",
+     "en": "Identify the observations and any frequencies or weights."
+    },
+    {
+     "zh": "按所求指標處理：平均數看總量與權重，中位數先排序，眾數看最高頻數，方差看離均差平方。",
+     "en": "Sort the data and locate the central position or positions."
+    },
+    {
+     "zh": "用組中值所得只是估計；不能因數值極端而隨意刪去。",
+     "en": "Check the original data; do not discard a value merely because it is extreme."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "數據中心：權重、排序與指標選擇",
+    "en": "Data centres: weights, ordering and choosing a summary"
+   },
+   "body": {
+    "zh": "計算加權平均數、中位數及全部同頻眾數，分清分組估計與原數據結果。",
+    "en": "Calculate weighted means, medians and all tied modes; distinguish grouped estimates from raw-data answers."
+   },
+   "steps": [
+    {
+     "zh": "分數、數字排序及頻數表。",
+     "en": "Fractions, ordering numbers and reading frequency tables."
+    }
+   ],
+   "notes": {
+    "zh": "八下第20章 數據的分析・第38–41課時\n以兩題先備判斷支援需要；投影示範及帶做，再收集八題紙筆核心作答。補練及進階按需要選用，接受其他完整正確方法；本頁不保存學生紙筆答案。",
+    "en": "Year 8, lower volume · Chapter 20: Analysing data · lessons 38–41\nUse the two prerequisite checks to choose support. Project the worked and guided tasks, then collect the eight paper core questions. Follow-ups and extensions are optional; accept other complete valid methods. This page does not save learners’ paper answers."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-centres:prior:simple-mean"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-centres:prior:sort-before-median"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "固定 4、5、6、7，把第五個數從 8 改為 40。平均數與中位數哪個改變較大？",
+    "en": "Keep 4, 5, 6, 7. Replace 8 by 40. Which moves more, the mean or the median?"
+   },
+   "steps": [
+    {
+     "zh": "平均數由 6 變成 12.4，中位數仍是 6。",
+     "en": "The mean rises from 6 to 12.4. The median stays at 6."
+    }
+   ],
+   "notes": {
+    "zh": "3分鐘：預測只改一個極端值時，平均數與中位數會否同樣改變。 8分鐘：現有極端值探究中固定4、5、6、7，第五值依次0、8、40。每組先排序：平均數4.4、6、12.4；中位數5、6、6。保留每個值，不只記偏好的指標。 5分鐘：按指定用途選代表指標，說明敏感程度；描述資料時保留極端值，不能只為美化指標刪去它。 2分鐘：獨立解釋哪個指標改變最多及原因，不聲稱某一指標永遠最好。",
+    "en": "3 min: Predict whether moving just one extreme value changes the mean and median equally. 8 min: In the existing outlier inquiry keep 4,5,6,7 fixed and record fifth values 0,8,40. Sort each set: means 4.4,6,12.4; medians 5,6,6. Record every value, not only the preferred summary. 5 min: Choose a summary for a stated purpose and explain its sensitivity. Include the extreme value when describing the data; do not remove it merely to improve a summary. 2 min: Individually explain which of these summaries changes most and why, without claiming one is always best."
+   }
+  },
+  {
+   "title": {
+    "zh": "動手驗證",
+    "en": "Explore"
+   },
+   "body": {
+    "zh": "只把最大值再提高，平均數和中位數如何改變？",
+    "en": "Raise just the largest value. What changes in the mean and median?"
+   },
+   "steps": [
+    {
+     "zh": "數值總和上升，排序後中間兩項不變。",
+     "en": "The sum rises while the two middle entries stay fixed."
+    }
+   ],
+   "notes": {
+    "zh": "摘要指標須配合問題與分布。頻數是權重；組中值取代未知個別觀察值時，所得只屬估計。",
+    "en": "A summary depends on the question and distribution. A frequency is a weight; a grouped midpoint replaces unknown individual observations only for an estimate."
+   },
+   "interactive": {
+    "type": "stats"
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-centres:worked:weight-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "共有四個觀察值，不能只選一個中央位置。",
+    "en": "There are four observations, so one middle position is not enough."
+   },
+   "questionId": "g8-data-centres:guided:even-median"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-centres:independent:frequency-mean"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-centres:independent:tied-modes"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-centres:independent:outlier-summary"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-centres:independent:group-midpoint-estimate"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "第五個數改成 0，中位數也是 6。",
+    "en": "Replacing the fifth value by 0 also leaves the median at 6."
+   },
+   "steps": [
+    {
+     "zh": "重新排序為 0、4、5、6、7，中間是 5。",
+     "en": "Sort again to get 0, 4, 5, 6, 7. The middle value is 5."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 重新排序為 0、4、5、6、7，中間是 5。\n辨認原數據及頻數或權重。",
+    "en": "False · Sort again to get 0, 4, 5, 6, 7. The middle value is 5.\nIdentify the observations and any frequencies or weights."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 重新排序為 0、4、5、6、7，中間是 5。",
+      "en": "Check the conditions again. Sort again to get 0, 4, 5, 6, 7. The middle value is 5."
+     },
+     {
+      "zh": "判斷正確。 重新排序為 0、4、5、6、7，中間是 5。",
+      "en": "Correct. Sort again to get 0, 4, 5, 6, 7. The middle value is 5."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-centres:exit:single-mode"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-centres:exit:two-central-values"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-centres:supplement:zero-frequency"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-centres:supplement:component-weights"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-centres:supplement:no-mode-convention"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-centres:supplement:unequal-group-widths"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-centres:extension:combine-group-means"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認原數據及頻數或權重。",
+    "en": "Identify the observations and any frequencies or weights."
+   },
+   "questionId": "g8-data-centres:extension:median-robustness"
+  }
+ ]
+}

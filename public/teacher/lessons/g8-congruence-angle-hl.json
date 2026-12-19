@@ -1,0 +1,1266 @@
+{
+ "id": "g8-congruence-angle-hl",
+ "chapter": "g8-12",
+ "kind": "pack",
+ "title": {
+  "zh": "全等：ASA、AAS 與直角三角形 HL",
+  "en": "Congruence: ASA, AAS and right-triangle HL"
+ },
+ "path": "teaching/classroom-packs/g8-congruence-angle-hl/",
+ "count": 16,
+ "summary": {
+  "zh": "根據真正已知選擇判定，完成沒有循環假設的短證明。",
+  "en": "Select a criterion from the actual givens and complete a short proof without circular assumptions."
+ },
+ "questions": [
+  {
+   "id": "g8-congruence-angle-hl:worked:aas-model",
+   "number": 1,
+   "lessonId": "g8-congruence-angle-hl",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "用兩組標示等角及 AB=DE，以 AAS 證明全等。",
+    "en": "Use the two marked angle pairs and AB=DE to prove congruence by AAS."
+   },
+   "answer": {
+    "zh": "△ABC≅△DEF（AAS），A↔D、B↔E、C↔F。",
+    "en": "△ABC≅△DEF by AAS, with A↔D, B↔E and C↔F."
+   },
+   "steps": [
+    {
+     "zh": "已知 ∠BAC=∠EDF、∠ACB=∠DFE。",
+     "en": "∠BAC=∠EDF and ∠ACB=∠DFE are given."
+    },
+    {
+     "zh": "AB=DE 並非這兩角之間的邊。",
+     "en": "AB=DE is not the side between those angles."
+    },
+    {
+     "zh": "兩組等角及該對應邊給出 △ABC≅△DEF（AAS）。",
+     "en": "The two angle pairs and this corresponding side give △ABC≅△DEF by AAS."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "列出已知等邊與等角，保持頂點對應。",
+     "en": "List the given equal sides and angles; preserve vertex correspondence."
+    },
+    {
+     "zh": "檢查 AAS 的完整條件，不可假設未標示的事實。",
+     "en": "Check the exact conditions of AAS; do not assume an unmarked fact."
+    },
+    {
+     "zh": "寫出有理由的全等判定，再推出對應邊或對應角結論。",
+     "en": "Write a criterion with reasons, followed by a corresponding-side or angle conclusion."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只使用已知或已獨立證明的事實。",
+     "en": "Use only given or independently proved facts."
+    },
+    {
+     "zh": "頂點順序一致；其他完整且有據的證法亦接受。",
+     "en": "Keep the vertex order consistent. Other complete justified proofs are accepted."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLlub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgIIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPuW5vuS9leekuuaEj+Wclu+8m+mZpOS9nOWcluS7u+WLmeWklu+8jOWcluW9ouS4jeaMieavlOS+i+OAgjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2Ny41LDIzMi41IDIwNy41LDIzMi41IDEwMi41LDEyNy41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBvbHlnb24gcG9pbnRzPSIzMTIuNSwxOTcuNSAzMTIuNSw1Ny41IDIwNy41LDE2Mi41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjEzNy41IiB5MT0iMjM3LjUiIHgyPSIxMzcuNSIgeTI9IjIyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEyNy41IiB4Mj0iMzA3LjUiIHkyPSIxMjcuNSIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNNzUuMDg5NDY2Mzg0NDA0MSwyMDkuNzMxNjAwODQ2Nzg3NjcgQTI0LDI0IDAgMCwxIDkxLjUsMjMyLjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjg5LjczMTYwMDg0Njc4NzY3LDE4OS45MTA1MzM2MTU1OTU4OCBBMjQsMjQgMCAwLDEgMzEyLjUsMTczLjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTIzLjcxMzIwMzQzNTU5NjQzLDE0OC43MTMyMDM0MzU1OTY0MyBBMzAsMzAgMCAwLDEgOTMuMDEzMTY3MDE5NDk0ODcsMTU1Ljk2MDQ5ODk0MTUxNTQzIiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTIyOC43MTMyMDM0MzU1OTY0MywxNDEuMjg2Nzk2NTY0NDAzNTcgQTMwLDMwIDAgMCwxIDIzNS45NjA0OTg5NDE1MTU0MywxNzEuOTg2ODMyOTgwNTA1MTQiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjIzMi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTAyLjUiIGN5PSIxMjcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iMTk3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjU3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjE2Mi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzQuNSIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyMTQuNSIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxMDkuNSIgeT0iMTIwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iMTkwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iNTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5FPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIxNTUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5GPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5HZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuPC90aXRsZT48cG9seWdvbiBwb2ludHM9IjY3LjUsMjMyLjUgMjA3LjUsMjMyLjUgMTAyLjUsMTI3LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48cG9seWdvbiBwb2ludHM9IjMxMi41LDE5Ny41IDMxMi41LDU3LjUgMjA3LjUsMTYyLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTM3LjUiIHkxPSIyMzcuNSIgeDI9IjEzNy41IiB5Mj0iMjI3LjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTI3LjUiIHgyPSIzMDcuNSIgeTI9IjEyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik03NS4wODk0NjYzODQ0MDQxLDIwOS43MzE2MDA4NDY3ODc2NyBBMjQsMjQgMCAwLDEgOTEuNSwyMzIuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yODkuNzMxNjAwODQ2Nzg3NjcsMTg5LjkxMDUzMzYxNTU5NTg4IEEyNCwyNCAwIDAsMSAzMTIuNSwxNzMuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xMjMuNzEzMjAzNDM1NTk2NDMsMTQ4LjcxMzIwMzQzNTU5NjQzIEEzMCwzMCAwIDAsMSA5My4wMTMxNjcwMTk0OTQ4NywxNTUuOTYwNDk4OTQxNTE1NDMiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjI4LjcxMzIwMzQzNTU5NjQzLDE0MS4yODY3OTY1NjQ0MDM1NyBBMzAsMzAgMCAwLDEgMjM1Ljk2MDQ5ODk0MTUxNTQzLDE3MS45ODY4MzI5ODA1MDUxNCIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY3LjUiIGN5PSIyMzIuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMDIuNSIgY3k9IjEyNy41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSIxOTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iNTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMTYyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjEwOS41IiB5PSIxMjAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSIxOTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSI1MC41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iMjE0LjUiIHk9IjE1NS41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-congruence-angle-hl:guided:hl-fill",
+   "number": 2,
+   "lessonId": "g8-congruence-angle-hl",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "兩三角形具有標示直角。用標示等邊完成 HL 證明。\n斜邊為___及___。\n斜邊___=___、直角邊___=___，所以___。",
+    "en": "Both triangles have the marked right angles. Complete an HL proof using the marked side pairs.\nThe hypotenuses are ___ and ___.\nEqual hypotenuses ___=___ and legs ___=___ give ___."
+   },
+   "answer": {
+    "zh": "△ABC≅△DEF（HL），A↔D、B↔E、C↔F。",
+    "en": "△ABC≅△DEF by HL, with A↔D, B↔E and C↔F."
+   },
+   "steps": [
+    {
+     "zh": "∠BAC=∠EDF=90°，所以兩者均為直角三角形。",
+     "en": "∠BAC=∠EDF=90°, so both triangles are right triangles."
+    },
+    {
+     "zh": "BC=EF 為斜邊相等，AB=DE 為一組對應直角邊相等。",
+     "en": "BC=EF are the hypotenuses, and AB=DE are a pair of corresponding legs."
+    },
+    {
+     "zh": "所以 △ABC≅△DEF（HL）。",
+     "en": "Thus △ABC≅△DEF by HL."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "列出已知等邊與等角，保持頂點對應。",
+     "en": "List the given equal sides and angles; preserve vertex correspondence."
+    },
+    {
+     "zh": "檢查 HL 的完整條件，不可假設未標示的事實。",
+     "en": "Check the exact conditions of HL; do not assume an unmarked fact."
+    },
+    {
+     "zh": "寫出有理由的全等判定，再推出對應邊或對應角結論。",
+     "en": "Write a criterion with reasons, followed by a corresponding-side or angle conclusion."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只使用已知或已獨立證明的事實。",
+     "en": "Use only given or independently proved facts."
+    },
+    {
+     "zh": "頂點順序一致；其他完整且有據的證法亦接受。",
+     "en": "Keep the vertex order consistent. Other complete justified proofs are accepted."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLlub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgIIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPuW5vuS9leekuuaEj+Wclu+8m+mZpOS9nOWcluS7u+WLmeWklu+8jOWcluW9ouS4jeaMieavlOS+i+OAgjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2Ny41LDIxNSAxNzIuNSwyMTUgNjcuNSw3NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxwb2x5Z29uIHBvaW50cz0iMzEyLjUsMTgwIDMxMi41LDc1IDE3Mi41LDE4MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxsaW5lIHgxPSIxMjQiIHkxPSIxNDIiIHgyPSIxMTYiIHkyPSIxNDgiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjIzOS41IiB5MT0iMTIzLjUiIHgyPSIyNDUuNSIgeTI9IjEzMS41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxMTcuNSIgeTE9IjIyMCIgeDI9IjExNy41IiB5Mj0iMjEwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxMjIuNSIgeTE9IjIyMCIgeDI9IjEyMi41IiB5Mj0iMjEwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEzMCIgeDI9IjMwNy41IiB5Mj0iMTMwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEyNSIgeDI9IjMwNy41IiB5Mj0iMTI1IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik03OC41LDIxNSBMNzguNSwyMDQgTDY3LjUsMjA0IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMzEyLjUsMTY5IEwzMDEuNSwxNjkgTDMwMS41LDE4MCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNjcuNSIgY3k9IjIxNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE3Mi41IiBjeT0iMjE1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNjcuNSIgY3k9Ijc1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSIxODAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9Ijc1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTcyLjUiIGN5PSIxODAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NC41IiB5PSIyMDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxNzkuNSIgeT0iMjA4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iNzQuNSIgeT0iNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iMTczIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PHRleHQgeD0iMzE5LjUiIHk9IjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iMTc5LjUiIHk9IjE3MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5GPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5HZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuPC90aXRsZT48cG9seWdvbiBwb2ludHM9IjY3LjUsMjE1IDE3Mi41LDIxNSA2Ny41LDc1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBvbHlnb24gcG9pbnRzPSIzMTIuNSwxODAgMzEyLjUsNzUgMTcyLjUsMTgwIiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjEyNCIgeTE9IjE0MiIgeDI9IjExNiIgeTI9IjE0OCIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjM5LjUiIHkxPSIxMjMuNSIgeDI9IjI0NS41IiB5Mj0iMTMxLjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjExNy41IiB5MT0iMjIwIiB4Mj0iMTE3LjUiIHkyPSIyMTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjEyMi41IiB5MT0iMjIwIiB4Mj0iMTIyLjUiIHkyPSIyMTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTMwIiB4Mj0iMzA3LjUiIHkyPSIxMzAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTI1IiB4Mj0iMzA3LjUiIHkyPSIxMjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTc4LjUsMjE1IEw3OC41LDIwNCBMNjcuNSwyMDQiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0zMTIuNSwxNjkgTDMwMS41LDE2OSBMMzAxLjUsMTgwIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iMjE1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTcyLjUiIGN5PSIyMTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iNzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjE4MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iNzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNzIuNSIgY3k9IjE4MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc0LjUiIHk9IjIwOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE3OS41IiB5PSIyMDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSI3NC41IiB5PSI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSIxNzMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RTwvdGV4dD48dGV4dCB4PSIxNzkuNSIgeT0iMTczIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-congruence-angle-hl:prior:included-side",
+   "number": 3,
+   "lessonId": "g8-congruence-angle-hl",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "∠BAC 與 ∠ABC 的夾邊是哪條？\nA. BC\nB. 沒有夾邊。\nC. AB\nD. AC",
+    "en": "Which side lies between ∠BAC and ∠ABC?\nA. BC\nB. There is no included side.\nC. AB\nD. AC"
+   },
+   "answer": {
+    "zh": "C. AB",
+    "en": "C. AB"
+   },
+   "steps": [
+    {
+     "zh": "兩角頂點為 A、B。",
+     "en": "The angle vertices are A and B."
+    },
+    {
+     "zh": "連接兩頂點的邊為 AB。",
+     "en": "The side joining them is AB."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩角頂點為 A、B。",
+     "en": "The angle vertices are A and B."
+    },
+    {
+     "zh": "連接兩頂點的邊為 AB。",
+     "en": "The side joining them is AB."
+    },
+    {
+     "zh": "核對：AB",
+     "en": "Compare with: AB"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選出符合題目條件的敘述，並說明理由。",
+     "en": "Choose the statement justified by the stated conditions and explain why."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLlub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgIIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPuW5vuS9leekuuaEj+Wclu+8m+mZpOS9nOWcluS7u+WLmeWklu+8jOWcluW9ouS4jeaMieavlOS+i+OAgjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2Ny41LDIzMi41IDIwNy41LDIzMi41IDEwMi41LDEyNy41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBvbHlnb24gcG9pbnRzPSIzMTIuNSwxOTcuNSAzMTIuNSw1Ny41IDIwNy41LDE2Mi41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjEzNy41IiB5MT0iMjM3LjUiIHgyPSIxMzcuNSIgeTI9IjIyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEyNy41IiB4Mj0iMzA3LjUiIHkyPSIxMjcuNSIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNNzUuMDg5NDY2Mzg0NDA0MSwyMDkuNzMxNjAwODQ2Nzg3NjcgQTI0LDI0IDAgMCwxIDkxLjUsMjMyLjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjg5LjczMTYwMDg0Njc4NzY3LDE4OS45MTA1MzM2MTU1OTU4OCBBMjQsMjQgMCAwLDEgMzEyLjUsMTczLjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTc3LjUsMjMyLjUgQTMwLDMwIDAgMCwxIDE4Ni4yODY3OTY1NjQ0MDM1NywyMTEuMjg2Nzk2NTY0NDAzNTciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMzEyLjUsODcuNSBBMzAsMzAgMCAwLDEgMjkxLjI4Njc5NjU2NDQwMzYsNzguNzEzMjAzNDM1NTk2NDMiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjIzMi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTAyLjUiIGN5PSIxMjcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iMTk3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjU3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjE2Mi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzQuNSIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyMTQuNSIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxMDkuNSIgeT0iMTIwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iMTkwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iNTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5FPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIxNTUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5GPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5HZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuPC90aXRsZT48cG9seWdvbiBwb2ludHM9IjY3LjUsMjMyLjUgMjA3LjUsMjMyLjUgMTAyLjUsMTI3LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48cG9seWdvbiBwb2ludHM9IjMxMi41LDE5Ny41IDMxMi41LDU3LjUgMjA3LjUsMTYyLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTM3LjUiIHkxPSIyMzcuNSIgeDI9IjEzNy41IiB5Mj0iMjI3LjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTI3LjUiIHgyPSIzMDcuNSIgeTI9IjEyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik03NS4wODk0NjYzODQ0MDQxLDIwOS43MzE2MDA4NDY3ODc2NyBBMjQsMjQgMCAwLDEgOTEuNSwyMzIuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yODkuNzMxNjAwODQ2Nzg3NjcsMTg5LjkxMDUzMzYxNTU5NTg4IEEyNCwyNCAwIDAsMSAzMTIuNSwxNzMuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNzcuNSwyMzIuNSBBMzAsMzAgMCAwLDEgMTg2LjI4Njc5NjU2NDQwMzU3LDIxMS4yODY3OTY1NjQ0MDM1NyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0zMTIuNSw4Ny41IEEzMCwzMCAwIDAsMSAyOTEuMjg2Nzk2NTY0NDAzNiw3OC43MTMyMDM0MzU1OTY0MyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY3LjUiIGN5PSIyMzIuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMDIuNSIgY3k9IjEyNy41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSIxOTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iNTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMTYyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjEwOS41IiB5PSIxMjAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSIxOTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSI1MC41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iMjE0LjUiIHk9IjE1NS41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-congruence-angle-hl:prior:hypotenuse",
+   "number": 4,
+   "lessonId": "g8-congruence-angle-hl",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "∠BAC=90°。△ABC 的斜邊是哪條？\nA. AB\nB. AC\nC. 任一邊均可作斜邊。\nD. BC",
+    "en": "∠BAC=90°. Which side is the hypotenuse of △ABC?\nA. AB\nB. AC\nC. Any side may be the hypotenuse.\nD. BC"
+   },
+   "answer": {
+    "zh": "D. BC",
+    "en": "D. BC"
+   },
+   "steps": [
+    {
+     "zh": "斜邊位於直角對面。",
+     "en": "The hypotenuse is opposite the right angle."
+    },
+    {
+     "zh": "A 的對邊為 BC。",
+     "en": "The side opposite A is BC."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "斜邊位於直角對面。",
+     "en": "The hypotenuse is opposite the right angle."
+    },
+    {
+     "zh": "A 的對邊為 BC。",
+     "en": "The side opposite A is BC."
+    },
+    {
+     "zh": "核對：BC",
+     "en": "Compare with: BC"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選出符合題目條件的敘述，並說明理由。",
+     "en": "Choose the statement justified by the stated conditions and explain why."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLlub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgIIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPuW5vuS9leekuuaEj+Wclu+8m+mZpOS9nOWcluS7u+WLmeWklu+8jOWcluW9ouS4jeaMieavlOS+i+OAgjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2Ny41LDIxNSAxNzIuNSwyMTUgNjcuNSw3NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxwb2x5Z29uIHBvaW50cz0iMzEyLjUsMTgwIDMxMi41LDc1IDE3Mi41LDE4MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxsaW5lIHgxPSIxMjQiIHkxPSIxNDIiIHgyPSIxMTYiIHkyPSIxNDgiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjIzOS41IiB5MT0iMTIzLjUiIHgyPSIyNDUuNSIgeTI9IjEzMS41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxMTcuNSIgeTE9IjIyMCIgeDI9IjExNy41IiB5Mj0iMjEwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxMjIuNSIgeTE9IjIyMCIgeDI9IjEyMi41IiB5Mj0iMjEwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEzMCIgeDI9IjMwNy41IiB5Mj0iMTMwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEyNSIgeDI9IjMwNy41IiB5Mj0iMTI1IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik03OC41LDIxNSBMNzguNSwyMDQgTDY3LjUsMjA0IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMzEyLjUsMTY5IEwzMDEuNSwxNjkgTDMwMS41LDE4MCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNjcuNSIgY3k9IjIxNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE3Mi41IiBjeT0iMjE1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNjcuNSIgY3k9Ijc1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSIxODAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9Ijc1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTcyLjUiIGN5PSIxODAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NC41IiB5PSIyMDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxNzkuNSIgeT0iMjA4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iNzQuNSIgeT0iNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iMTczIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PHRleHQgeD0iMzE5LjUiIHk9IjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iMTc5LjUiIHk9IjE3MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5GPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5HZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuPC90aXRsZT48cG9seWdvbiBwb2ludHM9IjY3LjUsMjE1IDE3Mi41LDIxNSA2Ny41LDc1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBvbHlnb24gcG9pbnRzPSIzMTIuNSwxODAgMzEyLjUsNzUgMTcyLjUsMTgwIiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjEyNCIgeTE9IjE0MiIgeDI9IjExNiIgeTI9IjE0OCIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjM5LjUiIHkxPSIxMjMuNSIgeDI9IjI0NS41IiB5Mj0iMTMxLjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjExNy41IiB5MT0iMjIwIiB4Mj0iMTE3LjUiIHkyPSIyMTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjEyMi41IiB5MT0iMjIwIiB4Mj0iMTIyLjUiIHkyPSIyMTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTMwIiB4Mj0iMzA3LjUiIHkyPSIxMzAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTI1IiB4Mj0iMzA3LjUiIHkyPSIxMjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTc4LjUsMjE1IEw3OC41LDIwNCBMNjcuNSwyMDQiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0zMTIuNSwxNjkgTDMwMS41LDE2OSBMMzAxLjUsMTgwIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iMjE1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTcyLjUiIGN5PSIyMTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iNzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjE4MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iNzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNzIuNSIgY3k9IjE4MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc0LjUiIHk9IjIwOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE3OS41IiB5PSIyMDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSI3NC41IiB5PSI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSIxNzMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RTwvdGV4dD48dGV4dCB4PSIxNzkuNSIgeT0iMTczIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-congruence-angle-hl:independent:direct-asa",
+   "number": 5,
+   "lessonId": "g8-congruence-angle-hl",
+   "chapter": "g8-12",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "A、D 處等角，B、E 處等角，且 AB=DE。哪個判定直接使用這些資料？\nA. ASA\nB. SSS\nC. HL\nD. AAA",
+    "en": "The equal angles are at A,D and B,E, with AB=DE. Which criterion uses exactly these facts directly?\nA. ASA\nB. SSS\nC. HL\nD. AAA"
+   },
+   "answer": {
+    "zh": "A. ASA",
+    "en": "A. ASA"
+   },
+   "steps": [
+    {
+     "zh": "已知 ∠BAC=∠EDF、∠ABC=∠DEF。",
+     "en": "∠BAC=∠EDF and ∠ABC=∠DEF are given."
+    },
+    {
+     "zh": "AB=DE 是這兩組角之間的邊。",
+     "en": "AB=DE is the side between those two angles."
+    },
+    {
+     "zh": "所以 △ABC≅△DEF（ASA）。",
+     "en": "Thus △ABC≅△DEF by ASA."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "已知 ∠BAC=∠EDF、∠ABC=∠DEF。",
+     "en": "∠BAC=∠EDF and ∠ABC=∠DEF are given."
+    },
+    {
+     "zh": "AB=DE 是這兩組角之間的邊。",
+     "en": "AB=DE is the side between those two angles."
+    },
+    {
+     "zh": "核對：ASA",
+     "en": "Compare with: ASA"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選出符合題目條件的敘述，並說明理由。",
+     "en": "Choose the statement justified by the stated conditions and explain why."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLlub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgIIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPuW5vuS9leekuuaEj+Wclu+8m+mZpOS9nOWcluS7u+WLmeWklu+8jOWcluW9ouS4jeaMieavlOS+i+OAgjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2Ny41LDIzMi41IDIwNy41LDIzMi41IDEwMi41LDEyNy41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBvbHlnb24gcG9pbnRzPSIzMTIuNSwxOTcuNSAzMTIuNSw1Ny41IDIwNy41LDE2Mi41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjEzNy41IiB5MT0iMjM3LjUiIHgyPSIxMzcuNSIgeTI9IjIyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEyNy41IiB4Mj0iMzA3LjUiIHkyPSIxMjcuNSIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNNzUuMDg5NDY2Mzg0NDA0MSwyMDkuNzMxNjAwODQ2Nzg3NjcgQTI0LDI0IDAgMCwxIDkxLjUsMjMyLjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjg5LjczMTYwMDg0Njc4NzY3LDE4OS45MTA1MzM2MTU1OTU4OCBBMjQsMjQgMCAwLDEgMzEyLjUsMTczLjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTc3LjUsMjMyLjUgQTMwLDMwIDAgMCwxIDE4Ni4yODY3OTY1NjQ0MDM1NywyMTEuMjg2Nzk2NTY0NDAzNTciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMzEyLjUsODcuNSBBMzAsMzAgMCAwLDEgMjkxLjI4Njc5NjU2NDQwMzYsNzguNzEzMjAzNDM1NTk2NDMiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjIzMi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTAyLjUiIGN5PSIxMjcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iMTk3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjU3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjE2Mi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzQuNSIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyMTQuNSIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxMDkuNSIgeT0iMTIwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iMTkwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iNTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5FPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIxNTUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5GPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5HZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuPC90aXRsZT48cG9seWdvbiBwb2ludHM9IjY3LjUsMjMyLjUgMjA3LjUsMjMyLjUgMTAyLjUsMTI3LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48cG9seWdvbiBwb2ludHM9IjMxMi41LDE5Ny41IDMxMi41LDU3LjUgMjA3LjUsMTYyLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTM3LjUiIHkxPSIyMzcuNSIgeDI9IjEzNy41IiB5Mj0iMjI3LjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTI3LjUiIHgyPSIzMDcuNSIgeTI9IjEyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik03NS4wODk0NjYzODQ0MDQxLDIwOS43MzE2MDA4NDY3ODc2NyBBMjQsMjQgMCAwLDEgOTEuNSwyMzIuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yODkuNzMxNjAwODQ2Nzg3NjcsMTg5LjkxMDUzMzYxNTU5NTg4IEEyNCwyNCAwIDAsMSAzMTIuNSwxNzMuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNzcuNSwyMzIuNSBBMzAsMzAgMCAwLDEgMTg2LjI4Njc5NjU2NDQwMzU3LDIxMS4yODY3OTY1NjQ0MDM1NyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0zMTIuNSw4Ny41IEEzMCwzMCAwIDAsMSAyOTEuMjg2Nzk2NTY0NDAzNiw3OC43MTMyMDM0MzU1OTY0MyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY3LjUiIGN5PSIyMzIuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMDIuNSIgY3k9IjEyNy41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSIxOTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iNTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMTYyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjEwOS41IiB5PSIxMjAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSIxOTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSI1MC41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iMjE0LjUiIHk9IjE1NS41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-congruence-angle-hl:independent:direct-aas",
+   "number": 6,
+   "lessonId": "g8-congruence-angle-hl",
+   "chapter": "g8-12",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "A、D 處等角，C、F 處等角，且 AB=DE。可直接用哪個判定？\nA. SSA\nB. AAS\nC. 把 AB 作夾邊的 ASA\nD. SSS",
+    "en": "The equal angles are at A,D and C,F, with AB=DE. Which direct criterion applies?\nA. SSA\nB. AAS\nC. ASA using AB as the included side\nD. SSS"
+   },
+   "answer": {
+    "zh": "B. AAS",
+    "en": "B. AAS"
+   },
+   "steps": [
+    {
+     "zh": "已知 ∠BAC=∠EDF、∠ACB=∠DFE。",
+     "en": "∠BAC=∠EDF and ∠ACB=∠DFE are given."
+    },
+    {
+     "zh": "AB=DE 並非這兩角之間的邊。",
+     "en": "AB=DE is not the side between those angles."
+    },
+    {
+     "zh": "兩組等角及該對應邊給出 △ABC≅△DEF（AAS）。",
+     "en": "The two angle pairs and this corresponding side give △ABC≅△DEF by AAS."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "已知 ∠BAC=∠EDF、∠ACB=∠DFE。",
+     "en": "∠BAC=∠EDF and ∠ACB=∠DFE are given."
+    },
+    {
+     "zh": "AB=DE 並非這兩角之間的邊。",
+     "en": "AB=DE is not the side between those angles."
+    },
+    {
+     "zh": "核對：AAS",
+     "en": "Compare with: AAS"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選出符合題目條件的敘述，並說明理由。",
+     "en": "Choose the statement justified by the stated conditions and explain why."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLlub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgIIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPuW5vuS9leekuuaEj+Wclu+8m+mZpOS9nOWcluS7u+WLmeWklu+8jOWcluW9ouS4jeaMieavlOS+i+OAgjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2Ny41LDIzMi41IDIwNy41LDIzMi41IDEwMi41LDEyNy41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBvbHlnb24gcG9pbnRzPSIzMTIuNSwxOTcuNSAzMTIuNSw1Ny41IDIwNy41LDE2Mi41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjEzNy41IiB5MT0iMjM3LjUiIHgyPSIxMzcuNSIgeTI9IjIyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEyNy41IiB4Mj0iMzA3LjUiIHkyPSIxMjcuNSIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNNzUuMDg5NDY2Mzg0NDA0MSwyMDkuNzMxNjAwODQ2Nzg3NjcgQTI0LDI0IDAgMCwxIDkxLjUsMjMyLjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjg5LjczMTYwMDg0Njc4NzY3LDE4OS45MTA1MzM2MTU1OTU4OCBBMjQsMjQgMCAwLDEgMzEyLjUsMTczLjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTIzLjcxMzIwMzQzNTU5NjQzLDE0OC43MTMyMDM0MzU1OTY0MyBBMzAsMzAgMCAwLDEgOTMuMDEzMTY3MDE5NDk0ODcsMTU1Ljk2MDQ5ODk0MTUxNTQzIiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTIyOC43MTMyMDM0MzU1OTY0MywxNDEuMjg2Nzk2NTY0NDAzNTcgQTMwLDMwIDAgMCwxIDIzNS45NjA0OTg5NDE1MTU0MywxNzEuOTg2ODMyOTgwNTA1MTQiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjIzMi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTAyLjUiIGN5PSIxMjcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iMTk3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjU3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjE2Mi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzQuNSIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyMTQuNSIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxMDkuNSIgeT0iMTIwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iMTkwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iNTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5FPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIxNTUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5GPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5HZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuPC90aXRsZT48cG9seWdvbiBwb2ludHM9IjY3LjUsMjMyLjUgMjA3LjUsMjMyLjUgMTAyLjUsMTI3LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48cG9seWdvbiBwb2ludHM9IjMxMi41LDE5Ny41IDMxMi41LDU3LjUgMjA3LjUsMTYyLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTM3LjUiIHkxPSIyMzcuNSIgeDI9IjEzNy41IiB5Mj0iMjI3LjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTI3LjUiIHgyPSIzMDcuNSIgeTI9IjEyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik03NS4wODk0NjYzODQ0MDQxLDIwOS43MzE2MDA4NDY3ODc2NyBBMjQsMjQgMCAwLDEgOTEuNSwyMzIuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yODkuNzMxNjAwODQ2Nzg3NjcsMTg5LjkxMDUzMzYxNTU5NTg4IEEyNCwyNCAwIDAsMSAzMTIuNSwxNzMuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xMjMuNzEzMjAzNDM1NTk2NDMsMTQ4LjcxMzIwMzQzNTU5NjQzIEEzMCwzMCAwIDAsMSA5My4wMTMxNjcwMTk0OTQ4NywxNTUuOTYwNDk4OTQxNTE1NDMiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjI4LjcxMzIwMzQzNTU5NjQzLDE0MS4yODY3OTY1NjQ0MDM1NyBBMzAsMzAgMCAwLDEgMjM1Ljk2MDQ5ODk0MTUxNTQzLDE3MS45ODY4MzI5ODA1MDUxNCIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY3LjUiIGN5PSIyMzIuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMDIuNSIgY3k9IjEyNy41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSIxOTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iNTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMTYyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjEwOS41IiB5PSIxMjAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSIxOTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSI1MC41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iMjE0LjUiIHk9IjE1NS41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-congruence-angle-hl:independent:hl-correspondence",
+   "number": 7,
+   "lessonId": "g8-congruence-angle-hl",
+   "chapter": "g8-12",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "標示直角三角形中，BC=EF、AB=DE。可推出哪個結論？\nA. 所有三角形內角均為90°。\nB. 資料屬於 AAA。\nC. 由 HL 全等得 AC=DF。\nD. 圖上看似相等，所以 AC=DE。",
+    "en": "In the marked right triangles, BC=EF and AB=DE. Which conclusion follows?\nA. All triangle angles are 90°.\nB. The information is AAA.\nC. AC=DF by HL congruence.\nD. AC=DE because the drawing looks equal."
+   },
+   "answer": {
+    "zh": "C. 由 HL 全等得 AC=DF。",
+    "en": "C. AC=DF by HL congruence."
+   },
+   "steps": [
+    {
+     "zh": "∠BAC=∠EDF=90°，所以兩者均為直角三角形。",
+     "en": "∠BAC=∠EDF=90°, so both triangles are right triangles."
+    },
+    {
+     "zh": "BC=EF 為斜邊相等，AB=DE 為一組對應直角邊相等。",
+     "en": "BC=EF are the hypotenuses, and AB=DE are a pair of corresponding legs."
+    },
+    {
+     "zh": "所以 △ABC≅△DEF（HL）。",
+     "en": "Thus △ABC≅△DEF by HL."
+    },
+    {
+     "zh": "餘下的對應直角邊給出 AC=DF。",
+     "en": "Corresponding remaining legs give AC=DF."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "∠BAC=∠EDF=90°，所以兩者均為直角三角形。",
+     "en": "∠BAC=∠EDF=90°, so both triangles are right triangles."
+    },
+    {
+     "zh": "BC=EF 為斜邊相等，AB=DE 為一組對應直角邊相等。",
+     "en": "BC=EF are the hypotenuses, and AB=DE are a pair of corresponding legs."
+    },
+    {
+     "zh": "核對：由 HL 全等得 AC=DF。",
+     "en": "Compare with: AC=DF by HL congruence."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選出符合題目條件的敘述，並說明理由。",
+     "en": "Choose the statement justified by the stated conditions and explain why."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLlub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgIIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPuW5vuS9leekuuaEj+Wclu+8m+mZpOS9nOWcluS7u+WLmeWklu+8jOWcluW9ouS4jeaMieavlOS+i+OAgjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2Ny41LDIxNSAxNzIuNSwyMTUgNjcuNSw3NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxwb2x5Z29uIHBvaW50cz0iMzEyLjUsMTgwIDMxMi41LDc1IDE3Mi41LDE4MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxsaW5lIHgxPSIxMjQiIHkxPSIxNDIiIHgyPSIxMTYiIHkyPSIxNDgiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjIzOS41IiB5MT0iMTIzLjUiIHgyPSIyNDUuNSIgeTI9IjEzMS41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxMTcuNSIgeTE9IjIyMCIgeDI9IjExNy41IiB5Mj0iMjEwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxMjIuNSIgeTE9IjIyMCIgeDI9IjEyMi41IiB5Mj0iMjEwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEzMCIgeDI9IjMwNy41IiB5Mj0iMTMwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEyNSIgeDI9IjMwNy41IiB5Mj0iMTI1IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik03OC41LDIxNSBMNzguNSwyMDQgTDY3LjUsMjA0IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMzEyLjUsMTY5IEwzMDEuNSwxNjkgTDMwMS41LDE4MCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNjcuNSIgY3k9IjIxNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE3Mi41IiBjeT0iMjE1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNjcuNSIgY3k9Ijc1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSIxODAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9Ijc1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTcyLjUiIGN5PSIxODAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NC41IiB5PSIyMDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxNzkuNSIgeT0iMjA4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iNzQuNSIgeT0iNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iMTczIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PHRleHQgeD0iMzE5LjUiIHk9IjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iMTc5LjUiIHk9IjE3MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5GPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5HZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuPC90aXRsZT48cG9seWdvbiBwb2ludHM9IjY3LjUsMjE1IDE3Mi41LDIxNSA2Ny41LDc1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBvbHlnb24gcG9pbnRzPSIzMTIuNSwxODAgMzEyLjUsNzUgMTcyLjUsMTgwIiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjEyNCIgeTE9IjE0MiIgeDI9IjExNiIgeTI9IjE0OCIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjM5LjUiIHkxPSIxMjMuNSIgeDI9IjI0NS41IiB5Mj0iMTMxLjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjExNy41IiB5MT0iMjIwIiB4Mj0iMTE3LjUiIHkyPSIyMTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjEyMi41IiB5MT0iMjIwIiB4Mj0iMTIyLjUiIHkyPSIyMTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTMwIiB4Mj0iMzA3LjUiIHkyPSIxMzAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTI1IiB4Mj0iMzA3LjUiIHkyPSIxMjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTc4LjUsMjE1IEw3OC41LDIwNCBMNjcuNSwyMDQiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0zMTIuNSwxNjkgTDMwMS41LDE2OSBMMzAxLjUsMTgwIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iMjE1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTcyLjUiIGN5PSIyMTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iNzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjE4MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iNzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNzIuNSIgY3k9IjE4MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc0LjUiIHk9IjIwOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE3OS41IiB5PSIyMDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSI3NC41IiB5PSI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSIxNzMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RTwvdGV4dD48dGV4dCB4PSIxNzkuNSIgeT0iMTczIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-congruence-angle-hl:independent:choose-and-prove",
+   "number": 8,
+   "lessonId": "g8-congruence-angle-hl",
+   "chapter": "g8-12",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "用已知兩組等角及其夾邊證明全等，寫出判定及理由。",
+    "en": "Use the given two angle pairs and their included side to prove congruence. Name your criterion and reasons."
+   },
+   "answer": {
+    "zh": "△ABC≅△DEF（ASA），A↔D、B↔E、C↔F。",
+    "en": "△ABC≅△DEF by ASA, with A↔D, B↔E and C↔F."
+   },
+   "steps": [
+    {
+     "zh": "已知 ∠BAC=∠EDF、∠ABC=∠DEF。",
+     "en": "∠BAC=∠EDF and ∠ABC=∠DEF are given."
+    },
+    {
+     "zh": "AB=DE 是這兩組角之間的邊。",
+     "en": "AB=DE is the side between those two angles."
+    },
+    {
+     "zh": "所以 △ABC≅△DEF（ASA）。",
+     "en": "Thus △ABC≅△DEF by ASA."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "列出已知等邊與等角，保持頂點對應。",
+     "en": "List the given equal sides and angles; preserve vertex correspondence."
+    },
+    {
+     "zh": "檢查 ASA 的完整條件，不可假設未標示的事實。",
+     "en": "Check the exact conditions of ASA; do not assume an unmarked fact."
+    },
+    {
+     "zh": "寫出有理由的全等判定，再推出對應邊或對應角結論。",
+     "en": "Write a criterion with reasons, followed by a corresponding-side or angle conclusion."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只使用已知或已獨立證明的事實。",
+     "en": "Use only given or independently proved facts."
+    },
+    {
+     "zh": "頂點順序一致；其他完整且有據的證法亦接受。",
+     "en": "Keep the vertex order consistent. Other complete justified proofs are accepted."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLlub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgIIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPuW5vuS9leekuuaEj+Wclu+8m+mZpOS9nOWcluS7u+WLmeWklu+8jOWcluW9ouS4jeaMieavlOS+i+OAgjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2Ny41LDIzMi41IDIwNy41LDIzMi41IDEwMi41LDEyNy41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBvbHlnb24gcG9pbnRzPSIzMTIuNSwxOTcuNSAzMTIuNSw1Ny41IDIwNy41LDE2Mi41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjEzNy41IiB5MT0iMjM3LjUiIHgyPSIxMzcuNSIgeTI9IjIyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEyNy41IiB4Mj0iMzA3LjUiIHkyPSIxMjcuNSIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNNzUuMDg5NDY2Mzg0NDA0MSwyMDkuNzMxNjAwODQ2Nzg3NjcgQTI0LDI0IDAgMCwxIDkxLjUsMjMyLjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjg5LjczMTYwMDg0Njc4NzY3LDE4OS45MTA1MzM2MTU1OTU4OCBBMjQsMjQgMCAwLDEgMzEyLjUsMTczLjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTc3LjUsMjMyLjUgQTMwLDMwIDAgMCwxIDE4Ni4yODY3OTY1NjQ0MDM1NywyMTEuMjg2Nzk2NTY0NDAzNTciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMzEyLjUsODcuNSBBMzAsMzAgMCAwLDEgMjkxLjI4Njc5NjU2NDQwMzYsNzguNzEzMjAzNDM1NTk2NDMiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjIzMi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTAyLjUiIGN5PSIxMjcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iMTk3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjU3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjE2Mi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzQuNSIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyMTQuNSIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxMDkuNSIgeT0iMTIwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iMTkwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iNTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5FPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIxNTUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5GPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5HZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuPC90aXRsZT48cG9seWdvbiBwb2ludHM9IjY3LjUsMjMyLjUgMjA3LjUsMjMyLjUgMTAyLjUsMTI3LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48cG9seWdvbiBwb2ludHM9IjMxMi41LDE5Ny41IDMxMi41LDU3LjUgMjA3LjUsMTYyLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTM3LjUiIHkxPSIyMzcuNSIgeDI9IjEzNy41IiB5Mj0iMjI3LjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTI3LjUiIHgyPSIzMDcuNSIgeTI9IjEyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik03NS4wODk0NjYzODQ0MDQxLDIwOS43MzE2MDA4NDY3ODc2NyBBMjQsMjQgMCAwLDEgOTEuNSwyMzIuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yODkuNzMxNjAwODQ2Nzg3NjcsMTg5LjkxMDUzMzYxNTU5NTg4IEEyNCwyNCAwIDAsMSAzMTIuNSwxNzMuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNzcuNSwyMzIuNSBBMzAsMzAgMCAwLDEgMTg2LjI4Njc5NjU2NDQwMzU3LDIxMS4yODY3OTY1NjQ0MDM1NyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0zMTIuNSw4Ny41IEEzMCwzMCAwIDAsMSAyOTEuMjg2Nzk2NTY0NDAzNiw3OC43MTMyMDM0MzU1OTY0MyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY3LjUiIGN5PSIyMzIuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMDIuNSIgY3k9IjEyNy41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSIxOTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iNTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMTYyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjEwOS41IiB5PSIxMjAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSIxOTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSI1MC41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iMjE0LjUiIHk9IjE1NS41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-congruence-angle-hl:exit:hl-right-required",
+   "number": 9,
+   "lessonId": "g8-congruence-angle-hl",
+   "chapter": "g8-12",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "為何 HL 證明須先交代兩個直角條件，再辨認斜邊？\nA. HL 用於兩個直角三角形；看起來最長的邊不足以作根據。\nB. 任何兩三角形均有斜邊。\nC. 可從圖形外觀假設直角。\nD. HL 只需一組任意等邊。",
+    "en": "Why does an HL proof need both right-angle conditions before identifying the hypotenuses?\nA. HL is a criterion for two right triangles; a longest-looking side is insufficient.\nB. Any two triangles have hypotenuses.\nC. The right angles may be assumed from the picture.\nD. HL only needs one arbitrary equal side."
+   },
+   "answer": {
+    "zh": "A. HL 用於兩個直角三角形；看起來最長的邊不足以作根據。",
+    "en": "A. HL is a criterion for two right triangles; a longest-looking side is insufficient."
+   },
+   "steps": [
+    {
+     "zh": "∠BAC=∠EDF=90°，所以兩者均為直角三角形。",
+     "en": "∠BAC=∠EDF=90°, so both triangles are right triangles."
+    },
+    {
+     "zh": "BC=EF 為斜邊相等，AB=DE 為一組對應直角邊相等。",
+     "en": "BC=EF are the hypotenuses, and AB=DE are a pair of corresponding legs."
+    },
+    {
+     "zh": "所以 △ABC≅△DEF（HL）。",
+     "en": "Thus △ABC≅△DEF by HL."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "∠BAC=∠EDF=90°，所以兩者均為直角三角形。",
+     "en": "∠BAC=∠EDF=90°, so both triangles are right triangles."
+    },
+    {
+     "zh": "BC=EF 為斜邊相等，AB=DE 為一組對應直角邊相等。",
+     "en": "BC=EF are the hypotenuses, and AB=DE are a pair of corresponding legs."
+    },
+    {
+     "zh": "核對：HL 用於兩個直角三角形；看起來最長的邊不足以作根據。",
+     "en": "Compare with: HL is a criterion for two right triangles; a longest-looking side is insufficient."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選出符合題目條件的敘述，並說明理由。",
+     "en": "Choose the statement justified by the stated conditions and explain why."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLlub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgIIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPuW5vuS9leekuuaEj+Wclu+8m+mZpOS9nOWcluS7u+WLmeWklu+8jOWcluW9ouS4jeaMieavlOS+i+OAgjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2Ny41LDIxNSAxNzIuNSwyMTUgNjcuNSw3NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxwb2x5Z29uIHBvaW50cz0iMzEyLjUsMTgwIDMxMi41LDc1IDE3Mi41LDE4MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxsaW5lIHgxPSIxMjQiIHkxPSIxNDIiIHgyPSIxMTYiIHkyPSIxNDgiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjIzOS41IiB5MT0iMTIzLjUiIHgyPSIyNDUuNSIgeTI9IjEzMS41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxMTcuNSIgeTE9IjIyMCIgeDI9IjExNy41IiB5Mj0iMjEwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxMjIuNSIgeTE9IjIyMCIgeDI9IjEyMi41IiB5Mj0iMjEwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEzMCIgeDI9IjMwNy41IiB5Mj0iMTMwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEyNSIgeDI9IjMwNy41IiB5Mj0iMTI1IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik03OC41LDIxNSBMNzguNSwyMDQgTDY3LjUsMjA0IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMzEyLjUsMTY5IEwzMDEuNSwxNjkgTDMwMS41LDE4MCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNjcuNSIgY3k9IjIxNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE3Mi41IiBjeT0iMjE1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNjcuNSIgY3k9Ijc1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSIxODAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9Ijc1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTcyLjUiIGN5PSIxODAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NC41IiB5PSIyMDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxNzkuNSIgeT0iMjA4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iNzQuNSIgeT0iNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iMTczIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PHRleHQgeD0iMzE5LjUiIHk9IjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iMTc5LjUiIHk9IjE3MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5GPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5HZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuPC90aXRsZT48cG9seWdvbiBwb2ludHM9IjY3LjUsMjE1IDE3Mi41LDIxNSA2Ny41LDc1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBvbHlnb24gcG9pbnRzPSIzMTIuNSwxODAgMzEyLjUsNzUgMTcyLjUsMTgwIiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjEyNCIgeTE9IjE0MiIgeDI9IjExNiIgeTI9IjE0OCIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjM5LjUiIHkxPSIxMjMuNSIgeDI9IjI0NS41IiB5Mj0iMTMxLjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjExNy41IiB5MT0iMjIwIiB4Mj0iMTE3LjUiIHkyPSIyMTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjEyMi41IiB5MT0iMjIwIiB4Mj0iMTIyLjUiIHkyPSIyMTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTMwIiB4Mj0iMzA3LjUiIHkyPSIxMzAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTI1IiB4Mj0iMzA3LjUiIHkyPSIxMjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTc4LjUsMjE1IEw3OC41LDIwNCBMNjcuNSwyMDQiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0zMTIuNSwxNjkgTDMwMS41LDE2OSBMMzAxLjUsMTgwIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iMjE1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTcyLjUiIGN5PSIyMTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iNzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjE4MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iNzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNzIuNSIgY3k9IjE4MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc0LjUiIHk9IjIwOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE3OS41IiB5PSIyMDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSI3NC41IiB5PSI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSIxNzMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RTwvdGV4dD48dGV4dCB4PSIxNzkuNSIgeT0iMTczIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-congruence-angle-hl:exit:no-aaa",
+   "number": 10,
+   "lessonId": "g8-congruence-angle-hl",
+   "chapter": "g8-12",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "三組等角可否代替 ASA 或 AAS 中的等邊要求？\nA. 只要各角為銳角就可以。\nB. 不能：沒有對應等邊就未固定大小。\nC. 能：AAA 比 ASA 更強。\nD. 標上字母就可以。",
+    "en": "Can three equal angle pairs replace the equal-side requirement in ASA or AAS?\nA. Yes if the angles are acute.\nB. No: scale is not fixed without a corresponding side.\nC. Yes: AAA is stronger than ASA.\nD. Yes if the triangles are labelled."
+   },
+   "answer": {
+    "zh": "B. 不能：沒有對應等邊就未固定大小。",
+    "en": "B. No: scale is not fixed without a corresponding side."
+   },
+   "steps": [
+    {
+     "zh": "放大時全部對應角仍可相等。",
+     "en": "All corresponding angles can stay equal under enlargement."
+    },
+    {
+     "zh": "圖中反例各邊放大兩倍，並不全等。",
+     "en": "The displayed counterexample has doubled sides and is not congruent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "放大時全部對應角仍可相等。",
+     "en": "All corresponding angles can stay equal under enlargement."
+    },
+    {
+     "zh": "圖中反例各邊放大兩倍，並不全等。",
+     "en": "The displayed counterexample has doubled sides and is not congruent."
+    },
+    {
+     "zh": "核對：不能：沒有對應等邊就未固定大小。",
+     "en": "Compare with: No: scale is not fixed without a corresponding side."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選出符合題目條件的敘述，並說明理由。",
+     "en": "Choose the statement justified by the stated conditions and explain why."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLlub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgIIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPuW5vuS9leekuuaEj+Wclu+8m+mZpOS9nOWcluS7u+WLmeWklu+8jOWcluW9ouS4jeaMieavlOS+i+OAgjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI1OC4yMzUyOTQxMTc2NDcwNywxOTQuNDExNzY0NzA1ODgyMzUgMTI0LjExNzY0NzA1ODgyMzU0LDE5NC40MTE3NjQ3MDU4ODIzNSA3NC43MDU4ODIzNTI5NDExOSwxNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48cG9seWdvbiBwb2ludHM9IjE5MCwxOTQuNDExNzY0NzA1ODgyMzUgMzIxLjc2NDcwNTg4MjM1MjksMTk0LjQxMTc2NDcwNTg4MjM1IDIyMi45NDExNzY0NzA1ODgyMyw5NS41ODgyMzUyOTQxMTc2NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxwYXRoIGQ9Ik02NS44MjQ3NjA1MDIwNTExOCwxNzEuNjQzMzY1NTUyNjcwMDIgQTI0LDI0IDAgMCwxIDgyLjIzNTI5NDExNzY0NzA3LDE5NC40MTE3NjQ3MDU4ODIzNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xOTcuNTg5NDY2Mzg0NDA0MSwxNzEuNjQzMzY1NTUyNjcwMDIgQTI0LDI0IDAgMCwxIDIxNCwxOTQuNDExNzY0NzA1ODgyMzUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTQuMTE3NjQ3MDU4ODIzNTQsMTk0LjQxMTc2NDcwNTg4MjM1IEEzMCwzMCAwIDAsMSAxMDIuOTA0NDQzNjIzMjI3MTEsMTczLjE5ODU2MTI3MDI4NTkyIiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTI5MS43NjQ3MDU4ODIzNTI5LDE5NC40MTE3NjQ3MDU4ODIzNSBBMzAsMzAgMCAwLDEgMzAwLjU1MTUwMjQ0Njc1NjUsMTczLjE5ODU2MTI3MDI4NTkyIiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTEwMC4xNjE3MjY0NzU2NTY5LDE3MC40NTU4NDQxMjI3MTU3IEEzNiwzNiAwIDAsMSA2My4zMjE2ODI3NzYzMzUwNCwxNzkuMTUyNTk4NzI5ODE4NSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yNDguMzk3MDIwNTkzMzAzOTUsMTIxLjA0NDA3OTQxNjgzMzM2IEEzNiwzNiAwIDAsMSAyMTEuNTU2OTc2ODkzOTgyMDcsMTI5Ljc0MDgzNDAyMzkzNjE1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNTguMjM1Mjk0MTE3NjQ3MDciIGN5PSIxOTQuNDExNzY0NzA1ODgyMzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMjQuMTE3NjQ3MDU4ODIzNTQiIGN5PSIxOTQuNDExNzY0NzA1ODgyMzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI3NC43MDU4ODIzNTI5NDExOSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE5NC40MTE3NjQ3MDU4ODIzNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMS43NjQ3MDU4ODIzNTI5IiBjeT0iMTk0LjQxMTc2NDcwNTg4MjM1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjIyLjk0MTE3NjQ3MDU4ODIzIiBjeT0iOTUuNTg4MjM1Mjk0MTE3NjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI2NS4yMzUyOTQxMTc2NDcwNyIgeT0iMTg3LjQxMTc2NDcwNTg4MjM1IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMTMxLjExNzY0NzA1ODgyMzU0IiB5PSIxODcuNDExNzY0NzA1ODgyMzUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSI4MS43MDU4ODIzNTI5NDExOSIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxODcuNDExNzY0NzA1ODgyMzUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIzMjguNzY0NzA1ODgyMzUyOSIgeT0iMTg3LjQxMTc2NDcwNTg4MjM1IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iMjI5Ljk0MTE3NjQ3MDU4ODIzIiB5PSI4OC41ODgyMzUyOTQxMTc2NSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5GPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5HZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuPC90aXRsZT48cG9seWdvbiBwb2ludHM9IjU4LjIzNTI5NDExNzY0NzA3LDE5NC40MTE3NjQ3MDU4ODIzNSAxMjQuMTE3NjQ3MDU4ODIzNTQsMTk0LjQxMTc2NDcwNTg4MjM1IDc0LjcwNTg4MjM1Mjk0MTE5LDE0NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxwb2x5Z29uIHBvaW50cz0iMTkwLDE5NC40MTE3NjQ3MDU4ODIzNSAzMjEuNzY0NzA1ODgyMzUyOSwxOTQuNDExNzY0NzA1ODgyMzUgMjIyLjk0MTE3NjQ3MDU4ODIzLDk1LjU4ODIzNTI5NDExNzY1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBhdGggZD0iTTY1LjgyNDc2MDUwMjA1MTE4LDE3MS42NDMzNjU1NTI2NzAwMiBBMjQsMjQgMCAwLDEgODIuMjM1Mjk0MTE3NjQ3MDcsMTk0LjQxMTc2NDcwNTg4MjM1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE5Ny41ODk0NjYzODQ0MDQxLDE3MS42NDMzNjU1NTI2NzAwMiBBMjQsMjQgMCAwLDEgMjE0LDE5NC40MTE3NjQ3MDU4ODIzNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik05NC4xMTc2NDcwNTg4MjM1NCwxOTQuNDExNzY0NzA1ODgyMzUgQTMwLDMwIDAgMCwxIDEwMi45MDQ0NDM2MjMyMjcxMSwxNzMuMTk4NTYxMjcwMjg1OTIiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjkxLjc2NDcwNTg4MjM1MjksMTk0LjQxMTc2NDcwNTg4MjM1IEEzMCwzMCAwIDAsMSAzMDAuNTUxNTAyNDQ2NzU2NSwxNzMuMTk4NTYxMjcwMjg1OTIiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTAwLjE2MTcyNjQ3NTY1NjksMTcwLjQ1NTg0NDEyMjcxNTcgQTM2LDM2IDAgMCwxIDYzLjMyMTY4Mjc3NjMzNTA0LDE3OS4xNTI1OTg3Mjk4MTg1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTI0OC4zOTcwMjA1OTMzMDM5NSwxMjEuMDQ0MDc5NDE2ODMzMzYgQTM2LDM2IDAgMCwxIDIxMS41NTY5NzY4OTM5ODIwNywxMjkuNzQwODM0MDIzOTM2MTUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI1OC4yMzUyOTQxMTc2NDcwNyIgY3k9IjE5NC40MTE3NjQ3MDU4ODIzNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEyNC4xMTc2NDcwNTg4MjM1NCIgY3k9IjE5NC40MTE3NjQ3MDU4ODIzNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9Ijc0LjcwNTg4MjM1Mjk0MTE5IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTk0LjQxMTc2NDcwNTg4MjM1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIxLjc2NDcwNTg4MjM1MjkiIGN5PSIxOTQuNDExNzY0NzA1ODgyMzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMjIuOTQxMTc2NDcwNTg4MjMiIGN5PSI5NS41ODgyMzUyOTQxMTc2NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjY1LjIzNTI5NDExNzY0NzA3IiB5PSIxODcuNDExNzY0NzA1ODgyMzUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxMzEuMTE3NjQ3MDU4ODIzNTQiIHk9IjE4Ny40MTE3NjQ3MDU4ODIzNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjgxLjcwNTg4MjM1Mjk0MTE5IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjE4Ny40MTE3NjQ3MDU4ODIzNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjMyOC43NjQ3MDU4ODIzNTI5IiB5PSIxODcuNDExNzY0NzA1ODgyMzUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RTwvdGV4dD48dGV4dCB4PSIyMjkuOTQxMTc2NDcwNTg4MjMiIHk9Ijg4LjU4ODIzNTI5NDExNzY1IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-congruence-angle-hl:supplement:asa-table",
+   "number": 11,
+   "lessonId": "g8-congruence-angle-hl",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "寫兩組等角、夾邊及 ASA 結論。",
+    "en": "Write the two equal-angle pairs, their included side and the ASA conclusion."
+   },
+   "answer": {
+    "zh": "△ABC≅△DEF（ASA），A↔D、B↔E、C↔F。",
+    "en": "△ABC≅△DEF by ASA, with A↔D, B↔E and C↔F."
+   },
+   "steps": [
+    {
+     "zh": "已知 ∠BAC=∠EDF、∠ABC=∠DEF。",
+     "en": "∠BAC=∠EDF and ∠ABC=∠DEF are given."
+    },
+    {
+     "zh": "AB=DE 是這兩組角之間的邊。",
+     "en": "AB=DE is the side between those two angles."
+    },
+    {
+     "zh": "所以 △ABC≅△DEF（ASA）。",
+     "en": "Thus △ABC≅△DEF by ASA."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "列出已知等邊與等角，保持頂點對應。",
+     "en": "List the given equal sides and angles; preserve vertex correspondence."
+    },
+    {
+     "zh": "檢查 ASA 的完整條件，不可假設未標示的事實。",
+     "en": "Check the exact conditions of ASA; do not assume an unmarked fact."
+    },
+    {
+     "zh": "寫出有理由的全等判定，再推出對應邊或對應角結論。",
+     "en": "Write a criterion with reasons, followed by a corresponding-side or angle conclusion."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只使用已知或已獨立證明的事實。",
+     "en": "Use only given or independently proved facts."
+    },
+    {
+     "zh": "頂點順序一致；其他完整且有據的證法亦接受。",
+     "en": "Keep the vertex order consistent. Other complete justified proofs are accepted."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLlub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgIIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPuW5vuS9leekuuaEj+Wclu+8m+mZpOS9nOWcluS7u+WLmeWklu+8jOWcluW9ouS4jeaMieavlOS+i+OAgjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2Ny41LDIzMi41IDIwNy41LDIzMi41IDEwMi41LDEyNy41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBvbHlnb24gcG9pbnRzPSIzMTIuNSwxOTcuNSAzMTIuNSw1Ny41IDIwNy41LDE2Mi41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjEzNy41IiB5MT0iMjM3LjUiIHgyPSIxMzcuNSIgeTI9IjIyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEyNy41IiB4Mj0iMzA3LjUiIHkyPSIxMjcuNSIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNNzUuMDg5NDY2Mzg0NDA0MSwyMDkuNzMxNjAwODQ2Nzg3NjcgQTI0LDI0IDAgMCwxIDkxLjUsMjMyLjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjg5LjczMTYwMDg0Njc4NzY3LDE4OS45MTA1MzM2MTU1OTU4OCBBMjQsMjQgMCAwLDEgMzEyLjUsMTczLjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTc3LjUsMjMyLjUgQTMwLDMwIDAgMCwxIDE4Ni4yODY3OTY1NjQ0MDM1NywyMTEuMjg2Nzk2NTY0NDAzNTciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMzEyLjUsODcuNSBBMzAsMzAgMCAwLDEgMjkxLjI4Njc5NjU2NDQwMzYsNzguNzEzMjAzNDM1NTk2NDMiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjIzMi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTAyLjUiIGN5PSIxMjcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iMTk3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjU3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjE2Mi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzQuNSIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyMTQuNSIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxMDkuNSIgeT0iMTIwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iMTkwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iNTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5FPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIxNTUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5GPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5HZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuPC90aXRsZT48cG9seWdvbiBwb2ludHM9IjY3LjUsMjMyLjUgMjA3LjUsMjMyLjUgMTAyLjUsMTI3LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48cG9seWdvbiBwb2ludHM9IjMxMi41LDE5Ny41IDMxMi41LDU3LjUgMjA3LjUsMTYyLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTM3LjUiIHkxPSIyMzcuNSIgeDI9IjEzNy41IiB5Mj0iMjI3LjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTI3LjUiIHgyPSIzMDcuNSIgeTI9IjEyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik03NS4wODk0NjYzODQ0MDQxLDIwOS43MzE2MDA4NDY3ODc2NyBBMjQsMjQgMCAwLDEgOTEuNSwyMzIuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yODkuNzMxNjAwODQ2Nzg3NjcsMTg5LjkxMDUzMzYxNTU5NTg4IEEyNCwyNCAwIDAsMSAzMTIuNSwxNzMuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNzcuNSwyMzIuNSBBMzAsMzAgMCAwLDEgMTg2LjI4Njc5NjU2NDQwMzU3LDIxMS4yODY3OTY1NjQ0MDM1NyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0zMTIuNSw4Ny41IEEzMCwzMCAwIDAsMSAyOTEuMjg2Nzk2NTY0NDAzNiw3OC43MTMyMDM0MzU1OTY0MyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY3LjUiIGN5PSIyMzIuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMDIuNSIgY3k9IjEyNy41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSIxOTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iNTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMTYyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjEwOS41IiB5PSIxMjAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSIxOTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSI1MC41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iMjE0LjUiIHk9IjE1NS41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-congruence-angle-hl:supplement:aas-table",
+   "number": 12,
+   "lessonId": "g8-congruence-angle-hl",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "寫 AAS 證明，並說明 AB 在這裡為何是非夾邊。",
+    "en": "Write an AAS proof and explain why AB is a non-included side here."
+   },
+   "answer": {
+    "zh": "△ABC≅△DEF（AAS），A↔D、B↔E、C↔F。",
+    "en": "△ABC≅△DEF by AAS, with A↔D, B↔E and C↔F."
+   },
+   "steps": [
+    {
+     "zh": "已知 ∠BAC=∠EDF、∠ACB=∠DFE。",
+     "en": "∠BAC=∠EDF and ∠ACB=∠DFE are given."
+    },
+    {
+     "zh": "AB=DE 並非這兩角之間的邊。",
+     "en": "AB=DE is not the side between those angles."
+    },
+    {
+     "zh": "兩組等角及該對應邊給出 △ABC≅△DEF（AAS）。",
+     "en": "The two angle pairs and this corresponding side give △ABC≅△DEF by AAS."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "列出已知等邊與等角，保持頂點對應。",
+     "en": "List the given equal sides and angles; preserve vertex correspondence."
+    },
+    {
+     "zh": "檢查 AAS 的完整條件，不可假設未標示的事實。",
+     "en": "Check the exact conditions of AAS; do not assume an unmarked fact."
+    },
+    {
+     "zh": "寫出有理由的全等判定，再推出對應邊或對應角結論。",
+     "en": "Write a criterion with reasons, followed by a corresponding-side or angle conclusion."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只使用已知或已獨立證明的事實。",
+     "en": "Use only given or independently proved facts."
+    },
+    {
+     "zh": "頂點順序一致；其他完整且有據的證法亦接受。",
+     "en": "Keep the vertex order consistent. Other complete justified proofs are accepted."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLlub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgIIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPuW5vuS9leekuuaEj+Wclu+8m+mZpOS9nOWcluS7u+WLmeWklu+8jOWcluW9ouS4jeaMieavlOS+i+OAgjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2Ny41LDIzMi41IDIwNy41LDIzMi41IDEwMi41LDEyNy41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBvbHlnb24gcG9pbnRzPSIzMTIuNSwxOTcuNSAzMTIuNSw1Ny41IDIwNy41LDE2Mi41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjEzNy41IiB5MT0iMjM3LjUiIHgyPSIxMzcuNSIgeTI9IjIyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEyNy41IiB4Mj0iMzA3LjUiIHkyPSIxMjcuNSIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNNzUuMDg5NDY2Mzg0NDA0MSwyMDkuNzMxNjAwODQ2Nzg3NjcgQTI0LDI0IDAgMCwxIDkxLjUsMjMyLjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjg5LjczMTYwMDg0Njc4NzY3LDE4OS45MTA1MzM2MTU1OTU4OCBBMjQsMjQgMCAwLDEgMzEyLjUsMTczLjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTIzLjcxMzIwMzQzNTU5NjQzLDE0OC43MTMyMDM0MzU1OTY0MyBBMzAsMzAgMCAwLDEgOTMuMDEzMTY3MDE5NDk0ODcsMTU1Ljk2MDQ5ODk0MTUxNTQzIiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTIyOC43MTMyMDM0MzU1OTY0MywxNDEuMjg2Nzk2NTY0NDAzNTcgQTMwLDMwIDAgMCwxIDIzNS45NjA0OTg5NDE1MTU0MywxNzEuOTg2ODMyOTgwNTA1MTQiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjIzMi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTAyLjUiIGN5PSIxMjcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iMTk3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjU3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjE2Mi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzQuNSIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyMTQuNSIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxMDkuNSIgeT0iMTIwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iMTkwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iNTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5FPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIxNTUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5GPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5HZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuPC90aXRsZT48cG9seWdvbiBwb2ludHM9IjY3LjUsMjMyLjUgMjA3LjUsMjMyLjUgMTAyLjUsMTI3LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48cG9seWdvbiBwb2ludHM9IjMxMi41LDE5Ny41IDMxMi41LDU3LjUgMjA3LjUsMTYyLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTM3LjUiIHkxPSIyMzcuNSIgeDI9IjEzNy41IiB5Mj0iMjI3LjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTI3LjUiIHgyPSIzMDcuNSIgeTI9IjEyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik03NS4wODk0NjYzODQ0MDQxLDIwOS43MzE2MDA4NDY3ODc2NyBBMjQsMjQgMCAwLDEgOTEuNSwyMzIuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yODkuNzMxNjAwODQ2Nzg3NjcsMTg5LjkxMDUzMzYxNTU5NTg4IEEyNCwyNCAwIDAsMSAzMTIuNSwxNzMuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xMjMuNzEzMjAzNDM1NTk2NDMsMTQ4LjcxMzIwMzQzNTU5NjQzIEEzMCwzMCAwIDAsMSA5My4wMTMxNjcwMTk0OTQ4NywxNTUuOTYwNDk4OTQxNTE1NDMiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjI4LjcxMzIwMzQzNTU5NjQzLDE0MS4yODY3OTY1NjQ0MDM1NyBBMzAsMzAgMCAwLDEgMjM1Ljk2MDQ5ODk0MTUxNTQzLDE3MS45ODY4MzI5ODA1MDUxNCIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY3LjUiIGN5PSIyMzIuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMDIuNSIgY3k9IjEyNy41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSIxOTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iNTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMTYyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjEwOS41IiB5PSIxMjAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSIxOTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSI1MC41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iMjE0LjUiIHk9IjE1NS41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-congruence-angle-hl:supplement:hl-table",
+   "number": 13,
+   "lessonId": "g8-congruence-angle-hl",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "先列直角、斜邊及相等直角邊，再寫 HL 結論。",
+    "en": "List the right angles, hypotenuses and equal legs before the HL conclusion."
+   },
+   "answer": {
+    "zh": "△ABC≅△DEF（HL），A↔D、B↔E、C↔F。",
+    "en": "△ABC≅△DEF by HL, with A↔D, B↔E and C↔F."
+   },
+   "steps": [
+    {
+     "zh": "∠BAC=∠EDF=90°，所以兩者均為直角三角形。",
+     "en": "∠BAC=∠EDF=90°, so both triangles are right triangles."
+    },
+    {
+     "zh": "BC=EF 為斜邊相等，AB=DE 為一組對應直角邊相等。",
+     "en": "BC=EF are the hypotenuses, and AB=DE are a pair of corresponding legs."
+    },
+    {
+     "zh": "所以 △ABC≅△DEF（HL）。",
+     "en": "Thus △ABC≅△DEF by HL."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "列出已知等邊與等角，保持頂點對應。",
+     "en": "List the given equal sides and angles; preserve vertex correspondence."
+    },
+    {
+     "zh": "檢查 HL 的完整條件，不可假設未標示的事實。",
+     "en": "Check the exact conditions of HL; do not assume an unmarked fact."
+    },
+    {
+     "zh": "寫出有理由的全等判定，再推出對應邊或對應角結論。",
+     "en": "Write a criterion with reasons, followed by a corresponding-side or angle conclusion."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只使用已知或已獨立證明的事實。",
+     "en": "Use only given or independently proved facts."
+    },
+    {
+     "zh": "頂點順序一致；其他完整且有據的證法亦接受。",
+     "en": "Keep the vertex order consistent. Other complete justified proofs are accepted."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLlub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgIIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPuW5vuS9leekuuaEj+Wclu+8m+mZpOS9nOWcluS7u+WLmeWklu+8jOWcluW9ouS4jeaMieavlOS+i+OAgjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2Ny41LDIxNSAxNzIuNSwyMTUgNjcuNSw3NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxwb2x5Z29uIHBvaW50cz0iMzEyLjUsMTgwIDMxMi41LDc1IDE3Mi41LDE4MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxsaW5lIHgxPSIxMjQiIHkxPSIxNDIiIHgyPSIxMTYiIHkyPSIxNDgiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjIzOS41IiB5MT0iMTIzLjUiIHgyPSIyNDUuNSIgeTI9IjEzMS41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxMTcuNSIgeTE9IjIyMCIgeDI9IjExNy41IiB5Mj0iMjEwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxMjIuNSIgeTE9IjIyMCIgeDI9IjEyMi41IiB5Mj0iMjEwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEzMCIgeDI9IjMwNy41IiB5Mj0iMTMwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEyNSIgeDI9IjMwNy41IiB5Mj0iMTI1IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik03OC41LDIxNSBMNzguNSwyMDQgTDY3LjUsMjA0IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMzEyLjUsMTY5IEwzMDEuNSwxNjkgTDMwMS41LDE4MCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNjcuNSIgY3k9IjIxNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE3Mi41IiBjeT0iMjE1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNjcuNSIgY3k9Ijc1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSIxODAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9Ijc1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTcyLjUiIGN5PSIxODAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NC41IiB5PSIyMDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxNzkuNSIgeT0iMjA4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iNzQuNSIgeT0iNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iMTczIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PHRleHQgeD0iMzE5LjUiIHk9IjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iMTc5LjUiIHk9IjE3MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5GPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5HZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuPC90aXRsZT48cG9seWdvbiBwb2ludHM9IjY3LjUsMjE1IDE3Mi41LDIxNSA2Ny41LDc1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBvbHlnb24gcG9pbnRzPSIzMTIuNSwxODAgMzEyLjUsNzUgMTcyLjUsMTgwIiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjEyNCIgeTE9IjE0MiIgeDI9IjExNiIgeTI9IjE0OCIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjM5LjUiIHkxPSIxMjMuNSIgeDI9IjI0NS41IiB5Mj0iMTMxLjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjExNy41IiB5MT0iMjIwIiB4Mj0iMTE3LjUiIHkyPSIyMTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjEyMi41IiB5MT0iMjIwIiB4Mj0iMTIyLjUiIHkyPSIyMTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTMwIiB4Mj0iMzA3LjUiIHkyPSIxMzAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTI1IiB4Mj0iMzA3LjUiIHkyPSIxMjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTc4LjUsMjE1IEw3OC41LDIwNCBMNjcuNSwyMDQiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0zMTIuNSwxNjkgTDMwMS41LDE2OSBMMzAxLjUsMTgwIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iMjE1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTcyLjUiIGN5PSIyMTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iNzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjE4MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iNzUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNzIuNSIgY3k9IjE4MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc0LjUiIHk9IjIwOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE3OS41IiB5PSIyMDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSI3NC41IiB5PSI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSIxNzMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RTwvdGV4dD48dGV4dCB4PSIxNzkuNSIgeT0iMTczIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-congruence-angle-hl:supplement:corresponding-angle",
+   "number": 14,
+   "lessonId": "g8-congruence-angle-hl",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "AAS 證明後，還可推出哪組等角？\nA. ∠ABC=90°\nB. ∠ABC=∠DEF\nC. ∠ABC=∠DFE\nD. ∠ABC=∠EDF",
+    "en": "After the AAS proof, which additional angle equality follows?\nA. ∠ABC=90°\nB. ∠ABC=∠DEF\nC. ∠ABC=∠DFE\nD. ∠ABC=∠EDF"
+   },
+   "answer": {
+    "zh": "B. ∠ABC=∠DEF",
+    "en": "B. ∠ABC=∠DEF"
+   },
+   "steps": [
+    {
+     "zh": "已知 ∠BAC=∠EDF、∠ACB=∠DFE。",
+     "en": "∠BAC=∠EDF and ∠ACB=∠DFE are given."
+    },
+    {
+     "zh": "AB=DE 並非這兩角之間的邊。",
+     "en": "AB=DE is not the side between those angles."
+    },
+    {
+     "zh": "兩組等角及該對應邊給出 △ABC≅△DEF（AAS）。",
+     "en": "The two angle pairs and this corresponding side give △ABC≅△DEF by AAS."
+    },
+    {
+     "zh": "B 對應 E，所以餘下等角為 ∠ABC=∠DEF。",
+     "en": "B corresponds to E, so the remaining angle equality is ∠ABC=∠DEF."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "已知 ∠BAC=∠EDF、∠ACB=∠DFE。",
+     "en": "∠BAC=∠EDF and ∠ACB=∠DFE are given."
+    },
+    {
+     "zh": "AB=DE 並非這兩角之間的邊。",
+     "en": "AB=DE is not the side between those angles."
+    },
+    {
+     "zh": "核對：∠ABC=∠DEF",
+     "en": "Compare with: ∠ABC=∠DEF"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選出符合題目條件的敘述，並說明理由。",
+     "en": "Choose the statement justified by the stated conditions and explain why."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLlub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgIIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPuW5vuS9leekuuaEj+Wclu+8m+mZpOS9nOWcluS7u+WLmeWklu+8jOWcluW9ouS4jeaMieavlOS+i+OAgjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2Ny41LDIzMi41IDIwNy41LDIzMi41IDEwMi41LDEyNy41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBvbHlnb24gcG9pbnRzPSIzMTIuNSwxOTcuNSAzMTIuNSw1Ny41IDIwNy41LDE2Mi41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjEzNy41IiB5MT0iMjM3LjUiIHgyPSIxMzcuNSIgeTI9IjIyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEyNy41IiB4Mj0iMzA3LjUiIHkyPSIxMjcuNSIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNNzUuMDg5NDY2Mzg0NDA0MSwyMDkuNzMxNjAwODQ2Nzg3NjcgQTI0LDI0IDAgMCwxIDkxLjUsMjMyLjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjg5LjczMTYwMDg0Njc4NzY3LDE4OS45MTA1MzM2MTU1OTU4OCBBMjQsMjQgMCAwLDEgMzEyLjUsMTczLjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTIzLjcxMzIwMzQzNTU5NjQzLDE0OC43MTMyMDM0MzU1OTY0MyBBMzAsMzAgMCAwLDEgOTMuMDEzMTY3MDE5NDk0ODcsMTU1Ljk2MDQ5ODk0MTUxNTQzIiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTIyOC43MTMyMDM0MzU1OTY0MywxNDEuMjg2Nzk2NTY0NDAzNTcgQTMwLDMwIDAgMCwxIDIzNS45NjA0OTg5NDE1MTU0MywxNzEuOTg2ODMyOTgwNTA1MTQiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjIzMi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTAyLjUiIGN5PSIxMjcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iMTk3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjU3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjE2Mi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzQuNSIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyMTQuNSIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxMDkuNSIgeT0iMTIwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iMTkwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iNTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5FPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIxNTUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5GPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5HZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuPC90aXRsZT48cG9seWdvbiBwb2ludHM9IjY3LjUsMjMyLjUgMjA3LjUsMjMyLjUgMTAyLjUsMTI3LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48cG9seWdvbiBwb2ludHM9IjMxMi41LDE5Ny41IDMxMi41LDU3LjUgMjA3LjUsMTYyLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTM3LjUiIHkxPSIyMzcuNSIgeDI9IjEzNy41IiB5Mj0iMjI3LjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTI3LjUiIHgyPSIzMDcuNSIgeTI9IjEyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik03NS4wODk0NjYzODQ0MDQxLDIwOS43MzE2MDA4NDY3ODc2NyBBMjQsMjQgMCAwLDEgOTEuNSwyMzIuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yODkuNzMxNjAwODQ2Nzg3NjcsMTg5LjkxMDUzMzYxNTU5NTg4IEEyNCwyNCAwIDAsMSAzMTIuNSwxNzMuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xMjMuNzEzMjAzNDM1NTk2NDMsMTQ4LjcxMzIwMzQzNTU5NjQzIEEzMCwzMCAwIDAsMSA5My4wMTMxNjcwMTk0OTQ4NywxNTUuOTYwNDk4OTQxNTE1NDMiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjI4LjcxMzIwMzQzNTU5NjQzLDE0MS4yODY3OTY1NjQ0MDM1NyBBMzAsMzAgMCAwLDEgMjM1Ljk2MDQ5ODk0MTUxNTQzLDE3MS45ODY4MzI5ODA1MDUxNCIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY3LjUiIGN5PSIyMzIuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMDIuNSIgY3k9IjEyNy41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSIxOTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iNTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMTYyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjEwOS41IiB5PSIxMjAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSIxOTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSI1MC41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iMjE0LjUiIHk9IjE1NS41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-congruence-angle-hl:extension:criterion-comparison",
+   "number": 15,
+   "lessonId": "g8-congruence-angle-hl",
+   "chapter": "g8-12",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "標示的兩組等邊及其夾角已可用 SAS。補哪組等邊，還可直接使用 SSS 證明？\nA. 只有面積相等。\nB. 圖形看來一樣。\nC. BC=EF\nD. 只有 ∠ABC=∠DEF",
+    "en": "The marked two side pairs and their included angle already give SAS. Which extra side equality would ALSO allow a direct SSS proof?\nA. The triangles have equal areas only.\nB. The shapes look the same.\nC. BC=EF\nD. ∠ABC=∠DEF only"
+   },
+   "answer": {
+    "zh": "C. BC=EF",
+    "en": "C. BC=EF"
+   },
+   "steps": [
+    {
+     "zh": "原有兩組等邊及夾角已符合 SAS。",
+     "en": "The existing two side pairs and included angle already justify SAS."
+    },
+    {
+     "zh": "若直接用 SSS，還須第三組對應邊 BC=EF。",
+     "en": "A direct SSS proof additionally needs the third corresponding side pair BC=EF."
+    },
+    {
+     "zh": "補上該等式後，AB=DE、AC=DF、BC=EF 亦可給出 △ABC≅△DEF（SSS）。",
+     "en": "With that extra equality, AB=DE, AC=DF and BC=EF also give △ABC≅△DEF by SSS."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "原有兩組等邊及夾角已符合 SAS。",
+     "en": "The existing two side pairs and included angle already justify SAS."
+    },
+    {
+     "zh": "若直接用 SSS，還須第三組對應邊 BC=EF。",
+     "en": "A direct SSS proof additionally needs the third corresponding side pair BC=EF."
+    },
+    {
+     "zh": "核對：BC=EF",
+     "en": "Compare with: BC=EF"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選出符合題目條件的敘述，並說明理由。",
+     "en": "Choose the statement justified by the stated conditions and explain why."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLlub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgIIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPuW5vuS9leekuuaEj+Wclu+8m+mZpOS9nOWcluS7u+WLmeWklu+8jOWcluW9ouS4jeaMieavlOS+i+OAgjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2Ny41LDIzMi41IDIwNy41LDIzMi41IDEwMi41LDEyNy41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBvbHlnb24gcG9pbnRzPSIzMTIuNSwxOTcuNSAzMTIuNSw1Ny41IDIwNy41LDE2Mi41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjEzNy41IiB5MT0iMjM3LjUiIHgyPSIxMzcuNSIgeTI9IjIyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEyNy41IiB4Mj0iMzA3LjUiIHkyPSIxMjcuNSIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iODguOTUyODQ3MDc1MjEwNDciIHkxPSIxODMuOTUyODQ3MDc1MjEwNDkiIHgyPSI3OS40NjYwMTQwOTQ3MDUzMyIgeTI9IjE4MC43OTA1Njk0MTUwNDIwOSIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iOTAuNTMzOTg1OTA1Mjk0NjciIHkxPSIxNzkuMjA5NDMwNTg0OTU3OTEiIHgyPSI4MS4wNDcxNTI5MjQ3ODk1MyIgeTI9IjE3Ni4wNDcxNTI5MjQ3ODk1MSIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjYzLjk1Mjg0NzA3NTIxMDQ2IiB5MT0iMTc2LjA0NzE1MjkyNDc4OTUxIiB4Mj0iMjYwLjc5MDU2OTQxNTA0MjEiIHkyPSIxODUuNTMzOTg1OTA1Mjk0NjYiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjI1OS4yMDk0MzA1ODQ5NTc5IiB5MT0iMTc0LjQ2NjAxNDA5NDcwNTM0IiB4Mj0iMjU2LjA0NzE1MjkyNDc4OTU0IiB5Mj0iMTgzLjk1Mjg0NzA3NTIxMDQ5IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik03NS4wODk0NjYzODQ0MDQxLDIwOS43MzE2MDA4NDY3ODc2NyBBMjQsMjQgMCAwLDEgOTEuNSwyMzIuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yODkuNzMxNjAwODQ2Nzg3NjcsMTg5LjkxMDUzMzYxNTU5NTg4IEEyNCwyNCAwIDAsMSAzMTIuNSwxNzMuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY3LjUiIGN5PSIyMzIuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMDIuNSIgY3k9IjEyNy41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSIxOTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iNTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMTYyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjEwOS41IiB5PSIxMjAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSIxOTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSI1MC41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iMjE0LjUiIHk9IjE1NS41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5HZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuPC90aXRsZT48cG9seWdvbiBwb2ludHM9IjY3LjUsMjMyLjUgMjA3LjUsMjMyLjUgMTAyLjUsMTI3LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48cG9seWdvbiBwb2ludHM9IjMxMi41LDE5Ny41IDMxMi41LDU3LjUgMjA3LjUsMTYyLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTM3LjUiIHkxPSIyMzcuNSIgeDI9IjEzNy41IiB5Mj0iMjI3LjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTI3LjUiIHgyPSIzMDcuNSIgeTI9IjEyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSI4OC45NTI4NDcwNzUyMTA0NyIgeTE9IjE4My45NTI4NDcwNzUyMTA0OSIgeDI9Ijc5LjQ2NjAxNDA5NDcwNTMzIiB5Mj0iMTgwLjc5MDU2OTQxNTA0MjA5IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSI5MC41MzM5ODU5MDUyOTQ2NyIgeTE9IjE3OS4yMDk0MzA1ODQ5NTc5MSIgeDI9IjgxLjA0NzE1MjkyNDc4OTUzIiB5Mj0iMTc2LjA0NzE1MjkyNDc4OTUxIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIyNjMuOTUyODQ3MDc1MjEwNDYiIHkxPSIxNzYuMDQ3MTUyOTI0Nzg5NTEiIHgyPSIyNjAuNzkwNTY5NDE1MDQyMSIgeTI9IjE4NS41MzM5ODU5MDUyOTQ2NiIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjU5LjIwOTQzMDU4NDk1NzkiIHkxPSIxNzQuNDY2MDE0MDk0NzA1MzQiIHgyPSIyNTYuMDQ3MTUyOTI0Nzg5NTQiIHkyPSIxODMuOTUyODQ3MDc1MjEwNDkiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTc1LjA4OTQ2NjM4NDQwNDEsMjA5LjczMTYwMDg0Njc4NzY3IEEyNCwyNCAwIDAsMSA5MS41LDIzMi41IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTI4OS43MzE2MDA4NDY3ODc2NywxODkuOTEwNTMzNjE1NTk1ODggQTI0LDI0IDAgMCwxIDMxMi41LDE3My41IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNjcuNSIgY3k9IjIzMi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjA3LjUiIGN5PSIyMzIuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEwMi41IiBjeT0iMTI3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjE5Ny41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSI1Ny41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjA3LjUiIGN5PSIxNjIuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc0LjUiIHk9IjIyNS41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMjE0LjUiIHk9IjIyNS41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTA5LjUiIHk9IjEyMC41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMzE5LjUiIHk9IjE5MC41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PHRleHQgeD0iMzE5LjUiIHk9IjUwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RTwvdGV4dD48dGV4dCB4PSIyMTQuNSIgeT0iMTU1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RjwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-congruence-angle-hl:extension:aas-via-asa",
+   "number": 16,
+   "lessonId": "g8-congruence-angle-hl",
+   "chapter": "g8-12",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "為標示的 AAS 結果提供另一證法：先求第三組等角，再用 ASA。",
+    "en": "Give an alternative proof of the marked AAS result: first obtain the third angle pair, then use ASA."
+   },
+   "answer": {
+    "zh": "△ABC≅△DEF（AAS），A↔D、B↔E、C↔F。",
+    "en": "△ABC≅△DEF by AAS, with A↔D, B↔E and C↔F."
+   },
+   "steps": [
+    {
+     "zh": "兩組已知角分別相等，分別從180°扣除，得 ∠ABC=∠DEF。",
+     "en": "The two given angle pairs are equal. Subtract each pair from 180° to obtain ∠ABC=∠DEF."
+    },
+    {
+     "zh": "再由 ∠BAC=∠EDF、∠ABC=∠DEF 及夾邊 AB=DE，以 ASA 證明全等。",
+     "en": "Now ∠BAC=∠EDF, ∠ABC=∠DEF and the included side AB=DE give ASA congruence."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "列出已知等邊與等角，保持頂點對應。",
+     "en": "List the given equal sides and angles; preserve vertex correspondence."
+    },
+    {
+     "zh": "檢查 AAS 的完整條件，不可假設未標示的事實。",
+     "en": "Check the exact conditions of AAS; do not assume an unmarked fact."
+    },
+    {
+     "zh": "寫出有理由的全等判定，再推出對應邊或對應角結論。",
+     "en": "Write a criterion with reasons, followed by a corresponding-side or angle conclusion."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只使用已知或已獨立證明的事實。",
+     "en": "Use only given or independently proved facts."
+    },
+    {
+     "zh": "頂點順序一致；其他完整且有據的證法亦接受。",
+     "en": "Keep the vertex order consistent. Other complete justified proofs are accepted."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLlub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgIIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPuW5vuS9leekuuaEj+Wclu+8m+mZpOS9nOWcluS7u+WLmeWklu+8jOWcluW9ouS4jeaMieavlOS+i+OAgjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2Ny41LDIzMi41IDIwNy41LDIzMi41IDEwMi41LDEyNy41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PHBvbHlnb24gcG9pbnRzPSIzMTIuNSwxOTcuNSAzMTIuNSw1Ny41IDIwNy41LDE2Mi41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjEzNy41IiB5MT0iMjM3LjUiIHgyPSIxMzcuNSIgeTI9IjIyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIzMTcuNSIgeTE9IjEyNy41IiB4Mj0iMzA3LjUiIHkyPSIxMjcuNSIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNNzUuMDg5NDY2Mzg0NDA0MSwyMDkuNzMxNjAwODQ2Nzg3NjcgQTI0LDI0IDAgMCwxIDkxLjUsMjMyLjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjg5LjczMTYwMDg0Njc4NzY3LDE4OS45MTA1MzM2MTU1OTU4OCBBMjQsMjQgMCAwLDEgMzEyLjUsMTczLjUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTIzLjcxMzIwMzQzNTU5NjQzLDE0OC43MTMyMDM0MzU1OTY0MyBBMzAsMzAgMCAwLDEgOTMuMDEzMTY3MDE5NDk0ODcsMTU1Ljk2MDQ5ODk0MTUxNTQzIiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTIyOC43MTMyMDM0MzU1OTY0MywxNDEuMjg2Nzk2NTY0NDAzNTcgQTMwLDMwIDAgMCwxIDIzNS45NjA0OTg5NDE1MTU0MywxNzEuOTg2ODMyOTgwNTA1MTQiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjIzMi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTAyLjUiIGN5PSIxMjcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iMTk3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjU3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjE2Mi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzQuNSIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyMTQuNSIgeT0iMjI1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxMDkuNSIgeT0iMTIwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iMTkwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iNTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5FPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIxNTUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5GPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgMjAgNDEwIDI1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5HZW9tZXRyeSBkaWFncmFtOyBub3QgZHJhd24gdG8gc2NhbGUgZXhjZXB0IGZvciBjb25zdHJ1Y3Rpb24gdGFza3MuPC90aXRsZT48cG9seWdvbiBwb2ludHM9IjY3LjUsMjMyLjUgMjA3LjUsMjMyLjUgMTAyLjUsMTI3LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48cG9seWdvbiBwb2ludHM9IjMxMi41LDE5Ny41IDMxMi41LDU3LjUgMjA3LjUsMTYyLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTM3LjUiIHkxPSIyMzcuNSIgeDI9IjEzNy41IiB5Mj0iMjI3LjUiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjMxNy41IiB5MT0iMTI3LjUiIHgyPSIzMDcuNSIgeTI9IjEyNy41IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik03NS4wODk0NjYzODQ0MDQxLDIwOS43MzE2MDA4NDY3ODc2NyBBMjQsMjQgMCAwLDEgOTEuNSwyMzIuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0yODkuNzMxNjAwODQ2Nzg3NjcsMTg5LjkxMDUzMzYxNTU5NTg4IEEyNCwyNCAwIDAsMSAzMTIuNSwxNzMuNSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xMjMuNzEzMjAzNDM1NTk2NDMsMTQ4LjcxMzIwMzQzNTU5NjQzIEEzMCwzMCAwIDAsMSA5My4wMTMxNjcwMTk0OTQ4NywxNTUuOTYwNDk4OTQxNTE1NDMiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMjI4LjcxMzIwMzQzNTU5NjQzLDE0MS4yODY3OTY1NjQ0MDM1NyBBMzAsMzAgMCAwLDEgMjM1Ljk2MDQ5ODk0MTUxNTQzLDE3MS45ODY4MzI5ODA1MDUxNCIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY3LjUiIGN5PSIyMzIuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMjMyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMDIuNSIgY3k9IjEyNy41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSIxOTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMi41IiBjeT0iNTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwNy41IiBjeT0iMTYyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjIxNC41IiB5PSIyMjUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjEwOS41IiB5PSIxMjAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSIxOTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSI1MC41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iMjE0LjUiIHk9IjE1NS41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkY8L3RleHQ+PC9zdmc+"
+   }
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "全等：ASA、AAS 與直角三角形 HL",
+    "en": "Congruence: ASA, AAS and right-triangle HL"
+   },
+   "body": {
+    "zh": "根據真正已知選擇判定，完成沒有循環假設的短證明。",
+    "en": "Select a criterion from the actual givens and complete a short proof without circular assumptions."
+   },
+   "steps": [
+    {
+     "zh": "SSS／SAS、夾邊、對應頂點與斜邊。",
+     "en": "SSS/SAS, included sides, corresponding vertices and hypotenuses."
+    }
+   ],
+   "notes": {
+    "zh": "八上第十二章 全等三角形・第10–12課時\n按需要使用示範及帶做，再完成八題核心；補練及進階按程度選用。要求學生交代理由，並驗算原方程或展開核對。",
+    "en": "Year 8, upper · Chapter 12: congruent triangles · lessons 10–12\nUse the worked model and guided attempt selectively, then the eight core questions. Keep further practice and extensions optional. Ask for a reason and an original-equation or expansion check."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩角頂點為 A、B。",
+    "en": "The angle vertices are A and B."
+   },
+   "questionId": "g8-congruence-angle-hl:prior:included-side"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "斜邊位於直角對面。",
+    "en": "The hypotenuse is opposite the right angle."
+   },
+   "questionId": "g8-congruence-angle-hl:prior:hypotenuse"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "兩個直角三角形的斜邊都是 10，一條直角邊都是 6。還需要量角嗎？",
+    "en": "Two right triangles have hypotenuse 10 and a leg of 6. Must we measure another angle?"
+   },
+   "steps": [
+    {
+     "zh": "HL 已有足夠條件。兩個直角已知，指定的是斜邊及對應直角邊。",
+     "en": "HL suffices. The right angles are given and the two equal lengths are a hypotenuse and a leg."
+    }
+   ],
+   "notes": {
+    "zh": "每次遮去一項標示：還可用哪個判定？何時資料不足？",
+    "en": "Cover one marked fact at a time. Which criterion remains available, and when is the information insufficient?"
+   }
+  },
+  {
+   "title": {
+    "zh": "動手驗證",
+    "en": "Explore"
+   },
+   "body": {
+    "zh": "拖動一個頂點。記錄三邊和三角，再說明哪些條件能固定三角形的形狀和大小。",
+    "en": "Move a vertex. Record the sides and angles. Which measurements determine both shape and size?"
+   },
+   "steps": [
+    {
+     "zh": "三邊長能固定形狀和大小，三角的度數只能固定形狀。",
+     "en": "Three lengths fix shape and size. Three angles determine only shape."
+    }
+   ],
+   "notes": {
+    "zh": "ASA 使用夾邊；AAS 使用非夾邊的對應邊。HL 額外要求兩三角形均為直角三角形。",
+    "en": "ASA uses an included side; AAS uses a non-included corresponding side. HL additionally requires both triangles to be right triangles."
+   },
+   "interactive": {
+    "type": "triangle"
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "列出已知等邊與等角，保持頂點對應。",
+    "en": "List the given equal sides and angles; preserve vertex correspondence."
+   },
+   "questionId": "g8-congruence-angle-hl:worked:aas-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "列出已知等邊與等角，保持頂點對應。",
+    "en": "List the given equal sides and angles; preserve vertex correspondence."
+   },
+   "questionId": "g8-congruence-angle-hl:guided:hl-fill"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "已知 ∠BAC=∠EDF、∠ABC=∠DEF。",
+    "en": "∠BAC=∠EDF and ∠ABC=∠DEF are given."
+   },
+   "questionId": "g8-congruence-angle-hl:independent:direct-asa"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "已知 ∠BAC=∠EDF、∠ACB=∠DFE。",
+    "en": "∠BAC=∠EDF and ∠ACB=∠DFE are given."
+   },
+   "questionId": "g8-congruence-angle-hl:independent:direct-aas"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "∠BAC=∠EDF=90°，所以兩者均為直角三角形。",
+    "en": "∠BAC=∠EDF=90°, so both triangles are right triangles."
+   },
+   "questionId": "g8-congruence-angle-hl:independent:hl-correspondence"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "列出已知等邊與等角，保持頂點對應。",
+    "en": "List the given equal sides and angles; preserve vertex correspondence."
+   },
+   "questionId": "g8-congruence-angle-hl:independent:choose-and-prove"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "任何兩個有兩對角相等的三角形都全等。",
+    "en": "Two equal pairs of angles guarantee congruence."
+   },
+   "steps": [
+    {
+     "zh": "把三角形放大一倍，角不變，對應邊長加倍。",
+     "en": "Enlarging a triangle by a factor of two keeps angles but doubles every side."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 把三角形放大一倍，角不變，對應邊長加倍。\n列出已知等邊與等角，保持頂點對應。",
+    "en": "False · Enlarging a triangle by a factor of two keeps angles but doubles every side.\nList the given equal sides and angles; preserve vertex correspondence."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 把三角形放大一倍，角不變，對應邊長加倍。",
+      "en": "Check the conditions again. Enlarging a triangle by a factor of two keeps angles but doubles every side."
+     },
+     {
+      "zh": "判斷正確。 把三角形放大一倍，角不變，對應邊長加倍。",
+      "en": "Correct. Enlarging a triangle by a factor of two keeps angles but doubles every side."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "∠BAC=∠EDF=90°，所以兩者均為直角三角形。",
+    "en": "∠BAC=∠EDF=90°, so both triangles are right triangles."
+   },
+   "questionId": "g8-congruence-angle-hl:exit:hl-right-required"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "放大時全部對應角仍可相等。",
+    "en": "All corresponding angles can stay equal under enlargement."
+   },
+   "questionId": "g8-congruence-angle-hl:exit:no-aaa"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "列出已知等邊與等角，保持頂點對應。",
+    "en": "List the given equal sides and angles; preserve vertex correspondence."
+   },
+   "questionId": "g8-congruence-angle-hl:supplement:asa-table"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "列出已知等邊與等角，保持頂點對應。",
+    "en": "List the given equal sides and angles; preserve vertex correspondence."
+   },
+   "questionId": "g8-congruence-angle-hl:supplement:aas-table"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "列出已知等邊與等角，保持頂點對應。",
+    "en": "List the given equal sides and angles; preserve vertex correspondence."
+   },
+   "questionId": "g8-congruence-angle-hl:supplement:hl-table"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "已知 ∠BAC=∠EDF、∠ACB=∠DFE。",
+    "en": "∠BAC=∠EDF and ∠ACB=∠DFE are given."
+   },
+   "questionId": "g8-congruence-angle-hl:supplement:corresponding-angle"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "原有兩組等邊及夾角已符合 SAS。",
+    "en": "The existing two side pairs and included angle already justify SAS."
+   },
+   "questionId": "g8-congruence-angle-hl:extension:criterion-comparison"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "列出已知等邊與等角，保持頂點對應。",
+    "en": "List the given equal sides and angles; preserve vertex correspondence."
+   },
+   "questionId": "g8-congruence-angle-hl:extension:aas-via-asa"
+  }
+ ]
+}

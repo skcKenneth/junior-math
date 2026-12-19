@@ -1,0 +1,1211 @@
+{
+ "id": "g7-geometry-segments",
+ "chapter": "g7-4",
+ "kind": "pack",
+ "title": {
+  "zh": "幾何圖形、線段與中點",
+  "en": "Geometric objects, segments and midpoints"
+ },
+ "path": "teaching/classroom-packs/g7-geometry-segments/",
+ "count": 16,
+ "summary": {
+  "zh": "分清直線、射線與線段，計算正方體的基本元素，使用點的次序及中點條件。",
+  "en": "Distinguish lines, rays and segments; count cube elements and use point order and midpoint conditions."
+ },
+ "questions": [
+  {
+   "id": "g7-geometry-segments:worked:midpoint-half",
+   "number": 1,
+   "lessonId": "g7-geometry-segments",
+   "chapter": "g7-4",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "AB＝12 cm，M 是其中點。求 AM，並寫出中點的兩項條件。\n圖中點依所述次序排列；以已知長度計算。",
+    "en": "AB = 12 cm and M is its midpoint. Find AM and state both parts of the midpoint condition.\nPoints are shown in the stated order; use the given lengths."
+   },
+   "answer": {
+    "zh": "6 cm。",
+    "en": "6 cm."
+   },
+   "steps": [
+    {
+     "zh": "M 在 AB 上，且 AM＝MB。",
+     "en": "M lies on AB and AM = MB."
+    },
+    {
+     "zh": "AM 是 AB 的一半：12÷2＝6 cm。",
+     "en": "AM is half of AB: 12 ÷ 2 = 6 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "中點同時有位置及等長條件。",
+     "en": "A midpoint requires position and equal lengths."
+    },
+    {
+     "zh": "AM 與 MB 合起來是 AB。",
+     "en": "AM and MB together form AB."
+    },
+    {
+     "zh": "把 12 除以 2。",
+     "en": "Divide 12 by 2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "相加或取一半之前，先用題目指定的點次序或中點條件。",
+     "en": "Use the stated order or midpoint condition before adding or halving."
+    },
+    {
+     "zh": "寫出正確長度及單位。",
+     "en": "Give the correct length with its unit."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5ZyW5Lit6bue5L6d5omA6L+w5qyh5bqP5o6S5YiX77yb5Lul5bey55+l6ZW35bqm6KiI566X44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lnJbkuK3pu57kvp3miYDov7DmrKHluo/mjpLliJfvvJvku6Xlt7Lnn6XplbfluqboqIjnrpfjgII8L3RpdGxlPjxsaW5lIHgxPSI2MC43NjkyMzA3NjkyMzA3NzQiIHkxPSIxNDUiIHgyPSIzMTkuMjMwNzY5MjMwNzY5MiIgeTI9IjE0NSI+PC9saW5lPjxjaXJjbGUgY3g9IjYwLjc2OTIzMDc2OTIzMDc3NCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxOS4yMzA3NjkyMzA3NjkyIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNjcuNzY5MjMwNzY5MjMwNzciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMzI2LjIzMDc2OTIzMDc2OTIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iUG9pbnRzIGFyZSBzaG93biBpbiB0aGUgc3RhdGVkIG9yZGVyOyB1c2UgdGhlIGdpdmVuIGxlbmd0aHMuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5Qb2ludHMgYXJlIHNob3duIGluIHRoZSBzdGF0ZWQgb3JkZXI7IHVzZSB0aGUgZ2l2ZW4gbGVuZ3Rocy48L3RpdGxlPjxsaW5lIHgxPSI2MC43NjkyMzA3NjkyMzA3NzQiIHkxPSIxNDUiIHgyPSIzMTkuMjMwNzY5MjMwNzY5MiIgeTI9IjE0NSI+PC9saW5lPjxjaXJjbGUgY3g9IjYwLjc2OTIzMDc2OTIzMDc3NCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxOS4yMzA3NjkyMzA3NjkyIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNjcuNzY5MjMwNzY5MjMwNzciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMzI2LjIzMDc2OTIzMDc2OTIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g7-geometry-segments:guided:subtract-interior-part",
+   "number": 2,
+   "lessonId": "g7-geometry-segments",
+   "chapter": "g7-4",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "M 在 A、B 之間，AB＝10 cm，AM＝3 cm。先補完整長度關係，再求 MB。\nAM＋____＝AB。\n3＋MB＝____。\nMB＝____ cm。\n圖中點依所述次序排列；以已知長度計算。",
+    "en": "M lies between A and B. AB = 10 cm and AM = 3 cm. Find MB and fill the length relation first.\nAM + ____ = AB.\n3 + MB = ____.\nMB = ____ cm.\nPoints are shown in the stated order; use the given lengths."
+   },
+   "answer": {
+    "zh": "7 cm。",
+    "en": "7 cm."
+   },
+   "steps": [
+    {
+     "zh": "因 M 在兩端點之間，AM＋MB＝AB。",
+     "en": "Because M lies between the endpoints, AM + MB = AB."
+    },
+    {
+     "zh": "MB＝10−3＝7 cm。",
+     "en": "MB = 10 − 3 = 7 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用「在兩點之間」這個條件。",
+     "en": "Use the word “between”."
+    },
+    {
+     "zh": "整段 AB 由 AM 與 MB 組成。",
+     "en": "The whole AB consists of AM and MB."
+    },
+    {
+     "zh": "用 10 減去已知部分 3。",
+     "en": "Subtract the known part 3 from 10."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "相加或取一半之前，先用題目指定的點次序或中點條件。",
+     "en": "Use the stated order or midpoint condition before adding or halving."
+    },
+    {
+     "zh": "寫出正確長度及單位。",
+     "en": "Give the correct length with its unit."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5ZyW5Lit6bue5L6d5omA6L+w5qyh5bqP5o6S5YiX77yb5Lul5bey55+l6ZW35bqm6KiI566X44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lnJbkuK3pu57kvp3miYDov7DmrKHluo/mjpLliJfvvJvku6Xlt7Lnn6XplbfluqboqIjnrpfjgII8L3RpdGxlPjxsaW5lIHgxPSI2Mi43MjcyNzI3MjcyNzI3MzQiIHkxPSIxNDUiIHgyPSIzMTcuMjcyNzI3MjcyNzI3MjUiIHkyPSIxNDUiPjwvbGluZT48Y2lyY2xlIGN4PSI2Mi43MjcyNzI3MjcyNzI3MzQiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMzkuMDkwOTA5MDkwOTA5MSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxNy4yNzI3MjcyNzI3MjcyNSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjY5LjcyNzI3MjcyNzI3MjczIiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxNDYuMDkwOTA5MDkwOTA5MSIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMzI0LjI3MjcyNzI3MjcyNzI1IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iUG9pbnRzIGFyZSBzaG93biBpbiB0aGUgc3RhdGVkIG9yZGVyOyB1c2UgdGhlIGdpdmVuIGxlbmd0aHMuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5Qb2ludHMgYXJlIHNob3duIGluIHRoZSBzdGF0ZWQgb3JkZXI7IHVzZSB0aGUgZ2l2ZW4gbGVuZ3Rocy48L3RpdGxlPjxsaW5lIHgxPSI2Mi43MjcyNzI3MjcyNzI3MzQiIHkxPSIxNDUiIHgyPSIzMTcuMjcyNzI3MjcyNzI3MjUiIHkyPSIxNDUiPjwvbGluZT48Y2lyY2xlIGN4PSI2Mi43MjcyNzI3MjcyNzI3MzQiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMzkuMDkwOTA5MDkwOTA5MSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxNy4yNzI3MjcyNzI3MjcyNSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjY5LjcyNzI3MjcyNzI3MjczIiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxNDYuMDkwOTA5MDkwOTA5MSIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMzI0LjI3MjcyNzI3MjcyNzI1IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g7-geometry-segments:prior:segment-endpoints",
+   "number": 3,
+   "lessonId": "g7-geometry-segments",
+   "chapter": "g7-4",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "「線段有兩個端點，不會越過端點無限延伸。」這描述正確嗎？",
+    "en": "A segment has two endpoints and does not extend indefinitely beyond them. Is this description correct?"
+   },
+   "answer": {
+    "zh": "正確；兩個端點界定它的有限長度。",
+    "en": "Correct. Its two endpoints bound its finite length."
+   },
+   "steps": [
+    {
+     "zh": "辨認兩個端點。",
+     "en": "Identify the two endpoints."
+    },
+    {
+     "zh": "線段沒有無限延伸方向。",
+     "en": "There is no indefinitely extending direction in a segment."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按定義判斷，不只看符號外觀。",
+     "en": "Use the given definition rather than the appearance of the notation."
+    },
+    {
+     "zh": "核對帶符號的數值或指定條件。",
+     "en": "Check the signed value or the stated condition."
+    },
+    {
+     "zh": "用計算或具體例子支持結論。",
+     "en": "Support your conclusion with a calculation or a concrete example."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-geometry-segments:prior:ray-endpoint-error",
+   "number": 4,
+   "lessonId": "g7-geometry-segments",
+   "chapter": "g7-4",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "學生說射線有兩個端點，並向一方無限延伸。改正端點數目。",
+    "en": "A learner says a ray has two endpoints and extends indefinitely in one direction. Correct the endpoint count."
+   },
+   "answer": {
+    "zh": "射線有一個端點，並向一方無限延伸。",
+    "en": "A ray has one endpoint and extends indefinitely in one direction."
+   },
+   "steps": [
+    {
+     "zh": "起點是唯一端點。",
+     "en": "The starting point is the only endpoint."
+    },
+    {
+     "zh": "第二個標記點表示方向，不是射線的另一端點。",
+     "en": "A second marked point indicates direction; it is not an endpoint of the ray."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按定義判斷，不只看符號外觀。",
+     "en": "Use the given definition rather than the appearance of the notation."
+    },
+    {
+     "zh": "核對帶符號的數值或指定條件。",
+     "en": "Check the signed value or the stated condition."
+    },
+    {
+     "zh": "用計算或具體例子支持結論。",
+     "en": "Support your conclusion with a calculation or a concrete example."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-geometry-segments:independent:interior-c",
+   "number": 5,
+   "lessonId": "g7-geometry-segments",
+   "chapter": "g7-4",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "C 在 A、B 之間，AB＝9 cm，AC＝4 cm。求 CB。\n圖中點依所述次序排列；以已知長度計算。",
+    "en": "C lies between A and B. AB = 9 cm and AC = 4 cm. Find CB.\nPoints are shown in the stated order; use the given lengths."
+   },
+   "answer": {
+    "zh": "5 cm。",
+    "en": "5 cm."
+   },
+   "steps": [
+    {
+     "zh": "AC＋CB＝AB。",
+     "en": "AC + CB = AB."
+    },
+    {
+     "zh": "CB＝9−4＝5 cm。",
+     "en": "CB = 9 − 4 = 5 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用內點條件。",
+     "en": "Use the interior-point condition."
+    },
+    {
+     "zh": "兩部分合共是 9 cm。",
+     "en": "The two parts make the whole 9 cm."
+    },
+    {
+     "zh": "用 9 減 4。",
+     "en": "Subtract 4 from 9."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "相加或取一半之前，先用題目指定的點次序或中點條件。",
+     "en": "Use the stated order or midpoint condition before adding or halving."
+    },
+    {
+     "zh": "寫出正確長度及單位。",
+     "en": "Give the correct length with its unit."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5ZyW5Lit6bue5L6d5omA6L+w5qyh5bqP5o6S5YiX77yb5Lul5bey55+l6ZW35bqm6KiI566X44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lnJbkuK3pu57kvp3miYDov7DmrKHluo/mjpLliJfvvJvku6Xlt7Lnn6XplbfluqboqIjnrpfjgII8L3RpdGxlPjxsaW5lIHgxPSI2NCIgeTE9IjE0NSIgeDI9IjMxNiIgeTI9IjE0NSI+PC9saW5lPjxjaXJjbGUgY3g9IjY0IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTc2IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzE2IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzEiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE4MyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMzIzIiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iUG9pbnRzIGFyZSBzaG93biBpbiB0aGUgc3RhdGVkIG9yZGVyOyB1c2UgdGhlIGdpdmVuIGxlbmd0aHMuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5Qb2ludHMgYXJlIHNob3duIGluIHRoZSBzdGF0ZWQgb3JkZXI7IHVzZSB0aGUgZ2l2ZW4gbGVuZ3Rocy48L3RpdGxlPjxsaW5lIHgxPSI2NCIgeTE9IjE0NSIgeDI9IjMxNiIgeTI9IjE0NSI+PC9saW5lPjxjaXJjbGUgY3g9IjY0IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTc2IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzE2IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzEiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE4MyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMzIzIiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g7-geometry-segments:independent:midpoint-eighteen",
+   "number": 6,
+   "lessonId": "g7-geometry-segments",
+   "chapter": "g7-4",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "M 是 AB 的中點，AB＝18 cm。求 AM。\n圖中點依所述次序排列；以已知長度計算。",
+    "en": "M is the midpoint of AB and AB = 18 cm. Find AM.\nPoints are shown in the stated order; use the given lengths."
+   },
+   "answer": {
+    "zh": "9 cm。",
+    "en": "9 cm."
+   },
+   "steps": [
+    {
+     "zh": "AM＝MB，且 AM＋MB＝18。",
+     "en": "AM = MB and AM + MB = 18."
+    },
+    {
+     "zh": "AM＝18÷2＝9 cm。",
+     "en": "AM = 18 ÷ 2 = 9 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩部分等長。",
+     "en": "The two parts are equal."
+    },
+    {
+     "zh": "每部分是全長一半。",
+     "en": "Each is half the whole."
+    },
+    {
+     "zh": "把 18 除以 2。",
+     "en": "Divide 18 by 2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "相加或取一半之前，先用題目指定的點次序或中點條件。",
+     "en": "Use the stated order or midpoint condition before adding or halving."
+    },
+    {
+     "zh": "寫出正確長度及單位。",
+     "en": "Give the correct length with its unit."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5ZyW5Lit6bue5L6d5omA6L+w5qyh5bqP5o6S5YiX77yb5Lul5bey55+l6ZW35bqm6KiI566X44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lnJbkuK3pu57kvp3miYDov7DmrKHluo/mjpLliJfvvJvku6Xlt7Lnn6XplbfluqboqIjnrpfjgII8L3RpdGxlPjxsaW5lIHgxPSI1Ny4zNjg0MjEwNTI2MzE1OSIgeTE9IjE0NSIgeDI9IjMyMi42MzE1Nzg5NDczNjg0NCIgeTI9IjE0NSI+PC9saW5lPjxjaXJjbGUgY3g9IjU3LjM2ODQyMTA1MjYzMTU5IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIyLjYzMTU3ODk0NzM2ODQ0IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNjQuMzY4NDIxMDUyNjMxNTkiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMzI5LjYzMTU3ODk0NzM2ODQ0IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iUG9pbnRzIGFyZSBzaG93biBpbiB0aGUgc3RhdGVkIG9yZGVyOyB1c2UgdGhlIGdpdmVuIGxlbmd0aHMuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5Qb2ludHMgYXJlIHNob3duIGluIHRoZSBzdGF0ZWQgb3JkZXI7IHVzZSB0aGUgZ2l2ZW4gbGVuZ3Rocy48L3RpdGxlPjxsaW5lIHgxPSI1Ny4zNjg0MjEwNTI2MzE1OSIgeTE9IjE0NSIgeDI9IjMyMi42MzE1Nzg5NDczNjg0NCIgeTI9IjE0NSI+PC9saW5lPjxjaXJjbGUgY3g9IjU3LjM2ODQyMTA1MjYzMTU5IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIyLjYzMTU3ODk0NzM2ODQ0IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNjQuMzY4NDIxMDUyNjMxNTkiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMzI5LjYzMTU3ODk0NzM2ODQ0IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g7-geometry-segments:independent:cube-edges",
+   "number": 7,
+   "lessonId": "g7-geometry-segments",
+   "chapter": "g7-4",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "正方體有多少個棱？每個不同對象只計一次。",
+    "en": "How many edges does a cube have? Count each distinct object once."
+   },
+   "answer": {
+    "zh": "12 個棱。",
+    "en": "12 edges."
+   },
+   "steps": [
+    {
+     "zh": "計算完整正方體，包括前面遮住的部分。",
+     "en": "Use a complete cube, including the parts behind the visible front faces."
+    },
+    {
+     "zh": "共有 12 個不同棱。",
+     "en": "There are 12 distinct edges."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "不要只計示意圖中前面的部分。",
+     "en": "Do not count only the visible parts of the sketch."
+    },
+    {
+     "zh": "兩端各四條棱，再計四條連接棱。",
+     "en": "Count four edges on each end and four joining them."
+    },
+    {
+     "zh": "按你的分組核對 12。",
+     "en": "Check the result 12 against your groups."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjExMCIgeDI9IjE5NSIgeTI9IjExMCI+PC9saW5lPjxsaW5lIHgxPSIxOTUiIHkxPSIxMTAiIHgyPSIxOTUiIHkyPSIyMzUiPjwvbGluZT48bGluZSB4MT0iMTk1IiB5MT0iMjM1IiB4Mj0iODAiIHkyPSIyMzUiPjwvbGluZT48bGluZSB4MT0iODAiIHkxPSIyMzUiIHgyPSI4MCIgeTI9IjExMCI+PC9saW5lPjxsaW5lIHgxPSI4MCIgeTE9IjExMCIgeDI9IjEzNSIgeTI9IjYwIj48L2xpbmU+PGxpbmUgeDE9IjEzNSIgeTE9IjYwIiB4Mj0iMjUwIiB5Mj0iNjAiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iNjAiIHgyPSIxOTUiIHkyPSIxMTAiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iNjAiIHgyPSIyNTAiIHkyPSIxODUiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iMTg1IiB4Mj0iMTk1IiB5Mj0iMjM1Ij48L2xpbmU+PGxpbmUgeDE9IjEzNSIgeTE9IjYwIiB4Mj0iMTM1IiB5Mj0iMTg1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjEzNSIgeTE9IjE4NSIgeDI9IjI1MCIgeTI9IjE4NSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxsaW5lIHgxPSIxMzUiIHkxPSIxODUiIHgyPSI4MCIgeTI9IjIzNSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMTEwIiB4Mj0iMTk1IiB5Mj0iMTEwIj48L2xpbmU+PGxpbmUgeDE9IjE5NSIgeTE9IjExMCIgeDI9IjE5NSIgeTI9IjIzNSI+PC9saW5lPjxsaW5lIHgxPSIxOTUiIHkxPSIyMzUiIHgyPSI4MCIgeTI9IjIzNSI+PC9saW5lPjxsaW5lIHgxPSI4MCIgeTE9IjIzNSIgeDI9IjgwIiB5Mj0iMTEwIj48L2xpbmU+PGxpbmUgeDE9IjgwIiB5MT0iMTEwIiB4Mj0iMTM1IiB5Mj0iNjAiPjwvbGluZT48bGluZSB4MT0iMTM1IiB5MT0iNjAiIHgyPSIyNTAiIHkyPSI2MCI+PC9saW5lPjxsaW5lIHgxPSIyNTAiIHkxPSI2MCIgeDI9IjE5NSIgeTI9IjExMCI+PC9saW5lPjxsaW5lIHgxPSIyNTAiIHkxPSI2MCIgeDI9IjI1MCIgeTI9IjE4NSI+PC9saW5lPjxsaW5lIHgxPSIyNTAiIHkxPSIxODUiIHgyPSIxOTUiIHkyPSIyMzUiPjwvbGluZT48bGluZSB4MT0iMTM1IiB5MT0iNjAiIHgyPSIxMzUiIHkyPSIxODUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTM1IiB5MT0iMTg1IiB4Mj0iMjUwIiB5Mj0iMTg1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjEzNSIgeTE9IjE4NSIgeDI9IjgwIiB5Mj0iMjM1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g7-geometry-segments:independent:line-directions",
+   "number": 8,
+   "lessonId": "g7-geometry-segments",
+   "chapter": "g7-4",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "「直線沒有端點，向兩方無限延伸。」這描述正確嗎？",
+    "en": "A straight line has no endpoints and extends indefinitely in both directions. Is this description correct?"
+   },
+   "answer": {
+    "zh": "正確；沒有端點，向兩方延伸。",
+    "en": "Correct: no endpoints and two extending directions."
+   },
+   "steps": [
+    {
+     "zh": "直線上的標記點不是它的端點。",
+     "en": "Marked points on a line do not become its endpoints."
+    },
+    {
+     "zh": "它會越過所標點，繼續向兩方延伸。",
+     "en": "It continues beyond every such point in both directions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按定義判斷，不只看符號外觀。",
+     "en": "Use the given definition rather than the appearance of the notation."
+    },
+    {
+     "zh": "核對帶符號的數值或指定條件。",
+     "en": "Check the signed value or the stated condition."
+    },
+    {
+     "zh": "用計算或具體例子支持結論。",
+     "en": "Support your conclusion with a calculation or a concrete example."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-geometry-segments:exit:double-half",
+   "number": 9,
+   "lessonId": "g7-geometry-segments",
+   "chapter": "g7-4",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "M 是 AB 的中點，AM＝4 cm。求 AB。\n圖中點依所述次序排列；以已知長度計算。",
+    "en": "M is the midpoint of AB and AM = 4 cm. Find AB.\nPoints are shown in the stated order; use the given lengths."
+   },
+   "answer": {
+    "zh": "8 cm。",
+    "en": "8 cm."
+   },
+   "steps": [
+    {
+     "zh": "中點給出 MB＝AM＝4 cm。",
+     "en": "The midpoint gives MB = AM = 4 cm."
+    },
+    {
+     "zh": "AB＝4＋4＝8 cm。",
+     "en": "AB = 4 + 4 = 8 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "本題已知的是一半，不是全長。",
+     "en": "Here the half is known, not the whole."
+    },
+    {
+     "zh": "共有兩段等長的 4 cm。",
+     "en": "There are two equal 4 cm parts."
+    },
+    {
+     "zh": "把 4 加倍。",
+     "en": "Double 4."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "相加或取一半之前，先用題目指定的點次序或中點條件。",
+     "en": "Use the stated order or midpoint condition before adding or halving."
+    },
+    {
+     "zh": "寫出正確長度及單位。",
+     "en": "Give the correct length with its unit."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5ZyW5Lit6bue5L6d5omA6L+w5qyh5bqP5o6S5YiX77yb5Lul5bey55+l6ZW35bqm6KiI566X44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lnJbkuK3pu57kvp3miYDov7DmrKHluo/mjpLliJfvvJvku6Xlt7Lnn6XplbfluqboqIjnrpfjgII8L3RpdGxlPjxsaW5lIHgxPSI2NS41NTU1NTU1NTU1NTU1NiIgeTE9IjE0NSIgeDI9IjMxNC40NDQ0NDQ0NDQ0NDQ0NiIgeTI9IjE0NSI+PC9saW5lPjxjaXJjbGUgY3g9IjY1LjU1NTU1NTU1NTU1NTU2IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzE0LjQ0NDQ0NDQ0NDQ0NDQ2IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIuNTU1NTU1NTU1NTU1NTYiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMzIxLjQ0NDQ0NDQ0NDQ0NDQ2IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iUG9pbnRzIGFyZSBzaG93biBpbiB0aGUgc3RhdGVkIG9yZGVyOyB1c2UgdGhlIGdpdmVuIGxlbmd0aHMuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5Qb2ludHMgYXJlIHNob3duIGluIHRoZSBzdGF0ZWQgb3JkZXI7IHVzZSB0aGUgZ2l2ZW4gbGVuZ3Rocy48L3RpdGxlPjxsaW5lIHgxPSI2NS41NTU1NTU1NTU1NTU1NiIgeTE9IjE0NSIgeDI9IjMxNC40NDQ0NDQ0NDQ0NDQ0NiIgeTI9IjE0NSI+PC9saW5lPjxjaXJjbGUgY3g9IjY1LjU1NTU1NTU1NTU1NTU2IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzE0LjQ0NDQ0NDQ0NDQ0NDQ2IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIuNTU1NTU1NTU1NTU1NTYiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMzIxLjQ0NDQ0NDQ0NDQ0NDQ2IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g7-geometry-segments:exit:outside-point-counterexample",
+   "number": 10,
+   "lessonId": "g7-geometry-segments",
+   "chapter": "g7-4",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "同一直線上 A、B、M 的坐標分別是 0、6、8。學生只因三點共線便說 AM＋MB＝AB。檢查說法。\n按已知點次序及長度計算；示意圖不可當作量度比例。",
+    "en": "A, B, M have coordinates 0, 6, 8 on one line. A learner claims AM + MB = AB merely because they are collinear. Test the claim.\nUse the given order and lengths; the sketch is not a measuring scale."
+   },
+   "answer": {
+    "zh": "錯。AM＋MB＝8＋2＝10，但 AB＝6；該相加關係需要 M 在 A、B 之間。",
+    "en": "False. AM + MB = 8 + 2 = 10, but AB = 6. M must lie between A and B for that addition relation."
+   },
+   "steps": [
+    {
+     "zh": "M 在 AB 外，位於 B 的另一側。",
+     "en": "M lies outside AB, beyond B."
+    },
+    {
+     "zh": "先計算三段距離，再比較。",
+     "en": "Compute all three distances before comparing."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "共線不一定是在兩點之間。",
+     "en": "Collinear does not necessarily mean between."
+    },
+    {
+     "zh": "AM＝8，MB＝2，AB＝6。",
+     "en": "AM = 8, MB = 2 and AB = 6."
+    },
+    {
+     "zh": "比較 10 與 6。",
+     "en": "Compare 10 with 6."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5oyJ5bey55+l6bue5qyh5bqP5Y+K6ZW35bqm6KiI566X77yb56S65oSP5ZyW5LiN5Y+v55W25L2c6YeP5bqm5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7mjInlt7Lnn6Xpu57mrKHluo/lj4rplbfluqboqIjnrpfvvJvnpLrmhI/lnJbkuI3lj6/nlbbkvZzph4/luqbmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NS41NTU1NTU1NTU1NTU1NiIgeTE9IjE0NSIgeDI9IjMxNC40NDQ0NDQ0NDQ0NDQ0NiIgeTI9IjE0NSI+PC9saW5lPjxjaXJjbGUgY3g9IjY1LjU1NTU1NTU1NTU1NTU2IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjUyLjIyMjIyMjIyMjIyMjIzIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzE0LjQ0NDQ0NDQ0NDQ0NDQ2IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIuNTU1NTU1NTU1NTU1NTYiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjI1OS4yMjIyMjIyMjIyMjIyMyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzIxLjQ0NDQ0NDQ0NDQ0NDQ2IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iVXNlIHRoZSBnaXZlbiBvcmRlciBhbmQgbGVuZ3RoczsgdGhlIHNrZXRjaCBpcyBub3QgYSBtZWFzdXJpbmcgc2NhbGUuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5Vc2UgdGhlIGdpdmVuIG9yZGVyIGFuZCBsZW5ndGhzOyB0aGUgc2tldGNoIGlzIG5vdCBhIG1lYXN1cmluZyBzY2FsZS48L3RpdGxlPjxsaW5lIHgxPSI2NS41NTU1NTU1NTU1NTU1NiIgeTE9IjE0NSIgeDI9IjMxNC40NDQ0NDQ0NDQ0NDQ0NiIgeTI9IjE0NSI+PC9saW5lPjxjaXJjbGUgY3g9IjY1LjU1NTU1NTU1NTU1NTU2IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjUyLjIyMjIyMjIyMjIyMjIzIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzE0LjQ0NDQ0NDQ0NDQ0NDQ2IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIuNTU1NTU1NTU1NTU1NTYiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjI1OS4yMjIyMjIyMjIyMjIyMyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzIxLjQ0NDQ0NDQ0NDQ0NDQ2IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g7-geometry-segments:supplement:cube-faces",
+   "number": 11,
+   "lessonId": "g7-geometry-segments",
+   "chapter": "g7-4",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "正方體有多少個面？每個不同對象只計一次。",
+    "en": "How many faces does a cube have? Count each distinct object once."
+   },
+   "answer": {
+    "zh": "6 個面。",
+    "en": "6 faces."
+   },
+   "steps": [
+    {
+     "zh": "計算完整正方體，包括前面遮住的部分。",
+     "en": "Use a complete cube, including the parts behind the visible front faces."
+    },
+    {
+     "zh": "共有 6 個不同面。",
+     "en": "There are 6 distinct faces."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "不要只計示意圖中前面的部分。",
+     "en": "Do not count only the visible parts of the sketch."
+    },
+    {
+     "zh": "把前後、左右、上下配成三對。",
+     "en": "Pair the front/back, left/right and top/bottom."
+    },
+    {
+     "zh": "按你的分組核對 6。",
+     "en": "Check the result 6 against your groups."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjExMCIgeDI9IjE5NSIgeTI9IjExMCI+PC9saW5lPjxsaW5lIHgxPSIxOTUiIHkxPSIxMTAiIHgyPSIxOTUiIHkyPSIyMzUiPjwvbGluZT48bGluZSB4MT0iMTk1IiB5MT0iMjM1IiB4Mj0iODAiIHkyPSIyMzUiPjwvbGluZT48bGluZSB4MT0iODAiIHkxPSIyMzUiIHgyPSI4MCIgeTI9IjExMCI+PC9saW5lPjxsaW5lIHgxPSI4MCIgeTE9IjExMCIgeDI9IjEzNSIgeTI9IjYwIj48L2xpbmU+PGxpbmUgeDE9IjEzNSIgeTE9IjYwIiB4Mj0iMjUwIiB5Mj0iNjAiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iNjAiIHgyPSIxOTUiIHkyPSIxMTAiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iNjAiIHgyPSIyNTAiIHkyPSIxODUiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iMTg1IiB4Mj0iMTk1IiB5Mj0iMjM1Ij48L2xpbmU+PGxpbmUgeDE9IjEzNSIgeTE9IjYwIiB4Mj0iMTM1IiB5Mj0iMTg1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjEzNSIgeTE9IjE4NSIgeDI9IjI1MCIgeTI9IjE4NSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxsaW5lIHgxPSIxMzUiIHkxPSIxODUiIHgyPSI4MCIgeTI9IjIzNSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMTEwIiB4Mj0iMTk1IiB5Mj0iMTEwIj48L2xpbmU+PGxpbmUgeDE9IjE5NSIgeTE9IjExMCIgeDI9IjE5NSIgeTI9IjIzNSI+PC9saW5lPjxsaW5lIHgxPSIxOTUiIHkxPSIyMzUiIHgyPSI4MCIgeTI9IjIzNSI+PC9saW5lPjxsaW5lIHgxPSI4MCIgeTE9IjIzNSIgeDI9IjgwIiB5Mj0iMTEwIj48L2xpbmU+PGxpbmUgeDE9IjgwIiB5MT0iMTEwIiB4Mj0iMTM1IiB5Mj0iNjAiPjwvbGluZT48bGluZSB4MT0iMTM1IiB5MT0iNjAiIHgyPSIyNTAiIHkyPSI2MCI+PC9saW5lPjxsaW5lIHgxPSIyNTAiIHkxPSI2MCIgeDI9IjE5NSIgeTI9IjExMCI+PC9saW5lPjxsaW5lIHgxPSIyNTAiIHkxPSI2MCIgeDI9IjI1MCIgeTI9IjE4NSI+PC9saW5lPjxsaW5lIHgxPSIyNTAiIHkxPSIxODUiIHgyPSIxOTUiIHkyPSIyMzUiPjwvbGluZT48bGluZSB4MT0iMTM1IiB5MT0iNjAiIHgyPSIxMzUiIHkyPSIxODUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTM1IiB5MT0iMTg1IiB4Mj0iMjUwIiB5Mj0iMTg1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjEzNSIgeTE9IjE4NSIgeDI9IjgwIiB5Mj0iMjM1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g7-geometry-segments:supplement:cube-vertices",
+   "number": 12,
+   "lessonId": "g7-geometry-segments",
+   "chapter": "g7-4",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "正方體有多少個頂點？每個不同對象只計一次。",
+    "en": "How many vertices does a cube have? Count each distinct object once."
+   },
+   "answer": {
+    "zh": "8 個頂點。",
+    "en": "8 vertices."
+   },
+   "steps": [
+    {
+     "zh": "計算完整正方體，包括前面遮住的部分。",
+     "en": "Use a complete cube, including the parts behind the visible front faces."
+    },
+    {
+     "zh": "共有 8 個不同頂點。",
+     "en": "There are 8 distinct vertices."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "不要只計示意圖中前面的部分。",
+     "en": "Do not count only the visible parts of the sketch."
+    },
+    {
+     "zh": "兩個相對面各有四個頂點。",
+     "en": "Count four vertices on each of two opposite faces."
+    },
+    {
+     "zh": "按你的分組核對 8。",
+     "en": "Check the result 8 against your groups."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjExMCIgeDI9IjE5NSIgeTI9IjExMCI+PC9saW5lPjxsaW5lIHgxPSIxOTUiIHkxPSIxMTAiIHgyPSIxOTUiIHkyPSIyMzUiPjwvbGluZT48bGluZSB4MT0iMTk1IiB5MT0iMjM1IiB4Mj0iODAiIHkyPSIyMzUiPjwvbGluZT48bGluZSB4MT0iODAiIHkxPSIyMzUiIHgyPSI4MCIgeTI9IjExMCI+PC9saW5lPjxsaW5lIHgxPSI4MCIgeTE9IjExMCIgeDI9IjEzNSIgeTI9IjYwIj48L2xpbmU+PGxpbmUgeDE9IjEzNSIgeTE9IjYwIiB4Mj0iMjUwIiB5Mj0iNjAiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iNjAiIHgyPSIxOTUiIHkyPSIxMTAiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iNjAiIHgyPSIyNTAiIHkyPSIxODUiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iMTg1IiB4Mj0iMTk1IiB5Mj0iMjM1Ij48L2xpbmU+PGxpbmUgeDE9IjEzNSIgeTE9IjYwIiB4Mj0iMTM1IiB5Mj0iMTg1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjEzNSIgeTE9IjE4NSIgeDI9IjI1MCIgeTI9IjE4NSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxsaW5lIHgxPSIxMzUiIHkxPSIxODUiIHgyPSI4MCIgeTI9IjIzNSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMTEwIiB4Mj0iMTk1IiB5Mj0iMTEwIj48L2xpbmU+PGxpbmUgeDE9IjE5NSIgeTE9IjExMCIgeDI9IjE5NSIgeTI9IjIzNSI+PC9saW5lPjxsaW5lIHgxPSIxOTUiIHkxPSIyMzUiIHgyPSI4MCIgeTI9IjIzNSI+PC9saW5lPjxsaW5lIHgxPSI4MCIgeTE9IjIzNSIgeDI9IjgwIiB5Mj0iMTEwIj48L2xpbmU+PGxpbmUgeDE9IjgwIiB5MT0iMTEwIiB4Mj0iMTM1IiB5Mj0iNjAiPjwvbGluZT48bGluZSB4MT0iMTM1IiB5MT0iNjAiIHgyPSIyNTAiIHkyPSI2MCI+PC9saW5lPjxsaW5lIHgxPSIyNTAiIHkxPSI2MCIgeDI9IjE5NSIgeTI9IjExMCI+PC9saW5lPjxsaW5lIHgxPSIyNTAiIHkxPSI2MCIgeDI9IjI1MCIgeTI9IjE4NSI+PC9saW5lPjxsaW5lIHgxPSIyNTAiIHkxPSIxODUiIHgyPSIxOTUiIHkyPSIyMzUiPjwvbGluZT48bGluZSB4MT0iMTM1IiB5MT0iNjAiIHgyPSIxMzUiIHkyPSIxODUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTM1IiB5MT0iMTg1IiB4Mj0iMjUwIiB5Mj0iMTg1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjEzNSIgeTE9IjE4NSIgeDI9IjgwIiB5Mj0iMjM1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g7-geometry-segments:supplement:thirteen-total",
+   "number": 13,
+   "lessonId": "g7-geometry-segments",
+   "chapter": "g7-4",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "M 在 A、B 之間，AM＝5 cm，AB＝13 cm。求 MB。\n圖中點依所述次序排列；以已知長度計算。",
+    "en": "M lies between A and B, AM = 5 cm and AB = 13 cm. Find MB.\nPoints are shown in the stated order; use the given lengths."
+   },
+   "answer": {
+    "zh": "8 cm。",
+    "en": "8 cm."
+   },
+   "steps": [
+    {
+     "zh": "AM＋MB＝AB。",
+     "en": "AM + MB = AB."
+    },
+    {
+     "zh": "MB＝13−5＝8 cm。",
+     "en": "MB = 13 − 5 = 8 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清全長與已知部分。",
+     "en": "Identify the whole and the known part."
+    },
+    {
+     "zh": "全長是 13 cm。",
+     "en": "The whole is 13 cm."
+    },
+    {
+     "zh": "減去 5。",
+     "en": "Subtract 5."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "相加或取一半之前，先用題目指定的點次序或中點條件。",
+     "en": "Use the stated order or midpoint condition before adding or halving."
+    },
+    {
+     "zh": "寫出正確長度及單位。",
+     "en": "Give the correct length with its unit."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5ZyW5Lit6bue5L6d5omA6L+w5qyh5bqP5o6S5YiX77yb5Lul5bey55+l6ZW35bqm6KiI566X44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lnJbkuK3pu57kvp3miYDov7DmrKHluo/mjpLliJfvvJvku6Xlt7Lnn6XplbfluqboqIjnrpfjgII8L3RpdGxlPjxsaW5lIHgxPSI2MCIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjE0NSI+PC9saW5lPjxjaXJjbGUgY3g9IjYwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTYwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNjciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE2NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iUG9pbnRzIGFyZSBzaG93biBpbiB0aGUgc3RhdGVkIG9yZGVyOyB1c2UgdGhlIGdpdmVuIGxlbmd0aHMuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5Qb2ludHMgYXJlIHNob3duIGluIHRoZSBzdGF0ZWQgb3JkZXI7IHVzZSB0aGUgZ2l2ZW4gbGVuZ3Rocy48L3RpdGxlPjxsaW5lIHgxPSI2MCIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjE0NSI+PC9saW5lPjxjaXJjbGUgY3g9IjYwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTYwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNjciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE2NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g7-geometry-segments:supplement:add-adjacent-segments",
+   "number": 14,
+   "lessonId": "g7-geometry-segments",
+   "chapter": "g7-4",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "A、B、C 依次共線，AB＝3 cm，BC＝7 cm。求 AC。\n按已知點次序及長度計算；示意圖不可當作量度比例。",
+    "en": "A, B, C are collinear in that order. AB = 3 cm and BC = 7 cm. Find AC.\nUse the given order and lengths; the sketch is not a measuring scale."
+   },
+   "answer": {
+    "zh": "10 cm。",
+    "en": "10 cm."
+   },
+   "steps": [
+    {
+     "zh": "B 在 A、C 之間。",
+     "en": "B lies between A and C."
+    },
+    {
+     "zh": "AC＝AB＋BC＝3＋7＝10 cm。",
+     "en": "AC = AB + BC = 3 + 7 = 10 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀指定的點次序。",
+     "en": "Read the stated point order."
+    },
+    {
+     "zh": "兩段已知部分在 B 相接。",
+     "en": "The two given parts meet at B."
+    },
+    {
+     "zh": "把 3 與 7 相加。",
+     "en": "Add 3 and 7."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "相加或取一半之前，先用題目指定的點次序或中點條件。",
+     "en": "Use the stated order or midpoint condition before adding or halving."
+    },
+    {
+     "zh": "寫出正確長度及單位。",
+     "en": "Give the correct length with its unit."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5oyJ5bey55+l6bue5qyh5bqP5Y+K6ZW35bqm6KiI566X77yb56S65oSP5ZyW5LiN5Y+v55W25L2c6YeP5bqm5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7mjInlt7Lnn6Xpu57mrKHluo/lj4rplbfluqboqIjnrpfvvJvnpLrmhI/lnJbkuI3lj6/nlbbkvZzph4/luqbmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2Mi43MjcyNzI3MjcyNzI3MzQiIHkxPSIxNDUiIHgyPSIzMTcuMjcyNzI3MjcyNzI3MjUiIHkyPSIxNDUiPjwvbGluZT48Y2lyY2xlIGN4PSI2Mi43MjcyNzI3MjcyNzI3MzQiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMzkuMDkwOTA5MDkwOTA5MSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxNy4yNzI3MjcyNzI3MjcyNSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjY5LjcyNzI3MjcyNzI3MjczIiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxNDYuMDkwOTA5MDkwOTA5MSIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzI0LjI3MjcyNzI3MjcyNzI1IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iVXNlIHRoZSBnaXZlbiBvcmRlciBhbmQgbGVuZ3RoczsgdGhlIHNrZXRjaCBpcyBub3QgYSBtZWFzdXJpbmcgc2NhbGUuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5Vc2UgdGhlIGdpdmVuIG9yZGVyIGFuZCBsZW5ndGhzOyB0aGUgc2tldGNoIGlzIG5vdCBhIG1lYXN1cmluZyBzY2FsZS48L3RpdGxlPjxsaW5lIHgxPSI2Mi43MjcyNzI3MjcyNzI3MzQiIHkxPSIxNDUiIHgyPSIzMTcuMjcyNzI3MjcyNzI3MjUiIHkyPSIxNDUiPjwvbGluZT48Y2lyY2xlIGN4PSI2Mi43MjcyNzI3MjcyNzI3MzQiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMzkuMDkwOTA5MDkwOTA5MSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxNy4yNzI3MjcyNzI3MjcyNSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjY5LjcyNzI3MjcyNzI3MjczIiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxNDYuMDkwOTA5MDkwOTA5MSIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzI0LjI3MjcyNzI3MjcyNzI1IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g7-geometry-segments:extension:midpoint-and-inner-point",
+   "number": 15,
+   "lessonId": "g7-geometry-segments",
+   "chapter": "g7-4",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "AB＝12 cm，M 是其中點，P 在 A、M 之間，且 AP＝2 cm。求 PM。\n圖中點依所述次序排列；以已知長度計算。",
+    "en": "AB = 12 cm, M is its midpoint, and P lies between A and M with AP = 2 cm. Find PM.\nPoints are shown in the stated order; use the given lengths."
+   },
+   "answer": {
+    "zh": "4 cm。",
+    "en": "4 cm."
+   },
+   "steps": [
+    {
+     "zh": "AM＝12÷2＝6 cm。",
+     "en": "AM = 12 ÷ 2 = 6 cm."
+    },
+    {
+     "zh": "因 P 在 A、M 之間，PM＝AM−AP＝6−2＝4 cm。",
+     "en": "Since P lies between A and M, PM = AM − AP = 6 − 2 = 4 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先用中點條件，再處理 P。",
+     "en": "Use the midpoint before using P."
+    },
+    {
+     "zh": "AM 是 6 cm。",
+     "en": "AM is 6 cm."
+    },
+    {
+     "zh": "用 AM 減 AP。",
+     "en": "Subtract AP from AM."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "相加或取一半之前，先用題目指定的點次序或中點條件。",
+     "en": "Use the stated order or midpoint condition before adding or halving."
+    },
+    {
+     "zh": "寫出正確長度及單位。",
+     "en": "Give the correct length with its unit."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5ZyW5Lit6bue5L6d5omA6L+w5qyh5bqP5o6S5YiX77yb5Lul5bey55+l6ZW35bqm6KiI566X44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lnJbkuK3pu57kvp3miYDov7DmrKHluo/mjpLliJfvvJvku6Xlt7Lnn6XplbfluqboqIjnrpfjgII8L3RpdGxlPjxsaW5lIHgxPSI2MC43NjkyMzA3NjkyMzA3NzQiIHkxPSIxNDUiIHgyPSIzMTkuMjMwNzY5MjMwNzY5MiIgeTI9IjE0NSI+PC9saW5lPjxjaXJjbGUgY3g9IjYwLjc2OTIzMDc2OTIzMDc3NCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEwMy44NDYxNTM4NDYxNTM4NCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxOS4yMzA3NjkyMzA3NjkyIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNjcuNzY5MjMwNzY5MjMwNzciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjExMC44NDYxNTM4NDYxNTM4NCIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIzMjYuMjMwNzY5MjMwNzY5MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iUG9pbnRzIGFyZSBzaG93biBpbiB0aGUgc3RhdGVkIG9yZGVyOyB1c2UgdGhlIGdpdmVuIGxlbmd0aHMuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT5Qb2ludHMgYXJlIHNob3duIGluIHRoZSBzdGF0ZWQgb3JkZXI7IHVzZSB0aGUgZ2l2ZW4gbGVuZ3Rocy48L3RpdGxlPjxsaW5lIHgxPSI2MC43NjkyMzA3NjkyMzA3NzQiIHkxPSIxNDUiIHgyPSIzMTkuMjMwNzY5MjMwNzY5MiIgeTI9IjE0NSI+PC9saW5lPjxjaXJjbGUgY3g9IjYwLjc2OTIzMDc2OTIzMDc3NCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEwMy44NDYxNTM4NDYxNTM4NCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxOS4yMzA3NjkyMzA3NjkyIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNjcuNzY5MjMwNzY5MjMwNzciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjExMC44NDYxNTM4NDYxNTM4NCIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIzMjYuMjMwNzY5MjMwNzY5MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g7-geometry-segments:extension:cube-double-count",
+   "number": 16,
+   "lessonId": "g7-geometry-segments",
+   "chapter": "g7-4",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "正方體六個面，每面四條棱。為何棱數不是 6×4＝24？求不同棱的數目。",
+    "en": "A cube has six faces with four edges on each face. Why is its edge count not 6 × 4 = 24? Find the distinct edge count."
+   },
+   "answer": {
+    "zh": "每條棱屬於兩個面，24 次面棱關聯把每條棱重複計兩次；不同棱數為 24/2＝12。",
+    "en": "Each edge belongs to two faces, so 24 face-edge incidences count every edge twice. The distinct count is 24/2 = 12."
+   },
+   "steps": [
+    {
+     "zh": "六個面給出 24 次關聯，不是 24 條不同棱。",
+     "en": "Six faces give 24 incidences, not 24 distinct edges."
+    },
+    {
+     "zh": "每條棱被兩面共用，所以除以 2。",
+     "en": "Divide by two because every edge is shared by two faces."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "觀察兩個面相接的一條棱。",
+     "en": "Inspect a single edge where two faces meet."
+    },
+    {
+     "zh": "它在兩個面的計數中各出現一次。",
+     "en": "That edge appears in each of the two face counts."
+    },
+    {
+     "zh": "把 24 除以 2，消除重複計數。",
+     "en": "Correct the repeated counting by dividing 24 by 2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI4MCIgeTE9IjExMCIgeDI9IjE5NSIgeTI9IjExMCI+PC9saW5lPjxsaW5lIHgxPSIxOTUiIHkxPSIxMTAiIHgyPSIxOTUiIHkyPSIyMzUiPjwvbGluZT48bGluZSB4MT0iMTk1IiB5MT0iMjM1IiB4Mj0iODAiIHkyPSIyMzUiPjwvbGluZT48bGluZSB4MT0iODAiIHkxPSIyMzUiIHgyPSI4MCIgeTI9IjExMCI+PC9saW5lPjxsaW5lIHgxPSI4MCIgeTE9IjExMCIgeDI9IjEzNSIgeTI9IjYwIj48L2xpbmU+PGxpbmUgeDE9IjEzNSIgeTE9IjYwIiB4Mj0iMjUwIiB5Mj0iNjAiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iNjAiIHgyPSIxOTUiIHkyPSIxMTAiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iNjAiIHgyPSIyNTAiIHkyPSIxODUiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iMTg1IiB4Mj0iMTk1IiB5Mj0iMjM1Ij48L2xpbmU+PGxpbmUgeDE9IjEzNSIgeTE9IjYwIiB4Mj0iMTM1IiB5Mj0iMTg1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjEzNSIgeTE9IjE4NSIgeDI9IjI1MCIgeTI9IjE4NSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxsaW5lIHgxPSIxMzUiIHkxPSIxODUiIHgyPSI4MCIgeTI9IjIzNSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjgwIiB5MT0iMTEwIiB4Mj0iMTk1IiB5Mj0iMTEwIj48L2xpbmU+PGxpbmUgeDE9IjE5NSIgeTE9IjExMCIgeDI9IjE5NSIgeTI9IjIzNSI+PC9saW5lPjxsaW5lIHgxPSIxOTUiIHkxPSIyMzUiIHgyPSI4MCIgeTI9IjIzNSI+PC9saW5lPjxsaW5lIHgxPSI4MCIgeTE9IjIzNSIgeDI9IjgwIiB5Mj0iMTEwIj48L2xpbmU+PGxpbmUgeDE9IjgwIiB5MT0iMTEwIiB4Mj0iMTM1IiB5Mj0iNjAiPjwvbGluZT48bGluZSB4MT0iMTM1IiB5MT0iNjAiIHgyPSIyNTAiIHkyPSI2MCI+PC9saW5lPjxsaW5lIHgxPSIyNTAiIHkxPSI2MCIgeDI9IjE5NSIgeTI9IjExMCI+PC9saW5lPjxsaW5lIHgxPSIyNTAiIHkxPSI2MCIgeDI9IjI1MCIgeTI9IjE4NSI+PC9saW5lPjxsaW5lIHgxPSIyNTAiIHkxPSIxODUiIHgyPSIxOTUiIHkyPSIyMzUiPjwvbGluZT48bGluZSB4MT0iMTM1IiB5MT0iNjAiIHgyPSIxMzUiIHkyPSIxODUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTM1IiB5MT0iMTg1IiB4Mj0iMjUwIiB5Mj0iMTg1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjEzNSIgeTE9IjE4NSIgeDI9IjgwIiB5Mj0iMjM1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PC9zdmc+"
+   }
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "幾何圖形、線段與中點",
+    "en": "Geometric objects, segments and midpoints"
+   },
+   "body": {
+    "zh": "分清直線、射線與線段，計算正方體的基本元素，使用點的次序及中點條件。",
+    "en": "Distinguish lines, rays and segments; count cube elements and use point order and midpoint conditions."
+   },
+   "steps": [
+    {
+     "zh": "能讀點的標記、相加長度及把正長度減半。",
+     "en": "Reading point labels, adding lengths and halving a positive length."
+    }
+   ],
+   "notes": {
+    "zh": "七上・第四章 幾何圖形初步\n以先備題判斷支援需要，投影示範及帶做，再讓學生紙筆練習。按需要選補練或延伸；此展示不保存學生答案。",
+    "en": "Year 7, upper volume · Chapter 4 · Introduction to geometry\nUse the prerequisite checks to choose support, project the worked and guided items, then let learners work on paper. Select supplements or extensions as needed. No learner answers are saved by this presentation."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按定義判斷，不只看符號外觀。",
+    "en": "Use the given definition rather than the appearance of the notation."
+   },
+   "questionId": "g7-geometry-segments:prior:segment-endpoints"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按定義判斷，不只看符號外觀。",
+    "en": "Use the given definition rather than the appearance of the notation."
+   },
+   "questionId": "g7-geometry-segments:prior:ray-endpoint-error"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "A、B 相距 6 cm。M 在兩點之間，AM = 2 cm。再把 M 移到 A 的另一邊，仍距 A 兩厘米。",
+    "en": "AB is 6 cm. M is between A and B with AM = 2 cm. Move M across A, keeping AM at 2 cm."
+   },
+   "steps": [
+    {
+     "zh": "第一次 MB = 4 cm，第二次 MB = 8 cm。",
+     "en": "MB changes from 4 cm to 8 cm."
+    }
+   ],
+   "notes": {
+    "zh": "先把 M 放在 A、B 之間，再移到 AB 外。比較 AM＋MB 與 AB，指出第一次等式成立所需的位置條件。",
+    "en": "Place M between A and B, then move M outside AB. Compare AM + MB with AB. Ask which position condition made the first equality true."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "中點同時有位置及等長條件。",
+    "en": "A midpoint requires position and equal lengths."
+   },
+   "questionId": "g7-geometry-segments:worked:midpoint-half"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用「在兩點之間」這個條件。",
+    "en": "Use the word “between”."
+   },
+   "questionId": "g7-geometry-segments:guided:subtract-interior-part"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用內點條件。",
+    "en": "Use the interior-point condition."
+   },
+   "questionId": "g7-geometry-segments:independent:interior-c"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩部分等長。",
+    "en": "The two parts are equal."
+   },
+   "questionId": "g7-geometry-segments:independent:midpoint-eighteen"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "不要只計示意圖中前面的部分。",
+    "en": "Do not count only the visible parts of the sketch."
+   },
+   "questionId": "g7-geometry-segments:independent:cube-edges"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按定義判斷，不只看符號外觀。",
+    "en": "Use the given definition rather than the appearance of the notation."
+   },
+   "questionId": "g7-geometry-segments:independent:line-directions"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "只要三點共線就有 AM + MB = AB。",
+    "en": "Collinearity alone implies AM + MB = AB."
+   },
+   "steps": [
+    {
+     "zh": "第二次線段重疊，2 + 8 = 10。M 必須在線段 AB 上。",
+     "en": "The second pair overlaps and totals 10. M must lie on segment AB."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 第二次線段重疊，2 + 8 = 10。M 必須在線段 AB 上。\n不要只計示意圖中前面的部分。",
+    "en": "False · The second pair overlaps and totals 10. M must lie on segment AB.\nDo not count only the visible parts of the sketch."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 第二次線段重疊，2 + 8 = 10。M 必須在線段 AB 上。",
+      "en": "Check the conditions again. The second pair overlaps and totals 10. M must lie on segment AB."
+     },
+     {
+      "zh": "判斷正確。 第二次線段重疊，2 + 8 = 10。M 必須在線段 AB 上。",
+      "en": "Correct. The second pair overlaps and totals 10. M must lie on segment AB."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "本題已知的是一半，不是全長。",
+    "en": "Here the half is known, not the whole."
+   },
+   "questionId": "g7-geometry-segments:exit:double-half"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "共線不一定是在兩點之間。",
+    "en": "Collinear does not necessarily mean between."
+   },
+   "questionId": "g7-geometry-segments:exit:outside-point-counterexample"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "不要只計示意圖中前面的部分。",
+    "en": "Do not count only the visible parts of the sketch."
+   },
+   "questionId": "g7-geometry-segments:supplement:cube-faces"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "不要只計示意圖中前面的部分。",
+    "en": "Do not count only the visible parts of the sketch."
+   },
+   "questionId": "g7-geometry-segments:supplement:cube-vertices"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清全長與已知部分。",
+    "en": "Identify the whole and the known part."
+   },
+   "questionId": "g7-geometry-segments:supplement:thirteen-total"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀指定的點次序。",
+    "en": "Read the stated point order."
+   },
+   "questionId": "g7-geometry-segments:supplement:add-adjacent-segments"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先用中點條件，再處理 P。",
+    "en": "Use the midpoint before using P."
+   },
+   "questionId": "g7-geometry-segments:extension:midpoint-and-inner-point"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "觀察兩個面相接的一條棱。",
+    "en": "Inspect a single edge where two faces meet."
+   },
+   "questionId": "g7-geometry-segments:extension:cube-double-count"
+  }
+ ]
+}

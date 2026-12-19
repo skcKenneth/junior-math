@@ -1,0 +1,1175 @@
+{
+ "id": "g8-pythagoras-converse",
+ "chapter": "g8-17",
+ "kind": "pack",
+ "title": {
+  "zh": "勾股逆定理：條件與綜合問題",
+  "en": "Pythagoras converse: conditions and combined problems"
+ },
+ "path": "teaching/classroom-packs/g8-pythagoras-converse/",
+ "count": 16,
+ "summary": {
+  "zh": "檢查實際邊長資料，並把逆定理與長度、中點及垂直推理結合。",
+  "en": "Test actual side data and combine the converse with length, midpoint and perpendicularity reasoning."
+ },
+ "questions": [
+  {
+   "id": "g8-pythagoras-converse:worked:unsorted-model",
+   "number": 1,
+   "lessonId": "g8-pythagoras-converse",
+   "chapter": "g8-17",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "邊長 13、5、12 cm 可否組成直角三角形？先檢查三角形存在及辨認最長邊。",
+    "en": "Can sides 13, 5, 12 cm form a right triangle? Check existence and identify the longest side first."
+   },
+   "answer": {
+    "zh": "可以：正邊長符合三角形不等式，且符合勾股逆定理。",
+    "en": "Yes: the positive lengths satisfy the triangle inequalities and the Pythagorean converse."
+   },
+   "steps": [
+    {
+     "zh": "最長邊為 13；較短兩邊和為 17。",
+     "en": "The longest side is 13; the shorter sum is 17."
+    },
+    {
+     "zh": "$5^{2}+12^{2}=169$，且 $13^{2}=169$。",
+     "en": "$5^{2}+12^{2}=169$ and $13^{2}=169$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "所有長度須為正。",
+     "en": "All lengths must be positive."
+    },
+    {
+     "zh": "把較短兩邊平方和與最長邊平方比較。",
+     "en": "Compare the two shorter squares with the longest square."
+    },
+    {
+     "zh": "逆定理需要相等，不是圖形看來接近。",
+     "en": "The converse needs equality, not approximate visual similarity."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-pythagoras-converse:guided:converse-fill",
+   "number": 2,
+   "lessonId": "g8-pythagoras-converse",
+   "chapter": "g8-17",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "邊長 8、15、17 cm 可否組成直角三角形？先檢查三角形存在及辨認最長邊。\n存在條件及最長邊：$8+15>\\square$；最長邊＝____。\n$8^{2}+15^{2}=\\square$；$17^{2}=\\square$。\n兩個平方值____；因此根據____，17 cm 邊的對角為____。",
+    "en": "Can sides 8, 15, 17 cm form a right triangle? Check existence and identify the longest side first.\nExistence and longest side: $8+15>\\square$; longest side = ____.\n$8^{2}+15^{2}=\\square$; $17^{2}=\\square$.\nThe two square values are ____; therefore, by ____, the angle opposite 17 cm is ____."
+   },
+   "answer": {
+    "zh": "可以：正邊長符合三角形不等式，且符合勾股逆定理。",
+    "en": "Yes: the positive lengths satisfy the triangle inequalities and the Pythagorean converse."
+   },
+   "steps": [
+    {
+     "zh": "最長邊為 17；較短兩邊和為 23。",
+     "en": "The longest side is 17; the shorter sum is 23."
+    },
+    {
+     "zh": "$8^{2}+15^{2}=289$，且 $17^{2}=289$。",
+     "en": "$8^{2}+15^{2}=289$ and $17^{2}=289$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "17 是最長邊；先查 8＋15 是否大於它。",
+     "en": "17 is the longest side; first check that 8+15 exceeds it."
+    },
+    {
+     "zh": "比較 $64+225$ 與 $289$。",
+     "en": "Compare $64+225$ with $289$."
+    },
+    {
+     "zh": "平方值相同，且三角形存在；用逆定理判斷 17 cm 邊的對角。",
+     "en": "The square values agree and the triangle exists. Use the converse to identify the angle opposite the 17 cm side."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-pythagoras-converse:prior:valid-triple",
+   "number": 3,
+   "lessonId": "g8-pythagoras-converse",
+   "chapter": "g8-17",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "邊長 3、4、5 cm 可否組成直角三角形？先檢查三角形存在及辨認最長邊。",
+    "en": "Can sides 3, 4, 5 cm form a right triangle? Check existence and identify the longest side first."
+   },
+   "answer": {
+    "zh": "可以：正邊長符合三角形不等式，且符合勾股逆定理。",
+    "en": "Yes: the positive lengths satisfy the triangle inequalities and the Pythagorean converse."
+   },
+   "steps": [
+    {
+     "zh": "最長邊為 5；較短兩邊和為 7。",
+     "en": "The longest side is 5; the shorter sum is 7."
+    },
+    {
+     "zh": "$3^{2}+4^{2}=25$，且 $5^{2}=25$。",
+     "en": "$3^{2}+4^{2}=25$ and $5^{2}=25$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "所有長度須為正。",
+     "en": "All lengths must be positive."
+    },
+    {
+     "zh": "把較短兩邊平方和與最長邊平方比較。",
+     "en": "Compare the two shorter squares with the longest square."
+    },
+    {
+     "zh": "逆定理需要相等，不是圖形看來接近。",
+     "en": "The converse needs equality, not approximate visual similarity."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-pythagoras-converse:prior:degenerate",
+   "number": 4,
+   "lessonId": "g8-pythagoras-converse",
+   "chapter": "g8-17",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "邊長 2、3、5 cm 可否組成直角三角形？先檢查三角形存在及辨認最長邊。",
+    "en": "Can sides 2, 3, 5 cm form a right triangle? Check existence and identify the longest side first."
+   },
+   "answer": {
+    "zh": "不可以：所需平方等式不成立，或邊長不能組成三角形。",
+    "en": "No: the required squared equality fails (or the lengths do not form a triangle)."
+   },
+   "steps": [
+    {
+     "zh": "最長邊為 5；較短兩邊和為 5。",
+     "en": "The longest side is 5; the shorter sum is 5."
+    },
+    {
+     "zh": "$2^{2}+3^{2}=13$，且 $5^{2}=25$。",
+     "en": "$2^{2}+3^{2}=13$ and $5^{2}=25$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "所有長度須為正。",
+     "en": "All lengths must be positive."
+    },
+    {
+     "zh": "把較短兩邊平方和與最長邊平方比較。",
+     "en": "Compare the two shorter squares with the longest square."
+    },
+    {
+     "zh": "逆定理需要相等，不是圖形看來接近。",
+     "en": "The converse needs equality, not approximate visual similarity."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-pythagoras-converse:independent:false-nearby",
+   "number": 5,
+   "lessonId": "g8-pythagoras-converse",
+   "chapter": "g8-17",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "邊長 5、12、14 cm 可否組成直角三角形？先檢查三角形存在及辨認最長邊。",
+    "en": "Can sides 5, 12, 14 cm form a right triangle? Check existence and identify the longest side first."
+   },
+   "answer": {
+    "zh": "不可以：所需平方等式不成立，或邊長不能組成三角形。",
+    "en": "No: the required squared equality fails (or the lengths do not form a triangle)."
+   },
+   "steps": [
+    {
+     "zh": "最長邊為 14；較短兩邊和為 17。",
+     "en": "The longest side is 14; the shorter sum is 17."
+    },
+    {
+     "zh": "$5^{2}+12^{2}=169$，且 $14^{2}=196$。",
+     "en": "$5^{2}+12^{2}=169$ and $14^{2}=196$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "所有長度須為正。",
+     "en": "All lengths must be positive."
+    },
+    {
+     "zh": "把較短兩邊平方和與最長邊平方比較。",
+     "en": "Compare the two shorter squares with the longest square."
+    },
+    {
+     "zh": "逆定理需要相等，不是圖形看來接近。",
+     "en": "The converse needs equality, not approximate visual similarity."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-pythagoras-converse:independent:scaled-triple",
+   "number": 6,
+   "lessonId": "g8-pythagoras-converse",
+   "chapter": "g8-17",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "邊長 6、8、10 cm 可否組成直角三角形？先檢查三角形存在及辨認最長邊。",
+    "en": "Can sides 6, 8, 10 cm form a right triangle? Check existence and identify the longest side first."
+   },
+   "answer": {
+    "zh": "可以：正邊長符合三角形不等式，且符合勾股逆定理。",
+    "en": "Yes: the positive lengths satisfy the triangle inequalities and the Pythagorean converse."
+   },
+   "steps": [
+    {
+     "zh": "最長邊為 10；較短兩邊和為 14。",
+     "en": "The longest side is 10; the shorter sum is 14."
+    },
+    {
+     "zh": "$6^{2}+8^{2}=100$，且 $10^{2}=100$。",
+     "en": "$6^{2}+8^{2}=100$ and $10^{2}=100$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "所有長度須為正。",
+     "en": "All lengths must be positive."
+    },
+    {
+     "zh": "把較短兩邊平方和與最長邊平方比較。",
+     "en": "Compare the two shorter squares with the longest square."
+    },
+    {
+     "zh": "逆定理需要相等，不是圖形看來接近。",
+     "en": "The converse needs equality, not approximate visual similarity."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-pythagoras-converse:independent:diagonal-support",
+   "number": 7,
+   "lessonId": "g8-pythagoras-converse",
+   "chapter": "g8-17",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "長方形板長 9 cm、寬 12 cm。直支架連接相對兩角，求支架長。",
+    "en": "A rectangular panel measures 9 cm by 12 cm. A straight brace joins opposite corners. Find the brace length."
+   },
+   "answer": {
+    "zh": "$15$ cm。",
+    "en": "$15$ cm."
+   },
+   "steps": [
+    {
+     "zh": "已知直角及斜邊位置；求斜邊時平方相加，求直角邊時從斜邊平方減去另一邊平方。",
+     "en": "The right angle is given; add the two leg squares to find the hypotenuse square."
+    },
+    {
+     "zh": "所求邊的平方為 $9^{2}+12^{2}$；取正平方根。",
+     "en": "The required square is $9^{2}+12^{2}$; take the positive square root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找直角及其對面的斜邊。",
+     "en": "Locate the right angle and the opposite hypotenuse."
+    },
+    {
+     "zh": "先列平方關係，再代入。",
+     "en": "Write the square relation before substituting."
+    },
+    {
+     "zh": "邊長為正，並保留指定單位。",
+     "en": "A length is positive; retain the stated unit."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMjYyLjY5MjMwNzY5MjMwNzcsMjQxLjkyMzA3NjkyMzA3NjkgMTE3LjMwNzY5MjMwNzY5MjMsNDguMDc2OTIzMDc2OTIzMDggMTE3LjMwNzY5MjMwNzY5MjMsMjQxLjkyMzA3NjkyMzA3NjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48cGF0aCBkPSJNMTI4LjMwNzY5MjMwNzY5MjMyLDI0MS45MjMwNzY5MjMwNzY5IEwxMjguMzA3NjkyMzA3NjkyMzIsMjMwLjkyMzA3NjkyMzA3NjkgTDExNy4zMDc2OTIzMDc2OTIzLDIzMC45MjMwNzY5MjMwNzY5IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSIxMTcuMzA3NjkyMzA3NjkyMyIgY3k9IjI0MS45MjMwNzY5MjMwNzY5IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjYyLjY5MjMwNzY5MjMwNzciIGN5PSIyNDEuOTIzMDc2OTIzMDc2OSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjExNy4zMDc2OTIzMDc2OTIzIiBjeT0iNDguMDc2OTIzMDc2OTIzMDgiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxMjQuMzA3NjkyMzA3NjkyMyIgeT0iMjM0LjkyMzA3NjkyMzA3NjkiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIyNjkuNjkyMzA3NjkyMzA3NyIgeT0iMjM0LjkyMzA3NjkyMzA3NjkiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxMjQuMzA3NjkyMzA3NjkyMyIgeT0iNDEuMDc2OTIzMDc2OTIzMDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIyNjIuNjkyMzA3NjkyMzA3NywyNDEuOTIzMDc2OTIzMDc2OSAxMTcuMzA3NjkyMzA3NjkyMyw0OC4wNzY5MjMwNzY5MjMwOCAxMTcuMzA3NjkyMzA3NjkyMywyNDEuOTIzMDc2OTIzMDc2OSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxwYXRoIGQ9Ik0xMjguMzA3NjkyMzA3NjkyMzIsMjQxLjkyMzA3NjkyMzA3NjkgTDEyOC4zMDc2OTIzMDc2OTIzMiwyMzAuOTIzMDc2OTIzMDc2OSBMMTE3LjMwNzY5MjMwNzY5MjMsMjMwLjkyMzA3NjkyMzA3NjkiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjExNy4zMDc2OTIzMDc2OTIzIiBjeT0iMjQxLjkyMzA3NjkyMzA3NjkiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNjIuNjkyMzA3NjkyMzA3NyIgY3k9IjI0MS45MjMwNzY5MjMwNzY5IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTE3LjMwNzY5MjMwNzY5MjMiIGN5PSI0OC4wNzY5MjMwNzY5MjMwOCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjEyNC4zMDc2OTIzMDc2OTIzIiB5PSIyMzQuOTIzMDc2OTIzMDc2OSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjI2OS42OTIzMDc2OTIzMDc3IiB5PSIyMzQuOTIzMDc2OTIzMDc2OSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjEyNC4zMDc2OTIzMDc2OTIzIiB5PSI0MS4wNzY5MjMwNzY5MjMwOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-pythagoras-converse:independent:isosceles-altitude",
+   "number": 8,
+   "lessonId": "g8-pythagoras-converse",
+   "chapter": "g8-17",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "AB＝AC＝5 cm，BC＝6 cm，M 是 BC 中點。求 AM 及三角形面積，並說明 AM 為何垂直 BC。",
+    "en": "AB=AC=5 cm and BC=6 cm. M is the midpoint of BC. Find AM and the triangle area, stating why AM is perpendicular to BC."
+   },
+   "answer": {
+    "zh": "AM＝4 cm；面積＝12 cm²。等腰三角形頂角的中線亦是高。",
+    "en": "AM=4 cm; area=12 cm². In an isosceles triangle, the median from the apex is also an altitude."
+   },
+   "steps": [
+    {
+     "zh": "BM＝3 cm；頂角中線垂直 BC。",
+     "en": "BM=3 cm; the apex median is perpendicular to BC."
+    },
+    {
+     "zh": "AM²＝25−9＝16，故 AM＝4；面積＝$\\frac{1}{2}\\times6\\times4=12$。",
+     "en": "AM²=25−9=16, so AM=4. Area=$\\frac{1}{2}\\times6\\times4=12$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先用等腰條件，再用勾股。",
+     "en": "Use the isosceles condition before using Pythagoras."
+    },
+    {
+     "zh": "半底為 3 cm。",
+     "en": "Half the base is 3 cm."
+    },
+    {
+     "zh": "先求高，再用半底乘高。",
+     "en": "Find the height, then use half base times height."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMTkwLDY1IDcwLDIyNSAzMTAsMjI1IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjE5MCIgeTE9IjY1IiB4Mj0iMTkwIiB5Mj0iMjI1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjEyNiIgeTE9IjE0MiIgeDI9IjEzNCIgeTI9IjE0OCIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjQ2IiB5MT0iMTQ4IiB4Mj0iMjU0IiB5Mj0iMTQyIiBjbGFzcz0ibWFyayI+PC9saW5lPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjY1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNzAiIGN5PSIyMjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSIyMjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIyMjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxOTciIHk9IjU4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iNzciIHk9IjIxOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMxNyIgeT0iMjE4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIyMTgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIxOTAsNjUgNzAsMjI1IDMxMCwyMjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTkwIiB5MT0iNjUiIHgyPSIxOTAiIHkyPSIyMjUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTI2IiB5MT0iMTQyIiB4Mj0iMTM0IiB5Mj0iMTQ4IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIyNDYiIHkxPSIxNDgiIHgyPSIyNTQiIHkyPSIxNDIiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iNjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI3MCIgY3k9IjIyNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjIyNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjIyNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjE5NyIgeT0iNTgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSI3NyIgeT0iMjE4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzE3IiB5PSIyMTgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjIxOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5NPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-pythagoras-converse:exit:not-right",
+   "number": 9,
+   "lessonId": "g8-pythagoras-converse",
+   "chapter": "g8-17",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "邊長 4、5、6 cm 可否組成直角三角形？先檢查三角形存在及辨認最長邊。",
+    "en": "Can sides 4, 5, 6 cm form a right triangle? Check existence and identify the longest side first."
+   },
+   "answer": {
+    "zh": "不可以：所需平方等式不成立，或邊長不能組成三角形。",
+    "en": "No: the required squared equality fails (or the lengths do not form a triangle)."
+   },
+   "steps": [
+    {
+     "zh": "最長邊為 6；較短兩邊和為 9。",
+     "en": "The longest side is 6; the shorter sum is 9."
+    },
+    {
+     "zh": "$4^{2}+5^{2}=41$，且 $6^{2}=36$。",
+     "en": "$4^{2}+5^{2}=41$ and $6^{2}=36$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "所有長度須為正。",
+     "en": "All lengths must be positive."
+    },
+    {
+     "zh": "把較短兩邊平方和與最長邊平方比較。",
+     "en": "Compare the two shorter squares with the longest square."
+    },
+    {
+     "zh": "逆定理需要相等，不是圖形看來接近。",
+     "en": "The converse needs equality, not approximate visual similarity."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-pythagoras-converse:exit:reordered-triple",
+   "number": 10,
+   "lessonId": "g8-pythagoras-converse",
+   "chapter": "g8-17",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "邊長 25、7、24 cm 可否組成直角三角形？先檢查三角形存在及辨認最長邊。",
+    "en": "Can sides 25, 7, 24 cm form a right triangle? Check existence and identify the longest side first."
+   },
+   "answer": {
+    "zh": "可以：正邊長符合三角形不等式，且符合勾股逆定理。",
+    "en": "Yes: the positive lengths satisfy the triangle inequalities and the Pythagorean converse."
+   },
+   "steps": [
+    {
+     "zh": "最長邊為 25；較短兩邊和為 31。",
+     "en": "The longest side is 25; the shorter sum is 31."
+    },
+    {
+     "zh": "$7^{2}+24^{2}=625$，且 $25^{2}=625$。",
+     "en": "$7^{2}+24^{2}=625$ and $25^{2}=625$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "所有長度須為正。",
+     "en": "All lengths must be positive."
+    },
+    {
+     "zh": "把較短兩邊平方和與最長邊平方比較。",
+     "en": "Compare the two shorter squares with the longest square."
+    },
+    {
+     "zh": "逆定理需要相等，不是圖形看來接近。",
+     "en": "The converse needs equality, not approximate visual similarity."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-pythagoras-converse:supplement:decimal-converse",
+   "number": 11,
+   "lessonId": "g8-pythagoras-converse",
+   "chapter": "g8-17",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "邊長 1.5、2、2.5 cm 可否組成直角三角形？先檢查三角形存在及辨認最長邊。",
+    "en": "Can sides 1.5, 2, 2.5 cm form a right triangle? Check existence and identify the longest side first."
+   },
+   "answer": {
+    "zh": "可以：正邊長符合三角形不等式，且符合勾股逆定理。",
+    "en": "Yes: the positive lengths satisfy the triangle inequalities and the Pythagorean converse."
+   },
+   "steps": [
+    {
+     "zh": "最長邊為 2.5；較短兩邊和為 3.5。",
+     "en": "The longest side is 2.5; the shorter sum is 3.5."
+    },
+    {
+     "zh": "$1.5^{2}+2^{2}=6.25$，且 $2.5^{2}=6.25$。",
+     "en": "$1.5^{2}+2^{2}=6.25$ and $2.5^{2}=6.25$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "所有長度須為正。",
+     "en": "All lengths must be positive."
+    },
+    {
+     "zh": "把較短兩邊平方和與最長邊平方比較。",
+     "en": "Compare the two shorter squares with the longest square."
+    },
+    {
+     "zh": "逆定理需要相等，不是圖形看來接近。",
+     "en": "The converse needs equality, not approximate visual similarity."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-pythagoras-converse:supplement:equal-sides-not-right",
+   "number": 12,
+   "lessonId": "g8-pythagoras-converse",
+   "chapter": "g8-17",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "邊長 5、5、6 cm 可否組成直角三角形？先檢查三角形存在及辨認最長邊。",
+    "en": "Can sides 5, 5, 6 cm form a right triangle? Check existence and identify the longest side first."
+   },
+   "answer": {
+    "zh": "不可以：所需平方等式不成立，或邊長不能組成三角形。",
+    "en": "No: the required squared equality fails (or the lengths do not form a triangle)."
+   },
+   "steps": [
+    {
+     "zh": "最長邊為 6；較短兩邊和為 10。",
+     "en": "The longest side is 6; the shorter sum is 10."
+    },
+    {
+     "zh": "$5^{2}+5^{2}=50$，且 $6^{2}=36$。",
+     "en": "$5^{2}+5^{2}=50$ and $6^{2}=36$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "所有長度須為正。",
+     "en": "All lengths must be positive."
+    },
+    {
+     "zh": "把較短兩邊平方和與最長邊平方比較。",
+     "en": "Compare the two shorter squares with the longest square."
+    },
+    {
+     "zh": "逆定理需要相等，不是圖形看來接近。",
+     "en": "The converse needs equality, not approximate visual similarity."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-pythagoras-converse:supplement:small-diagonal",
+   "number": 13,
+   "lessonId": "g8-pythagoras-converse",
+   "chapter": "g8-17",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "長方形對角線為 5 cm，寬為 3 cm，求長。",
+    "en": "A rectangle has diagonal 5 cm and width 3 cm. Find its length."
+   },
+   "answer": {
+    "zh": "$4$ cm。",
+    "en": "$4$ cm."
+   },
+   "steps": [
+    {
+     "zh": "已知直角及斜邊位置；求斜邊時平方相加，求直角邊時從斜邊平方減去另一邊平方。",
+     "en": "The hypotenuse is known; subtract the square of the known leg from its square."
+    },
+    {
+     "zh": "所求邊的平方為 $5^{2}-3^{2}$；取正平方根。",
+     "en": "The required square is $5^{2}-3^{2}$; take the positive square root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找直角及其對面的斜邊。",
+     "en": "Locate the right angle and the opposite hypotenuse."
+    },
+    {
+     "zh": "先列平方關係，再代入。",
+     "en": "Write the square relation before substituting."
+    },
+    {
+     "zh": "邊長為正，並保留指定單位。",
+     "en": "A length is positive; retain the stated unit."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-pythagoras-converse:supplement:largest-first",
+   "number": 14,
+   "lessonId": "g8-pythagoras-converse",
+   "chapter": "g8-17",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "邊長 29、20、21 cm 可否組成直角三角形？先檢查三角形存在及辨認最長邊。",
+    "en": "Can sides 29, 20, 21 cm form a right triangle? Check existence and identify the longest side first."
+   },
+   "answer": {
+    "zh": "可以：正邊長符合三角形不等式，且符合勾股逆定理。",
+    "en": "Yes: the positive lengths satisfy the triangle inequalities and the Pythagorean converse."
+   },
+   "steps": [
+    {
+     "zh": "最長邊為 29；較短兩邊和為 41。",
+     "en": "The longest side is 29; the shorter sum is 41."
+    },
+    {
+     "zh": "$20^{2}+21^{2}=841$，且 $29^{2}=841$。",
+     "en": "$20^{2}+21^{2}=841$ and $29^{2}=841$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "所有長度須為正。",
+     "en": "All lengths must be positive."
+    },
+    {
+     "zh": "把較短兩邊平方和與最長邊平方比較。",
+     "en": "Compare the two shorter squares with the longest square."
+    },
+    {
+     "zh": "逆定理需要相等，不是圖形看來接近。",
+     "en": "The converse needs equality, not approximate visual similarity."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-pythagoras-converse:extension:coordinate-perpendicular",
+   "number": 15,
+   "lessonId": "g8-pythagoras-converse",
+   "chapter": "g8-17",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "A＝$(0,0)$、B＝$(6,0)$、C＝$(0,8)$。核對三邊長，再以逆定理指出直角。",
+    "en": "A=$(0,0)$, B=$(6,0)$, C=$(0,8)$. Verify the three lengths and use the converse to identify the right angle."
+   },
+   "answer": {
+    "zh": "AB＝6，AC＝8，BC＝10；∠BAC＝90°。",
+    "en": "AB=6, AC=8, BC=10; ∠BAC is 90°."
+   },
+   "steps": [
+    {
+     "zh": "水平及垂直距離給出 AB＝6、AC＝8，對角距離為 10。",
+     "en": "Horizontal and vertical distances give AB=6 and AC=8. The diagonal length is 10."
+    },
+    {
+     "zh": "6²＋8²＝10²，故 BC 的對角，即 A 處的角為直角。",
+     "en": "6²+8²=10², so the angle opposite BC is a right angle at A."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "最長邊為 BC。",
+     "en": "The longest side is BC."
+    },
+    {
+     "zh": "計算 BC 的坐標差平方和。",
+     "en": "Compute the squared coordinate differences for BC."
+    },
+    {
+     "zh": "寫出 BC 對面的角。",
+     "en": "Name the angle opposite BC."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIyMiIgeDI9IjQwIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iNDAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+LTE8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMTAzLjMzMzMzMzMzMzMzMzMzIiB5MT0iMjIiIHgyPSIxMDMuMzMzMzMzMzMzMzMzMzMiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxMDMuMzMzMzMzMzMzMzMzMzMiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIxNjYuNjY2NjY2NjY2NjY2NjYiIHkxPSIyMiIgeDI9IjE2Ni42NjY2NjY2NjY2NjY2NiIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjE2Ni42NjY2NjY2NjY2NjY2NiIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4zPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjIzMCIgeTE9IjIyIiB4Mj0iMjMwIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMjMwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjU8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMjkzLjMzMzMzMzMzMzMzMzMiIHkxPSIyMiIgeDI9IjI5My4zMzMzMzMzMzMzMzMzIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMjkzLjMzMzMzMzMzMzMzMzMiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NzwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjE5MCIgeDI9IjMyNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxOTUiIHRleHQtYW5jaG9yPSJlbmQiPi0xPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTU2LjQiIHgyPSIzMjUiIHkyPSIxNTYuNCI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxNjEuNCIgdGV4dC1hbmNob3I9ImVuZCI+MTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjEyMi44IiB4Mj0iMzI1IiB5Mj0iMTIyLjgiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTI3LjgiIHRleHQtYW5jaG9yPSJlbmQiPjM8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSI4OS4yIiB4Mj0iMzI1IiB5Mj0iODkuMiI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSI5NC4yIiB0ZXh0LWFuY2hvcj0iZW5kIj41PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iNTUuNTk5OTk5OTk5OTk5OTk0IiB4Mj0iMzI1IiB5Mj0iNTUuNTk5OTk5OTk5OTk5OTk0Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjYwLjU5OTk5OTk5OTk5OTk5NCIgdGV4dC1hbmNob3I9ImVuZCI+NzwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjIyIiB4Mj0iMzI1IiB5Mj0iMjIiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMjciIHRleHQtYW5jaG9yPSJlbmQiPjk8L3RleHQ+PC9nPjxyZWN0IGNsYXNzPSJncmFwaC1mcmFtZSIgeD0iNDAiIHk9IjIyIiB3aWR0aD0iMjg1IiBoZWlnaHQ9IjE2OCI+PC9yZWN0PjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iNDAiIHgyPSIzMzMiIHkxPSIxNzMuMiIgeTI9IjE3My4yIj48L2xpbmU+PGxpbmUgY2xhc3M9ImdyYXBoLWF4aXMiIHgxPSI3MS42NjY2NjY2NjY2NjY2NiIgeDI9IjcxLjY2NjY2NjY2NjY2NjY2IiB5MT0iMTQiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMzUiIHk9IjIxMCI+eDwvdGV4dD48dGV4dCB4PSIxOCIgeT0iMTQiPnk8L3RleHQ+PGcgZGF0YS1wb2ludD0iQSIgZGF0YS14PSIwIiBkYXRhLXk9IjAiPjxjaXJjbGUgY3g9IjcxLjY2NjY2NjY2NjY2NjY2IiBjeT0iMTczLjIiIHI9IjMiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc4LjY2NjY2NjY2NjY2NjY2IiB5PSIxNjYuMiI+QTwvdGV4dD48L2c+PGcgZGF0YS1wb2ludD0iQiIgZGF0YS14PSI2IiBkYXRhLXk9IjAiPjxjaXJjbGUgY3g9IjI2MS42NjY2NjY2NjY2NjY2MyIgY3k9IjE3My4yIiByPSIzIj48L2NpcmNsZT48dGV4dCB4PSIyNjguNjY2NjY2NjY2NjY2NjMiIHk9IjE2Ni4yIj5CPC90ZXh0PjwvZz48ZyBkYXRhLXBvaW50PSJDIiBkYXRhLXg9IjAiIGRhdGEteT0iOCI+PGNpcmNsZSBjeD0iNzEuNjY2NjY2NjY2NjY2NjYiIGN5PSIzOC43OTk5OTk5OTk5OTk5OCIgcj0iMyI+PC9jaXJjbGU+PHRleHQgeD0iNzguNjY2NjY2NjY2NjY2NjYiIHk9IjMxLjc5OTk5OTk5OTk5OTk4MyI+QzwvdGV4dD48L2c+PC9nPjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMjIiIHgyPSI0MCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjQwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0xPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjEwMy4zMzMzMzMzMzMzMzMzMyIgeTE9IjIyIiB4Mj0iMTAzLjMzMzMzMzMzMzMzMzMzIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMTAzLjMzMzMzMzMzMzMzMzMzIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMTY2LjY2NjY2NjY2NjY2NjY2IiB5MT0iMjIiIHgyPSIxNjYuNjY2NjY2NjY2NjY2NjYiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxNjYuNjY2NjY2NjY2NjY2NjYiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MzwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIyMzAiIHkxPSIyMiIgeDI9IjIzMCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjIzMCIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjI5My4zMzMzMzMzMzMzMzMzIiB5MT0iMjIiIHgyPSIyOTMuMzMzMzMzMzMzMzMzMyIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjI5My4zMzMzMzMzMzMzMzMzIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjc8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxOTAiIHgyPSIzMjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTk1IiB0ZXh0LWFuY2hvcj0iZW5kIj4tMTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjE1Ni40IiB4Mj0iMzI1IiB5Mj0iMTU2LjQiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTYxLjQiIHRleHQtYW5jaG9yPSJlbmQiPjE8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxMjIuOCIgeDI9IjMyNSIgeTI9IjEyMi44Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjEyNy44IiB0ZXh0LWFuY2hvcj0iZW5kIj4zPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iODkuMiIgeDI9IjMyNSIgeTI9Ijg5LjIiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iOTQuMiIgdGV4dC1hbmNob3I9ImVuZCI+NTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjU1LjU5OTk5OTk5OTk5OTk5NCIgeDI9IjMyNSIgeTI9IjU1LjU5OTk5OTk5OTk5OTk5NCI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSI2MC41OTk5OTk5OTk5OTk5OTQiIHRleHQtYW5jaG9yPSJlbmQiPjc8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIyMiIgeDI9IjMyNSIgeTI9IjIyIj48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjI3IiB0ZXh0LWFuY2hvcj0iZW5kIj45PC90ZXh0PjwvZz48cmVjdCBjbGFzcz0iZ3JhcGgtZnJhbWUiIHg9IjQwIiB5PSIyMiIgd2lkdGg9IjI4NSIgaGVpZ2h0PSIxNjgiPjwvcmVjdD48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjQwIiB4Mj0iMzMzIiB5MT0iMTczLjIiIHkyPSIxNzMuMiI+PC9saW5lPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iNzEuNjY2NjY2NjY2NjY2NjYiIHgyPSI3MS42NjY2NjY2NjY2NjY2NiIgeTE9IjE0IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzM1IiB5PSIyMTAiPng8L3RleHQ+PHRleHQgeD0iMTgiIHk9IjE0Ij55PC90ZXh0PjxnIGRhdGEtcG9pbnQ9IkEiIGRhdGEteD0iMCIgZGF0YS15PSIwIj48Y2lyY2xlIGN4PSI3MS42NjY2NjY2NjY2NjY2NiIgY3k9IjE3My4yIiByPSIzIj48L2NpcmNsZT48dGV4dCB4PSI3OC42NjY2NjY2NjY2NjY2NiIgeT0iMTY2LjIiPkE8L3RleHQ+PC9nPjxnIGRhdGEtcG9pbnQ9IkIiIGRhdGEteD0iNiIgZGF0YS15PSIwIj48Y2lyY2xlIGN4PSIyNjEuNjY2NjY2NjY2NjY2NjMiIGN5PSIxNzMuMiIgcj0iMyI+PC9jaXJjbGU+PHRleHQgeD0iMjY4LjY2NjY2NjY2NjY2NjYzIiB5PSIxNjYuMiI+QjwvdGV4dD48L2c+PGcgZGF0YS1wb2ludD0iQyIgZGF0YS14PSIwIiBkYXRhLXk9IjgiPjxjaXJjbGUgY3g9IjcxLjY2NjY2NjY2NjY2NjY2IiBjeT0iMzguNzk5OTk5OTk5OTk5OTgiIHI9IjMiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc4LjY2NjY2NjY2NjY2NjY2IiB5PSIzMS43OTk5OTk5OTk5OTk5ODMiPkM8L3RleHQ+PC9nPjwvZz48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-pythagoras-converse:extension:rectangle-test",
+   "number": 16,
+   "lessonId": "g8-pythagoras-converse",
+   "chapter": "g8-17",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "平行四邊形兩相鄰邊為 6 cm、8 cm，連接這兩邊另兩端點的對角線為 10 cm。證明它是矩形。",
+    "en": "A parallelogram has adjacent sides 6 cm and 8 cm, and the diagonal joining their free endpoints is 10 cm. Prove it is a rectangle."
+   },
+   "answer": {
+    "zh": "由勾股逆定理得夾角為 90°；有一個直角的平行四邊形是矩形。",
+    "en": "The included angle is 90° by the Pythagorean converse. A parallelogram with one right angle is a rectangle."
+   },
+   "steps": [
+    {
+     "zh": "6、8、10 可組成三角形，且 6²＋8²＝10²。",
+     "en": "The sides 6,8,10 form a triangle and satisfy 6²+8²=10²."
+    },
+    {
+     "zh": "所給兩相鄰邊的夾角因此為直角；再用已知平行四邊形條件判定矩形。",
+     "en": "The angle between the two given adjacent sides is therefore right; use the parallelogram premise for the rectangle criterion."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用兩相鄰邊及對角線所成三角形。",
+     "en": "Use the triangle formed by those two adjacent sides and the diagonal."
+    },
+    {
+     "zh": "逆定理給出一個直角。",
+     "en": "The converse gives one right angle."
+    },
+    {
+     "zh": "最後的判定須保留平行四邊形前提。",
+     "en": "Retain the parallelogram premise in the final criterion."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMTIwLDIzOC4zMzMzMzMzMzMzMzMzMSAyNjAsMjM4LjMzMzMzMzMzMzMzMzMxIDI2MCw1MS42NjY2NjY2NjY2NjY2NyAxMjAsNTEuNjY2NjY2NjY2NjY2NjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMjYwIiB5MT0iMjM4LjMzMzMzMzMzMzMzMzMxIiB4Mj0iMTIwIiB5Mj0iNTEuNjY2NjY2NjY2NjY2NjciIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48Y2lyY2xlIGN4PSIxMjAiIGN5PSIyMzguMzMzMzMzMzMzMzMzMzEiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNjAiIGN5PSIyMzguMzMzMzMzMzMzMzMzMzEiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNjAiIGN5PSI1MS42NjY2NjY2NjY2NjY2NyIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEyMCIgY3k9IjUxLjY2NjY2NjY2NjY2NjY3IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTI3IiB5PSIyMzEuMzMzMzMzMzMzMzMzMzEiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyNjciIHk9IjIzMS4zMzMzMzMzMzMzMzMzMSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjI2NyIgeT0iNDQuNjY2NjY2NjY2NjY2NjciIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIxMjciIHk9IjQ0LjY2NjY2NjY2NjY2NjY3IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkQ8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIxMjAsMjM4LjMzMzMzMzMzMzMzMzMxIDI2MCwyMzguMzMzMzMzMzMzMzMzMzEgMjYwLDUxLjY2NjY2NjY2NjY2NjY3IDEyMCw1MS42NjY2NjY2NjY2NjY2NyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+PC9wb2x5Z29uPjxsaW5lIHgxPSIyNjAiIHkxPSIyMzguMzMzMzMzMzMzMzMzMzEiIHgyPSIxMjAiIHkyPSI1MS42NjY2NjY2NjY2NjY2NyIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxjaXJjbGUgY3g9IjEyMCIgY3k9IjIzOC4zMzMzMzMzMzMzMzMzMSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI2MCIgY3k9IjIzOC4zMzMzMzMzMzMzMzMzMSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI2MCIgY3k9IjUxLjY2NjY2NjY2NjY2NjY3IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTIwIiBjeT0iNTEuNjY2NjY2NjY2NjY2NjciIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxMjciIHk9IjIzMS4zMzMzMzMzMzMzMzMzMSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjI2NyIgeT0iMjMxLjMzMzMzMzMzMzMzMzMxIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMjY3IiB5PSI0NC42NjY2NjY2NjY2NjY2NyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjEyNyIgeT0iNDQuNjY2NjY2NjY2NjY2NjciIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48L3N2Zz4="
+   }
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "勾股逆定理：條件與綜合問題",
+    "en": "Pythagoras converse: conditions and combined problems"
+   },
+   "body": {
+    "zh": "檢查實際邊長資料，並把逆定理與長度、中點及垂直推理結合。",
+    "en": "Test actual side data and combine the converse with length, midpoint and perpendicularity reasoning."
+   },
+   "steps": [
+    {
+     "zh": "三角形不等式、平方及勾股定理。",
+     "en": "Triangle inequalities, squares and the Pythagorean theorem."
+    }
+   ],
+   "notes": {
+    "zh": "八下第17章 勾股定理・第10–13課時\n以兩題先備判斷支援需要；投影示範及帶做，再收集八題紙筆核心作答。補練及進階按需要選用，接受其他完整正確方法；本頁不保存學生紙筆答案。",
+    "en": "Year 8, lower volume · Chapter 17: Pythagorean theorem · lessons 10–13\nUse the two prerequisite checks to choose support. Project the worked and guided tasks, then collect the eight paper core questions. Follow-ups and extensions are optional; accept other complete valid methods. This page does not save learners’ paper answers."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "所有長度須為正。",
+    "en": "All lengths must be positive."
+   },
+   "questionId": "g8-pythagoras-converse:prior:valid-triple"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "所有長度須為正。",
+    "en": "All lengths must be positive."
+   },
+   "questionId": "g8-pythagoras-converse:prior:degenerate"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "長度 (5,12,13)、(5,12,14)、(2,3,5) 哪組可組成直角三角形？",
+    "en": "Which lengths form a right triangle, (5,12,13), (5,12,14) or (2,3,5)?"
+   },
+   "steps": [
+    {
+     "zh": "前兩組符合嚴格三角形不等式。只有第一組滿足 25 + 144 = 169。",
+     "en": "The first two pass the strict triangle inequality. Only the first gives 25 + 144 = 169."
+    }
+   ],
+   "notes": {
+    "zh": "3分鐘：預測 (5,12,13)、(5,12,14)、(2,3,5) 哪些能組成直角三角形，不憑外觀判斷。 8分鐘：紙上先檢查邊長為正及嚴格三角形不等式；對能組成三角形的組別，找最長邊並比較平方。現有直角三角形引擎不能用來測試任意三邊的逆定理。 5分鐘：解釋第一組是直角、第二組非直角、第三組退化；分清「能組成三角形」與「平方相等」。 2分鐘：獨立判斷 (8,15,17)，結論指出最長邊所對的角。",
+    "en": "3 min: Predict which length cards make right triangles: (5,12,13), (5,12,14), (2,3,5). Do not rely on appearance. 8 min: On paper, first check positive lengths and the strict triangle inequality. For each valid triangle identify its longest side, then compare its square with the sum of the other two squares. The existing right-triangle engine cannot test three arbitrary sides for this converse. 5 min: Explain why the first is right, the second is not right, and the third is degenerate. Distinguish triangle existence from the square equality. 2 min: Individually test (8,15,17), and name the angle opposite the longest side in the conclusion."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "所有長度須為正。",
+    "en": "All lengths must be positive."
+   },
+   "questionId": "g8-pythagoras-converse:worked:unsorted-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "17 是最長邊；先查 8＋15 是否大於它。",
+    "en": "17 is the longest side; first check that 8+15 exceeds it."
+   },
+   "questionId": "g8-pythagoras-converse:guided:converse-fill"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "所有長度須為正。",
+    "en": "All lengths must be positive."
+   },
+   "questionId": "g8-pythagoras-converse:independent:false-nearby"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "所有長度須為正。",
+    "en": "All lengths must be positive."
+   },
+   "questionId": "g8-pythagoras-converse:independent:scaled-triple"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找直角及其對面的斜邊。",
+    "en": "Locate the right angle and the opposite hypotenuse."
+   },
+   "questionId": "g8-pythagoras-converse:independent:diagonal-support"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先用等腰條件，再用勾股。",
+    "en": "Use the isosceles condition before using Pythagoras."
+   },
+   "questionId": "g8-pythagoras-converse:independent:isosceles-altitude"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "(2,3,5) 不能組成三角形。",
+    "en": "(2,3,5) cannot form a triangle."
+   },
+   "steps": [
+    {
+     "zh": "2 + 3 = 5，只能排成直線。",
+     "en": "2 + 3 = 5, so the segments lie on a line."
+    }
+   ],
+   "notes": {
+    "zh": "成立 · 2 + 3 = 5，只能排成直線。\n所有長度須為正。",
+    "en": "True · 2 + 3 = 5, so the segments lie on a line.\nAll lengths must be positive."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "判斷正確。 2 + 3 = 5，只能排成直線。",
+      "en": "Correct. 2 + 3 = 5, so the segments lie on a line."
+     },
+     {
+      "zh": "再檢查條件。 2 + 3 = 5，只能排成直線。",
+      "en": "Check the conditions again. 2 + 3 = 5, so the segments lie on a line."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "所有長度須為正。",
+    "en": "All lengths must be positive."
+   },
+   "questionId": "g8-pythagoras-converse:exit:not-right"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "所有長度須為正。",
+    "en": "All lengths must be positive."
+   },
+   "questionId": "g8-pythagoras-converse:exit:reordered-triple"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "所有長度須為正。",
+    "en": "All lengths must be positive."
+   },
+   "questionId": "g8-pythagoras-converse:supplement:decimal-converse"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "所有長度須為正。",
+    "en": "All lengths must be positive."
+   },
+   "questionId": "g8-pythagoras-converse:supplement:equal-sides-not-right"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找直角及其對面的斜邊。",
+    "en": "Locate the right angle and the opposite hypotenuse."
+   },
+   "questionId": "g8-pythagoras-converse:supplement:small-diagonal"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "所有長度須為正。",
+    "en": "All lengths must be positive."
+   },
+   "questionId": "g8-pythagoras-converse:supplement:largest-first"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "最長邊為 BC。",
+    "en": "The longest side is BC."
+   },
+   "questionId": "g8-pythagoras-converse:extension:coordinate-perpendicular"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用兩相鄰邊及對角線所成三角形。",
+    "en": "Use the triangle formed by those two adjacent sides and the diagonal."
+   },
+   "questionId": "g8-pythagoras-converse:extension:rectangle-test"
+  }
+ ]
+}

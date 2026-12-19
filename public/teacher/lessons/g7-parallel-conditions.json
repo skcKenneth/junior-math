@@ -1,0 +1,1159 @@
+{
+ "id": "g7-parallel-conditions",
+ "chapter": "g7-5",
+ "kind": "pack",
+ "title": {
+  "zh": "平行線：條件與推理",
+  "en": "Parallel lines: conditions and reasoning"
+ },
+ "path": "teaching/classroom-packs/g7-parallel-conditions/",
+ "count": 16,
+ "summary": {
+  "zh": "正確使用角關係的推理方向，分清題設與結論。",
+  "en": "Use angle relations in the correct direction and distinguish a hypothesis from a conclusion."
+ },
+ "questions": [
+  {
+   "id": "g7-parallel-conditions:worked:parallel-test",
+   "number": 1,
+   "lessonId": "g7-parallel-conditions",
+   "chapter": "g7-5",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "同平面直線 a、b 被截線所截，一對同位角都為 64°。證明 a 平行 b。",
+    "en": "Coplanar lines a and b are cut by a transversal. A pair of corresponding angles are both 64°. Prove that a is parallel to b."
+   },
+   "answer": {
+    "zh": "同位角相等，所以 a 平行 b。",
+    "en": "The corresponding angles are equal, so a is parallel to b."
+   },
+   "steps": [
+    {
+     "zh": "兩個已知角都是 64°，所以相等。",
+     "en": "Both marked angles are given as 64°, so they are equal."
+    },
+    {
+     "zh": "使用同位角相等的平行判定，不能先假設已平行。",
+     "en": "Use the corresponding-angle test for parallel lines, not the property of lines already known parallel."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-parallel-conditions:guided:parallel-property",
+   "number": 2,
+   "lessonId": "g7-parallel-conditions",
+   "chapter": "g7-5",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "同一平面內兩條平行線被截線所截。一角為 $68^{\\circ}$。求同旁內角，寫出根據。\n平行線給同旁內角和 $68+x=\\square^{\\circ}$。\n完成 $x=180-\\square$。\n寫 $x=\\square^{\\circ}$，並指出所用平行線性質。",
+    "en": "Two parallel coplanar lines are cut by a transversal. One angle is $68^{\\circ}$. Find its same-side interior angle; state the reason.\nParallel lines give same-side interior sum $68+x=\\square^{\\circ}$.\nComplete $x=180-\\square$.\nWrite $x=\\square^{\\circ}$ and name the parallel-line property."
+   },
+   "answer": {
+    "zh": "$112$ °。",
+    "en": "$112$ °."
+   },
+   "steps": [
+    {
+     "zh": "先使用題目給定的平行條件，再套用角關係。",
+     "en": "Use the stated parallel condition before applying this angle relation."
+    },
+    {
+     "zh": "所求角為 $180-68=112$ 度。",
+     "en": "The required angle is $180-68=112$ degrees."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "題目已知平行，兩角是同旁內角。",
+     "en": "The question gives parallel lines and same-side interior angles."
+    },
+    {
+     "zh": "平行時同旁內角互補。",
+     "en": "Same-side interior angles are supplementary when the lines are parallel."
+    },
+    {
+     "zh": "用 68＋x＝180，不能把兩角設為相等。",
+     "en": "Use 68+x=180; do not set the angles equal."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-parallel-conditions:prior:condition-or-conclusion",
+   "number": 3,
+   "lessonId": "g7-parallel-conditions",
+   "chapter": "g7-5",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "「如果兩直線平行，同位角相等」的題設是哪一項？\nA. 同位角相等。\nB. 兩角互補。\nC. 兩直線平行。",
+    "en": "In “If two lines are parallel, their corresponding angles are equal”, identify the hypothesis.\nA. The corresponding angles are equal.\nB. The angles are supplementary.\nC. The two lines are parallel."
+   },
+   "answer": {
+    "zh": "C. 兩直線平行。",
+    "en": "C. The two lines are parallel."
+   },
+   "steps": [
+    {
+     "zh": "題設是「如果」之後的條件。",
+     "en": "The hypothesis is the information after “if”."
+    },
+    {
+     "zh": "本命題中的角相等是結論。",
+     "en": "Angle equality is the conclusion of this statement."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-parallel-conditions:prior:vertical-needs-no-parallel",
+   "number": 4,
+   "lessonId": "g7-parallel-conditions",
+   "chapter": "g7-5",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "一角為 $72^{\\circ}$。求對頂角，寫出根據。",
+    "en": "One angle is $72^{\\circ}$. Find its vertically opposite angle; state the reason."
+   },
+   "answer": {
+    "zh": "$72$ °。",
+    "en": "$72$ °."
+   },
+   "steps": [
+    {
+     "zh": "使用題目指定的角關係。",
+     "en": "Use the angle relation stated in the question."
+    },
+    {
+     "zh": "所求角為 $72=72$ 度。",
+     "en": "The required angle is $72=72$ degrees."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出兩角所屬直線或公共頂點。",
+     "en": "Locate both angles and identify their shared lines or vertex."
+    },
+    {
+     "zh": "本關係給出兩角相等。",
+     "en": "This relation gives equal angles."
+    },
+    {
+     "zh": "用定義中的相等或角度和，並核對單位。",
+     "en": "Use the defining equality or angle sum and check the unit."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-parallel-conditions:independent:corresponding",
+   "number": 5,
+   "lessonId": "g7-parallel-conditions",
+   "chapter": "g7-5",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "同一平面內兩條平行線被截線所截。一角為 $57^{\\circ}$。求同位角，寫出根據。",
+    "en": "Two parallel coplanar lines are cut by a transversal. One angle is $57^{\\circ}$. Find its corresponding angle; state the reason."
+   },
+   "answer": {
+    "zh": "$57$ °。",
+    "en": "$57$ °."
+   },
+   "steps": [
+    {
+     "zh": "先使用題目給定的平行條件，再套用角關係。",
+     "en": "Use the stated parallel condition before applying this angle relation."
+    },
+    {
+     "zh": "所求角為 $57=57$ 度。",
+     "en": "The required angle is $57=57$ degrees."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出兩角所屬直線或公共頂點。",
+     "en": "Locate both angles and identify their shared lines or vertex."
+    },
+    {
+     "zh": "本關係給出兩角相等。",
+     "en": "This relation gives equal angles."
+    },
+    {
+     "zh": "確認已知平行，再用相等或互補關係。",
+     "en": "Check that parallelism is given; then use the equality or supplementary sum."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-parallel-conditions:independent:alternate",
+   "number": 6,
+   "lessonId": "g7-parallel-conditions",
+   "chapter": "g7-5",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "同一平面內兩條平行線被截線所截。一角為 $113^{\\circ}$。求內錯角，寫出根據。",
+    "en": "Two parallel coplanar lines are cut by a transversal. One angle is $113^{\\circ}$. Find its alternate interior angle; state the reason."
+   },
+   "answer": {
+    "zh": "$113$ °。",
+    "en": "$113$ °."
+   },
+   "steps": [
+    {
+     "zh": "先使用題目給定的平行條件，再套用角關係。",
+     "en": "Use the stated parallel condition before applying this angle relation."
+    },
+    {
+     "zh": "所求角為 $113=113$ 度。",
+     "en": "The required angle is $113=113$ degrees."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出兩角所屬直線或公共頂點。",
+     "en": "Locate both angles and identify their shared lines or vertex."
+    },
+    {
+     "zh": "本關係給出兩角相等。",
+     "en": "This relation gives equal angles."
+    },
+    {
+     "zh": "確認已知平行，再用相等或互補關係。",
+     "en": "Check that parallelism is given; then use the equality or supplementary sum."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-parallel-conditions:independent:same-side",
+   "number": 7,
+   "lessonId": "g7-parallel-conditions",
+   "chapter": "g7-5",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "同一平面內兩條平行線被截線所截。一角為 $124^{\\circ}$。求同旁內角，寫出根據。",
+    "en": "Two parallel coplanar lines are cut by a transversal. One angle is $124^{\\circ}$. Find its same-side interior angle; state the reason."
+   },
+   "answer": {
+    "zh": "$56$ °。",
+    "en": "$56$ °."
+   },
+   "steps": [
+    {
+     "zh": "先使用題目給定的平行條件，再套用角關係。",
+     "en": "Use the stated parallel condition before applying this angle relation."
+    },
+    {
+     "zh": "所求角為 $180-124=56$ 度。",
+     "en": "The required angle is $180-124=56$ degrees."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出兩角所屬直線或公共頂點。",
+     "en": "Locate both angles and identify their shared lines or vertex."
+    },
+    {
+     "zh": "這兩部分的角度和固定為 180 度。",
+     "en": "The two relevant parts have a fixed total of 180 degrees."
+    },
+    {
+     "zh": "確認已知平行，再用相等或互補關係。",
+     "en": "Check that parallelism is given; then use the equality or supplementary sum."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-parallel-conditions:independent:reverse-reasoning",
+   "number": 8,
+   "lessonId": "g7-parallel-conditions",
+   "chapter": "g7-5",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "同平面兩直線被截線所截，一對同旁內角為 72°、108°。寫出兩線平行的短證明。",
+    "en": "Two coplanar lines are cut by a transversal. A pair of same-side interior angles are 72° and 108°. Write a short proof that the lines are parallel."
+   },
+   "answer": {
+    "zh": "兩角和是 180°，由同旁內角互補的判定，兩線平行。",
+    "en": "Their sum is 180°, so the lines are parallel by the same-side-interior-angle test."
+   },
+   "steps": [
+    {
+     "zh": "72°＋108°＝180°，所以這對角互補。",
+     "en": "72°+108°=180°, so this pair is supplementary."
+    },
+    {
+     "zh": "已知它們是同旁內角，使用判定方向。",
+     "en": "They have the specified same-side interior positions; apply the converse test."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-parallel-conditions:exit:missing-hypothesis",
+   "number": 9,
+   "lessonId": "g7-parallel-conditions",
+   "chapter": "g7-5",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "沒有平行條件，對兩條相交直線哪項仍必成立？\nA. 兩交點的同位角全部相等。\nB. 每對內角都互補。\nC. 對頂角相等。",
+    "en": "Without a parallel condition, which statement remains always valid for two intersecting straight lines?\nA. All corresponding angles at two intersections are equal.\nB. Every pair of interior angles is supplementary.\nC. Vertically opposite angles are equal."
+   },
+   "answer": {
+    "zh": "C. 對頂角相等。",
+    "en": "C. Vertically opposite angles are equal."
+   },
+   "steps": [
+    {
+     "zh": "對頂角只涉及同一交點。",
+     "en": "Vertically opposite angles use one intersection only."
+    },
+    {
+     "zh": "其餘說法需要額外條件。",
+     "en": "The other claims need additional conditions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-parallel-conditions:exit:interior-check",
+   "number": 10,
+   "lessonId": "g7-parallel-conditions",
+   "chapter": "g7-5",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "同一平面內兩條平行線被截線所截。一角為 $39^{\\circ}$。求同旁內角，寫出根據。",
+    "en": "Two parallel coplanar lines are cut by a transversal. One angle is $39^{\\circ}$. Find its same-side interior angle; state the reason."
+   },
+   "answer": {
+    "zh": "$141$ °。",
+    "en": "$141$ °."
+   },
+   "steps": [
+    {
+     "zh": "先使用題目給定的平行條件，再套用角關係。",
+     "en": "Use the stated parallel condition before applying this angle relation."
+    },
+    {
+     "zh": "所求角為 $180-39=141$ 度。",
+     "en": "The required angle is $180-39=141$ degrees."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出兩角所屬直線或公共頂點。",
+     "en": "Locate both angles and identify their shared lines or vertex."
+    },
+    {
+     "zh": "這兩部分的角度和固定為 180 度。",
+     "en": "The two relevant parts have a fixed total of 180 degrees."
+    },
+    {
+     "zh": "確認已知平行，再用相等或互補關係。",
+     "en": "Check that parallelism is given; then use the equality or supplementary sum."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-parallel-conditions:supplement:alternate-retry",
+   "number": 11,
+   "lessonId": "g7-parallel-conditions",
+   "chapter": "g7-5",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "同一平面內兩條平行線被截線所截。一角為 $46^{\\circ}$。求內錯角，寫出根據。",
+    "en": "Two parallel coplanar lines are cut by a transversal. One angle is $46^{\\circ}$. Find its alternate interior angle; state the reason."
+   },
+   "answer": {
+    "zh": "$46$ °。",
+    "en": "$46$ °."
+   },
+   "steps": [
+    {
+     "zh": "先使用題目給定的平行條件，再套用角關係。",
+     "en": "Use the stated parallel condition before applying this angle relation."
+    },
+    {
+     "zh": "所求角為 $46=46$ 度。",
+     "en": "The required angle is $46=46$ degrees."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出兩角所屬直線或公共頂點。",
+     "en": "Locate both angles and identify their shared lines or vertex."
+    },
+    {
+     "zh": "本關係給出兩角相等。",
+     "en": "This relation gives equal angles."
+    },
+    {
+     "zh": "確認已知平行，再用相等或互補關係。",
+     "en": "Check that parallelism is given; then use the equality or supplementary sum."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-parallel-conditions:supplement:same-side-retry",
+   "number": 12,
+   "lessonId": "g7-parallel-conditions",
+   "chapter": "g7-5",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "同一平面內兩條平行線被截線所截。一角為 $95^{\\circ}$。求同旁內角，寫出根據。",
+    "en": "Two parallel coplanar lines are cut by a transversal. One angle is $95^{\\circ}$. Find its same-side interior angle; state the reason."
+   },
+   "answer": {
+    "zh": "$85$ °。",
+    "en": "$85$ °."
+   },
+   "steps": [
+    {
+     "zh": "先使用題目給定的平行條件，再套用角關係。",
+     "en": "Use the stated parallel condition before applying this angle relation."
+    },
+    {
+     "zh": "所求角為 $180-95=85$ 度。",
+     "en": "The required angle is $180-95=85$ degrees."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出兩角所屬直線或公共頂點。",
+     "en": "Locate both angles and identify their shared lines or vertex."
+    },
+    {
+     "zh": "這兩部分的角度和固定為 180 度。",
+     "en": "The two relevant parts have a fixed total of 180 degrees."
+    },
+    {
+     "zh": "確認已知平行，再用相等或互補關係。",
+     "en": "Check that parallelism is given; then use the equality or supplementary sum."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-parallel-conditions:supplement:not-a-parallel-test",
+   "number": 13,
+   "lessonId": "g7-parallel-conditions",
+   "chapter": "g7-5",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "一對同位角為 55°、65°。這些已知角能否支持兩線平行？說明。",
+    "en": "A pair of corresponding angles are 55° and 65°. Can these given angles justify parallelism? Explain."
+   },
+   "answer": {
+    "zh": "不能。兩角不相等；在此位置下兩線不平行。",
+    "en": "No. They are unequal; in this configuration the lines are not parallel."
+   },
+   "steps": [
+    {
+     "zh": "判定需要相等，不是兩角同為銳角。",
+     "en": "The test needs equality, not merely both angles being acute."
+    },
+    {
+     "zh": "55° 不等於 65°；若平行會違反同位角性質。",
+     "en": "55° differs from 65°, so parallelism would contradict the corresponding-angle property."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-parallel-conditions:supplement:perpendicular-common-line",
+   "number": 14,
+   "lessonId": "g7-parallel-conditions",
+   "chapter": "g7-5",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "在同一平面內，a、b 都垂直同一直線 c。解釋 a、b 為何平行。",
+    "en": "In one plane, a and b are each perpendicular to the same line c. Explain why a and b are parallel."
+   },
+   "answer": {
+    "zh": "同位直角相等，所以 a 平行 b。",
+    "en": "Corresponding right angles are equal; therefore a is parallel to b."
+   },
+   "steps": [
+    {
+     "zh": "兩個相關角都為 90°。",
+     "en": "Both relevant angles are 90°."
+    },
+    {
+     "zh": "它們的位置是同位角，可用平行判定。",
+     "en": "Their corresponding positions give the parallel-line test."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-parallel-conditions:extension:circular-proof",
+   "number": 15,
+   "lessonId": "g7-parallel-conditions",
+   "chapter": "g7-5",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "同學寫「a 平行 b，因為同位角相等；同位角相等，因為 a 平行 b」，但題目沒有給角相等。指出問題及補救。",
+    "en": "A learner writes “a is parallel to b because corresponding angles are equal; these angles are equal because a is parallel to b.” No equality was given. Diagnose and repair the reasoning."
+   },
+   "answer": {
+    "zh": "這是循環論證。須先有獨立的角相等已知或另一個有效平行判定。",
+    "en": "This is circular. Supply an independent given angle equality or another valid parallel test before claiming parallelism."
+   },
+   "steps": [
+    {
+     "zh": "兩步都沒有提供獨立根據。",
+     "en": "Neither step supplies independent evidence."
+    },
+    {
+     "zh": "例如兩個已知同位角都為 60°，先得相等，再判定平行。",
+     "en": "For example, two given corresponding angles of 60° establish equality first, then parallelism."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-parallel-conditions:extension:inverse-not-automatic",
+   "number": 16,
+   "lessonId": "g7-parallel-conditions",
+   "chapter": "g7-5",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "「對頂角相等」是真命題，是否代表所有相等的角都互為對頂角？給反例。",
+    "en": "The true statement “vertically opposite angles are equal” does not imply that every pair of equal angles are vertically opposite. Give a counterexample."
+   },
+   "answer": {
+    "zh": "不是。兩個不同位置的直角相等，卻不一定共頂點。",
+    "en": "No. Two separate right angles are equal but need not share a vertex."
+   },
+   "steps": [
+    {
+     "zh": "逆向說法需要獨立理由。",
+     "en": "A converse needs its own justification."
+    },
+    {
+     "zh": "在 (0,0) 與 (3,0) 的直角都是 90°，但不是對頂角。",
+     "en": "Right angles at (0,0) and (3,0) are both 90° but are not vertically opposite."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "平行線：條件與推理",
+    "en": "Parallel lines: conditions and reasoning"
+   },
+   "body": {
+    "zh": "正確使用角關係的推理方向，分清題設與結論。",
+    "en": "Use angle relations in the correct direction and distinguish a hypothesis from a conclusion."
+   },
+   "steps": [
+    {
+     "zh": "掌握對頂角、鄰補角，辨認同位、內錯及同旁內角位置。",
+     "en": "Know vertical/supplementary angles and identify corresponding, alternate and same-side interior positions."
+    }
+   ],
+   "notes": {
+    "zh": "七下第5章 相交線與平行線・正文第5–12課時\n按需要選示範與帶做。八題學生核心為先備、獨立及離堂題；補練與延伸按程度選用。",
+    "en": "Year 7 lower · Chapter 5 Intersecting and parallel lines · text lessons 5–12\nUse the worked and guided tasks selectively. The eight core paper tasks are prerequisites, independent tasks and exits; further practice and extensions are optional."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-parallel-conditions:prior:condition-or-conclusion"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出兩角所屬直線或公共頂點。",
+    "en": "Locate both angles and identify their shared lines or vertex."
+   },
+   "questionId": "g7-parallel-conditions:prior:vertical-needs-no-parallel"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "一條截線切兩線，同位角分別是 60°、75°。兩線平行嗎？",
+    "en": "A transversal creates corresponding angles of 60° and 75°. Are the two lines parallel?"
+   },
+   "steps": [
+    {
+     "zh": "若平行，這兩個角必相等。兩個度數不同，所以不平行。",
+     "en": "Parallel lines would give equal corresponding angles. These are unequal."
+    }
+   ],
+   "notes": {
+    "zh": "18 分鐘使用既有 parallels 探究：預測移除平行條件後哪些關係仍成立（3 分）。設 α＝60° 並鎖定平行，記同位、內錯、同旁內及對頂角（4 分）。解鎖後只把 β 改為 75°，再改回 60°，α 保持不變（5 分）。指出哪些相等或角度和改變，哪個對頂角事實不變（4 分）。最後寫一個有根據的逆向判定，分清判定與假設已平行的性質（2 分）。",
+    "en": "18 minutes using the existing parallels lab: predict which relations survive if parallelism is removed (3 min). Set α=60°, locked parallel, and record corresponding, alternate interior, same-side interior and vertical angles (4 min). Unlock and change only β to 75°, then back to 60°; keep α fixed (5 min). Identify which equalities or sums change and which vertical-angle fact does not (4 min). Give one justified converse argument, distinguishing a test for parallelism from a property that assumes it (2 min)."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-parallel-conditions:worked:parallel-test"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "題目已知平行，兩角是同旁內角。",
+    "en": "The question gives parallel lines and same-side interior angles."
+   },
+   "questionId": "g7-parallel-conditions:guided:parallel-property"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出兩角所屬直線或公共頂點。",
+    "en": "Locate both angles and identify their shared lines or vertex."
+   },
+   "questionId": "g7-parallel-conditions:independent:corresponding"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出兩角所屬直線或公共頂點。",
+    "en": "Locate both angles and identify their shared lines or vertex."
+   },
+   "questionId": "g7-parallel-conditions:independent:alternate"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出兩角所屬直線或公共頂點。",
+    "en": "Locate both angles and identify their shared lines or vertex."
+   },
+   "questionId": "g7-parallel-conditions:independent:same-side"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-parallel-conditions:independent:reverse-reasoning"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "即使兩線不平行，每個交點的對頂角仍相等。",
+    "en": "Vertical angles remain equal at each intersection even without parallel lines."
+   },
+   "steps": [
+    {
+     "zh": "每對對頂角與同一鄰角互補，毋須使用平行條件。",
+     "en": "Both vertical angles supplement the same adjacent angle. Parallelism is unnecessary."
+    }
+   ],
+   "notes": {
+    "zh": "成立 · 每對對頂角與同一鄰角互補，毋須使用平行條件。\n找出兩角所屬直線或公共頂點。",
+    "en": "True · Both vertical angles supplement the same adjacent angle. Parallelism is unnecessary.\nLocate both angles and identify their shared lines or vertex."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "判斷正確。 每對對頂角與同一鄰角互補，毋須使用平行條件。",
+      "en": "Correct. Both vertical angles supplement the same adjacent angle. Parallelism is unnecessary."
+     },
+     {
+      "zh": "再檢查條件。 每對對頂角與同一鄰角互補，毋須使用平行條件。",
+      "en": "Check the conditions again. Both vertical angles supplement the same adjacent angle. Parallelism is unnecessary."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-parallel-conditions:exit:missing-hypothesis"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出兩角所屬直線或公共頂點。",
+    "en": "Locate both angles and identify their shared lines or vertex."
+   },
+   "questionId": "g7-parallel-conditions:exit:interior-check"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出兩角所屬直線或公共頂點。",
+    "en": "Locate both angles and identify their shared lines or vertex."
+   },
+   "questionId": "g7-parallel-conditions:supplement:alternate-retry"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出兩角所屬直線或公共頂點。",
+    "en": "Locate both angles and identify their shared lines or vertex."
+   },
+   "questionId": "g7-parallel-conditions:supplement:same-side-retry"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-parallel-conditions:supplement:not-a-parallel-test"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-parallel-conditions:supplement:perpendicular-common-line"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-parallel-conditions:extension:circular-proof"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-parallel-conditions:extension:inverse-not-automatic"
+  }
+ ]
+}

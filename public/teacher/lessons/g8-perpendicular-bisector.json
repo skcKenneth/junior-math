@@ -1,0 +1,1258 @@
+{
+ "id": "g8-perpendicular-bisector",
+ "chapter": "g8-13",
+ "kind": "pack",
+ "title": {
+  "zh": "垂直平分線：性質與 SSS 逆命題",
+  "en": "Perpendicular bisectors: properties and the SSS converse"
+ },
+ "path": "teaching/classroom-packs/g8-perpendicular-bisector/",
+ "count": 16,
+ "summary": {
+  "zh": "分清垂直與中點資料，證明到兩端等距，再以 SSS 證明逆命題。",
+  "en": "Separate perpendicularity from midpoint information, prove equal endpoint distances, and use SSS for the converse."
+ },
+ "questions": [
+  {
+   "id": "g8-perpendicular-bisector:worked:sas-model",
+   "number": 1,
+   "lessonId": "g8-perpendicular-bisector",
+   "chapter": "g8-13",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "M 是 AB 的中點，P 不在 AB 上，且 PM⊥AB。證明 PA=PB。",
+    "en": "M is the midpoint of AB. P is off AB and PM⊥AB. Prove PA=PB."
+   },
+   "answer": {
+    "zh": "△PMA≅△PMB（SAS），所以 PA=PB。",
+    "en": "△PMA≅△PMB by SAS, so PA=PB."
+   },
+   "steps": [
+    {
+     "zh": "AM=BM，因為 M 是 AB 的中點。",
+     "en": "AM=BM because M is the midpoint of AB."
+    },
+    {
+     "zh": "∠PMA=∠PMB=90°，因為 PM⊥AB。",
+     "en": "∠PMA=∠PMB=90° because PM⊥AB."
+    },
+    {
+     "zh": "PM=PM 為公共邊，所以 △PMA≅△PMB（SAS）。",
+     "en": "PM=PM is common, so △PMA≅△PMB by SAS."
+    },
+    {
+     "zh": "故 PA=PB，由全等三角形對應邊相等。",
+     "en": "Thus PA=PB, by corresponding sides of congruent triangles."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較 △PMA 和 △PMB。",
+     "en": "Compare △PMA and △PMB."
+    },
+    {
+     "zh": "由中點得兩半線段相等，由垂直得夾角均為直角。",
+     "en": "Use the midpoint for equal half-segments and perpendicularity for the included right angles."
+    },
+    {
+     "zh": "另一邊為公共邊 PM；由 SAS 得 PA=PB。",
+     "en": "The second side is common PM; SAS gives PA=PB."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "分別使用中點及垂直兩個條件。",
+     "en": "Use the midpoint and perpendicular conditions separately."
+    },
+    {
+     "zh": "寫出公共邊並說明全等判定。",
+     "en": "State the common side and justify the congruence criterion."
+    },
+    {
+     "zh": "推出目標，沒有先假設到兩端距離相等。",
+     "en": "Deduce the target without assuming equal endpoint distances first."
+    },
+    {
+     "zh": "其他證法若條件完整、推論有據，亦接受。",
+     "en": "Accept another complete proof if every condition and deduction is justified."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI3MCIgeTE9IjE5NSIgeDI9IjMxMCIgeTI9IjE5NSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSI1NSIgeDI9IjcwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iMzEwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE1IiB4Mj0iMTkwIiB5Mj0iMjcwIiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxMzAiIHkxPSIyMDAiIHgyPSIxMzAiIHkyPSIxOTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjI1MCIgeTE9IjIwMCIgeDI9IjI1MCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNMTc5LDE5NSBMMTc5LDE4NCBMMTkwLDE4NCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNzAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSI1NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTk3IiB5PSI0OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5QPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjcwIiB5MT0iMTk1IiB4Mj0iMzEwIiB5Mj0iMTk1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iNzAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iNTUiIHgyPSIzMTAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTUiIHgyPSIxOTAiIHkyPSIyNzAiIGNsYXNzPSJheGlzIj48L2xpbmU+PGxpbmUgeDE9IjEzMCIgeTE9IjIwMCIgeDI9IjEzMCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iMjAwIiB4Mj0iMjUwIiB5Mj0iMTkwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNzksMTk1IEwxNzksMTg0IEwxOTAsMTg0IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI3MCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjU1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMxNyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjQ4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-perpendicular-bisector:guided:renamed-sas",
+   "number": 2,
+   "lessonId": "g8-perpendicular-bisector",
+   "chapter": "g8-13",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "H 是 CD 的中點，Q 不在 CD 上，QH⊥CD。完成 QC=QD 的證明。\nCH=___，因為 H 是___。\n∠QHC=∠___=___，因為___。\n___ 是公共邊；判定為___。\n因此 QC=QD，理由是___。",
+    "en": "H is the midpoint of CD, Q is off CD and QH⊥CD. Complete a proof that QC=QD.\nCH=___ because H is ___.\n∠QHC=∠___=___ because ___.\n___ is common; the criterion is ___.\nTherefore QC=QD by ___."
+   },
+   "answer": {
+    "zh": "CH=DH、H 點兩個夾角均為90°，且 QH 公共；由 SAS 得 QC=QD。",
+    "en": "CH=DH, both included angles at H are 90°, and QH is common; SAS gives QC=QD."
+   },
+   "steps": [
+    {
+     "zh": "CH=DH，因為 H 是 CD 的中點。",
+     "en": "CH=DH because H is the midpoint of CD."
+    },
+    {
+     "zh": "∠QHC=∠QHD=90°，因為 QH⊥CD。",
+     "en": "∠QHC=∠QHD=90° because QH⊥CD."
+    },
+    {
+     "zh": "QH=QH 為公共邊，所以 △QHC≅△QHD（SAS）。",
+     "en": "QH=QH is common, so △QHC≅△QHD by SAS."
+    },
+    {
+     "zh": "故 QC=QD，由全等三角形對應邊相等。",
+     "en": "Thus QC=QD, by corresponding sides of congruent triangles."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較 △QHC 和 △QHD。",
+     "en": "Compare △QHC and △QHD."
+    },
+    {
+     "zh": "由中點得兩半線段相等，由垂直得夾角均為直角。",
+     "en": "Use the midpoint for equal half-segments and perpendicularity for the included right angles."
+    },
+    {
+     "zh": "另一邊為公共邊 QH；由 SAS 得 QC=QD。",
+     "en": "The second side is common QH; SAS gives QC=QD."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "分別使用中點及垂直兩個條件。",
+     "en": "Use the midpoint and perpendicular conditions separately."
+    },
+    {
+     "zh": "寫出公共邊並說明全等判定。",
+     "en": "State the common side and justify the congruence criterion."
+    },
+    {
+     "zh": "推出目標，沒有先假設到兩端距離相等。",
+     "en": "Deduce the target without assuming equal endpoint distances first."
+    },
+    {
+     "zh": "其他證法若條件完整、推論有據，亦接受。",
+     "en": "Accept another complete proof if every condition and deduction is justified."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2MC4xMzU4NzgzMzk0MDc1NTQiIHkxPSIxNTAuOTQyMjEzODQwMjE1MTciIHgyPSIyODUuNjYyMTA3MzI4MDI1NTciIHkyPSIyMzMuMDI3MDQ4MjM4Mzc1NyI+PC9saW5lPjxsaW5lIHgxPSIyMjAuNzgxODEyODk5MzEwMTgiIHkxPSI2MC40Mjc2NjQxMjkyNjgyNCIgeDI9IjYwLjEzNTg3ODMzOTQwNzU1NCIgeTI9IjE1MC45NDIyMTM4NDAyMTUxNyIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxsaW5lIHgxPSIyMjAuNzgxODEyODk5MzEwMTgiIHkxPSI2MC40Mjc2NjQxMjkyNjgyNCIgeDI9IjI4NS42NjIxMDczMjgwMjU1NyIgeTI9IjIzMy4wMjcwNDgyMzgzNzU3IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjIzNC40NjI2MTg2MzIzMzY5MyIgeTE9IjIyLjgzOTk1OTI5NzgzMTkxIiB4Mj0iMTQ3LjI0NzQ4MjA4NDI5MTQyIiB5Mj0iMjYyLjQ2MTU3NzU5ODIzODUzIiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxMTQuODA3MzM0ODY5OTMzNzEiIHkxPSIxNzYuMTYxODg1NTQzNjg0ODYiIHgyPSIxMTguMjI3NTM2MzAzMTkwNCIgeTI9IjE2Ni43NjQ5NTkzMzU4MjU3NSIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjI3LjU3MDQ0OTM2NDI0MjczIiB5MT0iMjE3LjIwNDMwMjc0Mjc2NTEyIiB4Mj0iMjMwLjk5MDY1MDc5NzQ5OTQzIiB5Mj0iMjA3LjgwNzM3NjUzNDkwNiIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNMTYyLjU2MjM3NDAwNTA3MTU4LDE4OC4yMjI0MDk0NjI3MTMwNyBMMTY2LjMyNDU5NTU4MTY1Mzk0LDE3Ny44ODU3OTA2MzQwNjgxIEwxNzYuNjYxMjE0NDEwMjk4OTIsMTgxLjY0ODAxMjIxMDY1MDQ1IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2MC4xMzU4NzgzMzk0MDc1NTQiIGN5PSIxNTAuOTQyMjEzODQwMjE1MTciIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyODUuNjYyMTA3MzI4MDI1NTciIGN5PSIyMzMuMDI3MDQ4MjM4Mzc1NyIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE3Mi44OTg5OTI4MzM3MTY1NiIgY3k9IjE5MS45ODQ2MzEwMzkyOTU0NCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIyMC43ODE4MTI4OTkzMTAxOCIgY3k9IjYwLjQyNzY2NDEyOTI2ODI0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNjcuMTM1ODc4MzM5NDA3NTUiIHk9IjE0My45NDIyMTM4NDAyMTUxNyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjI5Mi42NjIxMDczMjgwMjU1NyIgeT0iMjI2LjAyNzA0ODIzODM3NTciIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIxNzkuODk4OTkyODMzNzE2NTYiIHk9IjE4NC45ODQ2MzEwMzkyOTU0NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5IPC90ZXh0Pjx0ZXh0IHg9IjIyNy43ODE4MTI4OTkzMTAxOCIgeT0iNTMuNDI3NjY0MTI5MjY4MjQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UTwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjYwLjEzNTg3ODMzOTQwNzU1NCIgeTE9IjE1MC45NDIyMTM4NDAyMTUxNyIgeDI9IjI4NS42NjIxMDczMjgwMjU1NyIgeTI9IjIzMy4wMjcwNDgyMzgzNzU3Ij48L2xpbmU+PGxpbmUgeDE9IjIyMC43ODE4MTI4OTkzMTAxOCIgeTE9IjYwLjQyNzY2NDEyOTI2ODI0IiB4Mj0iNjAuMTM1ODc4MzM5NDA3NTU0IiB5Mj0iMTUwLjk0MjIxMzg0MDIxNTE3IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjIyMC43ODE4MTI4OTkzMTAxOCIgeTE9IjYwLjQyNzY2NDEyOTI2ODI0IiB4Mj0iMjg1LjY2MjEwNzMyODAyNTU3IiB5Mj0iMjMzLjAyNzA0ODIzODM3NTciIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMjM0LjQ2MjYxODYzMjMzNjkzIiB5MT0iMjIuODM5OTU5Mjk3ODMxOTEiIHgyPSIxNDcuMjQ3NDgyMDg0MjkxNDIiIHkyPSIyNjIuNDYxNTc3NTk4MjM4NTMiIGNsYXNzPSJheGlzIj48L2xpbmU+PGxpbmUgeDE9IjExNC44MDczMzQ4Njk5MzM3MSIgeTE9IjE3Ni4xNjE4ODU1NDM2ODQ4NiIgeDI9IjExOC4yMjc1MzYzMDMxOTA0IiB5Mj0iMTY2Ljc2NDk1OTMzNTgyNTc1IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIyMjcuNTcwNDQ5MzY0MjQyNzMiIHkxPSIyMTcuMjA0MzAyNzQyNzY1MTIiIHgyPSIyMzAuOTkwNjUwNzk3NDk5NDMiIHkyPSIyMDcuODA3Mzc2NTM0OTA2IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNjIuNTYyMzc0MDA1MDcxNTgsMTg4LjIyMjQwOTQ2MjcxMzA3IEwxNjYuMzI0NTk1NTgxNjUzOTQsMTc3Ljg4NTc5MDYzNDA2ODEgTDE3Ni42NjEyMTQ0MTAyOTg5MiwxODEuNjQ4MDEyMjEwNjUwNDUiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjYwLjEzNTg3ODMzOTQwNzU1NCIgY3k9IjE1MC45NDIyMTM4NDAyMTUxNyIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI4NS42NjIxMDczMjgwMjU1NyIgY3k9IjIzMy4wMjcwNDgyMzgzNzU3IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTcyLjg5ODk5MjgzMzcxNjU2IiBjeT0iMTkxLjk4NDYzMTAzOTI5NTQ0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjIwLjc4MTgxMjg5OTMxMDE4IiBjeT0iNjAuNDI3NjY0MTI5MjY4MjQiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI2Ny4xMzU4NzgzMzk0MDc1NSIgeT0iMTQzLjk0MjIxMzg0MDIxNTE3IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMjkyLjY2MjEwNzMyODAyNTU3IiB5PSIyMjYuMDI3MDQ4MjM4Mzc1NyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjE3OS44OTg5OTI4MzM3MTY1NiIgeT0iMTg0Ljk4NDYzMTAzOTI5NTQ0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkg8L3RleHQ+PHRleHQgeD0iMjI3Ljc4MTgxMjg5OTMxMDE4IiB5PSI1My40Mjc2NjQxMjkyNjgyNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5RPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-perpendicular-bisector:prior:midpoint-ten",
+   "number": 3,
+   "lessonId": "g8-perpendicular-bisector",
+   "chapter": "g8-13",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "M 是 AB 的中點，AB=10 cm。求 AM。",
+    "en": "M is the midpoint of AB and AB=10 cm. Find AM."
+   },
+   "answer": {
+    "zh": "AM=5 cm。",
+    "en": "AM=5 cm."
+   },
+   "steps": [
+    {
+     "zh": "中點把 AB 分成兩條等長線段。",
+     "en": "The midpoint divides AB into two equal segments."
+    },
+    {
+     "zh": "10÷2=5，所以 AM=5 cm。",
+     "en": "10÷2=5, so AM=5 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "回想中點的定義。",
+     "en": "Recall the definition of midpoint."
+    },
+    {
+     "zh": "整條線段由兩個相等的部分組成。",
+     "en": "The whole length consists of two equal halves."
+    },
+    {
+     "zh": "用 10 除以 2。",
+     "en": "Divide 10 by 2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用正確的中點或垂直平分線性質，並保留 cm。",
+     "en": "Use the correct midpoint or perpendicular-bisector property and retain cm."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI3MCIgeTE9IjE5NSIgeDI9IjMxMCIgeTI9IjE5NSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSI1NSIgeDI9IjcwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iMzEwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE1IiB4Mj0iMTkwIiB5Mj0iMjcwIiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxMzAiIHkxPSIyMDAiIHgyPSIxMzAiIHkyPSIxOTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjI1MCIgeTE9IjIwMCIgeDI9IjI1MCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNMTc5LDE5NSBMMTc5LDE4NCBMMTkwLDE4NCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNzAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSI1NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTk3IiB5PSI0OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5QPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjcwIiB5MT0iMTk1IiB4Mj0iMzEwIiB5Mj0iMTk1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iNzAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iNTUiIHgyPSIzMTAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTUiIHgyPSIxOTAiIHkyPSIyNzAiIGNsYXNzPSJheGlzIj48L2xpbmU+PGxpbmUgeDE9IjEzMCIgeTE9IjIwMCIgeDI9IjEzMCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iMjAwIiB4Mj0iMjUwIiB5Mj0iMTkwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNzksMTk1IEwxNzksMTg0IEwxOTAsMTg0IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI3MCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjU1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMxNyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjQ4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-perpendicular-bisector:prior:perpendicular-angle",
+   "number": 4,
+   "lessonId": "g8-perpendicular-bisector",
+   "chapter": "g8-13",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "A、M、B 共線，P 不在 AB 上，且 PM⊥AB。∠PMA 是多少？\nA. 45°\nB. 180°\nC. 它必須等於 AM 的長。\nD. 90°",
+    "en": "A,M,B are collinear, P is off AB and PM⊥AB. What is ∠PMA?\nA. 45°\nB. 180°\nC. It must equal the length AM.\nD. 90°"
+   },
+   "answer": {
+    "zh": "D. 90°，由垂直的定義。",
+    "en": "D. 90°, by the definition of perpendicular lines."
+   },
+   "steps": [
+    {
+     "zh": "MA 位於直線 AB 上。",
+     "en": "MA is part of the line AB."
+    },
+    {
+     "zh": "PM⊥AB，因此 ∠PMA 是直角。",
+     "en": "PM⊥AB therefore makes ∠PMA a right angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出角的頂點 M。",
+     "en": "Locate the angle’s vertex M."
+    },
+    {
+     "zh": "一條射線在 AB 上，另一條在 PM 上。",
+     "en": "One ray lies on AB and the other lies on PM."
+    },
+    {
+     "zh": "垂直直線形成90°直角。",
+     "en": "Perpendicular lines form right angles of 90°."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "回答角度90°，沒有混用長度。",
+     "en": "Give an angle of 90°, not a length."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI3MCIgeTE9IjE5NSIgeDI9IjMxMCIgeTI9IjE5NSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSI1NSIgeDI9IjcwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iMzEwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE1IiB4Mj0iMTkwIiB5Mj0iMjcwIiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxMzAiIHkxPSIyMDAiIHgyPSIxMzAiIHkyPSIxOTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjI1MCIgeTE9IjIwMCIgeDI9IjI1MCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNMTc5LDE5NSBMMTc5LDE4NCBMMTkwLDE4NCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNzAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSI1NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTk3IiB5PSI0OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5QPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjcwIiB5MT0iMTk1IiB4Mj0iMzEwIiB5Mj0iMTk1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iNzAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iNTUiIHgyPSIzMTAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTUiIHgyPSIxOTAiIHkyPSIyNzAiIGNsYXNzPSJheGlzIj48L2xpbmU+PGxpbmUgeDE9IjEzMCIgeTE9IjIwMCIgeDI9IjEzMCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iMjAwIiB4Mj0iMjUwIiB5Mj0iMTkwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNzksMTk1IEwxNzksMTg0IEwxOTAsMTg0IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI3MCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjU1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMxNyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjQ4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-perpendicular-bisector:independent:midpoint-eighteen",
+   "number": 5,
+   "lessonId": "g8-perpendicular-bisector",
+   "chapter": "g8-13",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "M 是 AB 的中點，AB=18 cm。求 AM。",
+    "en": "M is the midpoint of AB and AB=18 cm. Find AM."
+   },
+   "answer": {
+    "zh": "AM=9 cm。",
+    "en": "AM=9 cm."
+   },
+   "steps": [
+    {
+     "zh": "中點把 AB 分成兩條等長線段。",
+     "en": "The midpoint divides AB into two equal segments."
+    },
+    {
+     "zh": "18÷2=9，所以 AM=9 cm。",
+     "en": "18÷2=9, so AM=9 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "回想中點的定義。",
+     "en": "Recall the definition of midpoint."
+    },
+    {
+     "zh": "整條線段由兩個相等的部分組成。",
+     "en": "The whole length consists of two equal halves."
+    },
+    {
+     "zh": "用 18 除以 2。",
+     "en": "Divide 18 by 2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用正確的中點或垂直平分線性質，並保留 cm。",
+     "en": "Use the correct midpoint or perpendicular-bisector property and retain cm."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI3MCIgeTE9IjE5NSIgeDI9IjMxMCIgeTI9IjE5NSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSI1NSIgeDI9IjcwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iMzEwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE1IiB4Mj0iMTkwIiB5Mj0iMjcwIiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxMzAiIHkxPSIyMDAiIHgyPSIxMzAiIHkyPSIxOTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjI1MCIgeTE9IjIwMCIgeDI9IjI1MCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNMTc5LDE5NSBMMTc5LDE4NCBMMTkwLDE4NCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNzAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSI1NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTk3IiB5PSI0OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5QPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjcwIiB5MT0iMTk1IiB4Mj0iMzEwIiB5Mj0iMTk1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iNzAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iNTUiIHgyPSIzMTAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTUiIHgyPSIxOTAiIHkyPSIyNzAiIGNsYXNzPSJheGlzIj48L2xpbmU+PGxpbmUgeDE9IjEzMCIgeTE9IjIwMCIgeDI9IjEzMCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iMjAwIiB4Mj0iMjUwIiB5Mj0iMTkwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNzksMTk1IEwxNzksMTg0IEwxOTAsMTg0IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI3MCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjU1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMxNyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjQ4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-perpendicular-bisector:independent:endpoint-eight",
+   "number": 6,
+   "lessonId": "g8-perpendicular-bisector",
+   "chapter": "g8-13",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "P 在 AB 的垂直平分線上。若 PA=8 cm，求 PB 並寫出所用性質。",
+    "en": "P lies on the perpendicular bisector of AB. If PA=8 cm, find PB and state the property."
+   },
+   "answer": {
+    "zh": "PB=8 cm；垂直平分線上的點到兩端距離相等。",
+    "en": "PB=8 cm: a point on the perpendicular bisector is equidistant from the endpoints."
+   },
+   "steps": [
+    {
+     "zh": "該點在垂直平分線上，所以 PA=PB。",
+     "en": "The point is on the perpendicular bisector, so PA=PB."
+    },
+    {
+     "zh": "代入 PA=8 cm，得 PB=8 cm。",
+     "en": "Substitute PA=8 cm to obtain PB=8 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出 P 所在線是誰的垂直平分線。",
+     "en": "Identify the segment whose perpendicular bisector contains P."
+    },
+    {
+     "zh": "比較到兩個端點的距離，並非到直線的距離。",
+     "en": "Compare distances to the two endpoints, not to the line itself."
+    },
+    {
+     "zh": "使用 PB=PA=8。",
+     "en": "Use PB=PA=8."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用正確的中點或垂直平分線性質，並保留 cm。",
+     "en": "Use the correct midpoint or perpendicular-bisector property and retain cm."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI3MCIgeTE9IjE5NSIgeDI9IjMxMCIgeTI9IjE5NSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSI1NSIgeDI9IjcwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iMzEwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE1IiB4Mj0iMTkwIiB5Mj0iMjcwIiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxMzAiIHkxPSIyMDAiIHgyPSIxMzAiIHkyPSIxOTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjI1MCIgeTE9IjIwMCIgeDI9IjI1MCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNMTc5LDE5NSBMMTc5LDE4NCBMMTkwLDE4NCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNzAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSI1NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTk3IiB5PSI0OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5QPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjcwIiB5MT0iMTk1IiB4Mj0iMzEwIiB5Mj0iMTk1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iNzAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iNTUiIHgyPSIzMTAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTUiIHgyPSIxOTAiIHkyPSIyNzAiIGNsYXNzPSJheGlzIj48L2xpbmU+PGxpbmUgeDE9IjEzMCIgeTE9IjIwMCIgeDI9IjEzMCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iMjAwIiB4Mj0iMjUwIiB5Mj0iMTkwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNzksMTk1IEwxNzksMTg0IEwxOTAsMTg0IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI3MCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjU1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMxNyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjQ4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-perpendicular-bisector:independent:endpoint-equation",
+   "number": 7,
+   "lessonId": "g8-perpendicular-bisector",
+   "chapter": "g8-13",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "P 在 AB 的垂直平分線上。PA=3x+1 cm、PB=2x+5 cm。求 x 並核對兩個距離。\n$3x+1=2x+5$",
+    "en": "P lies on the perpendicular bisector of AB. PA=3x+1 cm and PB=2x+5 cm. Find x and check both distances.\n$3x+1=2x+5$"
+   },
+   "answer": {
+    "zh": "x=4；PA=PB=13 cm。",
+    "en": "x=4; PA=PB=13 cm."
+   },
+   "steps": [
+    {
+     "zh": "由垂直平分線性質得 PA=PB，即 3x+1=2x+5。",
+     "en": "The perpendicular-bisector property gives PA=PB, so 3x+1=2x+5."
+    },
+    {
+     "zh": "兩邊減 2x，再減 1，得 x=4。",
+     "en": "Subtract 2x and then subtract 1: x=4."
+    },
+    {
+     "zh": "核對：3×4+1=13、2×4+5=13，兩者均為正。",
+     "en": "Check: 3×4+1=13 and 2×4+5=13; both are positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "這個性質使哪兩個端點距離相等？",
+     "en": "Which endpoint distances does this property equate?"
+    },
+    {
+     "zh": "先列 PA=PB，再解方程。",
+     "en": "Set PA=PB before solving."
+    },
+    {
+     "zh": "解 3x+1=2x+5，再代回兩個式子。",
+     "en": "Solve 3x+1=2x+5 and substitute into both expressions."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明端點等距，解得 x=4，並核對13 cm。",
+     "en": "Justify equal endpoint distances, solve x=4, and verify 13 cm."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI3MCIgeTE9IjE5NSIgeDI9IjMxMCIgeTI9IjE5NSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSI1NSIgeDI9IjcwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iMzEwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE1IiB4Mj0iMTkwIiB5Mj0iMjcwIiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxMzAiIHkxPSIyMDAiIHgyPSIxMzAiIHkyPSIxOTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjI1MCIgeTE9IjIwMCIgeDI9IjI1MCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNMTc5LDE5NSBMMTc5LDE4NCBMMTkwLDE4NCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNzAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSI1NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTk3IiB5PSI0OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5QPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjcwIiB5MT0iMTk1IiB4Mj0iMzEwIiB5Mj0iMTk1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iNzAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iNTUiIHgyPSIzMTAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTUiIHgyPSIxOTAiIHkyPSIyNzAiIGNsYXNzPSJheGlzIj48L2xpbmU+PGxpbmUgeDE9IjEzMCIgeTE9IjIwMCIgeDI9IjEzMCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iMjAwIiB4Mj0iMjUwIiB5Mj0iMTkwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNzksMTk1IEwxNzksMTg0IEwxOTAsMTg0IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI3MCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjU1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMxNyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjQ4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-perpendicular-bisector:independent:sss-converse",
+   "number": 8,
+   "lessonId": "g8-perpendicular-bisector",
+   "chapter": "g8-13",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "P 不在 AB 上，且 PA=PB。M 是 AB 的中點。證明 PM⊥AB，並推出 P 在 AB 的垂直平分線上。",
+    "en": "P is off AB and PA=PB. M is the midpoint of AB. Prove PM⊥AB, and conclude that P lies on the perpendicular bisector of AB."
+   },
+   "answer": {
+    "zh": "△PMA≅△PMB（SSS）；M 點兩個相鄰等角合共180°，因此各為90°。",
+    "en": "△PMA≅△PMB by SSS; the equal adjacent angles at M total 180°, so each is 90°."
+   },
+   "steps": [
+    {
+     "zh": "PA=PB 是已知，AM=BM 因 M 是中點，且 PM 公共。",
+     "en": "PA=PB is given, AM=BM because M is the midpoint, and PM is common."
+    },
+    {
+     "zh": "所以 △PMA≅△PMB（SSS）。",
+     "en": "Therefore △PMA≅△PMB by SSS."
+    },
+    {
+     "zh": "對應角相等，得 ∠PMA=∠PMB。",
+     "en": "Corresponding angles give ∠PMA=∠PMB."
+    },
+    {
+     "zh": "A、M、B 共線，兩鄰角和為180°，故各為90°。",
+     "en": "A,M,B are collinear, so these adjacent angles total 180°; each is 90°."
+    },
+    {
+     "zh": "因此 PM 經 AB 中點並與它垂直，P 在垂直平分線上。",
+     "en": "Thus PM⊥AB through its midpoint, placing P on the perpendicular bisector."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較 PMA、PMB，找三組等邊。",
+     "en": "Compare triangles PMA and PMB using three side pairs."
+    },
+    {
+     "zh": "SSS 得 M 點等角，但只有相等還不等於90°。",
+     "en": "SSS gives equal angles at M, but equality alone does not yet mean 90°."
+    },
+    {
+     "zh": "再用 A–M–B 共線：兩個等角合共180°。",
+     "en": "Use the straight line A–M–B: the two equal angles sum to 180°."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "列出完整三組 SSS 等邊。",
+     "en": "Supply all three SSS side pairs."
+    },
+    {
+     "zh": "同時使用兩角相等及平角和。",
+     "en": "Use both equal angles and their straight-angle sum."
+    },
+    {
+     "zh": "推出經中點的垂直關係。",
+     "en": "Conclude perpendicularity through the midpoint."
+    },
+    {
+     "zh": "其他證法若條件完整、推論有據，亦接受。",
+     "en": "Accept another complete proof if every condition and deduction is justified."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI3MCIgeTE9IjE5NSIgeDI9IjMxMCIgeTI9IjE5NSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSI1NSIgeDI9IjcwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iMzEwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE1IiB4Mj0iMTkwIiB5Mj0iMjcwIiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxMzAiIHkxPSIyMDAiIHgyPSIxMzAiIHkyPSIxOTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjI1MCIgeTE9IjIwMCIgeDI9IjI1MCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMTI3LjgzMDY5NTQyMTgxMzQzIiB5MT0iMTE5Ljg0NzkwMTYyNjgwNjkyIiB4Mj0iMTM1LjQyMzI2MTQ0NTQ2NjQiIHkyPSIxMjYuMzU1ODE1MzYxMzY2NiIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMTI0LjU3NjczODU1NDUzMzU5IiB5MT0iMTIzLjY0NDE4NDYzODYzMzQiIHgyPSIxMzIuMTY5MzA0NTc4MTg2NTciIHkyPSIxMzAuMTUyMDk4MzczMTkzMSIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjQ0LjU3NjczODU1NDUzMzYiIHkxPSIxMjYuMzU1ODE1MzYxMzY2NiIgeDI9IjI1Mi4xNjkzMDQ1NzgxODY1NyIgeTI9IjExOS44NDc5MDE2MjY4MDY5MiIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjQ3LjgzMDY5NTQyMTgxMzQzIiB5MT0iMTMwLjE1MjA5ODM3MzE5MzEiIHgyPSIyNTUuNDIzMjYxNDQ1NDY2NCIgeTI9IjEyMy42NDQxODQ2Mzg2MzM0IiBjbGFzcz0ibWFyayI+PC9saW5lPjxjaXJjbGUgY3g9IjcwIiBjeT0iMTk1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEwIiBjeT0iMTk1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTk1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iNTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3NyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMzE3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5NPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iNDgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjcwIiB5MT0iMTk1IiB4Mj0iMzEwIiB5Mj0iMTk1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iNzAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iNTUiIHgyPSIzMTAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTUiIHgyPSIxOTAiIHkyPSIyNzAiIGNsYXNzPSJheGlzIj48L2xpbmU+PGxpbmUgeDE9IjEzMCIgeTE9IjIwMCIgeDI9IjEzMCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iMjAwIiB4Mj0iMjUwIiB5Mj0iMTkwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxMjcuODMwNjk1NDIxODEzNDMiIHkxPSIxMTkuODQ3OTAxNjI2ODA2OTIiIHgyPSIxMzUuNDIzMjYxNDQ1NDY2NCIgeTI9IjEyNi4zNTU4MTUzNjEzNjY2IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxMjQuNTc2NzM4NTU0NTMzNTkiIHkxPSIxMjMuNjQ0MTg0NjM4NjMzNCIgeDI9IjEzMi4xNjkzMDQ1NzgxODY1NyIgeTI9IjEzMC4xNTIwOTgzNzMxOTMxIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIyNDQuNTc2NzM4NTU0NTMzNiIgeTE9IjEyNi4zNTU4MTUzNjEzNjY2IiB4Mj0iMjUyLjE2OTMwNDU3ODE4NjU3IiB5Mj0iMTE5Ljg0NzkwMTYyNjgwNjkyIiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIyNDcuODMwNjk1NDIxODEzNDMiIHkxPSIxMzAuMTUyMDk4MzczMTkzMSIgeDI9IjI1NS40MjMyNjE0NDU0NjY0IiB5Mj0iMTIzLjY0NDE4NDYzODYzMzQiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGNpcmNsZSBjeD0iNzAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSI1NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTk3IiB5PSI0OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5QPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-perpendicular-bisector:exit:midpoint-only",
+   "number": 9,
+   "lessonId": "g8-perpendicular-bisector",
+   "chapter": "g8-13",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "一直線經 AB 的中點，但未給出它垂直 AB。線上每一點是否必定到 A、B 等距？\nA. 不一定，還需要垂直條件。\nB. 一定，只有中點資料已足夠。\nC. 一定，經同一點的直線都重合。\nD. 沒有直線能垂直 AB。",
+    "en": "A line passes through the midpoint of AB, but it is not stated to be perpendicular to AB. Must every point on it be equidistant from A and B?\nA. No; the perpendicular condition is also needed.\nB. Yes; midpoint information alone is enough.\nC. Yes; all lines through one point coincide.\nD. No line can be perpendicular to AB."
+   },
+   "answer": {
+    "zh": "A. 不一定；垂直平分線同時需要中點及垂直。",
+    "en": "A. No. A perpendicular bisector requires both midpoint and perpendicularity."
+   },
+   "steps": [
+    {
+     "zh": "經中點只給出「平分」部分。",
+     "en": "Passing through the midpoint supplies the “bisector” part only."
+    },
+    {
+     "zh": "欠缺垂直，便不能對線上每點套用等距性質。",
+     "en": "Without perpendicularity, the equal-distance theorem does not apply to every point on the line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把「垂直平分線」分成兩項要求。",
+     "en": "Split the term “perpendicular bisector” into two requirements."
+    },
+    {
+     "zh": "其中一項是經過中點。",
+     "en": "One requirement is passing through the midpoint."
+    },
+    {
+     "zh": "另一項是與 AB 垂直。",
+     "en": "The other is being perpendicular to AB."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "指出欠缺垂直要求。",
+     "en": "Identify the missing perpendicular requirement."
+    }
+   ]
+  },
+  {
+   "id": "g8-perpendicular-bisector:exit:perpendicular-only",
+   "number": 10,
+   "lessonId": "g8-perpendicular-bisector",
+   "chapter": "g8-13",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "一直線垂直 AB，但交點不是 AB 中點。它能否是 AB 的垂直平分線？\nA. 不能，因為垂直直線不相交。\nB. 不能，因為不符合中點要求。\nC. 可以，只有垂直已足夠。\nD. 可以，一條線段有很多不同中點。",
+    "en": "A line is perpendicular to AB but crosses it away from its midpoint. Can it be the perpendicular bisector of AB?\nA. No; perpendicular lines cannot intersect.\nB. No; it fails the midpoint requirement.\nC. Yes; perpendicularity alone is enough.\nD. Yes; a segment has many different midpoints."
+   },
+   "answer": {
+    "zh": "B. 不能；它還必須經過唯一的中點。",
+    "en": "B. No. It must also pass through the unique midpoint."
+   },
+   "steps": [
+    {
+     "zh": "垂直只符合定義的一項要求。",
+     "en": "Perpendicularity supplies one definition requirement."
+    },
+    {
+     "zh": "交點亦須把 AB 分成兩個相等部分。",
+     "en": "The intersection must divide AB into two equal halves as well."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查兩線相交的位置。",
+     "en": "Check the point where the lines meet."
+    },
+    {
+     "zh": "垂直平分線須把 AB 等分。",
+     "en": "A perpendicular bisector must divide AB equally."
+    },
+    {
+     "zh": "交點離開中點，便不符合這個條件。",
+     "en": "A crossing away from the midpoint fails that condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明中點條件不可省略。",
+     "en": "Explain why the midpoint condition is indispensable."
+    }
+   ]
+  },
+  {
+   "id": "g8-perpendicular-bisector:supplement:midpoint-decimal",
+   "number": 11,
+   "lessonId": "g8-perpendicular-bisector",
+   "chapter": "g8-13",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "M 是 AB 的中點，AB=7.6 cm。求 AM。",
+    "en": "M is the midpoint of AB and AB=7.6 cm. Find AM."
+   },
+   "answer": {
+    "zh": "AM=3.8 cm。",
+    "en": "AM=3.8 cm."
+   },
+   "steps": [
+    {
+     "zh": "中點把 AB 分成兩條等長線段。",
+     "en": "The midpoint divides AB into two equal segments."
+    },
+    {
+     "zh": "7.6÷2=3.8，所以 AM=3.8 cm。",
+     "en": "7.6÷2=3.8, so AM=3.8 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "回想中點的定義。",
+     "en": "Recall the definition of midpoint."
+    },
+    {
+     "zh": "整條線段由兩個相等的部分組成。",
+     "en": "The whole length consists of two equal halves."
+    },
+    {
+     "zh": "用 7.6 除以 2。",
+     "en": "Divide 7.6 by 2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用正確的中點或垂直平分線性質，並保留 cm。",
+     "en": "Use the correct midpoint or perpendicular-bisector property and retain cm."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI3MCIgeTE9IjE5NSIgeDI9IjMxMCIgeTI9IjE5NSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSI1NSIgeDI9IjcwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iMzEwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE1IiB4Mj0iMTkwIiB5Mj0iMjcwIiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxMzAiIHkxPSIyMDAiIHgyPSIxMzAiIHkyPSIxOTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjI1MCIgeTE9IjIwMCIgeDI9IjI1MCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNMTc5LDE5NSBMMTc5LDE4NCBMMTkwLDE4NCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNzAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSI1NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTk3IiB5PSI0OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5QPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjcwIiB5MT0iMTk1IiB4Mj0iMzEwIiB5Mj0iMTk1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iNzAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iNTUiIHgyPSIzMTAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTUiIHgyPSIxOTAiIHkyPSIyNzAiIGNsYXNzPSJheGlzIj48L2xpbmU+PGxpbmUgeDE9IjEzMCIgeTE9IjIwMCIgeDI9IjEzMCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iMjAwIiB4Mj0iMjUwIiB5Mj0iMTkwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNzksMTk1IEwxNzksMTg0IEwxOTAsMTg0IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI3MCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjU1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMxNyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjQ4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-perpendicular-bisector:supplement:endpoint-decimal",
+   "number": 12,
+   "lessonId": "g8-perpendicular-bisector",
+   "chapter": "g8-13",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "P 在 AB 的垂直平分線上。若 PA=11.5 cm，求 PB 並寫出所用性質。",
+    "en": "P lies on the perpendicular bisector of AB. If PA=11.5 cm, find PB and state the property."
+   },
+   "answer": {
+    "zh": "PB=11.5 cm；垂直平分線上的點到兩端距離相等。",
+    "en": "PB=11.5 cm: a point on the perpendicular bisector is equidistant from the endpoints."
+   },
+   "steps": [
+    {
+     "zh": "該點在垂直平分線上，所以 PA=PB。",
+     "en": "The point is on the perpendicular bisector, so PA=PB."
+    },
+    {
+     "zh": "代入 PA=11.5 cm，得 PB=11.5 cm。",
+     "en": "Substitute PA=11.5 cm to obtain PB=11.5 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出 P 所在線是誰的垂直平分線。",
+     "en": "Identify the segment whose perpendicular bisector contains P."
+    },
+    {
+     "zh": "比較到兩個端點的距離，並非到直線的距離。",
+     "en": "Compare distances to the two endpoints, not to the line itself."
+    },
+    {
+     "zh": "使用 PB=PA=11.5。",
+     "en": "Use PB=PA=11.5."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用正確的中點或垂直平分線性質，並保留 cm。",
+     "en": "Use the correct midpoint or perpendicular-bisector property and retain cm."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI3MCIgeTE9IjE5NSIgeDI9IjMxMCIgeTI9IjE5NSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSI1NSIgeDI9IjcwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iMzEwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE1IiB4Mj0iMTkwIiB5Mj0iMjcwIiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxMzAiIHkxPSIyMDAiIHgyPSIxMzAiIHkyPSIxOTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjI1MCIgeTE9IjIwMCIgeDI9IjI1MCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNMTc5LDE5NSBMMTc5LDE4NCBMMTkwLDE4NCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNzAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSI1NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTk3IiB5PSI0OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5QPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjcwIiB5MT0iMTk1IiB4Mj0iMzEwIiB5Mj0iMTk1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iNzAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iNTUiIHgyPSIzMTAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTUiIHgyPSIxOTAiIHkyPSIyNzAiIGNsYXNzPSJheGlzIj48L2xpbmU+PGxpbmUgeDE9IjEzMCIgeTE9IjIwMCIgeDI9IjEzMCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iMjAwIiB4Mj0iMjUwIiB5Mj0iMTkwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNzksMTk1IEwxNzksMTg0IEwxOTAsMTg0IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI3MCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjU1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMxNyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjQ4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-perpendicular-bisector:supplement:no-angle-interior",
+   "number": 13,
+   "lessonId": "g8-perpendicular-bisector",
+   "chapter": "g8-13",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "若 A≠B 且 PA=PB，使用垂直平分線逆命題前，是否要 P 位於某個指定角內？與角平分線逆命題比較。",
+    "en": "If A≠B and PA=PB, must P be inside some specified angle before the perpendicular-bisector converse can be used? Contrast this with the angle-bisector converse."
+   },
+   "answer": {
+    "zh": "線段的垂直平分線逆命題不需要指定角內條件；所述內角平分線逆命題則要求 P 在該角內。",
+    "en": "No specified-angle interior restriction is needed for a segment’s perpendicular bisector. The stated internal angle-bisector converse does require P inside that angle."
+   },
+   "steps": [
+    {
+     "zh": "PA、PB 是到線段兩個端點的距離。",
+     "en": "PA and PB are distances to two endpoints of a segment."
+    },
+    {
+     "zh": "兩者相等使 P 位於完整垂直平分線上，可在 AB 任一側。",
+     "en": "Their equality locates P on the full perpendicular-bisector line on either side of AB."
+    },
+    {
+     "zh": "到角邊的距離涉及另一個定理及其角內限制。",
+     "en": "Distances to angle sides involve a different theorem and its stated interior restriction."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "問比較對象是兩個點，還是角的兩邊。",
+     "en": "Ask whether the objects are two points or two angle sides."
+    },
+    {
+     "zh": "垂直平分線是一條完整直線。",
+     "en": "The perpendicular bisector is a full line."
+    },
+    {
+     "zh": "不要把角內假設搬到另一個線段定理。",
+     "en": "Do not transfer the angle-interior hypothesis to an unrelated segment theorem."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "分清兩個幾何情境及適用範圍。",
+     "en": "Distinguish the two geometric situations and their domains."
+    }
+   ]
+  },
+  {
+   "id": "g8-perpendicular-bisector:supplement:circular-hl",
+   "number": 14,
+   "lessonId": "g8-perpendicular-bisector",
+   "chapter": "g8-13",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "已知 M 是中點且 PM⊥AB，要證 PA=PB。同學寫「PA=PB，所以由 HL 得全等」。指出循環的一步及有效判定。",
+    "en": "To prove PA=PB from M being the midpoint and PM⊥AB, a pupil writes “PA=PB, therefore HL gives congruence.” Identify the circular step and give a valid criterion."
+   },
+   "answer": {
+    "zh": "PA=PB 原是待證，並非已知。應用 AM=BM、公共邊 PM 及夾直角作 SAS。",
+    "en": "PA=PB was the target, not a given. Use AM=BM, common PM and the included right angles for SAS."
+   },
+   "steps": [
+    {
+     "zh": "同學先假設了待證的斜邊相等。",
+     "en": "The pupil has assumed the desired equality of the hypotenuses."
+    },
+    {
+     "zh": "已知實際給出兩半線段相等及兩個夾直角。",
+     "en": "The given facts instead supply equal half-segments and two included right angles."
+    },
+    {
+     "zh": "配合公共 PM 作 SAS，之後才推出 PA=PB。",
+     "en": "Add common PM and apply SAS, then deduce PA=PB."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "圈出題目的待證結論。",
+     "en": "Circle the required conclusion in the question."
+    },
+    {
+     "zh": "檢查是否已把它當作前提。",
+     "en": "Check whether that fact has already been used as a premise."
+    },
+    {
+     "zh": "改用兩邊及其夾直角。",
+     "en": "Use two sides and their included right angle instead."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "指出先假設結論，並換成有據的 SAS 條件。",
+     "en": "Identify the assumed conclusion and replace it with justified SAS data."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI3MCIgeTE9IjE5NSIgeDI9IjMxMCIgeTI9IjE5NSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSI1NSIgeDI9IjcwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iMzEwIiB5Mj0iMTk1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE1IiB4Mj0iMTkwIiB5Mj0iMjcwIiBjbGFzcz0iYXhpcyI+PC9saW5lPjxsaW5lIHgxPSIxMzAiIHkxPSIyMDAiIHgyPSIxMzAiIHkyPSIxOTAiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjI1MCIgeTE9IjIwMCIgeDI9IjI1MCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48cGF0aCBkPSJNMTc5LDE5NSBMMTc5LDE4NCBMMTkwLDE4NCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNzAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxOTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSI1NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMTciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTk3IiB5PSI0OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5QPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjcwIiB5MT0iMTk1IiB4Mj0iMzEwIiB5Mj0iMTk1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjU1IiB4Mj0iNzAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iNTUiIHgyPSIzMTAiIHkyPSIxOTUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTUiIHgyPSIxOTAiIHkyPSIyNzAiIGNsYXNzPSJheGlzIj48L2xpbmU+PGxpbmUgeDE9IjEzMCIgeTE9IjIwMCIgeDI9IjEzMCIgeTI9IjE5MCIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iMjAwIiB4Mj0iMjUwIiB5Mj0iMTkwIiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNzksMTk1IEwxNzksMTg0IEwxOTAsMTg0IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI3MCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE5NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjU1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzciIHk9IjE4OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMxNyIgeT0iMTg4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjQ4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-perpendicular-bisector:extension:third-perpendicular-bisector",
+   "number": 15,
+   "lessonId": "g8-perpendicular-bisector",
+   "chapter": "g8-13",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "A、B、C 不共線。P 在 AB 及 BC 的垂直平分線上。證明 P 亦在 AC 的垂直平分線上。",
+    "en": "A,B,C are noncollinear. P lies on the perpendicular bisectors of AB and BC. Prove that P also lies on the perpendicular bisector of AC."
+   },
+   "answer": {
+    "zh": "PA=PB、PB=PC，故 PA=PC；由逆命題得 P 在 AC 的垂直平分線上。",
+    "en": "PA=PB and PB=PC, so PA=PC; the converse places P on AC’s perpendicular bisector."
+   },
+   "steps": [
+    {
+     "zh": "AB 的垂直平分線性質給出 PA=PB。",
+     "en": "The property for AB gives PA=PB."
+    },
+    {
+     "zh": "BC 的垂直平分線性質給出 PB=PC。",
+     "en": "The property for BC gives PB=PC."
+    },
+    {
+     "zh": "因此 PA=PC，且三點不共線保證 A≠C。",
+     "en": "Thus PA=PC, and A≠C because the vertices are noncollinear."
+    },
+    {
+     "zh": "對 AC 使用端點等距的逆命題。",
+     "en": "Use the endpoint-distance converse for AC."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "從兩條已知垂直平分線各寫一條等式。",
+     "en": "Write one equality from each known perpendicular bisector."
+    },
+    {
+     "zh": "用 PB 把 PA 與 PC 連起來。",
+     "en": "Use PB to link PA with PC."
+    },
+    {
+     "zh": "到 A、C 等距便可找出 AC 的垂直平分線。",
+     "en": "Equal distances to A and C identify AC’s perpendicular bisector."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用兩次正向性質，再用正確逆命題。",
+     "en": "Use two forward properties followed by the correct converse."
+    },
+    {
+     "zh": "其他證法若條件完整、推論有據，亦接受。",
+     "en": "Accept another complete proof if every condition and deduction is justified."
+    }
+   ]
+  },
+  {
+   "id": "g8-perpendicular-bisector:extension:midpoint-special-case",
+   "number": 16,
+   "lessonId": "g8-perpendicular-bisector",
+   "chapter": "g8-13",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "M 是 AB 的中點。若 P=M，平常的 SAS 三角形會退化。PA=PB 是否仍成立？不用全等三角形說明。",
+    "en": "M is the midpoint of AB. If P=M, the usual SAS triangles collapse. Is the equality PA=PB still true? Justify it without congruent triangles."
+   },
+   "answer": {
+    "zh": "仍成立；PA=MA、PB=MB，而由中點定義 MA=MB。",
+    "en": "Yes: PA=MA and PB=MB, and MA=MB by the definition of midpoint."
+   },
+   "steps": [
+    {
+     "zh": "在兩個長度中以 M 代替 P。",
+     "en": "Replace P by M in the two lengths."
+    },
+    {
+     "zh": "中點定義已給出 MA=MB。",
+     "en": "The midpoint definition already gives MA=MB."
+    },
+    {
+     "zh": "此特殊情況不需使用全等判定。",
+     "en": "No congruence criterion is needed for this special case."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "直接使用中點定義。",
+     "en": "Use the definition of midpoint directly."
+    },
+    {
+     "zh": "P=M 時，PA 就是 MA。",
+     "en": "With P=M, PA is just MA."
+    },
+    {
+     "zh": "同樣 PB=MB=MA。",
+     "en": "Similarly PB=MB=MA."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "直接處理退化情況，沒有對退化三角形套 SAS。",
+     "en": "Handle the degenerate case directly rather than invoking SAS on collapsed triangles."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "垂直平分線：性質與 SSS 逆命題",
+    "en": "Perpendicular bisectors: properties and the SSS converse"
+   },
+   "body": {
+    "zh": "分清垂直與中點資料，證明到兩端等距，再以 SSS 證明逆命題。",
+    "en": "Separate perpendicularity from midpoint information, prove equal endpoint distances, and use SSS for the converse."
+   },
+   "steps": [
+    {
+     "zh": "先備：中點、垂直直線、SAS、SSS 及平角內的鄰角。三角形證明中 P 不在 AB 上；P 為中點的情況另外討論。",
+     "en": "Midpoints, perpendicular lines, SAS and SSS, and adjacent angles on a straight line. In triangle proofs, P is off AB; the midpoint case is discussed separately."
+    }
+   ],
+   "notes": {
+    "zh": "八上軸對稱\n正向以 SAS 證明，不可先假設待證的斜邊相等再用 HL。SSS 逆向在推出相鄰等角均為90°前，不先標直角。其他有據的證法亦接受。",
+    "en": "Year 8, upper volume · reflection symmetry\nFor the forward proof use SAS, not HL with the target hypotenuses assumed equal. In the SSS converse, omit the right-angle mark until equal adjacent angles imply 90°. Accept another justified proof."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "回想中點的定義。",
+    "en": "Recall the definition of midpoint."
+   },
+   "questionId": "g8-perpendicular-bisector:prior:midpoint-ten"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出角的頂點 M。",
+    "en": "Locate the angle’s vertex M."
+   },
+   "questionId": "g8-perpendicular-bisector:prior:perpendicular-angle"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "一條直線垂直 AB 但不經中點，另一條經中點但不垂直。哪條能交換 A、B 的鏡像？",
+    "en": "One line is perpendicular to AB but misses its midpoint. Another passes through it obliquely. Which reflects A to B?"
+   },
+   "steps": [
+    {
+     "zh": "兩條都不能。反射軸必須同時垂直並平分 AB。",
+     "en": "Neither works. The mirror must both bisect AB and meet it at right angles."
+    }
+   ],
+   "notes": {
+    "zh": "比較兩條候選線：一條垂直但不經中點，另一條經中點但斜放。它們分別欠缺哪個定義條件？",
+    "en": "Compare two candidate lines: one perpendicular but missing the midpoint, and one through the midpoint but slanted. Which definition requirement does each fail?"
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較 △PMA 和 △PMB。",
+    "en": "Compare △PMA and △PMB."
+   },
+   "questionId": "g8-perpendicular-bisector:worked:sas-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較 △QHC 和 △QHD。",
+    "en": "Compare △QHC and △QHD."
+   },
+   "questionId": "g8-perpendicular-bisector:guided:renamed-sas"
+  },
+  {
+   "title": {
+    "zh": "移動 P，甚麼不變？",
+    "en": "Move P. What stays fixed?"
+   },
+   "body": {
+    "zh": "P 在 AB 的垂直平分線上。改動 A 或 B，再比較 PA 和 PB。",
+    "en": "Drag A or B. Keep P on the perpendicular bisector. Compare PA and PB."
+   },
+   "steps": [
+    {
+     "zh": "若 P 不等於中點 M，則 AM = BM，PM 共用，夾角同為直角。",
+     "en": "For P distinct from the midpoint M, AM = BM. PM is shared and both included angles are right angles."
+    },
+    {
+     "zh": "由 SAS 得 PA = PB。若 P = M，直接用中點定義。",
+     "en": "SAS gives PA = PB. At P = M use the midpoint definition directly."
+    }
+   ],
+   "notes": {
+    "zh": "A、B 重合時不能唯一定出垂直平分線。反向推論用 SSS，須分開處理共線情況。",
+    "en": "A and B must be distinct. For the converse, use SSS and treat the collinear case separately."
+   },
+   "interactive": {
+    "type": "geometry"
+   }
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "回想中點的定義。",
+    "en": "Recall the definition of midpoint."
+   },
+   "questionId": "g8-perpendicular-bisector:independent:midpoint-eighteen"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出 P 所在線是誰的垂直平分線。",
+    "en": "Identify the segment whose perpendicular bisector contains P."
+   },
+   "questionId": "g8-perpendicular-bisector:independent:endpoint-eight"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "這個性質使哪兩個端點距離相等？",
+    "en": "Which endpoint distances does this property equate?"
+   },
+   "questionId": "g8-perpendicular-bisector:independent:endpoint-equation"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較 PMA、PMB，找三組等邊。",
+    "en": "Compare triangles PMA and PMB using three side pairs."
+   },
+   "questionId": "g8-perpendicular-bisector:independent:sss-converse"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "P 是 AB 的中點時，PA = PB 仍然成立。",
+    "en": "PA = PB still holds when P is the midpoint of AB."
+   },
+   "steps": [
+    {
+     "zh": "直接使用中點定義。這時不能把重合的點當作非退化三角形。",
+     "en": "Use the midpoint definition directly. Coincident vertices cannot form a nondegenerate triangle."
+    }
+   ],
+   "notes": {
+    "zh": "成立 · 直接使用中點定義。這時不能把重合的點當作非退化三角形。\n回想中點的定義。",
+    "en": "True · Use the midpoint definition directly. Coincident vertices cannot form a nondegenerate triangle.\nRecall the definition of midpoint."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "判斷正確。 直接使用中點定義。這時不能把重合的點當作非退化三角形。",
+      "en": "Correct. Use the midpoint definition directly. Coincident vertices cannot form a nondegenerate triangle."
+     },
+     {
+      "zh": "再檢查條件。 直接使用中點定義。這時不能把重合的點當作非退化三角形。",
+      "en": "Check the conditions again. Use the midpoint definition directly. Coincident vertices cannot form a nondegenerate triangle."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把「垂直平分線」分成兩項要求。",
+    "en": "Split the term “perpendicular bisector” into two requirements."
+   },
+   "questionId": "g8-perpendicular-bisector:exit:midpoint-only"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查兩線相交的位置。",
+    "en": "Check the point where the lines meet."
+   },
+   "questionId": "g8-perpendicular-bisector:exit:perpendicular-only"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "回想中點的定義。",
+    "en": "Recall the definition of midpoint."
+   },
+   "questionId": "g8-perpendicular-bisector:supplement:midpoint-decimal"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出 P 所在線是誰的垂直平分線。",
+    "en": "Identify the segment whose perpendicular bisector contains P."
+   },
+   "questionId": "g8-perpendicular-bisector:supplement:endpoint-decimal"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "問比較對象是兩個點，還是角的兩邊。",
+    "en": "Ask whether the objects are two points or two angle sides."
+   },
+   "questionId": "g8-perpendicular-bisector:supplement:no-angle-interior"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "圈出題目的待證結論。",
+    "en": "Circle the required conclusion in the question."
+   },
+   "questionId": "g8-perpendicular-bisector:supplement:circular-hl"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "從兩條已知垂直平分線各寫一條等式。",
+    "en": "Write one equality from each known perpendicular bisector."
+   },
+   "questionId": "g8-perpendicular-bisector:extension:third-perpendicular-bisector"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "直接使用中點定義。",
+    "en": "Use the definition of midpoint directly."
+   },
+   "questionId": "g8-perpendicular-bisector:extension:midpoint-special-case"
+  }
+ ]
+}

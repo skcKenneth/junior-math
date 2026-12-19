@@ -1,0 +1,1199 @@
+{
+ "id": "g7-equations-brackets-fractions",
+ "chapter": "g7-3",
+ "kind": "pack",
+ "title": {
+  "zh": "解方程：去括號與去分母",
+  "en": "Equations: brackets and constant denominators"
+ },
+ "path": "teaching/classroom-packs/g7-equations-brackets-fractions/",
+ "count": 16,
+ "summary": {
+  "zh": "把因數分配到每一項，對整個等式去常數分母，並代回原方程驗算。",
+  "en": "Distribute to every term, clear constant denominators on the whole equality and verify in the original equation."
+ },
+ "questions": [
+  {
+   "id": "g7-equations-brackets-fractions:worked:distribute-both-sides",
+   "number": 1,
+   "lessonId": "g7-equations-brackets-fractions",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "去括號後求解，再代回原方程驗算。\n$4(x-3)=2x+6$",
+    "en": "Remove brackets, solve and check the original equation.\n$4(x-3)=2x+6$"
+   },
+   "answer": {
+    "zh": "x＝9。",
+    "en": "x = 9."
+   },
+   "steps": [
+    {
+     "zh": "分配後得 4x−12＝2x＋6。",
+     "en": "Distribute: 4x − 12 = 2x + 6."
+    },
+    {
+     "zh": "兩邊同減 2x、同加 12，得 2x＝18，所以 x＝9。",
+     "en": "Subtract 2x and add 12 on both sides: 2x = 18, so x = 9."
+    },
+    {
+     "zh": "檢驗：4（9−3）＝24，2×9＋6＝24。",
+     "en": "Check: 4(9 − 3) = 24 and 2 × 9 + 6 = 24."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "4 同時乘 x 與 −3。",
+     "en": "4 multiplies x and −3."
+    },
+    {
+     "zh": "左邊常數成為 −12。",
+     "en": "The left constant becomes −12."
+    },
+    {
+     "zh": "移項後解 2x＝18。",
+     "en": "After transposition, solve 2x = 18."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-brackets-fractions:guided:clear-single-denominator",
+   "number": 2,
+   "lessonId": "g7-equations-brackets-fractions",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "先把兩邊同乘 3，再求解並驗算。\n$\\frac{x+1}{3}=5$\n3×［（x＋1）/3］＝3×____。\nx＋1＝____，所以 x＝____。\n原式檢驗：（____＋1）/3＝____。",
+    "en": "Multiply both sides by 3 first, then solve and check.\n$\\frac{x+1}{3}=5$\n3 × [(x + 1)/3] = 3 × ____.\nx + 1 = ____, so x = ____.\nOriginal check: (____ + 1)/3 = ____."
+   },
+   "answer": {
+    "zh": "x＝14。",
+    "en": "x = 14."
+   },
+   "steps": [
+    {
+     "zh": "完整兩邊同乘 3，得 x＋1＝15。",
+     "en": "Multiply both complete sides by 3: x + 1 = 15."
+    },
+    {
+     "zh": "兩邊同減 1，得 x＝14。",
+     "en": "Subtract 1: x = 14."
+    },
+    {
+     "zh": "檢驗：（14＋1）/3＝5。",
+     "en": "Check: (14 + 1)/3 = 5."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用非零分母 3 作倍數。",
+     "en": "Use the nonzero denominator 3 as the multiplier."
+    },
+    {
+     "zh": "右邊成為 3×5。",
+     "en": "The right side becomes 3 × 5."
+    },
+    {
+     "zh": "解 x＋1＝15。",
+     "en": "Solve x + 1 = 15."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-brackets-fractions:prior:distributivity-check",
+   "number": 3,
+   "lessonId": "g7-equations-brackets-fractions",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "展開乘積即可，這題不用解方程。\n$2(x-4)$",
+    "en": "Expand the product; no equation needs to be solved.\n$2(x-4)$"
+   },
+   "answer": {
+    "zh": "2x−8。",
+    "en": "2x−8."
+   },
+   "steps": [
+    {
+     "zh": "2×x＝2x，2×（−4）＝−8。",
+     "en": "2 × x = 2x and 2 × (−4) = −8."
+    },
+    {
+     "zh": "得 2x−8。",
+     "en": "The result is 2x − 8."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "括號內有兩項。",
+     "en": "There are two terms inside the brackets."
+    },
+    {
+     "zh": "兩項都乘 2。",
+     "en": "Multiply both by 2."
+    },
+    {
+     "zh": "保留常數的負號。",
+     "en": "Retain the negative sign of the constant."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "保留各項符號，只合併字母及其指數相同的項。",
+     "en": "Keep each sign and collect only terms with the same variable powers."
+    },
+    {
+     "zh": "寫出與原式等值的化簡式。",
+     "en": "Give an equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-brackets-fractions:prior:multiplier-and-fraction",
+   "number": 4,
+   "lessonId": "g7-equations-brackets-fractions",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "計算去分母 2 時會用到的乘積。\n$6\\times\\frac{1}{2}$",
+    "en": "Calculate the product used when clearing a denominator of 2.\n$6\\times\\frac{1}{2}$"
+   },
+   "answer": {
+    "zh": "結果是 3。",
+    "en": "The value is 3."
+   },
+   "steps": [
+    {
+     "zh": "6 除以 2 是 3。",
+     "en": "6 divided by 2 is 3."
+    },
+    {
+     "zh": "所以 1/2 乘 6 得 3。",
+     "en": "Thus multiplying 1/2 by 6 gives 3."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "乘 1/2 就是除以 2。",
+     "en": "Treat multiplication by 1/2 as division by 2."
+    },
+    {
+     "zh": "把 6 中的因數 2 約去。",
+     "en": "Cancel the factor 2 from 6."
+    },
+    {
+     "zh": "餘下因數是 3。",
+     "en": "The remaining factor is 3."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-brackets-fractions:independent:bracket-plus-constant",
+   "number": 5,
+   "lessonId": "g7-equations-brackets-fractions",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "求解並驗算。\n$2(x+4)-3=x+9$",
+    "en": "Solve and verify.\n$2(x+4)-3=x+9$"
+   },
+   "answer": {
+    "zh": "x＝4。",
+    "en": "x = 4."
+   },
+   "steps": [
+    {
+     "zh": "展開得 2x＋8−3＝x＋9，即 2x＋5＝x＋9。",
+     "en": "Expand: 2x + 8 − 3 = x + 9, or 2x + 5 = x + 9."
+    },
+    {
+     "zh": "兩邊同減 x、同減 5，得 x＝4。",
+     "en": "Subtract x and 5 on both sides: x = 4."
+    },
+    {
+     "zh": "檢驗：2（4＋4）−3＝13＝4＋9。",
+     "en": "Check: 2(4 + 4) − 3 = 13 = 4 + 9."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先分配 2，再合併常數。",
+     "en": "Apply the 2 before combining constants."
+    },
+    {
+     "zh": "8−3＝5。",
+     "en": "8 − 3 = 5."
+    },
+    {
+     "zh": "解 2x＋5＝x＋9。",
+     "en": "Solve 2x + 5 = x + 9."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-brackets-fractions:independent:negative-multiplier",
+   "number": 6,
+   "lessonId": "g7-equations-brackets-fractions",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "求解，注意括號前的負因數。\n$5-2(x-1)=3x-8$",
+    "en": "Solve, taking care with the negative multiplier.\n$5-2(x-1)=3x-8$"
+   },
+   "answer": {
+    "zh": "x＝3。",
+    "en": "x = 3."
+   },
+   "steps": [
+    {
+     "zh": "展開：5−2x＋2＝3x−8。",
+     "en": "Expand: 5 − 2x + 2 = 3x − 8."
+    },
+    {
+     "zh": "7−2x＝3x−8，整理得 15＝5x，所以 x＝3。",
+     "en": "7 − 2x = 3x − 8 gives 15 = 5x, so x = 3."
+    },
+    {
+     "zh": "檢驗：5−2（3−1）＝1，3×3−8＝1。",
+     "en": "Check: 5 − 2(3 − 1) = 1 and 3 × 3 − 8 = 1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "因數是 −2，不是 ＋2。",
+     "en": "The factor is −2, not +2."
+    },
+    {
+     "zh": "−2×（−1）得 ＋2。",
+     "en": "−2 × (−1) gives +2."
+    },
+    {
+     "zh": "先整理成 7−2x＝3x−8。",
+     "en": "Collect to 7 − 2x = 3x − 8."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-brackets-fractions:independent:standalone-term-times-denominator",
+   "number": 7,
+   "lessonId": "g7-equations-brackets-fractions",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "去分母後求解，注意單獨的 1 也要乘倍數。\n$\\frac{x}{2}+1=4$",
+    "en": "Clear the denominator and solve. Do not leave the standalone 1 unchanged.\n$\\frac{x}{2}+1=4$"
+   },
+   "answer": {
+    "zh": "x＝6。",
+    "en": "x = 6."
+   },
+   "steps": [
+    {
+     "zh": "每一項都乘 2，得 x＋2＝8。",
+     "en": "Multiply every term by 2: x + 2 = 8."
+    },
+    {
+     "zh": "x＝6；檢驗 6/2＋1＝4。",
+     "en": "x = 6; check 6/2 + 1 = 4."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "倍數作用於整個左邊。",
+     "en": "The multiplier acts on the entire left side."
+    },
+    {
+     "zh": "2×1 成為 2。",
+     "en": "2 × 1 becomes 2."
+    },
+    {
+     "zh": "解 x＋2＝8。",
+     "en": "Solve x + 2 = 8."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-brackets-fractions:independent:two-denominators",
+   "number": 8,
+   "lessonId": "g7-equations-brackets-fractions",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "使用 3 和 5 的公倍數，再求解。\n$\\frac{x-2}{3}=\\frac{x+4}{5}$",
+    "en": "Use a common multiplier for 3 and 5, then solve.\n$\\frac{x-2}{3}=\\frac{x+4}{5}$"
+   },
+   "answer": {
+    "zh": "x＝11。",
+    "en": "x = 11."
+   },
+   "steps": [
+    {
+     "zh": "兩邊同乘 15，得 5（x−2）＝3（x＋4）。",
+     "en": "Multiply both sides by 15: 5(x − 2) = 3(x + 4)."
+    },
+    {
+     "zh": "5x−10＝3x＋12，得 2x＝22，x＝11。",
+     "en": "5x − 10 = 3x + 12 gives 2x = 22 and x = 11."
+    },
+    {
+     "zh": "檢驗：（11−2）/3＝3，（11＋4）/5＝3。",
+     "en": "Check: (11 − 2)/3 = 3 and (11 + 4)/5 = 3."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "15 可被兩個分母整除。",
+     "en": "15 is divisible by both denominators."
+    },
+    {
+     "zh": "約去分母後，倍數分別為 5 和 3。",
+     "en": "The remaining multipliers are 5 and 3."
+    },
+    {
+     "zh": "先展開兩個括號，再移項。",
+     "en": "Expand both brackets before transposing."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-brackets-fractions:exit:clear-with-subtracted-one",
+   "number": 9,
+   "lessonId": "g7-equations-brackets-fractions",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "求解，並代回原來帶分母的方程驗算。\n$\\frac{2x+1}{3}-1=4$",
+    "en": "Solve and check in the original fractional equation.\n$\\frac{2x+1}{3}-1=4$"
+   },
+   "answer": {
+    "zh": "x＝7。",
+    "en": "x = 7."
+   },
+   "steps": [
+    {
+     "zh": "所有項同乘 3，得 2x＋1−3＝12。",
+     "en": "Multiply all terms by 3: 2x + 1 − 3 = 12."
+    },
+    {
+     "zh": "2x＝14，所以 x＝7。",
+     "en": "2x = 14, so x = 7."
+    },
+    {
+     "zh": "檢驗：（2×7＋1）/3−1＝5−1＝4。",
+     "en": "Check: (2 × 7 + 1)/3 − 1 = 5 − 1 = 4."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "單獨的 −1 成為 −3。",
+     "en": "The standalone −1 becomes −3."
+    },
+    {
+     "zh": "先合併 1−3，再移項。",
+     "en": "Combine 1 − 3 before transposing."
+    },
+    {
+     "zh": "驗算必須用原來的分母 3。",
+     "en": "The check must use the original denominator 3."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-brackets-fractions:exit:diagnose-unmultiplied-term",
+   "number": 10,
+   "lessonId": "g7-equations-brackets-fractions",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "學生把（x＋2）/4−3＝1 兩邊乘 4，卻寫成 x＋2−3＝4。指出第一個錯誤，再正確求解。\n$\\frac{x+2}{4}-3=1$",
+    "en": "A learner multiplies (x + 2)/4 − 3 = 1 by 4 but writes x + 2 − 3 = 4. Identify the first error and solve correctly.\n$\\frac{x+2}{4}-3=1$"
+   },
+   "answer": {
+    "zh": "−3 也要乘 4。正確是 x＋2−12＝4，所以 x＝14。",
+    "en": "The −3 must also be multiplied by 4. Correct: x + 2 − 12 = 4, so x = 14."
+   },
+   "steps": [
+    {
+     "zh": "倍數作用於完整左邊，包括 −3。",
+     "en": "The multiplier applies to the complete left side, including −3."
+    },
+    {
+     "zh": "x＋2−12＝4，即 x−10＝4，得 x＝14。",
+     "en": "x + 2 − 12 = 4 gives x − 10 = 4 and x = 14."
+    },
+    {
+     "zh": "檢驗：（14＋2）/4−3＝1。",
+     "en": "Check: (14 + 2)/4 − 3 = 1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查原本沒有分母的那一項。",
+     "en": "Inspect the term that originally had no denominator."
+    },
+    {
+     "zh": "4×（−3）＝−12。",
+     "en": "4 × (−3) is −12."
+    },
+    {
+     "zh": "解 x＋2−12＝4。",
+     "en": "Solve x + 2 − 12 = 4."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-brackets-fractions:supplement:both-sides-brackets",
+   "number": 11,
+   "lessonId": "g7-equations-brackets-fractions",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "兩邊都去括號，再求解。\n$3(x+2)=2(x+5)$",
+    "en": "Solve after expanding both sides.\n$3(x+2)=2(x+5)$"
+   },
+   "answer": {
+    "zh": "x＝4。",
+    "en": "x = 4."
+   },
+   "steps": [
+    {
+     "zh": "3x＋6＝2x＋10。",
+     "en": "3x + 6 = 2x + 10."
+    },
+    {
+     "zh": "x＝4，原方程兩邊都是 18。",
+     "en": "x = 4; both original sides are 18."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "左邊分配 3，右邊分配 2。",
+     "en": "Distribute 3 on the left and 2 on the right."
+    },
+    {
+     "zh": "保留兩邊常數乘積。",
+     "en": "Keep both constant products."
+    },
+    {
+     "zh": "解 3x＋6＝2x＋10。",
+     "en": "Solve 3x + 6 = 2x + 10."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-brackets-fractions:supplement:single-minus-bracket",
+   "number": 12,
+   "lessonId": "g7-equations-brackets-fractions",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "把外面的負號作用於括號內兩項，再求解。\n$-(x-5)=2x-1$",
+    "en": "Solve with the outside minus applied to both enclosed terms.\n$-(x-5)=2x-1$"
+   },
+   "answer": {
+    "zh": "x＝2。",
+    "en": "x = 2."
+   },
+   "steps": [
+    {
+     "zh": "展開為 −x＋5＝2x−1。",
+     "en": "Expand to −x + 5 = 2x − 1."
+    },
+    {
+     "zh": "6＝3x，所以 x＝2；兩邊都是 3。",
+     "en": "6 = 3x, so x = 2; both sides are 3."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "−（−5）成為 ＋5。",
+     "en": "−(−5) becomes +5."
+    },
+    {
+     "zh": "把未知數項集中一邊。",
+     "en": "Move the variable terms to one side."
+    },
+    {
+     "zh": "解 3x＝6。",
+     "en": "Solve 3x = 6."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-brackets-fractions:supplement:two-left-fractions",
+   "number": 13,
+   "lessonId": "g7-equations-brackets-fractions",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "用 6 去除兩個分母，再求解。\n$\\frac{x}{3}+\\frac{x}{6}=5$",
+    "en": "Clear both denominators using 6, then solve.\n$\\frac{x}{3}+\\frac{x}{6}=5$"
+   },
+   "answer": {
+    "zh": "x＝10。",
+    "en": "x = 10."
+   },
+   "steps": [
+    {
+     "zh": "同乘 6，得 2x＋x＝30。",
+     "en": "Multiplying by 6 gives 2x + x = 30."
+    },
+    {
+     "zh": "3x＝30，所以 x＝10；檢驗 10/3＋10/6＝5。",
+     "en": "3x = 30, so x = 10. Check 10/3 + 10/6 = 5."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "6/3＝2，6/6＝1。",
+     "en": "6/3 = 2 and 6/6 = 1."
+    },
+    {
+     "zh": "右邊也成為 6×5。",
+     "en": "The right side also becomes 6 × 5."
+    },
+    {
+     "zh": "合併 2x 與 x。",
+     "en": "Combine 2x and x."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-brackets-fractions:supplement:unequal-denominator-products",
+   "number": 14,
+   "lessonId": "g7-equations-brackets-fractions",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "兩邊同乘 4，再求解。\n$\\frac{3x-2}{4}=\\frac{x+2}{2}$",
+    "en": "Multiply both sides by 4, then solve.\n$\\frac{3x-2}{4}=\\frac{x+2}{2}$"
+   },
+   "answer": {
+    "zh": "x＝6。",
+    "en": "x = 6."
+   },
+   "steps": [
+    {
+     "zh": "3x−2＝2（x＋2）。",
+     "en": "3x − 2 = 2(x + 2)."
+    },
+    {
+     "zh": "3x−2＝2x＋4，所以 x＝6。",
+     "en": "3x − 2 = 2x + 4, so x = 6."
+    },
+    {
+     "zh": "原方程兩邊都是 4。",
+     "en": "Both original sides equal 4."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "右邊分子仍要乘 2。",
+     "en": "The right numerator retains a multiplier 2."
+    },
+    {
+     "zh": "x 和 2 都要乘。",
+     "en": "Multiply both terms x and 2."
+    },
+    {
+     "zh": "解 3x−2＝2x＋4。",
+     "en": "Solve 3x − 2 = 2x + 4."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-brackets-fractions:extension:two-signed-products",
+   "number": 15,
+   "lessonId": "g7-equations-brackets-fractions",
+   "chapter": "g7-3",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "求解，先寫出兩個分配步驟，再合併。\n$2(x-1)-3(x+2)=4-2x$",
+    "en": "Solve, showing both distributive steps before collecting.\n$2(x-1)-3(x+2)=4-2x$"
+   },
+   "answer": {
+    "zh": "x＝12。",
+    "en": "x = 12."
+   },
+   "steps": [
+    {
+     "zh": "展開：2x−2−3x−6＝4−2x。",
+     "en": "Expand: 2x − 2 − 3x − 6 = 4 − 2x."
+    },
+    {
+     "zh": "−x−8＝4−2x；兩邊同加 2x、同加 8，得 x＝12。",
+     "en": "−x − 8 = 4 − 2x. Add 2x and 8: x = 12."
+    },
+    {
+     "zh": "檢驗：2×11−3×14＝−20，4−24＝−20。",
+     "en": "Check: 2 × 11 − 3 × 14 = −20 and 4 − 24 = −20."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "第二個因數是 −3。",
+     "en": "The second multiplier is −3."
+    },
+    {
+     "zh": "左邊化簡為 −x−8。",
+     "en": "The left simplifies to −x − 8."
+    },
+    {
+     "zh": "兩邊同加 2x，左邊留下 x。",
+     "en": "Add 2x on both sides to leave x on the left."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-brackets-fractions:extension:subtract-fractions",
+   "number": 16,
+   "lessonId": "g7-equations-brackets-fractions",
+   "chapter": "g7-3",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "用 6 作公倍數，並保留減去整個第二個分子的關係。\n$\\frac{x+1}{2}-\\frac{x-2}{3}=3$",
+    "en": "Use 6 as a common multiplier and retain the subtraction of the entire second numerator.\n$\\frac{x+1}{2}-\\frac{x-2}{3}=3$"
+   },
+   "answer": {
+    "zh": "x＝11。",
+    "en": "x = 11."
+   },
+   "steps": [
+    {
+     "zh": "同乘 6：3（x＋1）−2（x−2）＝18。",
+     "en": "Multiply by 6: 3(x + 1) − 2(x − 2) = 18."
+    },
+    {
+     "zh": "3x＋3−2x＋4＝18，所以 x＋7＝18，得 x＝11。",
+     "en": "3x + 3 − 2x + 4 = 18, so x + 7 = 18 and x = 11."
+    },
+    {
+     "zh": "檢驗：12/2−9/3＝6−3＝3。",
+     "en": "Check: 12/2 − 9/3 = 6 − 3 = 3."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "約去分母後的因數是 3 和 −2。",
+     "en": "The remaining multipliers are 3 and −2."
+    },
+    {
+     "zh": "−2×（−2）得 ＋4。",
+     "en": "−2 × (−2) gives +4."
+    },
+    {
+     "zh": "合併成 x＋7＝18。",
+     "en": "Collect to x + 7 = 18."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "解方程：去括號與去分母",
+    "en": "Equations: brackets and constant denominators"
+   },
+   "body": {
+    "zh": "把因數分配到每一項，對整個等式去常數分母，並代回原方程驗算。",
+    "en": "Distribute to every term, clear constant denominators on the whole equality and verify in the original equation."
+   },
+   "steps": [
+    {
+     "zh": "已完成合併同類項及移項兩課，並懂分配律與等值分數。",
+     "en": "The two existing collecting/transposition lessons, distributivity and equivalent fractions."
+    }
+   ],
+   "notes": {
+    "zh": "七上・第三章 一元一次方程\n以先備題判斷支援需要，投影示範及帶做，再讓學生紙筆練習。按需要選補練或延伸；此展示不保存學生答案。",
+    "en": "Year 7, upper volume · Chapter 3 · Linear equations\nUse the prerequisite checks to choose support, project the worked and guided items, then let learners work on paper. Select supplements or extensions as needed. No learner answers are saved by this presentation."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "括號內有兩項。",
+    "en": "There are two terms inside the brackets."
+   },
+   "questionId": "g7-equations-brackets-fractions:prior:distributivity-check"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "乘 1/2 就是除以 2。",
+    "en": "Treat multiplication by 1/2 as division by 2."
+   },
+   "questionId": "g7-equations-brackets-fractions:prior:multiplier-and-fraction"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "解 $(x+2)/4-3=1$。先加 3，還是先乘 4？",
+    "en": "Solve $(x+2)/4-3=1$. Add 3 or multiply by 4 first?"
+   },
+   "steps": [
+    {
+     "zh": "先加 3，得 $(x+2)/4=4$。先乘 4，得 $x+2-12=4$。兩法都得 14。",
+     "en": "Adding gives $(x+2)/4=4$. Multiplying gives $x+2-12=4$. Both give 14."
+    }
+   ],
+   "notes": {
+    "zh": "比較（x＋2）/4−3＝1 的正確去分母與只乘分式的錯法，討論單獨的 −3 與右邊必須怎樣改變。",
+    "en": "Compare clearing the denominator in (x + 2)/4 − 3 = 1 with multiplying only the fraction. Ask what must happen to the standalone −3 and to the right side."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "4 同時乘 x 與 −3。",
+    "en": "4 multiplies x and −3."
+   },
+   "questionId": "g7-equations-brackets-fractions:worked:distribute-both-sides"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用非零分母 3 作倍數。",
+    "en": "Use the nonzero denominator 3 as the multiplier."
+   },
+   "questionId": "g7-equations-brackets-fractions:guided:clear-single-denominator"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先分配 2，再合併常數。",
+    "en": "Apply the 2 before combining constants."
+   },
+   "questionId": "g7-equations-brackets-fractions:independent:bracket-plus-constant"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "因數是 −2，不是 ＋2。",
+    "en": "The factor is −2, not +2."
+   },
+   "questionId": "g7-equations-brackets-fractions:independent:negative-multiplier"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "倍數作用於整個左邊。",
+    "en": "The multiplier acts on the entire left side."
+   },
+   "questionId": "g7-equations-brackets-fractions:independent:standalone-term-times-denominator"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "15 可被兩個分母整除。",
+    "en": "15 is divisible by both denominators."
+   },
+   "questionId": "g7-equations-brackets-fractions:independent:two-denominators"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "去分母後也可以寫 $x+2-3=4$。",
+    "en": "Clearing the denominator gives $x+2-3=4$."
+   },
+   "steps": [
+    {
+     "zh": "每一項都要乘 4。把 14 代入錯式，左邊是 13。",
+     "en": "Multiply every term by 4. Substituting 14 in the proposed equation gives 13 on the left."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 每一項都要乘 4。把 14 代入錯式，左邊是 13。\n左邊分配 3，右邊分配 2。",
+    "en": "False · Multiply every term by 4. Substituting 14 in the proposed equation gives 13 on the left.\nDistribute 3 on the left and 2 on the right."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 每一項都要乘 4。把 14 代入錯式，左邊是 13。",
+      "en": "Check the conditions again. Multiply every term by 4. Substituting 14 in the proposed equation gives 13 on the left."
+     },
+     {
+      "zh": "判斷正確。 每一項都要乘 4。把 14 代入錯式，左邊是 13。",
+      "en": "Correct. Multiply every term by 4. Substituting 14 in the proposed equation gives 13 on the left."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "單獨的 −1 成為 −3。",
+    "en": "The standalone −1 becomes −3."
+   },
+   "questionId": "g7-equations-brackets-fractions:exit:clear-with-subtracted-one"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查原本沒有分母的那一項。",
+    "en": "Inspect the term that originally had no denominator."
+   },
+   "questionId": "g7-equations-brackets-fractions:exit:diagnose-unmultiplied-term"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "左邊分配 3，右邊分配 2。",
+    "en": "Distribute 3 on the left and 2 on the right."
+   },
+   "questionId": "g7-equations-brackets-fractions:supplement:both-sides-brackets"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "−（−5）成為 ＋5。",
+    "en": "−(−5) becomes +5."
+   },
+   "questionId": "g7-equations-brackets-fractions:supplement:single-minus-bracket"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "6/3＝2，6/6＝1。",
+    "en": "6/3 = 2 and 6/6 = 1."
+   },
+   "questionId": "g7-equations-brackets-fractions:supplement:two-left-fractions"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "右邊分子仍要乘 2。",
+    "en": "The right numerator retains a multiplier 2."
+   },
+   "questionId": "g7-equations-brackets-fractions:supplement:unequal-denominator-products"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "第二個因數是 −3。",
+    "en": "The second multiplier is −3."
+   },
+   "questionId": "g7-equations-brackets-fractions:extension:two-signed-products"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "約去分母後的因數是 3 和 −2。",
+    "en": "The remaining multipliers are 3 and −2."
+   },
+   "questionId": "g7-equations-brackets-fractions:extension:subtract-fractions"
+  }
+ ]
+}

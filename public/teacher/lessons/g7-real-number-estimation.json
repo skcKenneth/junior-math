@@ -1,0 +1,1175 @@
+{
+ "id": "g7-real-number-estimation",
+ "chapter": "g7-6",
+ "kind": "pack",
+ "title": {
+  "zh": "實數：分類、界與近似",
+  "en": "Real numbers: classification, bounds and approximation"
+ },
+ "path": "teaching/classroom-packs/g7-real-number-estimation/",
+ "count": 16,
+ "summary": {
+  "zh": "以精確定義及平方比較判斷，分清近似與等號。",
+  "en": "Use exact definitions and square comparisons; keep an approximation distinct from an equality."
+ },
+ "questions": [
+  {
+   "id": "g7-real-number-estimation:worked:bound-root-two",
+   "number": 1,
+   "lessonId": "g7-real-number-estimation",
+   "chapter": "g7-6",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "用 $\\frac{7}{5}$、$\\frac{3}{2}$ 為 $\\sqrt{2}$ 寫嚴格上下界，以平方核對。",
+    "en": "Use $\\frac{7}{5}$ and $\\frac{3}{2}$ to give strict bounds for $\\sqrt{2}$. Justify by squaring."
+   },
+   "answer": {
+    "zh": "$\\frac{7}{5}<\\sqrt{2}<\\frac{3}{2}$。",
+    "en": "$\\frac{7}{5}<\\sqrt{2}<\\frac{3}{2}$."
+   },
+   "steps": [
+    {
+     "zh": "兩界非負，平方保持大小次序。",
+     "en": "Both bounds are nonnegative, where squaring preserves order."
+    },
+    {
+     "zh": "平方分別是 $\\frac{49}{25}$、$\\frac{9}{4}$，且 $\\frac{49}{25}<2<\\frac{9}{4}$。",
+     "en": "Their squares are $\\frac{49}{25}$ and $\\frac{9}{4}$, with $\\frac{49}{25}<2<\\frac{9}{4}$."
+    },
+    {
+     "zh": "所以算術平方根嚴格介乎兩界之間。",
+     "en": "Therefore the square root lies strictly between the two bounds."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把兩個候選界平方。",
+     "en": "Square each proposed bound."
+    },
+    {
+     "zh": "以精確平方值比較被開方數。",
+     "en": "Compare those exact squares with the radicand."
+    },
+    {
+     "zh": "兩端都非負；兩個平方都不等於目標時使用嚴格不等號。",
+     "en": "Both endpoints are nonnegative; use strict inequalities when neither square equals the target."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-real-number-estimation:guided:given-approximation",
+   "number": 2,
+   "lessonId": "g7-real-number-estimation",
+   "chapter": "g7-6",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "已知 $\\sqrt{5}\\approx2.2361$，估算 $4-\\sqrt{5}$ 至小數點後兩位。\n代入所給小數：$4-\\sqrt{5}\\approx4-2.2361$。\n取近似前先算 $4-2.2361=\\square$。\n小數第三位是 ____，取兩位小數的估計為 ____。",
+    "en": "Given $\\sqrt{5}\\approx2.2361$, estimate $4-\\sqrt{5}$ to two decimal places.\nSubstitute the supplied decimal: $4-\\sqrt{5}\\approx4-2.2361$.\nBefore rounding, $4-2.2361=\\square$.\nThe third decimal digit is ____; to two places the estimate is ____."
+   },
+   "answer": {
+    "zh": "$1.76$。",
+    "en": "$1.76$."
+   },
+   "steps": [
+    {
+     "zh": "用所給近似值：4−2.2361＝1.7639。",
+     "en": "Use the supplied approximation: 4−2.2361=1.7639."
+    },
+    {
+     "zh": "取兩位小數得約 1.76，不能稱精確等號。",
+     "en": "Round to two decimal places: approximately 1.76, not an exact equality."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "2.2361 只是 √5 的近似值。",
+     "en": "Use 2.2361 only as an approximation to √5."
+    },
+    {
+     "zh": "先由 4 減去，再取近似；相減時保留所給四位小數。",
+     "en": "Subtract from 4 before rounding; retain all four supplied decimal places in that subtraction."
+    },
+    {
+     "zh": "看小數第三位取兩位小數，保留近似符號。",
+     "en": "Use the third decimal digit to round to two places, and retain the approximation sign."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-real-number-estimation:prior:perfect-square-rational",
+   "number": 3,
+   "lessonId": "g7-real-number-estimation",
+   "chapter": "g7-6",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "把 $\\sqrt{9}$ 分類。\nA. 有理數。\nB. 無理數。",
+    "en": "Classify $\\sqrt{9}$.\nA. Rational.\nB. Irrational."
+   },
+   "answer": {
+    "zh": "A. 有理數。",
+    "en": "A. Rational."
+   },
+   "steps": [
+    {
+     "zh": "√9＝3，是整數。",
+     "en": "√9=3, an integer."
+    },
+    {
+     "zh": "依精確值或循環／不循環定義判斷，不能只看有限計算機顯示。",
+     "en": "Use an exact value or the stated repeating/nonrepeating definition, not a finite calculator display."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-real-number-estimation:prior:finite-decimal",
+   "number": 4,
+   "lessonId": "g7-real-number-estimation",
+   "chapter": "g7-6",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "把 $0.125$ 分類。\nA. 無理數。\nB. 有理數。",
+    "en": "Classify $0.125$.\nA. Irrational.\nB. Rational."
+   },
+   "answer": {
+    "zh": "B. 有理數。",
+    "en": "B. Rational."
+   },
+   "steps": [
+    {
+     "zh": "0.125＝1/8，是整數之比。",
+     "en": "0.125=1/8, a ratio of integers."
+    },
+    {
+     "zh": "依精確值或循環／不循環定義判斷，不能只看有限計算機顯示。",
+     "en": "Use an exact value or the stated repeating/nonrepeating definition, not a finite calculator display."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-real-number-estimation:independent:repeating-decimal",
+   "number": 5,
+   "lessonId": "g7-real-number-estimation",
+   "chapter": "g7-6",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "把 $0.\\overline{12}$ 分類。上劃線表示該部分無限循環。\nA. 有理數。\nB. 無理數。",
+    "en": "Classify $0.\\overline{12}$. The bar means the block repeats forever.\nA. Rational.\nB. Irrational."
+   },
+   "answer": {
+    "zh": "A. 有理數。",
+    "en": "A. Rational."
+   },
+   "steps": [
+    {
+     "zh": "12 無限重複，值為 12/99＝4/33。",
+     "en": "The block 12 repeats forever; its value is 12/99=4/33."
+    },
+    {
+     "zh": "依精確值或循環／不循環定義判斷，不能只看有限計算機顯示。",
+     "en": "Use an exact value or the stated repeating/nonrepeating definition, not a finite calculator display."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-real-number-estimation:independent:compare-negative-roots",
+   "number": 6,
+   "lessonId": "g7-real-number-estimation",
+   "chapter": "g7-6",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "比較 $-\\sqrt{5}$、$-\\sqrt{6}$，解釋負號的作用。",
+    "en": "Compare $-\\sqrt{5}$ and $-\\sqrt{6}$. Explain the effect of the negative signs."
+   },
+   "answer": {
+    "zh": "$-\\sqrt{5}>-\\sqrt{6}$。",
+    "en": "$-\\sqrt{5}>-\\sqrt{6}$."
+   },
+   "steps": [
+    {
+     "zh": "5<6，所以非負算術平方根有 √5<√6。",
+     "en": "5<6 gives √5<√6 for nonnegative principal roots."
+    },
+    {
+     "zh": "取相反數後大小次序反轉。",
+     "en": "Taking opposites reverses order."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-real-number-estimation:independent:absolute-root",
+   "number": 7,
+   "lessonId": "g7-real-number-estimation",
+   "chapter": "g7-6",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "求 $|-\\sqrt{7}|$ 及 $-\\sqrt{7}$ 的相反數。",
+    "en": "Find $|-\\sqrt{7}|$ and the opposite of $-\\sqrt{7}$."
+   },
+   "answer": {
+    "zh": "兩者都是 $\\sqrt{7}$。",
+    "en": "Both are $\\sqrt{7}$."
+   },
+   "steps": [
+    {
+     "zh": "−√7 是負數，到零的距離是 √7。",
+     "en": "−√7 is negative; its distance from zero is √7."
+    },
+    {
+     "zh": "取相反數改變符號，也得 √7。",
+     "en": "Its opposite changes sign, also giving √7."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-real-number-estimation:independent:hundredth-bound",
+   "number": 8,
+   "lessonId": "g7-real-number-estimation",
+   "chapter": "g7-6",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "用 $\\frac{173}{100}$、$\\frac{174}{100}$ 為 $\\sqrt{3}$ 寫嚴格上下界，以平方核對。",
+    "en": "Use $\\frac{173}{100}$ and $\\frac{174}{100}$ to give strict bounds for $\\sqrt{3}$. Justify by squaring."
+   },
+   "answer": {
+    "zh": "$\\frac{173}{100}<\\sqrt{3}<\\frac{174}{100}$。",
+    "en": "$\\frac{173}{100}<\\sqrt{3}<\\frac{174}{100}$."
+   },
+   "steps": [
+    {
+     "zh": "兩界非負，平方保持大小次序。",
+     "en": "Both bounds are nonnegative, where squaring preserves order."
+    },
+    {
+     "zh": "平方分別是 $\\frac{29929}{10000}$、$\\frac{30276}{10000}$，且 $\\frac{29929}{10000}<3<\\frac{30276}{10000}$。",
+     "en": "Their squares are $\\frac{29929}{10000}$ and $\\frac{30276}{10000}$, with $\\frac{29929}{10000}<3<\\frac{30276}{10000}$."
+    },
+    {
+     "zh": "所以算術平方根嚴格介乎兩界之間。",
+     "en": "Therefore the square root lies strictly between the two bounds."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把兩個候選界平方。",
+     "en": "Square each proposed bound."
+    },
+    {
+     "zh": "以精確平方值比較被開方數。",
+     "en": "Compare those exact squares with the radicand."
+    },
+    {
+     "zh": "兩端都非負；兩個平方都不等於目標時使用嚴格不等號。",
+     "en": "Both endpoints are nonnegative; use strict inequalities when neither square equals the target."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-real-number-estimation:exit:approx-not-equal",
+   "number": 9,
+   "lessonId": "g7-real-number-estimation",
+   "chapter": "g7-6",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "由 1.41²<2<1.42² 能支持哪項？\nA. $\\sqrt{2}=1.41$\nB. 這兩次計算已證明 √2 的每個數位。\nC. $1.41<\\sqrt{2}<1.42$",
+    "en": "Which statement is justified by 1.41²<2<1.42²?\nA. $\\sqrt{2}=1.41$\nB. These two calculations alone prove every digit of √2.\nC. $1.41<\\sqrt{2}<1.42$"
+   },
+   "answer": {
+    "zh": "C. $1.41<\\sqrt{2}<1.42$",
+    "en": "C. $1.41<\\sqrt{2}<1.42$"
+   },
+   "steps": [
+    {
+     "zh": "兩端為正，平方把 2 夾在中間。",
+     "en": "Both endpoints are positive and their squares bracket 2."
+    },
+    {
+     "zh": "這證明界，不是精確等號或整個小數展開。",
+     "en": "This proves a bound, not equality or an entire decimal expansion."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-real-number-estimation:exit:nonsquare-root",
+   "number": 10,
+   "lessonId": "g7-real-number-estimation",
+   "chapter": "g7-6",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "把 $\\sqrt{2}$ 分類。\nA. 有理數。\nB. 無理數。",
+    "en": "Classify $\\sqrt{2}$.\nA. Rational.\nB. Irrational."
+   },
+   "answer": {
+    "zh": "B. 無理數。",
+    "en": "B. Irrational."
+   },
+   "steps": [
+    {
+     "zh": "2 不是完全平方數，使用已學的 √2 無理性結論。",
+     "en": "2 is not a perfect square; use the taught irrationality result for √2."
+    },
+    {
+     "zh": "依精確值或循環／不循環定義判斷，不能只看有限計算機顯示。",
+     "en": "Use an exact value or the stated repeating/nonrepeating definition, not a finite calculator display."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-real-number-estimation:supplement:negative-perfect-root",
+   "number": 11,
+   "lessonId": "g7-real-number-estimation",
+   "chapter": "g7-6",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "把 $-\\sqrt{16}$ 分類。\nA. 有理數。\nB. 無理數。",
+    "en": "Classify $-\\sqrt{16}$.\nA. Rational.\nB. Irrational."
+   },
+   "answer": {
+    "zh": "A. 有理數。",
+    "en": "A. Rational."
+   },
+   "steps": [
+    {
+     "zh": "−√16＝−4。",
+     "en": "−√16=−4."
+    },
+    {
+     "zh": "依精確值或循環／不循環定義判斷，不能只看有限計算機顯示。",
+     "en": "Use an exact value or the stated repeating/nonrepeating definition, not a finite calculator display."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-real-number-estimation:supplement:cube-perfect-root",
+   "number": 12,
+   "lessonId": "g7-real-number-estimation",
+   "chapter": "g7-6",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "把 $\\sqrt[3]{27}$ 分類。\nA. 無理數。\nB. 有理數。",
+    "en": "Classify $\\sqrt[3]{27}$.\nA. Irrational.\nB. Rational."
+   },
+   "answer": {
+    "zh": "B. 有理數。",
+    "en": "B. Rational."
+   },
+   "steps": [
+    {
+     "zh": "27 的立方根是 3。",
+     "en": "The cube root of 27 is 3."
+    },
+    {
+     "zh": "依精確值或循環／不循環定義判斷，不能只看有限計算機顯示。",
+     "en": "Use an exact value or the stated repeating/nonrepeating definition, not a finite calculator display."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-real-number-estimation:supplement:collect-same-radical",
+   "number": 13,
+   "lessonId": "g7-real-number-estimation",
+   "chapter": "g7-6",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "精確化簡 $3\\sqrt{2}-\\sqrt{2}$，不要以小數代替 √2。",
+    "en": "Simplify $3\\sqrt{2}-\\sqrt{2}$ exactly, without replacing √2 by a decimal."
+   },
+   "answer": {
+    "zh": "$2\\sqrt{2}$。",
+    "en": "$2\\sqrt{2}$."
+   },
+   "steps": [
+    {
+     "zh": "提出共同實數 √2：(3−1)√2。",
+     "en": "Factor the common real number √2: (3−1)√2."
+    },
+    {
+     "zh": "精確結果為 2√2。",
+     "en": "The exact result is 2√2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-real-number-estimation:supplement:integer-bound-five",
+   "number": 14,
+   "lessonId": "g7-real-number-estimation",
+   "chapter": "g7-6",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "用 $2$、$3$ 為 $\\sqrt{5}$ 寫嚴格上下界，以平方核對。",
+    "en": "Use $2$ and $3$ to give strict bounds for $\\sqrt{5}$. Justify by squaring."
+   },
+   "answer": {
+    "zh": "$2<\\sqrt{5}<3$。",
+    "en": "$2<\\sqrt{5}<3$."
+   },
+   "steps": [
+    {
+     "zh": "兩界非負，平方保持大小次序。",
+     "en": "Both bounds are nonnegative, where squaring preserves order."
+    },
+    {
+     "zh": "平方分別是 $\\frac{4}{1}$、$\\frac{9}{1}$，且 $\\frac{4}{1}<5<\\frac{9}{1}$。",
+     "en": "Their squares are $\\frac{4}{1}$ and $\\frac{9}{1}$, with $\\frac{4}{1}<5<\\frac{9}{1}$."
+    },
+    {
+     "zh": "所以算術平方根嚴格介乎兩界之間。",
+     "en": "Therefore the square root lies strictly between the two bounds."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把兩個候選界平方。",
+     "en": "Square each proposed bound."
+    },
+    {
+     "zh": "以精確平方值比較被開方數。",
+     "en": "Compare those exact squares with the radicand."
+    },
+    {
+     "zh": "兩端都非負；兩個平方都不等於目標時使用嚴格不等號。",
+     "en": "Both endpoints are nonnegative; use strict inequalities when neither square equals the target."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-real-number-estimation:extension:finite-display-limit",
+   "number": 15,
+   "lessonId": "g7-real-number-estimation",
+   "chapter": "g7-6",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "螢幕顯示 0.333333。單靠此有限顯示，能否判斷原數是 1/3 還是有限小數？說明。",
+    "en": "A screen shows 0.333333. Can that finite display alone decide whether the intended number is 1/3 or a terminating decimal? Explain."
+   },
+   "answer": {
+    "zh": "不能。1/3 與 333333/1000000 都可能顯示成這樣，須知道原數定義。",
+    "en": "No. Both 1/3 and 333333/1000000 can give that rounded display; the intended definition matters."
+   },
+   "steps": [
+    {
+     "zh": "四捨五入顯示省略了之後數位。",
+     "en": "A rounded display omits information about later digits."
+    },
+    {
+     "zh": "分類前要有精確表示或指定循環規則。",
+     "en": "Use exact notation or a specified repeating rule before classifying."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-real-number-estimation:extension:fine-bound-five",
+   "number": 16,
+   "lessonId": "g7-real-number-estimation",
+   "chapter": "g7-6",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "用 $\\frac{223}{100}$、$\\frac{224}{100}$ 為 $\\sqrt{5}$ 寫嚴格上下界，以平方核對。",
+    "en": "Use $\\frac{223}{100}$ and $\\frac{224}{100}$ to give strict bounds for $\\sqrt{5}$. Justify by squaring."
+   },
+   "answer": {
+    "zh": "$\\frac{223}{100}<\\sqrt{5}<\\frac{224}{100}$。",
+    "en": "$\\frac{223}{100}<\\sqrt{5}<\\frac{224}{100}$."
+   },
+   "steps": [
+    {
+     "zh": "兩界非負，平方保持大小次序。",
+     "en": "Both bounds are nonnegative, where squaring preserves order."
+    },
+    {
+     "zh": "平方分別是 $\\frac{49729}{10000}$、$\\frac{50176}{10000}$，且 $\\frac{49729}{10000}<5<\\frac{50176}{10000}$。",
+     "en": "Their squares are $\\frac{49729}{10000}$ and $\\frac{50176}{10000}$, with $\\frac{49729}{10000}<5<\\frac{50176}{10000}$."
+    },
+    {
+     "zh": "所以算術平方根嚴格介乎兩界之間。",
+     "en": "Therefore the square root lies strictly between the two bounds."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把兩個候選界平方。",
+     "en": "Square each proposed bound."
+    },
+    {
+     "zh": "以精確平方值比較被開方數。",
+     "en": "Compare those exact squares with the radicand."
+    },
+    {
+     "zh": "兩端都非負；兩個平方都不等於目標時使用嚴格不等號。",
+     "en": "Both endpoints are nonnegative; use strict inequalities when neither square equals the target."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "實數：分類、界與近似",
+    "en": "Real numbers: classification, bounds and approximation"
+   },
+   "body": {
+    "zh": "以精確定義及平方比較判斷，分清近似與等號。",
+    "en": "Use exact definitions and square comparisons; keep an approximation distinct from an equality."
+   },
+   "steps": [
+    {
+     "zh": "分清算術平方根與兩個平方根，能比較非負平方及取小數近似。",
+     "en": "Distinguish principal square roots from two square roots; compare nonnegative squares and round decimals."
+    }
+   ],
+   "notes": {
+    "zh": "七下第6章 實數・正文第18–19課時\n按需要選示範與帶做。八題學生核心為先備、獨立及離堂題；補練與延伸按程度選用。",
+    "en": "Year 7 lower · Chapter 6 Real numbers · text lessons 18–19\nUse the worked and guided tasks selectively. The eight core paper tasks are prerequisites, independent tasks and exits; further practice and extensions are optional."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-real-number-estimation:prior:perfect-square-rational"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-real-number-estimation:prior:finite-decimal"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "1.41 和 1.42 哪一個較接近 $\\sqrt2$？先用平方找一個界。",
+    "en": "Which is closer to $\\sqrt2$, 1.41 or 1.42? First bound the root by squaring."
+   },
+   "steps": [
+    {
+     "zh": "$1.41^2=1.9881$，$1.42^2=2.0164$。再算 $1.415^2=2.002225$，故 1.41 較近。",
+     "en": "$1.41^2=1.9881$ and $1.42^2=2.0164$. The midpoint squared is 2.002225, so 1.41 is closer."
+    }
+   ],
+   "notes": {
+    "zh": "18 分鐘 roots 探究，目標面積為 2：預測 1.4 是否精確值（3 分）。目標不變，只把細分由 0 位改為 1、2 位；試邊長 1.4、1.41、1.42，平方並記錄精確上下界比較（8 分）。只把目標改為 9，解釋為何兩界合成一個精確值（3 分）。寫 √2 的嚴格界，說明窄區間或有限顯示都不能證明整個小數展開或無理性（4 分）。",
+    "en": "18 minutes in the roots lab with target area 2: predict whether 1.4 is exact (3 min). Hold the target fixed while changing precision from 0 to 1 to 2 decimal places; square trial sides 1.4,1.41,1.42 and record exact lower/upper comparisons (8 min). Change only the target to 9 and explain why its bounds collapse to one exact value (3 min). Write a strict bound for √2 and explain why neither a narrow interval nor a finite display proves the entire decimal expansion or irrationality (4 min)."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把兩個候選界平方。",
+    "en": "Square each proposed bound."
+   },
+   "questionId": "g7-real-number-estimation:worked:bound-root-two"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "2.2361 只是 √5 的近似值。",
+    "en": "Use 2.2361 only as an approximation to √5."
+   },
+   "questionId": "g7-real-number-estimation:guided:given-approximation"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-real-number-estimation:independent:repeating-decimal"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-real-number-estimation:independent:compare-negative-roots"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-real-number-estimation:independent:absolute-root"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把兩個候選界平方。",
+    "en": "Square each proposed bound."
+   },
+   "questionId": "g7-real-number-estimation:independent:hundredth-bound"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "1.41 是面積 2 的正方形的精確邊長。",
+    "en": "1.41 is the exact side of a square of area 2."
+   },
+   "steps": [
+    {
+     "zh": "1.41 的平方小於 2，只是近似值。",
+     "en": "The square of 1.41 is below 2. It is an approximation."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 1.41 的平方小於 2，只是近似值。\n分清已知資料與所求。",
+    "en": "False · The square of 1.41 is below 2. It is an approximation.\nSeparate the given information from what you must find."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 1.41 的平方小於 2，只是近似值。",
+      "en": "Check the conditions again. The square of 1.41 is below 2. It is an approximation."
+     },
+     {
+      "zh": "判斷正確。 1.41 的平方小於 2，只是近似值。",
+      "en": "Correct. The square of 1.41 is below 2. It is an approximation."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-real-number-estimation:exit:approx-not-equal"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-real-number-estimation:exit:nonsquare-root"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-real-number-estimation:supplement:negative-perfect-root"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-real-number-estimation:supplement:cube-perfect-root"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-real-number-estimation:supplement:collect-same-radical"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把兩個候選界平方。",
+    "en": "Square each proposed bound."
+   },
+   "questionId": "g7-real-number-estimation:supplement:integer-bound-five"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-real-number-estimation:extension:finite-display-limit"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把兩個候選界平方。",
+    "en": "Square each proposed bound."
+   },
+   "questionId": "g7-real-number-estimation:extension:fine-bound-five"
+  }
+ ]
+}

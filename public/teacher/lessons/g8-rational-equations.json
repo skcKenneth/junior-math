@@ -1,0 +1,1235 @@
+{
+ "id": "g8-rational-equations",
+ "chapter": "g8-15",
+ "kind": "pack",
+ "title": {
+  "zh": "分式方程：驗根與應用",
+  "en": "Rational equations: checking and applications"
+ },
+ "path": "teaching/classroom-packs/g8-rational-equations/",
+ "count": 16,
+ "summary": {
+  "zh": "完整去分母、檢查增根，並建立工程與行程模型。",
+  "en": "Clear denominators completely, check extraneous candidates, and model work-rate and travel problems."
+ },
+ "questions": [
+  {
+   "id": "g8-rational-equations:worked:extraneous-model",
+   "number": 1,
+   "lessonId": "g8-rational-equations",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "解方程，寫出限制，並把每個候選值代回原方程檢驗。\n$\\frac{x}{x-2}=\\frac{2}{x-2}$",
+    "en": "Solve the equation. State the restrictions and check every candidate in the original equation.\n$\\frac{x}{x-2}=\\frac{2}{x-2}$"
+   },
+   "answer": {
+    "zh": "無解。",
+    "en": "No solution."
+   },
+   "steps": [
+    {
+     "zh": "原方程要求x≠2。",
+     "en": "The original equation requires x≠2."
+    },
+    {
+     "zh": "兩邊乘x−2，得x=2。",
+     "en": "Multiplying both sides by x −2 gives x=2."
+    },
+    {
+     "zh": "該候選值令兩個原分母均為零，必須捨去。",
+     "en": "That candidate makes both original denominators zero, so it is rejected."
+    },
+    {
+     "zh": "所以原方程無解。",
+     "en": "The original equation therefore has no solution."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出原分母的禁值。",
+     "en": "Start with the forbidden values from the original denominators."
+    },
+    {
+     "zh": "每一項均乘最簡公分母，包括沒有分母的整數項。",
+     "en": "Multiply every term by the least common denominator, including standalone terms."
+    },
+    {
+     "zh": "候選值必須令原方程有意義，且兩邊相等，才是解。",
+     "en": "A candidate is a solution only when the original equation is defined and both sides agree."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出完整的去分母方程。",
+     "en": "Show a complete equation after clearing denominators."
+    },
+    {
+     "zh": "檢查原分母及原等式。",
+     "en": "Check original denominators and the original equality."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-equations:guided:linear-fill",
+   "number": 2,
+   "lessonId": "g8-rational-equations",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "解方程，寫出限制，並把每個候選值代回原方程檢驗。\n$\\frac{3}{x-1}=2$\n限制x≠___；去分母得3=___。\n候選值x=___；原分母=___，所以___。",
+    "en": "Solve the equation. State the restrictions and check every candidate in the original equation.\n$\\frac{3}{x-1}=2$\nRestriction x≠___; cleared equation 3=___.\nCandidate x=___; original denominator=___, so ___."
+   },
+   "answer": {
+    "zh": "x=5/2。",
+    "en": "x=5/2."
+   },
+   "steps": [
+    {
+     "zh": "限制為x≠1。",
+     "en": "The restriction is x≠1."
+    },
+    {
+     "zh": "每項乘x−1：3=2(x−1)。",
+     "en": "Multiply every term by x −1:3=2(x−1)."
+    },
+    {
+     "zh": "3=2x−2，所以x=5/2。",
+     "en": "3=2x−2, so x=5/2."
+    },
+    {
+     "zh": "驗算：3/(5/2−1)=3/(3/2)=2，且5/2≠1。",
+     "en": "Check:3/(5/2−1)=3/(3/2)=2, and 5/2≠1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出原分母的禁值。",
+     "en": "Start with the forbidden values from the original denominators."
+    },
+    {
+     "zh": "每一項均乘最簡公分母，包括沒有分母的整數項。",
+     "en": "Multiply every term by the least common denominator, including standalone terms."
+    },
+    {
+     "zh": "候選值必須令原方程有意義，且兩邊相等，才是解。",
+     "en": "A candidate is a solution only when the original equation is defined and both sides agree."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出完整的去分母方程。",
+     "en": "Show a complete equation after clearing denominators."
+    },
+    {
+     "zh": "檢查原分母及原等式。",
+     "en": "Check original denominators and the original equality."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-equations:prior:original-domain",
+   "number": 3,
+   "lessonId": "g8-rational-equations",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "解任何含1/(x−3)的方程前，先寫其禁值。\n$\\frac{1}{x-3}$",
+    "en": "Before solving any equation containing 1/(x−3), state its forbidden value.\n$\\frac{1}{x-3}$"
+   },
+   "answer": {
+    "zh": "(1)/(x-3)；x≠3。",
+    "en": "(1)/(x-3); x≠3."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠3。",
+     "en": "First record x≠3 from the original denominators and any divisor."
+    },
+    {
+     "zh": "分母x−3不可為零。",
+     "en": "The denominator x−3 must be nonzero."
+    },
+    {
+     "zh": "(1)/(x-3) = (1)/(x-3)。",
+     "en": "(1)/(x-3) = (1)/(x-3)."
+    },
+    {
+     "zh": "所以為 (1)/(x-3)，仍須保留 x≠3。",
+     "en": "Therefore (1)/(x-3), with x≠3 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "分母x−3不可為零。",
+     "en": "The denominator x−3 must be nonzero."
+    },
+    {
+     "zh": "化簡式為 (1)/(x-3)；保留 x≠3。",
+     "en": "The simplified expression is (1)/(x-3); keep x≠3."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-equations:prior:daily-rate",
+   "number": 4,
+   "lessonId": "g8-rational-equations",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "工程隊以固定效率6天完成一項工程。每天完成全工程的幾分之幾？",
+    "en": "A team completes one job in 6 days at a constant rate. What fraction of the job does it complete per day?"
+   },
+   "answer": {
+    "zh": "1/6。",
+    "en": "1/6."
+   },
+   "steps": [
+    {
+     "zh": "把全工程看作1。",
+     "en": "Treat the whole job as 1."
+    },
+    {
+     "zh": "每天效率=全工程÷天數=1/6。",
+     "en": "Daily rate=whole job÷days=1/6."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-equations:independent:valid-simple",
+   "number": 5,
+   "lessonId": "g8-rational-equations",
+   "chapter": "g8-15",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解方程，寫出限制，並把每個候選值代回原方程檢驗。\n$\\frac{2}{x-1}=1$",
+    "en": "Solve the equation. State the restrictions and check every candidate in the original equation.\n$\\frac{2}{x-1}=1$"
+   },
+   "answer": {
+    "zh": "x=3。",
+    "en": "x=3."
+   },
+   "steps": [
+    {
+     "zh": "先記x≠1。",
+     "en": "Record x≠1."
+    },
+    {
+     "zh": "2=x−1得x=3。",
+     "en": "2=x−1 gives x=3."
+    },
+    {
+     "zh": "驗算2/(3−1)=1，分母2不為零。",
+     "en": "Check 2/(3−1)=1 and the denominator 2 is nonzero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出原分母的禁值。",
+     "en": "Start with the forbidden values from the original denominators."
+    },
+    {
+     "zh": "每一項均乘最簡公分母，包括沒有分母的整數項。",
+     "en": "Multiply every term by the least common denominator, including standalone terms."
+    },
+    {
+     "zh": "候選值必須令原方程有意義，且兩邊相等，才是解。",
+     "en": "A candidate is a solution only when the original equation is defined and both sides agree."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出完整的去分母方程。",
+     "en": "Show a complete equation after clearing denominators."
+    },
+    {
+     "zh": "檢查原分母及原等式。",
+     "en": "Check original denominators and the original equality."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-equations:independent:reject-candidate",
+   "number": 6,
+   "lessonId": "g8-rational-equations",
+   "chapter": "g8-15",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解方程，寫出限制，並把每個候選值代回原方程檢驗。\n$\\frac{x+1}{x-2}=\\frac{3}{x-2}$",
+    "en": "Solve the equation. State the restrictions and check every candidate in the original equation.\n$\\frac{x+1}{x-2}=\\frac{3}{x-2}$"
+   },
+   "answer": {
+    "zh": "無解。",
+    "en": "No solution."
+   },
+   "steps": [
+    {
+     "zh": "原限制為x≠2。",
+     "en": "The original restriction is x≠2."
+    },
+    {
+     "zh": "去分母得x+1=3，候選值為x=2。",
+     "en": "Clearing denominators gives x+1=3, so the candidate is x=2."
+    },
+    {
+     "zh": "候選值屬禁值，所以原方程無解。",
+     "en": "The candidate is forbidden; the original equation has no solution."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出原分母的禁值。",
+     "en": "Start with the forbidden values from the original denominators."
+    },
+    {
+     "zh": "每一項均乘最簡公分母，包括沒有分母的整數項。",
+     "en": "Multiply every term by the least common denominator, including standalone terms."
+    },
+    {
+     "zh": "候選值必須令原方程有意義，且兩邊相等，才是解。",
+     "en": "A candidate is a solution only when the original equation is defined and both sides agree."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出完整的去分母方程。",
+     "en": "Show a complete equation after clearing denominators."
+    },
+    {
+     "zh": "檢查原分母及原等式。",
+     "en": "Check original denominators and the original equality."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-equations:independent:work-rate",
+   "number": 7,
+   "lessonId": "g8-rational-equations",
+   "chapter": "g8-15",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "甲隊單獨需12天，甲乙合作需4天。設乙隊單獨需x天，列效率方程並求x。",
+    "en": "Team A alone takes 12 days. A and B together take 4 days. Let x be B’s days alone. Form and solve a rate equation."
+   },
+   "answer": {
+    "zh": "x=6 天；為正且符合原模型。",
+    "en": "x=6 days; it is positive and satisfies the original model."
+   },
+   "steps": [
+    {
+     "zh": "甲效率1/12，乙效率1/x；要求x>0。",
+     "en": "A’s rate is 1/12 and B’s rate is 1/x; require x>0."
+    },
+    {
+     "zh": "效率相加：1/12+1/x=1/4。",
+     "en": "The rates add:1/12+1/x=1/4."
+    },
+    {
+     "zh": "得1/x=1/6，所以x=6天。",
+     "en": "Thus 1/x=1/6, so x=6 days."
+    },
+    {
+     "zh": "驗算1/12+1/6=1/4；6為正且不為零。",
+     "en": "Check 1/12+1/6=1/4;6 is positive and nonzero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用同一未知數及一致單位表示每項效率或行程時間。",
+     "en": "Express each rate or travel time using the same unknown and consistent units."
+    },
+    {
+     "zh": "把完成工作量相加，或令效率和等於合作效率。",
+     "en": "Add the completed work, or equate the sum of rates to the combined rate."
+    },
+    {
+     "zh": "解方程，代回原模型，排除禁值及不符合情境的非正值。",
+     "en": "Solve, substitute into the original model, and reject forbidden or nonpositive contextual values."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出完整的去分母方程。",
+     "en": "Show a complete equation after clearing denominators."
+    },
+    {
+     "zh": "檢查原分母及原等式。",
+     "en": "Check original denominators and the original equality."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-equations:independent:equal-travel-time",
+   "number": 8,
+   "lessonId": "g8-rational-equations",
+   "chapter": "g8-15",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "兩人所用時間相同。一人以x km/h走90 km，另一人以(x+10) km/h走120 km。求x。",
+    "en": "Two travellers take the same time. One covers 90 km at x km/h; the other covers 120 km at (x+10) km/h. Find x."
+   },
+   "answer": {
+    "zh": "x=30 km/h；為正且符合原模型。",
+    "en": "x=30 km/h; it is positive and satisfies the original model."
+   },
+   "steps": [
+    {
+     "zh": "時間為90/x及120/(x+10)，要求x>0。",
+     "en": "Times are 90/x and 120/(x+10); require x>0."
+    },
+    {
+     "zh": "時間相等，去分母得90(x+10)=120x。",
+     "en": "Equal times give 90(x+10)=120x after clearing denominators."
+    },
+    {
+     "zh": "900=30x，所以x=30 km/h。",
+     "en": "900=30x, so x=30 km/h."
+    },
+    {
+     "zh": "驗算90/30=120/40=3小時；兩速度均為正。",
+     "en": "Check 90/30=120/40=3 hours; both speeds are positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用同一未知數及一致單位表示每項效率或行程時間。",
+     "en": "Express each rate or travel time using the same unknown and consistent units."
+    },
+    {
+     "zh": "每項時間用路程÷速度表示，再辨認相等或相差關係。",
+     "en": "Use distance÷speed for each time and identify whether times are equal or differ."
+    },
+    {
+     "zh": "解方程，代回原模型，排除禁值及不符合情境的非正值。",
+     "en": "Solve, substitute into the original model, and reject forbidden or nonpositive contextual values."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出完整的去分母方程。",
+     "en": "Show a complete equation after clearing denominators."
+    },
+    {
+     "zh": "檢查原分母及原等式。",
+     "en": "Check original denominators and the original equality."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-equations:exit:inconsistent-equation",
+   "number": 9,
+   "lessonId": "g8-rational-equations",
+   "chapter": "g8-15",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "解方程，寫出限制，並把每個候選值代回原方程檢驗。\n$\\frac{1}{x-1}=\\frac{2}{x-1}$",
+    "en": "Solve the equation. State the restrictions and check every candidate in the original equation.\n$\\frac{1}{x-1}=\\frac{2}{x-1}$"
+   },
+   "answer": {
+    "zh": "無解。",
+    "en": "No solution."
+   },
+   "steps": [
+    {
+     "zh": "原式要求x≠1。",
+     "en": "The original domain requires x≠1."
+    },
+    {
+     "zh": "去共同分母得1=2，不可能。",
+     "en": "Clearing the common denominator gives 1=2, which is impossible."
+    },
+    {
+     "zh": "所以無解；不可用禁值x=1逃避矛盾。",
+     "en": "Therefore there is no solution; x=1 cannot be used to evade the contradiction."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出原分母的禁值。",
+     "en": "Start with the forbidden values from the original denominators."
+    },
+    {
+     "zh": "每一項均乘最簡公分母，包括沒有分母的整數項。",
+     "en": "Multiply every term by the least common denominator, including standalone terms."
+    },
+    {
+     "zh": "候選值必須令原方程有意義，且兩邊相等，才是解。",
+     "en": "A candidate is a solution only when the original equation is defined and both sides agree."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出完整的去分母方程。",
+     "en": "Show a complete equation after clearing denominators."
+    },
+    {
+     "zh": "檢查原分母及原等式。",
+     "en": "Check original denominators and the original equality."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-equations:exit:original-check",
+   "number": 10,
+   "lessonId": "g8-rational-equations",
+   "chapter": "g8-15",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "解方程，寫出限制，並把每個候選值代回原方程檢驗。\n$\\frac{4}{x}=2$",
+    "en": "Solve the equation. State the restrictions and check every candidate in the original equation.\n$\\frac{4}{x}=2$"
+   },
+   "answer": {
+    "zh": "x=2。",
+    "en": "x=2."
+   },
+   "steps": [
+    {
+     "zh": "先記x≠0，再得4=2x。",
+     "en": "Record x≠0, then 4=2x."
+    },
+    {
+     "zh": "x=2；代回原方程4/2=2。",
+     "en": "x=2; check 4/2=2 in the original equation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出原分母的禁值。",
+     "en": "Start with the forbidden values from the original denominators."
+    },
+    {
+     "zh": "每一項均乘最簡公分母，包括沒有分母的整數項。",
+     "en": "Multiply every term by the least common denominator, including standalone terms."
+    },
+    {
+     "zh": "候選值必須令原方程有意義，且兩邊相等，才是解。",
+     "en": "A candidate is a solution only when the original equation is defined and both sides agree."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出完整的去分母方程。",
+     "en": "Show a complete equation after clearing denominators."
+    },
+    {
+     "zh": "檢查原分母及原等式。",
+     "en": "Check original denominators and the original equality."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-equations:supplement:factor-lcd",
+   "number": 11,
+   "lessonId": "g8-rational-equations",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解方程，寫出限制，並把每個候選值代回原方程檢驗。\n$\\frac{3}{x^2-4}=\\frac{1}{x-2}$",
+    "en": "Solve the equation. State the restrictions and check every candidate in the original equation.\n$\\frac{3}{x^2-4}=\\frac{1}{x-2}$"
+   },
+   "answer": {
+    "zh": "x=1。",
+    "en": "x=1."
+   },
+   "steps": [
+    {
+     "zh": "分解x²−4=(x−2)(x+2)，所以x≠−2、2。",
+     "en": "Factor x²−4=(x−2)(x+2), so x≠−2,2."
+    },
+    {
+     "zh": "乘完整分母，得3=x+2。",
+     "en": "Multiply by the full denominator:3=x+2."
+    },
+    {
+     "zh": "x=1；驗算3/(1−4)=−1=1/(1−2)。",
+     "en": "x=1; check 3/(1−4)=−1=1/(1−2)."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出原分母的禁值。",
+     "en": "Start with the forbidden values from the original denominators."
+    },
+    {
+     "zh": "每一項均乘最簡公分母，包括沒有分母的整數項。",
+     "en": "Multiply every term by the least common denominator, including standalone terms."
+    },
+    {
+     "zh": "候選值必須令原方程有意義，且兩邊相等，才是解。",
+     "en": "A candidate is a solution only when the original equation is defined and both sides agree."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出完整的去分母方程。",
+     "en": "Show a complete equation after clearing denominators."
+    },
+    {
+     "zh": "檢查原分母及原等式。",
+     "en": "Check original denominators and the original equality."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-equations:supplement:two-denominators",
+   "number": 12,
+   "lessonId": "g8-rational-equations",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解方程，寫出限制，並把每個候選值代回原方程檢驗。\n$\\frac{1}{2x}=\\frac{2}{x+3}$",
+    "en": "Solve the equation. State the restrictions and check every candidate in the original equation.\n$\\frac{1}{2x}=\\frac{2}{x+3}$"
+   },
+   "answer": {
+    "zh": "x=1。",
+    "en": "x=1."
+   },
+   "steps": [
+    {
+     "zh": "限制為x≠0、−3。",
+     "en": "The restrictions are x≠0,−3."
+    },
+    {
+     "zh": "乘2x(x+3)，得x+3=4x，所以x=1。",
+     "en": "Multiply by 2x(x+3):x+3=4x, so x=1."
+    },
+    {
+     "zh": "驗算1/(2×1)=2/(1+3)=1/2。",
+     "en": "Check 1/(2×1)=2/(1+3)=1/2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出原分母的禁值。",
+     "en": "Start with the forbidden values from the original denominators."
+    },
+    {
+     "zh": "每一項均乘最簡公分母，包括沒有分母的整數項。",
+     "en": "Multiply every term by the least common denominator, including standalone terms."
+    },
+    {
+     "zh": "候選值必須令原方程有意義，且兩邊相等，才是解。",
+     "en": "A candidate is a solution only when the original equation is defined and both sides agree."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出完整的去分母方程。",
+     "en": "Show a complete equation after clearing denominators."
+    },
+    {
+     "zh": "檢查原分母及原等式。",
+     "en": "Check original denominators and the original equality."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-equations:supplement:together-days",
+   "number": 13,
+   "lessonId": "g8-rational-equations",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "甲單獨需6天，乙單獨需3天。設合作需x天，列工作量方程並求解。",
+    "en": "A alone takes 6 days and B alone takes 3 days. Let x be their days working together. Form and solve a work equation."
+   },
+   "answer": {
+    "zh": "x=2 天；為正且符合原模型。",
+    "en": "x=2 days; it is positive and satisfies the original model."
+   },
+   "steps": [
+    {
+     "zh": "x天內完成的工作量分別為x/6、x/3。",
+     "en": "In x days the work fractions are x/6 and x/3."
+    },
+    {
+     "zh": "x/6+x/3=1得x+2x=6，所以x=2。",
+     "en": "x/6+x/3=1 gives x+2x=6, so x=2."
+    },
+    {
+     "zh": "驗算2/6+2/3=1；2天為正。",
+     "en": "Check 2/6+2/3=1;2 days is positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用同一未知數及一致單位表示每項效率或行程時間。",
+     "en": "Express each rate or travel time using the same unknown and consistent units."
+    },
+    {
+     "zh": "把完成工作量相加，或令效率和等於合作效率。",
+     "en": "Add the completed work, or equate the sum of rates to the combined rate."
+    },
+    {
+     "zh": "解方程，代回原模型，排除禁值及不符合情境的非正值。",
+     "en": "Solve, substitute into the original model, and reject forbidden or nonpositive contextual values."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出完整的去分母方程。",
+     "en": "Show a complete equation after clearing denominators."
+    },
+    {
+     "zh": "檢查原分母及原等式。",
+     "en": "Check original denominators and the original equality."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-equations:supplement:travel-larger",
+   "number": 14,
+   "lessonId": "g8-rational-equations",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "兩段旅程用時相同：180 km的速度為x km/h，240 km的速度為(x+20) km/h。求x。",
+    "en": "Two trips take equal time:180 km at x km/h and 240 km at (x+20) km/h. Find x."
+   },
+   "answer": {
+    "zh": "x=60 km/h；為正且符合原模型。",
+    "en": "x=60 km/h; it is positive and satisfies the original model."
+   },
+   "steps": [
+    {
+     "zh": "用時間=路程/速度，要求x>0。",
+     "en": "Use time=distance/speed and require x>0."
+    },
+    {
+     "zh": "180(x+20)=240x得3600=60x，所以x=60。",
+     "en": "180(x+20)=240x gives 3600=60x, so x=60."
+    },
+    {
+     "zh": "驗算180/60=240/80=3小時。",
+     "en": "Check 180/60=240/80=3 hours."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用同一未知數及一致單位表示每項效率或行程時間。",
+     "en": "Express each rate or travel time using the same unknown and consistent units."
+    },
+    {
+     "zh": "每項時間用路程÷速度表示，再辨認相等或相差關係。",
+     "en": "Use distance÷speed for each time and identify whether times are equal or differ."
+    },
+    {
+     "zh": "解方程，代回原模型，排除禁值及不符合情境的非正值。",
+     "en": "Solve, substitute into the original model, and reject forbidden or nonpositive contextual values."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出完整的去分母方程。",
+     "en": "Show a complete equation after clearing denominators."
+    },
+    {
+     "zh": "檢查原分母及原等式。",
+     "en": "Check original denominators and the original equality."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-equations:extension:fractional-days",
+   "number": 15,
+   "lessonId": "g8-rational-equations",
+   "chapter": "g8-15",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "甲單獨需8天，甲乙合作需3天。設乙單獨需x天，求x。",
+    "en": "A alone takes 8 days, and A+B together take 3 days. How many days does B take alone? Let this number be x."
+   },
+   "answer": {
+    "zh": "x=24/5 天；為正且符合原模型。",
+    "en": "x=24/5 days; it is positive and satisfies the original model."
+   },
+   "steps": [
+    {
+     "zh": "要求x>0，效率相加：1/8+1/x=1/3。",
+     "en": "Require x>0 and add the rates:1/8+1/x=1/3."
+    },
+    {
+     "zh": "1/x=1/3−1/8=5/24，所以x=24/5天。",
+     "en": "1/x=1/3−1/8=5/24, so x=24/5 days."
+    },
+    {
+     "zh": "驗算1/8+5/24=3/24+5/24=1/3；非整數天數仍可成立。",
+     "en": "Check 1/8+5/24=3/24+5/24=1/3; the noninteger time is valid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用同一未知數及一致單位表示每項效率或行程時間。",
+     "en": "Express each rate or travel time using the same unknown and consistent units."
+    },
+    {
+     "zh": "把完成工作量相加，或令效率和等於合作效率。",
+     "en": "Add the completed work, or equate the sum of rates to the combined rate."
+    },
+    {
+     "zh": "解方程，代回原模型，排除禁值及不符合情境的非正值。",
+     "en": "Solve, substitute into the original model, and reject forbidden or nonpositive contextual values."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出完整的去分母方程。",
+     "en": "Show a complete equation after clearing denominators."
+    },
+    {
+     "zh": "檢查原分母及原等式。",
+     "en": "Check original denominators and the original equality."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-equations:extension:delayed-faster-trip",
+   "number": 16,
+   "lessonId": "g8-rational-equations",
+   "chapter": "g8-15",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "單車以x km/h走12 km。巴士速度為2x km/h，遲1/2小時出發但同時到達。求x。",
+    "en": "A cyclist travels 12 km at x km/h. A bus travels the same route at 2x km/h but starts 1/2 hour later; they arrive together. Find x."
+   },
+   "answer": {
+    "zh": "x=12 km/h；為正且符合原模型。",
+    "en": "x=12 km/h; it is positive and satisfies the original model."
+   },
+   "steps": [
+    {
+     "zh": "單車時間比巴士多1/2小時，要求x>0。",
+     "en": "The cyclist’s time exceeds the bus time by 1/2 hour; require x>0."
+    },
+    {
+     "zh": "12/x=6/x+1/2得6/x=1/2，所以x=12。",
+     "en": "12/x=6/x+1/2 gives 6/x=1/2, so x=12."
+    },
+    {
+     "zh": "驗算單車需1小時，巴士需1/2小時，加上遲出發的1/2小時，同時到達。",
+     "en": "Check cyclist 1 hour, bus 1/2 hour, and the delayed starts yield the same arrival time."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用同一未知數及一致單位表示每項效率或行程時間。",
+     "en": "Express each rate or travel time using the same unknown and consistent units."
+    },
+    {
+     "zh": "每項時間用路程÷速度表示，再辨認相等或相差關係。",
+     "en": "Use distance÷speed for each time and identify whether times are equal or differ."
+    },
+    {
+     "zh": "解方程，代回原模型，排除禁值及不符合情境的非正值。",
+     "en": "Solve, substitute into the original model, and reject forbidden or nonpositive contextual values."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出完整的去分母方程。",
+     "en": "Show a complete equation after clearing denominators."
+    },
+    {
+     "zh": "檢查原分母及原等式。",
+     "en": "Check original denominators and the original equality."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "分式方程：驗根與應用",
+    "en": "Rational equations: checking and applications"
+   },
+   "body": {
+    "zh": "完整去分母、檢查增根，並建立工程與行程模型。",
+    "en": "Clear denominators completely, check extraneous candidates, and model work-rate and travel problems."
+   },
+   "steps": [
+    {
+     "zh": "分式運算、一次方程、工作量分數及路程÷速度。",
+     "en": "Rational operations, linear equations, work fractions and distance÷speed."
+    }
+   ],
+   "notes": {
+    "zh": "八上第十五章 分式・第49–52課時\n按需要使用示範及帶做，再完成八題核心；補練及進階按程度選用。要求學生交代理由，並驗算原方程或展開核對。",
+    "en": "Year 8, upper · Chapter 15: rational expressions · lessons 49–52\nUse the worked model and guided attempt selectively, then the eight core questions. Keep further practice and extensions optional. Ask for a reason and an original-equation or expansion check."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-equations:prior:original-domain"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-rational-equations:prior:daily-rate"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "解 $(x+1)/(x-1)=2/(x-1)$。可以直接接受所得的 x 嗎？",
+    "en": "Solve $(x+1)/(x-1)=2/(x-1)$. Can you accept the candidate immediately?"
+   },
+   "steps": [
+    {
+     "zh": "先限 x ≠ 1。去分母得 x + 1 = 2，唯一候選 1 必須排除。",
+     "en": "Require x ≠ 1. Clearing denominators gives x + 1 = 2, but the only candidate is excluded."
+    }
+   ],
+   "notes": {
+    "zh": "比較有效解與令原分母為零的候選值：計算的哪一步揭示兩者差異？",
+    "en": "Compare a valid solution with a candidate that makes an original denominator zero. Which line of the work exposes the difference?"
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出原分母的禁值。",
+    "en": "Start with the forbidden values from the original denominators."
+   },
+   "questionId": "g8-rational-equations:worked:extraneous-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出原分母的禁值。",
+    "en": "Start with the forbidden values from the original denominators."
+   },
+   "questionId": "g8-rational-equations:guided:linear-fill"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出原分母的禁值。",
+    "en": "Start with the forbidden values from the original denominators."
+   },
+   "questionId": "g8-rational-equations:independent:valid-simple"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出原分母的禁值。",
+    "en": "Start with the forbidden values from the original denominators."
+   },
+   "questionId": "g8-rational-equations:independent:reject-candidate"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用同一未知數及一致單位表示每項效率或行程時間。",
+    "en": "Express each rate or travel time using the same unknown and consistent units."
+   },
+   "questionId": "g8-rational-equations:independent:work-rate"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用同一未知數及一致單位表示每項效率或行程時間。",
+    "en": "Express each rate or travel time using the same unknown and consistent units."
+   },
+   "questionId": "g8-rational-equations:independent:equal-travel-time"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "原方程無解。",
+    "en": "The original equation has no solution."
+   },
+   "steps": [
+    {
+     "zh": "唯一候選令兩個原分母等於 0。",
+     "en": "The only candidate makes both original denominators zero."
+    }
+   ],
+   "notes": {
+    "zh": "成立 · 唯一候選令兩個原分母等於 0。\n先列出原分母的禁值。",
+    "en": "True · The only candidate makes both original denominators zero.\nStart with the forbidden values from the original denominators."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "判斷正確。 唯一候選令兩個原分母等於 0。",
+      "en": "Correct. The only candidate makes both original denominators zero."
+     },
+     {
+      "zh": "再檢查條件。 唯一候選令兩個原分母等於 0。",
+      "en": "Check the conditions again. The only candidate makes both original denominators zero."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出原分母的禁值。",
+    "en": "Start with the forbidden values from the original denominators."
+   },
+   "questionId": "g8-rational-equations:exit:inconsistent-equation"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出原分母的禁值。",
+    "en": "Start with the forbidden values from the original denominators."
+   },
+   "questionId": "g8-rational-equations:exit:original-check"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出原分母的禁值。",
+    "en": "Start with the forbidden values from the original denominators."
+   },
+   "questionId": "g8-rational-equations:supplement:factor-lcd"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出原分母的禁值。",
+    "en": "Start with the forbidden values from the original denominators."
+   },
+   "questionId": "g8-rational-equations:supplement:two-denominators"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用同一未知數及一致單位表示每項效率或行程時間。",
+    "en": "Express each rate or travel time using the same unknown and consistent units."
+   },
+   "questionId": "g8-rational-equations:supplement:together-days"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用同一未知數及一致單位表示每項效率或行程時間。",
+    "en": "Express each rate or travel time using the same unknown and consistent units."
+   },
+   "questionId": "g8-rational-equations:supplement:travel-larger"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用同一未知數及一致單位表示每項效率或行程時間。",
+    "en": "Express each rate or travel time using the same unknown and consistent units."
+   },
+   "questionId": "g8-rational-equations:extension:fractional-days"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用同一未知數及一致單位表示每項效率或行程時間。",
+    "en": "Express each rate or travel time using the same unknown and consistent units."
+   },
+   "questionId": "g8-rational-equations:extension:delayed-faster-trip"
+  }
+ ]
+}

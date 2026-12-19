@@ -1,0 +1,1187 @@
+{
+ "id": "g7-geometry-angles",
+ "chapter": "g7-4",
+ "kind": "pack",
+ "title": {
+  "zh": "角：加減、平分、餘角與補角",
+  "en": "Angles: addition, bisectors, complements and supplements"
+ },
+ "path": "teaching/classroom-packs/g7-geometry-angles/",
+ "count": 16,
+ "summary": {
+  "zh": "依射線次序計算角度，處理度分換算、內角平分及互餘互補關係。",
+  "en": "Use ray order, degree-minute conversion, internal bisectors and the correct total for complementary or supplementary angles."
+ },
+ "questions": [
+  {
+   "id": "g7-geometry-angles:worked:adjacent-angle-sum",
+   "number": 1,
+   "lessonId": "g7-geometry-angles",
+   "chapter": "g7-4",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "OB 在 ∠AOC 內，∠AOB＝35°，∠BOC＝40°。求 ∠AOC，並指出可以相加的條件。\n角度示意圖：使用已知角度及射線次序。",
+    "en": "OB lies inside ∠AOC. ∠AOB = 35° and ∠BOC = 40°. Find ∠AOC and state why addition is valid.\nAngle sketch: use the stated angles and ray order."
+   },
+   "answer": {
+    "zh": "75°。",
+    "en": "75°."
+   },
+   "steps": [
+    {
+     "zh": "內部射線把全角分成題目所述兩個相鄰部分。",
+     "en": "The inside ray splits the whole angle into the two stated adjacent parts."
+    },
+    {
+     "zh": "∠AOC＝35°＋40°＝75°。",
+     "en": "∠AOC = 35° + 40° = 75°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "留意「在角內」的位置條件。",
+     "en": "Read the position condition “inside”."
+    },
+    {
+     "zh": "兩部分以 OB 相接。",
+     "en": "The parts meet along OB."
+    },
+    {
+     "zh": "把 35 與 40 相加。",
+     "en": "Add 35 and 40."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "辨認正確角度關係，並保留題目所述的位置條件。",
+     "en": "Identify the correct angle relation and retain all stated position conditions."
+    },
+    {
+     "zh": "寫出計算，並附上角度單位。",
+     "en": "Show the calculation and give the angle with its unit."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i6KeS5bqm56S65oSP5ZyW77ya5L2/55So5bey55+l6KeS5bqm5Y+K5bCE57ea5qyh5bqP44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7op5LluqbnpLrmhI/lnJbvvJrkvb/nlKjlt7Lnn6Xop5Lluqblj4rlsITnt5rmrKHluo/jgII8L3RpdGxlPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIzMDUiIHkyPSIxNDUiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMjg0LjIwMjQ4NTA5MzIzNDAzIiB5Mj0iNzkuMDM4NzA5ODE5NjI5NyI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIyMTkuNzY0MTkwMTg2Nzg5ODgiIHkyPSIzMy45MTg1Mjk5NzY3NTcxNCI+PC9saW5lPjxwYXRoIGQ9Ik0yMTkuNDg5NDczNTk0NDAzNywxMjQuMzUxMjQ4MjkxMzYyMzQgQTM2LDM2IDAgMCwxIDIyNiwxNDUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTk5LjMxNzQ4NTYyMzY5MDc0LDExMC4yMjY2NzAyNTM1OTM1NCBBMzYsMzYgMCAwLDEgMjE5LjQ4OTQ3MzU5NDQwMzcsMTI0LjM1MTI0ODI5MTM2MjM0IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzA1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjg0LjIwMjQ4NTA5MzIzNDAzIiBjeT0iNzkuMDM4NzA5ODE5NjI5NyIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIxOS43NjQxOTAxODY3ODk4OCIgY3k9IjMzLjkxODUyOTk3Njc1NzE0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TzwvdGV4dD48dGV4dCB4PSIzMTIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjI5MS4yMDI0ODUwOTMyMzQwMyIgeT0iNzIuMDM4NzA5ODE5NjI5NyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjIyNi43NjQxOTAxODY3ODk4OCIgeT0iMjYuOTE4NTI5OTc2NzU3MTQyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMjM3LjIyMzAxNzA0NDg5MzYyIiB5PSIxMzEuOTU3NjUyMDI5NzQzNiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4zNcKwPC90ZXh0Pjx0ZXh0IHg9IjIxNC40MTQ1ODYxODEwNjI3NiIgeT0iMTAwLjg1MDg3NzM0MjY2MDQ4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjQwwrA8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iQW5nbGUgc2tldGNoOiB1c2UgdGhlIHN0YXRlZCBhbmdsZXMgYW5kIHJheSBvcmRlci4iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPkFuZ2xlIHNrZXRjaDogdXNlIHRoZSBzdGF0ZWQgYW5nbGVzIGFuZCByYXkgb3JkZXIuPC90aXRsZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMzA1IiB5Mj0iMTQ1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjI4NC4yMDI0ODUwOTMyMzQwMyIgeTI9Ijc5LjAzODcwOTgxOTYyOTciPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMjE5Ljc2NDE5MDE4Njc4OTg4IiB5Mj0iMzMuOTE4NTI5OTc2NzU3MTQiPjwvbGluZT48cGF0aCBkPSJNMjE5LjQ4OTQ3MzU5NDQwMzcsMTI0LjM1MTI0ODI5MTM2MjM0IEEzNiwzNiAwIDAsMSAyMjYsMTQ1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE5OS4zMTc0ODU2MjM2OTA3NCwxMTAuMjI2NjcwMjUzNTkzNTQgQTM2LDM2IDAgMCwxIDIxOS40ODk0NzM1OTQ0MDM3LDEyNC4zNTEyNDgyOTEzNjIzNCIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMwNSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI4NC4yMDI0ODUwOTMyMzQwMyIgY3k9Ijc5LjAzODcwOTgxOTYyOTciIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMTkuNzY0MTkwMTg2Nzg5ODgiIGN5PSIzMy45MTg1Mjk5NzY3NTcxNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzEyIiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyOTEuMjAyNDg1MDkzMjM0MDMiIHk9IjcyLjAzODcwOTgxOTYyOTciIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIyMjYuNzY0MTkwMTg2Nzg5ODgiIHk9IjI2LjkxODUyOTk3Njc1NzE0MiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9IjIzNy4yMjMwMTcwNDQ4OTM2MiIgeT0iMTMxLjk1NzY1MjAyOTc0MzYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+MzXCsDwvdGV4dD48dGV4dCB4PSIyMTQuNDE0NTg2MTgxMDYyNzYiIHk9IjEwMC44NTA4NzczNDI2NjA0OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj40MMKwPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g7-geometry-angles:guided:bisect-eighty-six",
+   "number": 2,
+   "lessonId": "g7-geometry-angles",
+   "chapter": "g7-4",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "OC 是 ∠AOB＝86° 的內角平分線。求 ∠AOC，並補上等角關係。\n∠AOC＝____。\n2×∠AOC＝____°。\n∠AOC＝____°。\n角度示意圖：使用已知角度及射線次序。",
+    "en": "OC is the internal bisector of ∠AOB = 86°. Find ∠AOC and complete the equal-half relation.\n∠AOC = ____.\n2 × ∠AOC = ____°.\n∠AOC = ____°.\nAngle sketch: use the stated angles and ray order."
+   },
+   "answer": {
+    "zh": "43°。",
+    "en": "43°."
+   },
+   "steps": [
+    {
+     "zh": "OC 是平分線，所以 ∠AOC＝∠COB。",
+     "en": "∠AOC = ∠COB because OC is a bisector."
+    },
+    {
+     "zh": "兩個等角合共 86°，所以每個是 43°。",
+     "en": "The two equal halves total 86°, so each is 43°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只有內部射線仍不足夠，須使用平分條件。",
+     "en": "An arbitrary inside ray is not enough; use the bisector condition."
+    },
+    {
+     "zh": "兩半相等。",
+     "en": "The two halves are equal."
+    },
+    {
+     "zh": "把 86 除以 2。",
+     "en": "Divide 86 by 2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "辨認正確角度關係，並保留題目所述的位置條件。",
+     "en": "Identify the correct angle relation and retain all stated position conditions."
+    },
+    {
+     "zh": "寫出計算，並附上角度單位。",
+     "en": "Show the calculation and give the angle with its unit."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i6KeS5bqm56S65oSP5ZyW77ya5L2/55So5bey55+l6KeS5bqm5Y+K5bCE57ea5qyh5bqP44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7op5LluqbnpLrmhI/lnJbvvJrkvb/nlKjlt7Lnn6Xop5Lluqblj4rlsITnt5rmrKHluo/jgII8L3RpdGxlPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIzMDUiIHkyPSIxNDUiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMjc0LjEwNTY3NTY4NjIwNDYiIHkyPSI2Ni41NzAxODg1OTI4MTI2NyI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxOTguMDIxOTk0NDgwNTc0NDIiIHkyPSIzMC4yODAxMzQyMjAxMjAyMTciPjwvbGluZT48cGF0aCBkPSJNMTkyLjUxMTIzMzA1NDc4ODUsMTA5LjA4NzY5NDE5MDY0NjMzIEEzNiwzNiAwIDAsMSAyMjYsMTQ1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzA1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjc0LjEwNTY3NTY4NjIwNDYiIGN5PSI2Ni41NzAxODg1OTI4MTI2NyIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5OC4wMjE5OTQ0ODA1NzQ0MiIgY3k9IjMwLjI4MDEzNDIyMDEyMDIxNyIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzEyIiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyODEuMTA1Njc1Njg2MjA0NiIgeT0iNTkuNTcwMTg4NTkyODEyNjciIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIyMDUuMDIxOTk0NDgwNTc0NDIiIHk9IjIzLjI4MDEzNDIyMDEyMDIxNyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjIyMy44ODEyMjIwOTcxNTAyNCIgeT0iMTA5LjA4MDA5ODM5NjI1MDEiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+ODbCsDwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iQW5nbGUgc2tldGNoOiB1c2UgdGhlIHN0YXRlZCBhbmdsZXMgYW5kIHJheSBvcmRlci4iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPkFuZ2xlIHNrZXRjaDogdXNlIHRoZSBzdGF0ZWQgYW5nbGVzIGFuZCByYXkgb3JkZXIuPC90aXRsZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMzA1IiB5Mj0iMTQ1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjI3NC4xMDU2NzU2ODYyMDQ2IiB5Mj0iNjYuNTcwMTg4NTkyODEyNjciPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTk4LjAyMTk5NDQ4MDU3NDQyIiB5Mj0iMzAuMjgwMTM0MjIwMTIwMjE3Ij48L2xpbmU+PHBhdGggZD0iTTE5Mi41MTEyMzMwNTQ3ODg1LDEwOS4wODc2OTQxOTA2NDYzMyBBMzYsMzYgMCAwLDEgMjI2LDE0NSIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMwNSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI3NC4xMDU2NzU2ODYyMDQ2IiBjeT0iNjYuNTcwMTg4NTkyODEyNjciIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTguMDIxOTk0NDgwNTc0NDIiIGN5PSIzMC4yODAxMzQyMjAxMjAyMTciIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxOTciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMxMiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMjgxLjEwNTY3NTY4NjIwNDYiIHk9IjU5LjU3MDE4ODU5MjgxMjY3IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMjA1LjAyMTk5NDQ4MDU3NDQyIiB5PSIyMy4yODAxMzQyMjAxMjAyMTciIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIyMjMuODgxMjIyMDk3MTUwMjQiIHk9IjEwOS4wODAwOTgzOTYyNTAxIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjg2wrA8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g7-geometry-angles:prior:complement-thirty",
+   "number": 3,
+   "lessonId": "g7-geometry-angles",
+   "chapter": "g7-4",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "求 30° 的餘角。",
+    "en": "Find the complementary angle of 30°."
+   },
+   "answer": {
+    "zh": "60°。",
+    "en": "60°."
+   },
+   "steps": [
+    {
+     "zh": "互餘兩角和為 90°。",
+     "en": "Complementary angles total 90°."
+    },
+    {
+     "zh": "90−30＝60°。",
+     "en": "90 − 30 = 60°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認所求關係，再計算。",
+     "en": "Identify the requested relation before calculating."
+    },
+    {
+     "zh": "使用總角度 90°。",
+     "en": "Use the total 90°."
+    },
+    {
+     "zh": "用總角度減去已知角度。",
+     "en": "Subtract the given angle from the total."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "辨認正確角度關係，並保留題目所述的位置條件。",
+     "en": "Identify the correct angle relation and retain all stated position conditions."
+    },
+    {
+     "zh": "寫出計算，並附上角度單位。",
+     "en": "Show the calculation and give the angle with its unit."
+    }
+   ]
+  },
+  {
+   "id": "g7-geometry-angles:prior:degrees-to-minutes",
+   "number": 4,
+   "lessonId": "g7-geometry-angles",
+   "chapter": "g7-4",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "已知 1°＝60′，把 2° 換算為角分。\n$2\\times60$",
+    "en": "Using 1° = 60′, convert 2° to angle minutes.\n$2\\times60$"
+   },
+   "answer": {
+    "zh": "120 角分，即 120′。",
+    "en": "120 angle minutes (120′)."
+   },
+   "steps": [
+    {
+     "zh": "每一度有 60 角分。",
+     "en": "Each degree contains 60 angle minutes."
+    },
+    {
+     "zh": "2×60＝120 角分。",
+     "en": "2 × 60 = 120 minutes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "這是角度單位，不是時間分鐘。",
+     "en": "These are angle units, not time minutes."
+    },
+    {
+     "zh": "使用換算因數 60。",
+     "en": "Use the conversion factor 60."
+    },
+    {
+     "zh": "把 2 乘 60。",
+     "en": "Multiply 2 by 60."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-geometry-angles:independent:sum-twenty-eight-forty-seven",
+   "number": 5,
+   "lessonId": "g7-geometry-angles",
+   "chapter": "g7-4",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "OB 在 ∠AOC 內，∠AOB＝28°，∠BOC＝47°。求全角。\n角度示意圖：使用已知角度及射線次序。",
+    "en": "OB is inside ∠AOC, with ∠AOB = 28° and ∠BOC = 47°. Find the whole angle.\nAngle sketch: use the stated angles and ray order."
+   },
+   "answer": {
+    "zh": "75°。",
+    "en": "75°."
+   },
+   "steps": [
+    {
+     "zh": "使用相鄰角相加關係。",
+     "en": "Use adjacent-angle addition."
+    },
+    {
+     "zh": "28°＋47°＝75°。",
+     "en": "28° + 47° = 75°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "核對內部射線條件。",
+     "en": "Check the interior-ray condition."
+    },
+    {
+     "zh": "兩個已知角組成全角。",
+     "en": "Both given angles make the whole."
+    },
+    {
+     "zh": "把 28 與 47 相加。",
+     "en": "Add 28 and 47."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "辨認正確角度關係，並保留題目所述的位置條件。",
+     "en": "Identify the correct angle relation and retain all stated position conditions."
+    },
+    {
+     "zh": "寫出計算，並附上角度單位。",
+     "en": "Show the calculation and give the angle with its unit."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i6KeS5bqm56S65oSP5ZyW77ya5L2/55So5bey55+l6KeS5bqm5Y+K5bCE57ea5qyh5bqP44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7op5LluqbnpLrmhI/lnJbvvJrkvb/nlKjlt7Lnn6Xop5Lluqblj4rlsITnt5rmrKHluo/jgII8L3RpdGxlPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIzMDUiIHkyPSIxNDUiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMjkxLjUzODk3MzE3ODc3NjYiIHkyPSI5MS4wMTA3NzAyNzk2MjI1NiI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIyMTkuNzY0MTkwMTg2Nzg5ODgiIHkyPSIzMy45MTg1Mjk5NzY3NTcxNCI+PC9saW5lPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMwNSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI5MS41Mzg5NzMxNzg3NzY2IiBjeT0iOTEuMDEwNzcwMjc5NjIyNTYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMTkuNzY0MTkwMTg2Nzg5ODgiIGN5PSIzMy45MTg1Mjk5NzY3NTcxNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzEyIiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyOTguNTM4OTczMTc4Nzc2NiIgeT0iODQuMDEwNzcwMjc5NjIyNTYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIyMjYuNzY0MTkwMTg2Nzg5ODgiIHk9IjI2LjkxODUyOTk3Njc1NzE0MiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iQW5nbGUgc2tldGNoOiB1c2UgdGhlIHN0YXRlZCBhbmdsZXMgYW5kIHJheSBvcmRlci4iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPkFuZ2xlIHNrZXRjaDogdXNlIHRoZSBzdGF0ZWQgYW5nbGVzIGFuZCByYXkgb3JkZXIuPC90aXRsZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMzA1IiB5Mj0iMTQ1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjI5MS41Mzg5NzMxNzg3NzY2IiB5Mj0iOTEuMDEwNzcwMjc5NjIyNTYiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMjE5Ljc2NDE5MDE4Njc4OTg4IiB5Mj0iMzMuOTE4NTI5OTc2NzU3MTQiPjwvbGluZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMDUiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyOTEuNTM4OTczMTc4Nzc2NiIgY3k9IjkxLjAxMDc3MDI3OTYyMjU2IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjE5Ljc2NDE5MDE4Njc4OTg4IiBjeT0iMzMuOTE4NTI5OTc2NzU3MTQiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxOTciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMxMiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMjk4LjUzODk3MzE3ODc3NjYiIHk9Ijg0LjAxMDc3MDI3OTYyMjU2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMjI2Ljc2NDE5MDE4Njc4OTg4IiB5PSIyNi45MTg1Mjk5NzY3NTcxNDIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g7-geometry-angles:independent:subtract-inside-angle",
+   "number": 6,
+   "lessonId": "g7-geometry-angles",
+   "chapter": "g7-4",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "OB 在 ∠AOC 內，∠AOC＝110°，∠AOB＝35°。求 ∠BOC。\n角度示意圖：使用已知角度及射線次序。",
+    "en": "OB lies inside ∠AOC. ∠AOC = 110° and ∠AOB = 35°. Find ∠BOC.\nAngle sketch: use the stated angles and ray order."
+   },
+   "answer": {
+    "zh": "75°。",
+    "en": "75°."
+   },
+   "steps": [
+    {
+     "zh": "全角等於 ∠AOB＋∠BOC。",
+     "en": "The whole is ∠AOB + ∠BOC."
+    },
+    {
+     "zh": "∠BOC＝110°−35°＝75°。",
+     "en": "∠BOC = 110° − 35° = 75°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認全角 110°。",
+     "en": "Identify the whole 110° first."
+    },
+    {
+     "zh": "減去已知部分。",
+     "en": "Subtract the known part."
+    },
+    {
+     "zh": "計算 110−35。",
+     "en": "Compute 110 − 35."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "辨認正確角度關係，並保留題目所述的位置條件。",
+     "en": "Identify the correct angle relation and retain all stated position conditions."
+    },
+    {
+     "zh": "寫出計算，並附上角度單位。",
+     "en": "Show the calculation and give the angle with its unit."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i6KeS5bqm56S65oSP5ZyW77ya5L2/55So5bey55+l6KeS5bqm5Y+K5bCE57ea5qyh5bqP44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7op5LluqbnpLrmhI/lnJbvvJrkvb/nlKjlt7Lnn6Xop5Lluqblj4rlsITnt5rmrKHluo/jgII8L3RpdGxlPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIzMDUiIHkyPSIxNDUiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMjg0LjIwMjQ4NTA5MzIzNDAzIiB5Mj0iNzkuMDM4NzA5ODE5NjI5NyI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNTAuNjY3NjgzNTE3NTQ4MDgiIHkyPSIzNi45MzUzNDg2MDk2MjA1MyI+PC9saW5lPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMwNSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI4NC4yMDI0ODUwOTMyMzQwMyIgY3k9Ijc5LjAzODcwOTgxOTYyOTciIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNTAuNjY3NjgzNTE3NTQ4MDgiIGN5PSIzNi45MzUzNDg2MDk2MjA1MyIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzEyIiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyOTEuMjAyNDg1MDkzMjM0MDMiIHk9IjcyLjAzODcwOTgxOTYyOTciIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxNTcuNjY3NjgzNTE3NTQ4MDgiIHk9IjI5LjkzNTM0ODYwOTYyMDUzMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iQW5nbGUgc2tldGNoOiB1c2UgdGhlIHN0YXRlZCBhbmdsZXMgYW5kIHJheSBvcmRlci4iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPkFuZ2xlIHNrZXRjaDogdXNlIHRoZSBzdGF0ZWQgYW5nbGVzIGFuZCByYXkgb3JkZXIuPC90aXRsZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMzA1IiB5Mj0iMTQ1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjI4NC4yMDI0ODUwOTMyMzQwMyIgeTI9Ijc5LjAzODcwOTgxOTYyOTciPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTUwLjY2NzY4MzUxNzU0ODA4IiB5Mj0iMzYuOTM1MzQ4NjA5NjIwNTMiPjwvbGluZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMDUiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyODQuMjAyNDg1MDkzMjM0MDMiIGN5PSI3OS4wMzg3MDk4MTk2Mjk3IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTUwLjY2NzY4MzUxNzU0ODA4IiBjeT0iMzYuOTM1MzQ4NjA5NjIwNTMiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxOTciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMxMiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMjkxLjIwMjQ4NTA5MzIzNDAzIiB5PSI3Mi4wMzg3MDk4MTk2Mjk3IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTU3LjY2NzY4MzUxNzU0ODA4IiB5PSIyOS45MzUzNDg2MDk2MjA1MzMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g7-geometry-angles:independent:supplement-one-eighteen",
+   "number": 7,
+   "lessonId": "g7-geometry-angles",
+   "chapter": "g7-4",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "求 118° 的補角。",
+    "en": "Find the supplementary angle of 118°."
+   },
+   "answer": {
+    "zh": "62°。",
+    "en": "62°."
+   },
+   "steps": [
+    {
+     "zh": "互補兩角和為 180°。",
+     "en": "Supplementary angles total 180°."
+    },
+    {
+     "zh": "180−118＝62°。",
+     "en": "180 − 118 = 62°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認所求關係，再計算。",
+     "en": "Identify the requested relation before calculating."
+    },
+    {
+     "zh": "使用總角度 180°。",
+     "en": "Use the total 180°."
+    },
+    {
+     "zh": "用總角度減去已知角度。",
+     "en": "Subtract the given angle from the total."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "辨認正確角度關係，並保留題目所述的位置條件。",
+     "en": "Identify the correct angle relation and retain all stated position conditions."
+    },
+    {
+     "zh": "寫出計算，並附上角度單位。",
+     "en": "Show the calculation and give the angle with its unit."
+    }
+   ]
+  },
+  {
+   "id": "g7-geometry-angles:independent:bisect-seventy",
+   "number": 8,
+   "lessonId": "g7-geometry-angles",
+   "chapter": "g7-4",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "一條內部射線平分 70° 的角，求其中一半的角度。",
+    "en": "An internal ray bisects an angle of 70°. Find either half."
+   },
+   "answer": {
+    "zh": "35°。",
+    "en": "35°."
+   },
+   "steps": [
+    {
+     "zh": "角平分線把全角分成兩個相等的角。",
+     "en": "An angle bisector divides the whole into two equal angles."
+    },
+    {
+     "zh": "70÷2＝35°。",
+     "en": "70 ÷ 2 = 35°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認所求關係，再計算。",
+     "en": "Identify the requested relation before calculating."
+    },
+    {
+     "zh": "兩部分必須相等。",
+     "en": "The two parts must be equal."
+    },
+    {
+     "zh": "把已知角度減半。",
+     "en": "Halve the given angle."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "辨認正確角度關係，並保留題目所述的位置條件。",
+     "en": "Identify the correct angle relation and retain all stated position conditions."
+    },
+    {
+     "zh": "寫出計算，並附上角度單位。",
+     "en": "Show the calculation and give the angle with its unit."
+    }
+   ]
+  },
+  {
+   "id": "g7-geometry-angles:exit:complement-forty-two",
+   "number": 9,
+   "lessonId": "g7-geometry-angles",
+   "chapter": "g7-4",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "求 42° 的餘角。",
+    "en": "Find the complementary angle of 42°."
+   },
+   "answer": {
+    "zh": "48°。",
+    "en": "48°."
+   },
+   "steps": [
+    {
+     "zh": "互餘兩角和為 90°。",
+     "en": "Complementary angles total 90°."
+    },
+    {
+     "zh": "90−42＝48°。",
+     "en": "90 − 42 = 48°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認所求關係，再計算。",
+     "en": "Identify the requested relation before calculating."
+    },
+    {
+     "zh": "使用總角度 90°。",
+     "en": "Use the total 90°."
+    },
+    {
+     "zh": "用總角度減去已知角度。",
+     "en": "Subtract the given angle from the total."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "辨認正確角度關係，並保留題目所述的位置條件。",
+     "en": "Identify the correct angle relation and retain all stated position conditions."
+    },
+    {
+     "zh": "寫出計算，並附上角度單位。",
+     "en": "Show the calculation and give the angle with its unit."
+    }
+   ]
+  },
+  {
+   "id": "g7-geometry-angles:exit:complement-vs-supplement",
+   "number": 10,
+   "lessonId": "g7-geometry-angles",
+   "chapter": "g7-4",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "學生說 60° 與 120° 互餘。改正關係並說明理由。",
+    "en": "A learner calls angles of 60° and 120° complementary. Correct the relation and justify it."
+   },
+   "answer": {
+    "zh": "它們互補，因為和是 180°，不是 90°。",
+    "en": "They are supplementary, because their sum is 180°, not 90°."
+   },
+   "steps": [
+    {
+     "zh": "60°＋120°＝180°。",
+     "en": "60° + 120° = 180°."
+    },
+    {
+     "zh": "和為 180° 是互補關係。",
+     "en": "A 180° sum defines supplementary angles."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按定義判斷，不只看符號外觀。",
+     "en": "Use the given definition rather than the appearance of the notation."
+    },
+    {
+     "zh": "核對帶符號的數值或指定條件。",
+     "en": "Check the signed value or the stated condition."
+    },
+    {
+     "zh": "用計算或具體例子支持結論。",
+     "en": "Support your conclusion with a calculation or a concrete example."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-geometry-angles:supplement:complement-sixty-seven",
+   "number": 11,
+   "lessonId": "g7-geometry-angles",
+   "chapter": "g7-4",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "求 67° 的餘角。",
+    "en": "Find the complementary angle of 67°."
+   },
+   "answer": {
+    "zh": "23°。",
+    "en": "23°."
+   },
+   "steps": [
+    {
+     "zh": "互餘兩角和為 90°。",
+     "en": "Complementary angles total 90°."
+    },
+    {
+     "zh": "90−67＝23°。",
+     "en": "90 − 67 = 23°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認所求關係，再計算。",
+     "en": "Identify the requested relation before calculating."
+    },
+    {
+     "zh": "使用總角度 90°。",
+     "en": "Use the total 90°."
+    },
+    {
+     "zh": "用總角度減去已知角度。",
+     "en": "Subtract the given angle from the total."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "辨認正確角度關係，並保留題目所述的位置條件。",
+     "en": "Identify the correct angle relation and retain all stated position conditions."
+    },
+    {
+     "zh": "寫出計算，並附上角度單位。",
+     "en": "Show the calculation and give the angle with its unit."
+    }
+   ]
+  },
+  {
+   "id": "g7-geometry-angles:supplement:supplement-ninety-three",
+   "number": 12,
+   "lessonId": "g7-geometry-angles",
+   "chapter": "g7-4",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "求 93° 的補角。",
+    "en": "Find the supplementary angle of 93°."
+   },
+   "answer": {
+    "zh": "87°。",
+    "en": "87°."
+   },
+   "steps": [
+    {
+     "zh": "互補兩角和為 180°。",
+     "en": "Supplementary angles total 180°."
+    },
+    {
+     "zh": "180−93＝87°。",
+     "en": "180 − 93 = 87°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認所求關係，再計算。",
+     "en": "Identify the requested relation before calculating."
+    },
+    {
+     "zh": "使用總角度 180°。",
+     "en": "Use the total 180°."
+    },
+    {
+     "zh": "用總角度減去已知角度。",
+     "en": "Subtract the given angle from the total."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "辨認正確角度關係，並保留題目所述的位置條件。",
+     "en": "Identify the correct angle relation and retain all stated position conditions."
+    },
+    {
+     "zh": "寫出計算，並附上角度單位。",
+     "en": "Show the calculation and give the angle with its unit."
+    }
+   ]
+  },
+  {
+   "id": "g7-geometry-angles:supplement:degree-minute-addition",
+   "number": 13,
+   "lessonId": "g7-geometry-angles",
+   "chapter": "g7-4",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "計算 30°45′＋25°30′，正確處理角分進位。",
+    "en": "Add 30°45′ and 25°30′. Carry angle minutes correctly."
+   },
+   "answer": {
+    "zh": "56°15′。",
+    "en": "56°15′."
+   },
+   "steps": [
+    {
+     "zh": "角分：45′＋30′＝75′＝1°15′。",
+     "en": "Minutes: 45′ + 30′ = 75′ = 1°15′."
+    },
+    {
+     "zh": "角度：30°＋25°＋1°＝56°，餘下 15′。",
+     "en": "Degrees: 30° + 25° + 1° = 56°, leaving 15′."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "一度包含 60 角分。",
+     "en": "One degree contains 60 angle minutes."
+    },
+    {
+     "zh": "75 角分是一度加 15 角分。",
+     "en": "75 minutes is one degree plus 15 minutes."
+    },
+    {
+     "zh": "把進位的一度加入角度和。",
+     "en": "Carry the extra degree into the degree sum."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "辨認正確角度關係，並保留題目所述的位置條件。",
+     "en": "Identify the correct angle relation and retain all stated position conditions."
+    },
+    {
+     "zh": "寫出計算，並附上角度單位。",
+     "en": "Show the calculation and give the angle with its unit."
+    }
+   ]
+  },
+  {
+   "id": "g7-geometry-angles:supplement:straight-angle-remainder",
+   "number": 14,
+   "lessonId": "g7-geometry-angles",
+   "chapter": "g7-4",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "ON 指向正北，OE 指向正東。OP 的方向是北偏東 35°，即從正北向正東轉 35°。求從正東轉向 OP 的夾角。\n角度示意圖：使用已知角度及射線次序。",
+    "en": "ON points north and OE points east. OP is 35° east of north, measured from north towards east. Find the angle from east towards OP.\nAngle sketch: use the stated angles and ray order."
+   },
+   "answer": {
+    "zh": "55°。",
+    "en": "55°."
+   },
+   "steps": [
+    {
+     "zh": "正北與正東相差 90°，OP 在兩個方向之間。",
+     "en": "North and east form a right angle of 90°. OP lies between these directions."
+    },
+    {
+     "zh": "從正東轉向 OP 的夾角為 90°−35°＝55°。",
+     "en": "The angle from east towards OP is 90° − 35° = 55°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知 35° 是從哪個方向量起。",
+     "en": "Identify the direction from which the given 35° is measured."
+    },
+    {
+     "zh": "正北至正東是 90°，不是 180°。",
+     "en": "North to east is 90°, not 180°."
+    },
+    {
+     "zh": "從正北至正東的角減去正北至 OP 的角。",
+     "en": "Subtract the north-to-OP angle from the north-to-east angle."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "辨認正確角度關係，並保留題目所述的位置條件。",
+     "en": "Identify the correct angle relation and retain all stated position conditions."
+    },
+    {
+     "zh": "寫出計算，並附上角度單位。",
+     "en": "Show the calculation and give the angle with its unit."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i6KeS5bqm56S65oSP5ZyW77ya5L2/55So5bey55+l6KeS5bqm5Y+K5bCE57ea5qyh5bqP44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7op5LluqbnpLrmhI/lnJbvvJrkvb/nlKjlt7Lnn6Xop5Lluqblj4rlsITnt5rmrKHluo/jgII8L3RpdGxlPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIzMDUiIHkyPSIxNDUiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMjU1Ljk2MTI5MDE4MDM3MDMiIHkyPSI1MC43OTc1MTQ5MDY3NjU5NCI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIzMCI+PC9saW5lPjxwYXRoIGQ9Ik0xOTAsMTA5IEEzNiwzNiAwIDAsMSAyMTAuNjQ4NzUxNzA4NjM3NjYsMTE1LjUxMDUyNjQwNTU5NjMiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMDUiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNTUuOTYxMjkwMTgwMzcwMyIgY3k9IjUwLjc5NzUxNDkwNjc2NTk0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxOTciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMxMiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iMjYyLjk2MTI5MDE4MDM3MDI3IiB5PSI0My43OTc1MTQ5MDY3NjU5NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5QPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TjwvdGV4dD48dGV4dCB4PSIxOTguMDQyMzQ3OTcwMjU2NCIgeT0iOTIuNzc2OTgyOTU1MTA2MzkiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+MzXCsDwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iQW5nbGUgc2tldGNoOiB1c2UgdGhlIHN0YXRlZCBhbmdsZXMgYW5kIHJheSBvcmRlci4iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPkFuZ2xlIHNrZXRjaDogdXNlIHRoZSBzdGF0ZWQgYW5nbGVzIGFuZCByYXkgb3JkZXIuPC90aXRsZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMzA1IiB5Mj0iMTQ1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjI1NS45NjEyOTAxODAzNzAzIiB5Mj0iNTAuNzk3NTE0OTA2NzY1OTQiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMzAiPjwvbGluZT48cGF0aCBkPSJNMTkwLDEwOSBBMzYsMzYgMCAwLDEgMjEwLjY0ODc1MTcwODYzNzY2LDExNS41MTA1MjY0MDU1OTYzIiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzA1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjU1Ljk2MTI5MDE4MDM3MDMiIGN5PSI1MC43OTc1MTQ5MDY3NjU5NCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TzwvdGV4dD48dGV4dCB4PSIzMTIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5FPC90ZXh0Pjx0ZXh0IHg9IjI2Mi45NjEyOTAxODAzNzAyNyIgeT0iNDMuNzk3NTE0OTA2NzY1OTQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjIzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk48L3RleHQ+PHRleHQgeD0iMTk4LjA0MjM0Nzk3MDI1NjQiIHk9IjkyLjc3Njk4Mjk1NTEwNjM5IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjM1wrA8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g7-geometry-angles:extension:adjacent-bisectors",
+   "number": 15,
+   "lessonId": "g7-geometry-angles",
+   "chapter": "g7-4",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "OA、OC 是反向射線，OB 在兩者之間，∠AOB＝80°，∠BOC＝100°。OD、OE 分別是兩角的內角平分線，求 ∠DOE。\n$80/2+100/2$\n角度示意圖：使用已知角度及射線次序。",
+    "en": "OA and OC are opposite rays; OB lies between them with ∠AOB = 80° and ∠BOC = 100°. OD and OE are the internal bisectors of those two angles. Find ∠DOE.\n$80/2+100/2$\nAngle sketch: use the stated angles and ray order."
+   },
+   "answer": {
+    "zh": "90°。",
+    "en": "90°."
+   },
+   "steps": [
+    {
+     "zh": "∠DOB＝80°/2＝40°，∠BOE＝100°/2＝50°。",
+     "en": "∠DOB = 80°/2 = 40° and ∠BOE = 100°/2 = 50°."
+    },
+    {
+     "zh": "B 在 D、E 兩射線之間，所以 ∠DOE＝40°＋50°＝90°。",
+     "en": "B is between D and E, so ∠DOE = 40° + 50° = 90°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找靠近 OB 的兩個半角。",
+     "en": "Find the halves adjacent to OB."
+    },
+    {
+     "zh": "兩個半角是 40° 與 50°。",
+     "en": "The halves are 40° and 50°."
+    },
+    {
+     "zh": "OB 在 OD、OE 之間，所以兩個半角相加。",
+     "en": "Add the two halves because OB lies between OD and OE."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i6KeS5bqm56S65oSP5ZyW77ya5L2/55So5bey55+l6KeS5bqm5Y+K5bCE57ea5qyh5bqP44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7op5LluqbnpLrmhI/lnJbvvJrkvb/nlKjlt7Lnn6Xop5Lluqblj4rlsITnt5rmrKHluo/jgII8L3RpdGxlPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIzMDUiIHkyPSIxNDUiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMjc4LjA5NTExMDk1ODY4MjUiIHkyPSI3MS4wNzk0MjQ4ODYwNDc5OSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIyMDkuOTY5NTQwNDMxNjk3IiB5Mj0iMzEuNzQ3MTA4NDAzNTk2MDczIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjExNi4wNzk0MjQ4ODYwNDc5NyIgeTI9IjU2LjkwNDg4OTA0MTMxNzUzIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9Ijc1IiB5Mj0iMTQ1Ij48L2xpbmU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzA1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjc4LjA5NTExMDk1ODY4MjUiIGN5PSI3MS4wNzk0MjQ4ODYwNDc5OSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwOS45Njk1NDA0MzE2OTciIGN5PSIzMS43NDcxMDg0MDM1OTYwNzMiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMTYuMDc5NDI0ODg2MDQ3OTciIGN5PSI1Ni45MDQ4ODkwNDEzMTc1MyIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9Ijc1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TzwvdGV4dD48dGV4dCB4PSIzMTIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjI4NS4wOTUxMTA5NTg2ODI1IiB5PSI2NC4wNzk0MjQ4ODYwNDc5OSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5EPC90ZXh0Pjx0ZXh0IHg9IjIxNi45Njk1NDA0MzE2OTciIHk9IjI0Ljc0NzEwODQwMzU5NjA3MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjEyMy4wNzk0MjQ4ODYwNDc5NyIgeT0iNDkuOTA0ODg5MDQxMzE3NTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RTwvdGV4dD48dGV4dCB4PSI4MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iQW5nbGUgc2tldGNoOiB1c2UgdGhlIHN0YXRlZCBhbmdsZXMgYW5kIHJheSBvcmRlci4iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9Cjwvc3R5bGU+PHRpdGxlPkFuZ2xlIHNrZXRjaDogdXNlIHRoZSBzdGF0ZWQgYW5nbGVzIGFuZCByYXkgb3JkZXIuPC90aXRsZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMzA1IiB5Mj0iMTQ1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjI3OC4wOTUxMTA5NTg2ODI1IiB5Mj0iNzEuMDc5NDI0ODg2MDQ3OTkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMjA5Ljk2OTU0MDQzMTY5NyIgeTI9IjMxLjc0NzEwODQwMzU5NjA3MyI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxMTYuMDc5NDI0ODg2MDQ3OTciIHkyPSI1Ni45MDQ4ODkwNDEzMTc1MyI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSI3NSIgeTI9IjE0NSI+PC9saW5lPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMwNSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjI3OC4wOTUxMTA5NTg2ODI1IiBjeT0iNzEuMDc5NDI0ODg2MDQ3OTkiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMDkuOTY5NTQwNDMxNjk3IiBjeT0iMzEuNzQ3MTA4NDAzNTk2MDczIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTE2LjA3OTQyNDg4NjA0Nzk3IiBjeT0iNTYuOTA0ODg5MDQxMzE3NTMiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI3NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzEyIiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyODUuMDk1MTEwOTU4NjgyNSIgeT0iNjQuMDc5NDI0ODg2MDQ3OTkiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+RDwvdGV4dD48dGV4dCB4PSIyMTYuOTY5NTQwNDMxNjk3IiB5PSIyNC43NDcxMDg0MDM1OTYwNzMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxMjMuMDc5NDI0ODg2MDQ3OTciIHk9IjQ5LjkwNDg4OTA0MTMxNzUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkU8L3RleHQ+PHRleHQgeD0iODIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g7-geometry-angles:extension:supplement-three-complements",
+   "number": 16,
+   "lessonId": "g7-geometry-angles",
+   "chapter": "g7-4",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "角 x 的補角是其餘角的三倍，得到 180−x＝3（90−x）。求 x，並檢查兩個相關角。",
+    "en": "An angle x has a supplement three times its complement, giving 180 − x = 3(90 − x). Solve and check both related angles."
+   },
+   "answer": {
+    "zh": "x＝45°；餘角是 45°，補角是 135°＝3×45°。",
+    "en": "x = 45°; its complement is 45° and its supplement is 135° = 3 × 45°."
+   },
+   "steps": [
+    {
+     "zh": "展開：180−x＝270−3x。",
+     "en": "Expand: 180 − x = 270 − 3x."
+    },
+    {
+     "zh": "兩邊同加 3x、同減 180，得 2x＝90，所以 x＝45。",
+     "en": "Add 3x and subtract 180: 2x = 90, so x = 45."
+    },
+    {
+     "zh": "檢查餘角為正，且補角為其三倍。",
+     "en": "Check the complement is positive and the supplement is three times it."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "補角是 180−x，餘角是 90−x。",
+     "en": "The supplement is 180 − x and the complement is 90 − x."
+    },
+    {
+     "zh": "括號內兩項都乘 3。",
+     "en": "Multiply both terms inside the brackets by 3."
+    },
+    {
+     "zh": "整理後的方程是 2x＝90。",
+     "en": "The simplified equation is 2x = 90."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "角：加減、平分、餘角與補角",
+    "en": "Angles: addition, bisectors, complements and supplements"
+   },
+   "body": {
+    "zh": "依射線次序計算角度，處理度分換算、內角平分及互餘互補關係。",
+    "en": "Use ray order, degree-minute conversion, internal bisectors and the correct total for complementary or supplementary angles."
+   },
+   "steps": [
+    {
+     "zh": "能辨認角的頂點及兩邊，並懂有理數運算及減半。",
+     "en": "Reading an angle’s vertex and rays, signed arithmetic and halving a quantity."
+    }
+   ],
+   "notes": {
+    "zh": "七上・第四章 幾何圖形初步\n以先備題判斷支援需要，投影示範及帶做，再讓學生紙筆練習。按需要選補練或延伸；此展示不保存學生答案。",
+    "en": "Year 7, upper volume · Chapter 4 · Introduction to geometry\nUse the prerequisite checks to choose support, project the worked and guided items, then let learners work on paper. Select supplements or extensions as needed. No learner answers are saved by this presentation."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認所求關係，再計算。",
+    "en": "Identify the requested relation before calculating."
+   },
+   "questionId": "g7-geometry-angles:prior:complement-thirty"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "這是角度單位，不是時間分鐘。",
+    "en": "These are angle units, not time minutes."
+   },
+   "questionId": "g7-geometry-angles:prior:degrees-to-minutes"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "把 80° 的角分為 30° 和另一角。移動內部射線至平分位置，有甚麼改變？",
+    "en": "Split an 80° angle into 30° and another angle. Move the interior ray to bisect the angle. What changes?"
+   },
+   "steps": [
+    {
+     "zh": "由 30°、50° 變成 40°、40°，兩角和保持 80°。",
+     "en": "The pair changes from 30°, 50° to 40°, 40°. Their sum stays 80°."
+    }
+   ],
+   "notes": {
+    "zh": "固定外側兩條射線，移動內部射線，比較兩個相鄰角與角度和，再把內部射線放在平分位置。",
+    "en": "Keep the outside rays fixed and move an inside ray. Compare the two adjacent angles with their sum, then put the moving ray at the bisector."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "留意「在角內」的位置條件。",
+    "en": "Read the position condition “inside”."
+   },
+   "questionId": "g7-geometry-angles:worked:adjacent-angle-sum"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只有內部射線仍不足夠，須使用平分條件。",
+    "en": "An arbitrary inside ray is not enough; use the bisector condition."
+   },
+   "questionId": "g7-geometry-angles:guided:bisect-eighty-six"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "核對內部射線條件。",
+    "en": "Check the interior-ray condition."
+   },
+   "questionId": "g7-geometry-angles:independent:sum-twenty-eight-forty-seven"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認全角 110°。",
+    "en": "Identify the whole 110° first."
+   },
+   "questionId": "g7-geometry-angles:independent:subtract-inside-angle"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認所求關係，再計算。",
+    "en": "Identify the requested relation before calculating."
+   },
+   "questionId": "g7-geometry-angles:independent:supplement-one-eighteen"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認所求關係，再計算。",
+    "en": "Identify the requested relation before calculating."
+   },
+   "questionId": "g7-geometry-angles:independent:bisect-seventy"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "兩角相等就一定互餘。",
+    "en": "Two equal angles are always complementary."
+   },
+   "steps": [
+    {
+     "zh": "互餘要求角度和是 90°。40° 和 40° 不符合。",
+     "en": "Complementary angles sum to 90°. Two 40° angles do not."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 互餘要求角度和是 90°。40° 和 40° 不符合。\n先辨認所求關係，再計算。",
+    "en": "False · Complementary angles sum to 90°. Two 40° angles do not.\nIdentify the requested relation before calculating."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 互餘要求角度和是 90°。40° 和 40° 不符合。",
+      "en": "Check the conditions again. Complementary angles sum to 90°. Two 40° angles do not."
+     },
+     {
+      "zh": "判斷正確。 互餘要求角度和是 90°。40° 和 40° 不符合。",
+      "en": "Correct. Complementary angles sum to 90°. Two 40° angles do not."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認所求關係，再計算。",
+    "en": "Identify the requested relation before calculating."
+   },
+   "questionId": "g7-geometry-angles:exit:complement-forty-two"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按定義判斷，不只看符號外觀。",
+    "en": "Use the given definition rather than the appearance of the notation."
+   },
+   "questionId": "g7-geometry-angles:exit:complement-vs-supplement"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認所求關係，再計算。",
+    "en": "Identify the requested relation before calculating."
+   },
+   "questionId": "g7-geometry-angles:supplement:complement-sixty-seven"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認所求關係，再計算。",
+    "en": "Identify the requested relation before calculating."
+   },
+   "questionId": "g7-geometry-angles:supplement:supplement-ninety-three"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "一度包含 60 角分。",
+    "en": "One degree contains 60 angle minutes."
+   },
+   "questionId": "g7-geometry-angles:supplement:degree-minute-addition"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知 35° 是從哪個方向量起。",
+    "en": "Identify the direction from which the given 35° is measured."
+   },
+   "questionId": "g7-geometry-angles:supplement:straight-angle-remainder"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找靠近 OB 的兩個半角。",
+    "en": "Find the halves adjacent to OB."
+   },
+   "questionId": "g7-geometry-angles:extension:adjacent-bisectors"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "補角是 180−x，餘角是 90−x。",
+    "en": "The supplement is 180 − x and the complement is 90 − x."
+   },
+   "questionId": "g7-geometry-angles:extension:supplement-three-complements"
+  }
+ ]
+}

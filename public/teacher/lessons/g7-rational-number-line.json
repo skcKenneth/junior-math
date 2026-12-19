@@ -1,0 +1,1210 @@
+{
+ "id": "g7-rational-number-line",
+ "chapter": "g7-1",
+ "kind": "pack",
+ "title": {
+  "zh": "有理數：數軸、相反數與絕對值",
+  "en": "Rational numbers: position, opposites and absolute value"
+ },
+ "path": "teaching/classroom-packs/g7-rational-number-line/",
+ "count": 16,
+ "summary": {
+  "zh": "用有向數量、數軸次序、相反數及到零的距離作核心鞏固。",
+  "en": "Use signed quantities, number-line order, opposite numbers and distance from zero in a fixed core-practice lesson."
+ },
+ "questions": [
+  {
+   "id": "g7-rational-number-line:worked:distance-across-zero",
+   "number": 1,
+   "lessonId": "g7-rational-number-line",
+   "chapter": "g7-1",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "A 表示 −4，B 表示 3。求兩點相距多少個單位，並解釋為何不能直接把帶符號坐標相加。\n$3-(-4)$",
+    "en": "A is at −4 and B at 3. Find their distance in units and explain why adding the signed coordinates is wrong.\n$3-(-4)$"
+   },
+   "answer": {
+    "zh": "7 個單位；由 −4 到 0 是 4，再由 0 到 3 是 3。",
+    "en": "7 units; from −4 to 0 is 4, then from 0 to 3 is 3."
+   },
+   "steps": [
+    {
+     "zh": "兩點在零的兩側。",
+     "en": "The points are on opposite sides of zero."
+    },
+    {
+     "zh": "距離＝右邊坐標減左邊坐標＝3−（−4）＝7。",
+     "en": "Distance = right coordinate − left coordinate = 3 − (−4) = 7."
+    },
+    {
+     "zh": "坐標和是 −1，它不是距離。",
+     "en": "Their coordinate sum is −1; it is not a distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "在零的位置把路程分開。",
+     "en": "Split the path at zero."
+    },
+    {
+     "zh": "兩部分都是非負距離。",
+     "en": "Each part is a nonnegative distance."
+    },
+    {
+     "zh": "把 4 與 3 相加，或計算 3−（−4）。",
+     "en": "Add 4 and 3, or calculate 3 − (−4)."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSIzNSIgeTE9IjE1MCIgeDI9IjM1MCIgeTI9IjE1MCI+PC9saW5lPjxsaW5lIHgxPSIzNTAiIHkxPSIxNTAiIHgyPSIzNDIiIHkyPSIxNDUiPjwvbGluZT48bGluZSB4MT0iMzUwIiB5MT0iMTUwIiB4Mj0iMzQyIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjQwIiB5MT0iMTQ1IiB4Mj0iNDAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iNzAiIHkxPSIxNDUiIHgyPSI3MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIxMDAiIHkxPSIxNDUiIHgyPSIxMDAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMTMwIiB5MT0iMTQ1IiB4Mj0iMTMwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjE2MCIgeTE9IjE0NSIgeDI9IjE2MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMjIwIiB5MT0iMTQ1IiB4Mj0iMjIwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjI1MCIgeTE9IjE0NSIgeDI9IjI1MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIyODAiIHkxPSIxNDUiIHgyPSIyODAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMzEwIiB5MT0iMTQ1IiB4Mj0iMzEwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjM0MCIgeTE9IjE0NSIgeDI9IjM0MCIgeTI9IjE1NSI+PC9saW5lPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjE1MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIzNSIgY3k9IjE1MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjMzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+LTEwPC90ZXh0Pjx0ZXh0IHg9IjYzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+LTg8L3RleHQ+PHRleHQgeD0iOTMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4tNjwvdGV4dD48dGV4dCB4PSIxMjMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4tNDwvdGV4dD48dGV4dCB4PSIxNTMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4tMjwvdGV4dD48dGV4dCB4PSIxODMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4wPC90ZXh0Pjx0ZXh0IHg9IjIxMyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjI8L3RleHQ+PHRleHQgeD0iMjQzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+NDwvdGV4dD48dGV4dCB4PSIyNzMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj42PC90ZXh0Pjx0ZXh0IHg9IjMwMyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjg8L3RleHQ+PHRleHQgeD0iMzMzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+MTA8L3RleHQ+PHRleHQgeD0iMTM3IiB5PSIxNDMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIyNDIiIHk9IjE0MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjM1IiB5MT0iMTUwIiB4Mj0iMzUwIiB5Mj0iMTUwIj48L2xpbmU+PGxpbmUgeDE9IjM1MCIgeTE9IjE1MCIgeDI9IjM0MiIgeTI9IjE0NSI+PC9saW5lPjxsaW5lIHgxPSIzNTAiIHkxPSIxNTAiIHgyPSIzNDIiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iNDAiIHkxPSIxNDUiIHgyPSI0MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSI3MCIgeTE9IjE0NSIgeDI9IjcwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjEwMCIgeTE9IjE0NSIgeDI9IjEwMCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIxMzAiIHkxPSIxNDUiIHgyPSIxMzAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMTYwIiB5MT0iMTQ1IiB4Mj0iMTYwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE5MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIyMjAiIHkxPSIxNDUiIHgyPSIyMjAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iMTQ1IiB4Mj0iMjUwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjI4MCIgeTE9IjE0NSIgeDI9IjI4MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIzMTAiIHkxPSIxNDUiIHgyPSIzMTAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMzQwIiB5MT0iMTQ1IiB4Mj0iMzQwIiB5Mj0iMTU1Ij48L2xpbmU+PGNpcmNsZSBjeD0iMTMwIiBjeT0iMTUwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjM1IiBjeT0iMTUwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMzMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4tMTA8L3RleHQ+PHRleHQgeD0iNjMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4tODwvdGV4dD48dGV4dCB4PSI5MyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPi02PC90ZXh0Pjx0ZXh0IHg9IjEyMyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPi00PC90ZXh0Pjx0ZXh0IHg9IjE1MyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPi0yPC90ZXh0Pjx0ZXh0IHg9IjE4MyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjA8L3RleHQ+PHRleHQgeD0iMjEzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+MjwvdGV4dD48dGV4dCB4PSIyNDMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj40PC90ZXh0Pjx0ZXh0IHg9IjI3MyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjY8L3RleHQ+PHRleHQgeD0iMzAzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+ODwvdGV4dD48dGV4dCB4PSIzMzMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4xMDwvdGV4dD48dGV4dCB4PSIxMzciIHk9IjE0MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjI0MiIgeT0iMTQzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g7-rational-number-line:guided:absolute-negative",
+   "number": 2,
+   "lessonId": "g7-rational-number-line",
+   "chapter": "g7-1",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "求 −6 的絕對值，並說明為甚麼距離不會是負數。\n寫出適用規則或關係：____。\n寫出中間一步：____。\n寫答案並檢查：____。",
+    "en": "Find the absolute value of −6. Explain why a distance cannot be negative.\nWrite the relevant rule or relation: ____.\nShow an intermediate line: ____.\nState the answer and check it: ____."
+   },
+   "answer": {
+    "zh": "|−6|＝6。",
+    "en": "|−6| = 6."
+   },
+   "steps": [
+    {
+     "zh": "絕對值是數軸上到 0 的距離。",
+     "en": "Absolute value is distance from 0 on a number line."
+    },
+    {
+     "zh": "該距離是 6，所以絕對值是 6。",
+     "en": "That distance is 6, so the absolute value is 6."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找出該數與 0 的位置。",
+     "en": "Locate the number relative to 0."
+    },
+    {
+     "zh": "量度距離，不記方向。",
+     "en": "Measure distance, not direction."
+    },
+    {
+     "zh": "正數的絕對值是本身，負數的絕對值是其相反數。",
+     "en": "A positive input stays positive; a negative input gives its opposite."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-number-line:prior:zero-positive",
+   "number": 3,
+   "lessonId": "g7-rational-number-line",
+   "chapter": "g7-1",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "0 是正數嗎？解釋你的分類。",
+    "en": "Is 0 a positive number? Explain your classification."
+   },
+   "answer": {
+    "zh": "不是。零既不是正數也不是負數；它是整數和有理數。",
+    "en": "No. Zero is neither positive nor negative; it is an integer and a rational number."
+   },
+   "steps": [
+    {
+     "zh": "正數必須大於零。",
+     "en": "Positive numbers are strictly greater than zero."
+    },
+    {
+     "zh": "0 不大於它本身。",
+     "en": "0 is not greater than itself."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按定義判斷，不只看符號外觀。",
+     "en": "Use the given definition rather than the appearance of the notation."
+    },
+    {
+     "zh": "核對帶符號的數值或指定條件。",
+     "en": "Check the signed value or the stated condition."
+    },
+    {
+     "zh": "用計算或具體例子支持結論。",
+     "en": "Support your conclusion with a calculation or a concrete example."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-number-line:prior:signed-loss",
+   "number": 4,
+   "lessonId": "g7-rational-number-line",
+   "chapter": "g7-1",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "規定收入為正，寫出虧損 12 元所表示的帶符號數。",
+    "en": "Taking a gain as positive, write the signed amount for a loss of 12 dollars."
+   },
+   "answer": {
+    "zh": "−12 元。",
+    "en": "−12 dollars."
+   },
+   "steps": [
+    {
+     "zh": "虧損與規定為正的收入相反。",
+     "en": "A loss is in the direction opposite to a positive gain."
+    },
+    {
+     "zh": "在數量 12 前加上負號。",
+     "en": "Attach a negative sign to the magnitude 12."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀清楚正方向的規定。",
+     "en": "Read the positive-direction convention first."
+    },
+    {
+     "zh": "虧損不是收入。",
+     "en": "A loss is not a gain."
+    },
+    {
+     "zh": "在 12 前加負號。",
+     "en": "Use a negative sign with 12."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-number-line:independent:opposite-negative",
+   "number": 5,
+   "lessonId": "g7-rational-number-line",
+   "chapter": "g7-1",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "寫出 −7 的相反數，並說明它與 0 的位置關係。\n$-(-7)$",
+    "en": "Write the opposite of −7 and explain its position relative to 0.\n$-(-7)$"
+   },
+   "answer": {
+    "zh": "結果是 7。",
+    "en": "The value is 7."
+   },
+   "steps": [
+    {
+     "zh": "兩點到 0 的距離相同。",
+     "en": "The two points have the same distance from 0."
+    },
+    {
+     "zh": "−7 的相反數是 7。",
+     "en": "The opposite of −7 is 7."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用相反數的定義。",
+     "en": "Use the definition of opposite numbers."
+    },
+    {
+     "zh": "到 0 的距離不變，方向相反。",
+     "en": "Keep the distance from 0 and reverse the direction."
+    },
+    {
+     "zh": "改變符號；0 的相反數仍是 0。",
+     "en": "Change the sign; 0 is its own opposite."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSIzNSIgeTE9IjE1MCIgeDI9IjM1MCIgeTI9IjE1MCI+PC9saW5lPjxsaW5lIHgxPSIzNTAiIHkxPSIxNTAiIHgyPSIzNDIiIHkyPSIxNDUiPjwvbGluZT48bGluZSB4MT0iMzUwIiB5MT0iMTUwIiB4Mj0iMzQyIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjQwIiB5MT0iMTQ1IiB4Mj0iNDAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iNzcuNSIgeTE9IjE0NSIgeDI9Ijc3LjUiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMTE1IiB5MT0iMTQ1IiB4Mj0iMTE1IiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjE1Mi41IiB5MT0iMTQ1IiB4Mj0iMTUyLjUiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjIyNy41IiB5MT0iMTQ1IiB4Mj0iMjI3LjUiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMjY1IiB5MT0iMTQ1IiB4Mj0iMjY1IiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjMwMi41IiB5MT0iMTQ1IiB4Mj0iMzAyLjUiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMzQwIiB5MT0iMTQ1IiB4Mj0iMzQwIiB5Mj0iMTU1Ij48L2xpbmU+PGNpcmNsZSBjeD0iNTguNzUiIGN5PSIxNTAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIzMyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPi04PC90ZXh0Pjx0ZXh0IHg9IjcwLjUiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4tNjwvdGV4dD48dGV4dCB4PSIxMDgiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4tNDwvdGV4dD48dGV4dCB4PSIxNDUuNSIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPi0yPC90ZXh0Pjx0ZXh0IHg9IjE4MyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjA8L3RleHQ+PHRleHQgeD0iMjIwLjUiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4yPC90ZXh0Pjx0ZXh0IHg9IjI1OCIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjQ8L3RleHQ+PHRleHQgeD0iMjk1LjUiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj42PC90ZXh0Pjx0ZXh0IHg9IjMzMyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjg8L3RleHQ+PHRleHQgeD0iNjUuNzUiIHk9IjE0MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5QPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjM1IiB5MT0iMTUwIiB4Mj0iMzUwIiB5Mj0iMTUwIj48L2xpbmU+PGxpbmUgeDE9IjM1MCIgeTE9IjE1MCIgeDI9IjM0MiIgeTI9IjE0NSI+PC9saW5lPjxsaW5lIHgxPSIzNTAiIHkxPSIxNTAiIHgyPSIzNDIiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iNDAiIHkxPSIxNDUiIHgyPSI0MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSI3Ny41IiB5MT0iMTQ1IiB4Mj0iNzcuNSIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIxMTUiIHkxPSIxNDUiIHgyPSIxMTUiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMTUyLjUiIHkxPSIxNDUiIHgyPSIxNTIuNSIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMjI3LjUiIHkxPSIxNDUiIHgyPSIyMjcuNSIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIyNjUiIHkxPSIxNDUiIHgyPSIyNjUiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMzAyLjUiIHkxPSIxNDUiIHgyPSIzMDIuNSIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIzNDAiIHkxPSIxNDUiIHgyPSIzNDAiIHkyPSIxNTUiPjwvbGluZT48Y2lyY2xlIGN4PSI1OC43NSIgY3k9IjE1MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjMzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+LTg8L3RleHQ+PHRleHQgeD0iNzAuNSIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPi02PC90ZXh0Pjx0ZXh0IHg9IjEwOCIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPi00PC90ZXh0Pjx0ZXh0IHg9IjE0NS41IiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+LTI8L3RleHQ+PHRleHQgeD0iMTgzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+MDwvdGV4dD48dGV4dCB4PSIyMjAuNSIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjI8L3RleHQ+PHRleHQgeD0iMjU4IiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+NDwvdGV4dD48dGV4dCB4PSIyOTUuNSIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjY8L3RleHQ+PHRleHQgeD0iMzMzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+ODwvdGV4dD48dGV4dCB4PSI2NS43NSIgeT0iMTQzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g7-rational-number-line:independent:absolute-nine",
+   "number": 6,
+   "lessonId": "g7-rational-number-line",
+   "chapter": "g7-1",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "求 −9 的絕對值，並說明為甚麼距離不會是負數。",
+    "en": "Find the absolute value of −9. Explain why a distance cannot be negative."
+   },
+   "answer": {
+    "zh": "|−9|＝9。",
+    "en": "|−9| = 9."
+   },
+   "steps": [
+    {
+     "zh": "絕對值是數軸上到 0 的距離。",
+     "en": "Absolute value is distance from 0 on a number line."
+    },
+    {
+     "zh": "該距離是 9，所以絕對值是 9。",
+     "en": "That distance is 9, so the absolute value is 9."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找出該數與 0 的位置。",
+     "en": "Locate the number relative to 0."
+    },
+    {
+     "zh": "量度距離，不記方向。",
+     "en": "Measure distance, not direction."
+    },
+    {
+     "zh": "正數的絕對值是本身，負數的絕對值是其相反數。",
+     "en": "A positive input stays positive; a negative input gives its opposite."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-number-line:independent:compare-negatives",
+   "number": 7,
+   "lessonId": "g7-rational-number-line",
+   "chapter": "g7-1",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "−3 與 −8 哪個較大？再計算較大數減較小數。",
+    "en": "Which is greater, −3 or −8? Calculate the greater number minus the smaller one."
+   },
+   "answer": {
+    "zh": "−3 較大，差是 5。",
+    "en": "−3 is greater; the difference is 5."
+   },
+   "steps": [
+    {
+     "zh": "−3 在數軸上位於 −8 的右邊。",
+     "en": "−3 is to the right of −8 on the number line."
+    },
+    {
+     "zh": "較大數減較小數是 −3−（−8）＝5。",
+     "en": "The greater-minus-smaller difference is −3 − (−8) = 5."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "看位置，不只看數字的大小。",
+     "en": "Use position, not just the size of the digits."
+    },
+    {
+     "zh": "較右的點表示較大的數。",
+     "en": "The point farther right represents the greater number."
+    },
+    {
+     "zh": "判斷次序後，計算 −3−（−8）。",
+     "en": "After deciding the order, calculate −3 − (−8)."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSIzNSIgeTE9IjE1MCIgeDI9IjM1MCIgeTI9IjE1MCI+PC9saW5lPjxsaW5lIHgxPSIzNTAiIHkxPSIxNTAiIHgyPSIzNDIiIHkyPSIxNDUiPjwvbGluZT48bGluZSB4MT0iMzUwIiB5MT0iMTUwIiB4Mj0iMzQyIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjQwIiB5MT0iMTQ1IiB4Mj0iNDAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iNzAiIHkxPSIxNDUiIHgyPSI3MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIxMDAiIHkxPSIxNDUiIHgyPSIxMDAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMTMwIiB5MT0iMTQ1IiB4Mj0iMTMwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjE2MCIgeTE9IjE0NSIgeDI9IjE2MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMjIwIiB5MT0iMTQ1IiB4Mj0iMjIwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjI1MCIgeTE9IjE0NSIgeDI9IjI1MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIyODAiIHkxPSIxNDUiIHgyPSIyODAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMzEwIiB5MT0iMTQ1IiB4Mj0iMzEwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjM0MCIgeTE9IjE0NSIgeDI9IjM0MCIgeTI9IjE1NSI+PC9saW5lPjxjaXJjbGUgY3g9IjE0NSIgY3k9IjE1MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjcwIiBjeT0iMTUwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMzMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4tMTA8L3RleHQ+PHRleHQgeD0iNjMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4tODwvdGV4dD48dGV4dCB4PSI5MyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPi02PC90ZXh0Pjx0ZXh0IHg9IjEyMyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPi00PC90ZXh0Pjx0ZXh0IHg9IjE1MyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPi0yPC90ZXh0Pjx0ZXh0IHg9IjE4MyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjA8L3RleHQ+PHRleHQgeD0iMjEzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+MjwvdGV4dD48dGV4dCB4PSIyNDMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj40PC90ZXh0Pjx0ZXh0IHg9IjI3MyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjY8L3RleHQ+PHRleHQgeD0iMzAzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+ODwvdGV4dD48dGV4dCB4PSIzMzMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4xMDwvdGV4dD48dGV4dCB4PSIxNTIiIHk9IjE0MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9Ijc3IiB5PSIxNDMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjM1IiB5MT0iMTUwIiB4Mj0iMzUwIiB5Mj0iMTUwIj48L2xpbmU+PGxpbmUgeDE9IjM1MCIgeTE9IjE1MCIgeDI9IjM0MiIgeTI9IjE0NSI+PC9saW5lPjxsaW5lIHgxPSIzNTAiIHkxPSIxNTAiIHgyPSIzNDIiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iNDAiIHkxPSIxNDUiIHgyPSI0MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSI3MCIgeTE9IjE0NSIgeDI9IjcwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjEwMCIgeTE9IjE0NSIgeDI9IjEwMCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIxMzAiIHkxPSIxNDUiIHgyPSIxMzAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMTYwIiB5MT0iMTQ1IiB4Mj0iMTYwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE5MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIyMjAiIHkxPSIxNDUiIHgyPSIyMjAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iMTQ1IiB4Mj0iMjUwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjI4MCIgeTE9IjE0NSIgeDI9IjI4MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIzMTAiIHkxPSIxNDUiIHgyPSIzMTAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMzQwIiB5MT0iMTQ1IiB4Mj0iMzQwIiB5Mj0iMTU1Ij48L2xpbmU+PGNpcmNsZSBjeD0iMTQ1IiBjeT0iMTUwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNzAiIGN5PSIxNTAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIzMyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPi0xMDwvdGV4dD48dGV4dCB4PSI2MyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPi04PC90ZXh0Pjx0ZXh0IHg9IjkzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+LTY8L3RleHQ+PHRleHQgeD0iMTIzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+LTQ8L3RleHQ+PHRleHQgeD0iMTUzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+LTI8L3RleHQ+PHRleHQgeD0iMTgzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+MDwvdGV4dD48dGV4dCB4PSIyMTMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4yPC90ZXh0Pjx0ZXh0IHg9IjI0MyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjQ8L3RleHQ+PHRleHQgeD0iMjczIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+NjwvdGV4dD48dGV4dCB4PSIzMDMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj44PC90ZXh0Pjx0ZXh0IHg9IjMzMyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjEwPC90ZXh0Pjx0ZXh0IHg9IjE1MiIgeT0iMTQzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iNzciIHk9IjE0MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g7-rational-number-line:independent:fraction-integer",
+   "number": 8,
+   "lessonId": "g7-rational-number-line",
+   "chapter": "g7-1",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "學生因為 −3/4 有負號，便把它分類為整數。這說法正確嗎？寫出正確分類。",
+    "en": "A learner calls −3/4 an integer because it has a minus sign. Is the claim valid? Classify the number correctly."
+   },
+   "answer": {
+    "zh": "不正確。−3/4 是負有理數及分數，不是整數。",
+    "en": "No. −3/4 is a negative rational number and a fraction, not an integer."
+   },
+   "steps": [
+    {
+     "zh": "單靠正負號不能分辨整數與分數。",
+     "en": "A sign alone does not distinguish an integer from a fraction."
+    },
+    {
+     "zh": "−3/4 不是整數個 1。",
+     "en": "−3/4 is not a whole-number multiple of 1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按定義判斷，不只看符號外觀。",
+     "en": "Use the given definition rather than the appearance of the notation."
+    },
+    {
+     "zh": "核對帶符號的數值或指定條件。",
+     "en": "Check the signed value or the stated condition."
+    },
+    {
+     "zh": "用計算或具體例子支持結論。",
+     "en": "Support your conclusion with a calculation or a concrete example."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-number-line:exit:opposite-twice",
+   "number": 9,
+   "lessonId": "g7-rational-number-line",
+   "chapter": "g7-1",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "由 −5 開始，連續取兩次相反數，得到甚麼數？解釋兩次轉向。\n$-(-(-5))$",
+    "en": "Start with −5 and take the opposite twice. What number do you obtain? Explain the two reversals.\n$-(-(-5))$"
+   },
+   "answer": {
+    "zh": "結果是 −5。",
+    "en": "The value is −5."
+   },
+   "steps": [
+    {
+     "zh": "第一次的相反數是 5。",
+     "en": "The first opposite is 5."
+    },
+    {
+     "zh": "5 的相反數是 −5，所以回到原數。",
+     "en": "The opposite of 5 is −5, returning to the starting number."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "每次只處理一次轉向。",
+     "en": "Do one reversal at a time."
+    },
+    {
+     "zh": "先找 −5 的相反數。",
+     "en": "First find the opposite of −5."
+    },
+    {
+     "zh": "再找所得 5 的相反數。",
+     "en": "Then find the opposite of the result 5."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-number-line:exit:absolute-zero",
+   "number": 10,
+   "lessonId": "g7-rational-number-line",
+   "chapter": "g7-1",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "求 0 的絕對值，並說明為甚麼距離不會是負數。",
+    "en": "Find the absolute value of 0. Explain why a distance cannot be negative."
+   },
+   "answer": {
+    "zh": "|0|＝0。",
+    "en": "|0| = 0."
+   },
+   "steps": [
+    {
+     "zh": "絕對值是數軸上到 0 的距離。",
+     "en": "Absolute value is distance from 0 on a number line."
+    },
+    {
+     "zh": "該距離是 0，所以絕對值是 0。",
+     "en": "That distance is 0, so the absolute value is 0."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找出該數與 0 的位置。",
+     "en": "Locate the number relative to 0."
+    },
+    {
+     "zh": "量度距離，不記方向。",
+     "en": "Measure distance, not direction."
+    },
+    {
+     "zh": "正數的絕對值是本身，負數的絕對值是其相反數。",
+     "en": "A positive input stays positive; a negative input gives its opposite."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-number-line:supplement:opposite-positive",
+   "number": 11,
+   "lessonId": "g7-rational-number-line",
+   "chapter": "g7-1",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "寫出 4 的相反數，並說明它與 0 的位置關係。\n$-(4)$",
+    "en": "Write the opposite of 4 and explain its position relative to 0.\n$-(4)$"
+   },
+   "answer": {
+    "zh": "結果是 −4。",
+    "en": "The value is −4."
+   },
+   "steps": [
+    {
+     "zh": "兩點到 0 的距離相同。",
+     "en": "The two points have the same distance from 0."
+    },
+    {
+     "zh": "4 的相反數是 −4。",
+     "en": "The opposite of 4 is −4."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用相反數的定義。",
+     "en": "Use the definition of opposite numbers."
+    },
+    {
+     "zh": "到 0 的距離不變，方向相反。",
+     "en": "Keep the distance from 0 and reverse the direction."
+    },
+    {
+     "zh": "改變符號；0 的相反數仍是 0。",
+     "en": "Change the sign; 0 is its own opposite."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSIzNSIgeTE9IjE1MCIgeDI9IjM1MCIgeTI9IjE1MCI+PC9saW5lPjxsaW5lIHgxPSIzNTAiIHkxPSIxNTAiIHgyPSIzNDIiIHkyPSIxNDUiPjwvbGluZT48bGluZSB4MT0iMzUwIiB5MT0iMTUwIiB4Mj0iMzQyIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjQwIiB5MT0iMTQ1IiB4Mj0iNDAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iNzcuNSIgeTE9IjE0NSIgeDI9Ijc3LjUiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMTE1IiB5MT0iMTQ1IiB4Mj0iMTE1IiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjE1Mi41IiB5MT0iMTQ1IiB4Mj0iMTUyLjUiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjIyNy41IiB5MT0iMTQ1IiB4Mj0iMjI3LjUiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMjY1IiB5MT0iMTQ1IiB4Mj0iMjY1IiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjMwMi41IiB5MT0iMTQ1IiB4Mj0iMzAyLjUiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMzQwIiB5MT0iMTQ1IiB4Mj0iMzQwIiB5Mj0iMTU1Ij48L2xpbmU+PGNpcmNsZSBjeD0iMjY1IiBjeT0iMTUwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMzMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4tODwvdGV4dD48dGV4dCB4PSI3MC41IiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+LTY8L3RleHQ+PHRleHQgeD0iMTA4IiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+LTQ8L3RleHQ+PHRleHQgeD0iMTQ1LjUiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4tMjwvdGV4dD48dGV4dCB4PSIxODMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4wPC90ZXh0Pjx0ZXh0IHg9IjIyMC41IiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+MjwvdGV4dD48dGV4dCB4PSIyNTgiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj40PC90ZXh0Pjx0ZXh0IHg9IjI5NS41IiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+NjwvdGV4dD48dGV4dCB4PSIzMzMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj44PC90ZXh0Pjx0ZXh0IHg9IjI3MiIgeT0iMTQzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjM1IiB5MT0iMTUwIiB4Mj0iMzUwIiB5Mj0iMTUwIj48L2xpbmU+PGxpbmUgeDE9IjM1MCIgeTE9IjE1MCIgeDI9IjM0MiIgeTI9IjE0NSI+PC9saW5lPjxsaW5lIHgxPSIzNTAiIHkxPSIxNTAiIHgyPSIzNDIiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iNDAiIHkxPSIxNDUiIHgyPSI0MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSI3Ny41IiB5MT0iMTQ1IiB4Mj0iNzcuNSIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIxMTUiIHkxPSIxNDUiIHgyPSIxMTUiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMTUyLjUiIHkxPSIxNDUiIHgyPSIxNTIuNSIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMjI3LjUiIHkxPSIxNDUiIHgyPSIyMjcuNSIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIyNjUiIHkxPSIxNDUiIHgyPSIyNjUiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMzAyLjUiIHkxPSIxNDUiIHgyPSIzMDIuNSIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIzNDAiIHkxPSIxNDUiIHgyPSIzNDAiIHkyPSIxNTUiPjwvbGluZT48Y2lyY2xlIGN4PSIyNjUiIGN5PSIxNTAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIzMyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPi04PC90ZXh0Pjx0ZXh0IHg9IjcwLjUiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4tNjwvdGV4dD48dGV4dCB4PSIxMDgiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4tNDwvdGV4dD48dGV4dCB4PSIxNDUuNSIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPi0yPC90ZXh0Pjx0ZXh0IHg9IjE4MyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjA8L3RleHQ+PHRleHQgeD0iMjIwLjUiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4yPC90ZXh0Pjx0ZXh0IHg9IjI1OCIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjQ8L3RleHQ+PHRleHQgeD0iMjk1LjUiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj42PC90ZXh0Pjx0ZXh0IHg9IjMzMyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjg8L3RleHQ+PHRleHQgeD0iMjcyIiB5PSIxNDMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g7-rational-number-line:supplement:absolute-decimal",
+   "number": 12,
+   "lessonId": "g7-rational-number-line",
+   "chapter": "g7-1",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "求 −2.5 的絕對值，並說明為甚麼距離不會是負數。",
+    "en": "Find the absolute value of −2.5. Explain why a distance cannot be negative."
+   },
+   "answer": {
+    "zh": "|−2.5|＝2.5。",
+    "en": "|−2.5| = 2.5."
+   },
+   "steps": [
+    {
+     "zh": "絕對值是數軸上到 0 的距離。",
+     "en": "Absolute value is distance from 0 on a number line."
+    },
+    {
+     "zh": "該距離是 2.5，所以絕對值是 2.5。",
+     "en": "That distance is 2.5, so the absolute value is 2.5."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找出該數與 0 的位置。",
+     "en": "Locate the number relative to 0."
+    },
+    {
+     "zh": "量度距離，不記方向。",
+     "en": "Measure distance, not direction."
+    },
+    {
+     "zh": "正數的絕對值是本身，負數的絕對值是其相反數。",
+     "en": "A positive input stays positive; a negative input gives its opposite."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-number-line:supplement:same-side-distance",
+   "number": 13,
+   "lessonId": "g7-rational-number-line",
+   "chapter": "g7-1",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "A 表示 −6，B 表示 −1。求兩點的距離。\n$-1-(-6)$",
+    "en": "A is at −6 and B at −1. Find the distance between them.\n$-1-(-6)$"
+   },
+   "answer": {
+    "zh": "5 個單位。",
+    "en": "5 units."
+   },
+   "steps": [
+    {
+     "zh": "兩點都在零的左邊，右邊的點是 −1。",
+     "en": "Both points are left of zero; the right point is −1."
+    },
+    {
+     "zh": "距離＝−1−（−6）＝5。",
+     "en": "Distance = −1 − (−6) = 5."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "路程不必經過零。",
+     "en": "The path does not need to pass through zero."
+    },
+    {
+     "zh": "用右邊坐標減去左邊坐標。",
+     "en": "Subtract the left coordinate from the right coordinate."
+    },
+    {
+     "zh": "計算 −1＋6。",
+     "en": "Compute −1 + 6."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSIzNSIgeTE9IjE1MCIgeDI9IjM1MCIgeTI9IjE1MCI+PC9saW5lPjxsaW5lIHgxPSIzNTAiIHkxPSIxNTAiIHgyPSIzNDIiIHkyPSIxNDUiPjwvbGluZT48bGluZSB4MT0iMzUwIiB5MT0iMTUwIiB4Mj0iMzQyIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjQwIiB5MT0iMTQ1IiB4Mj0iNDAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iNzAiIHkxPSIxNDUiIHgyPSI3MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIxMDAiIHkxPSIxNDUiIHgyPSIxMDAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMTMwIiB5MT0iMTQ1IiB4Mj0iMTMwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjE2MCIgeTE9IjE0NSIgeDI9IjE2MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMjIwIiB5MT0iMTQ1IiB4Mj0iMjIwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjI1MCIgeTE9IjE0NSIgeDI9IjI1MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIyODAiIHkxPSIxNDUiIHgyPSIyODAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMzEwIiB5MT0iMTQ1IiB4Mj0iMzEwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjM0MCIgeTE9IjE0NSIgeDI9IjM0MCIgeTI9IjE1NSI+PC9saW5lPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjE1MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE3NSIgY3k9IjE1MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjMzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+LTEwPC90ZXh0Pjx0ZXh0IHg9IjYzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+LTg8L3RleHQ+PHRleHQgeD0iOTMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4tNjwvdGV4dD48dGV4dCB4PSIxMjMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4tNDwvdGV4dD48dGV4dCB4PSIxNTMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4tMjwvdGV4dD48dGV4dCB4PSIxODMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4wPC90ZXh0Pjx0ZXh0IHg9IjIxMyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjI8L3RleHQ+PHRleHQgeD0iMjQzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+NDwvdGV4dD48dGV4dCB4PSIyNzMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj42PC90ZXh0Pjx0ZXh0IHg9IjMwMyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjg8L3RleHQ+PHRleHQgeD0iMzMzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+MTA8L3RleHQ+PHRleHQgeD0iMTA3IiB5PSIxNDMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxODIiIHk9IjE0MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjM1IiB5MT0iMTUwIiB4Mj0iMzUwIiB5Mj0iMTUwIj48L2xpbmU+PGxpbmUgeDE9IjM1MCIgeTE9IjE1MCIgeDI9IjM0MiIgeTI9IjE0NSI+PC9saW5lPjxsaW5lIHgxPSIzNTAiIHkxPSIxNTAiIHgyPSIzNDIiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iNDAiIHkxPSIxNDUiIHgyPSI0MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSI3MCIgeTE9IjE0NSIgeDI9IjcwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjEwMCIgeTE9IjE0NSIgeDI9IjEwMCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIxMzAiIHkxPSIxNDUiIHgyPSIxMzAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMTYwIiB5MT0iMTQ1IiB4Mj0iMTYwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE5MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIyMjAiIHkxPSIxNDUiIHgyPSIyMjAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMjUwIiB5MT0iMTQ1IiB4Mj0iMjUwIiB5Mj0iMTU1Ij48L2xpbmU+PGxpbmUgeDE9IjI4MCIgeTE9IjE0NSIgeDI9IjI4MCIgeTI9IjE1NSI+PC9saW5lPjxsaW5lIHgxPSIzMTAiIHkxPSIxNDUiIHgyPSIzMTAiIHkyPSIxNTUiPjwvbGluZT48bGluZSB4MT0iMzQwIiB5MT0iMTQ1IiB4Mj0iMzQwIiB5Mj0iMTU1Ij48L2xpbmU+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMTUwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTc1IiBjeT0iMTUwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMzMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4tMTA8L3RleHQ+PHRleHQgeD0iNjMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4tODwvdGV4dD48dGV4dCB4PSI5MyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPi02PC90ZXh0Pjx0ZXh0IHg9IjEyMyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPi00PC90ZXh0Pjx0ZXh0IHg9IjE1MyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPi0yPC90ZXh0Pjx0ZXh0IHg9IjE4MyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjA8L3RleHQ+PHRleHQgeD0iMjEzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+MjwvdGV4dD48dGV4dCB4PSIyNDMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj40PC90ZXh0Pjx0ZXh0IHg9IjI3MyIgeT0iMTc0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjY8L3RleHQ+PHRleHQgeD0iMzAzIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+ODwvdGV4dD48dGV4dCB4PSIzMzMiIHk9IjE3NCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj4xMDwvdGV4dD48dGV4dCB4PSIxMDciIHk9IjE0MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE4MiIgeT0iMTQzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g7-rational-number-line:supplement:compare-fractions",
+   "number": 14,
+   "lessonId": "g7-rational-number-line",
+   "chapter": "g7-1",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "−1/2 與 −3/4 哪個較大？求較大數減較小數的差。",
+    "en": "Which is greater, −1/2 or −3/4? Find the greater-minus-smaller difference."
+   },
+   "answer": {
+    "zh": "−1/2 較大，差是 1/4。",
+    "en": "−1/2 is greater; the difference is 1/4."
+   },
+   "steps": [
+    {
+     "zh": "把 −1/2 寫成 −2/4；−2/4 在 −3/4 的右邊。",
+     "en": "Write −1/2 as −2/4; −2/4 is to the right of −3/4."
+    },
+    {
+     "zh": "差是 −2/4＋3/4＝1/4。",
+     "en": "The difference is −2/4 + 3/4 = 1/4."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先通分。",
+     "en": "Use a common denominator."
+    },
+    {
+     "zh": "負數之中，較接近零的數較大。",
+     "en": "For negatives, the value closer to zero is greater."
+    },
+    {
+     "zh": "比較 −2/4 與 −3/4。",
+     "en": "Compare −2/4 with −3/4."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-number-line:extension:absolute-sign-error",
+   "number": 15,
+   "lessonId": "g7-rational-number-line",
+   "chapter": "g7-1",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "學生寫 |−4|＝−4。用到零的距離解釋錯誤。",
+    "en": "A learner writes |−4| = −4. Explain the error using distance from zero."
+   },
+   "answer": {
+    "zh": "−4 到 0 的距離是 4，所以 |−4|＝4；距離不會是 −4。",
+    "en": "The distance from −4 to 0 is 4, so |−4| = 4. A distance cannot be −4."
+   },
+   "steps": [
+    {
+     "zh": "負號表示點所在的方向。",
+     "en": "The minus sign describes the point’s direction."
+    },
+    {
+     "zh": "絕對值不記方向，只保留距離 4。",
+     "en": "Absolute value removes direction and keeps distance 4."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按定義判斷，不只看符號外觀。",
+     "en": "Use the given definition rather than the appearance of the notation."
+    },
+    {
+     "zh": "核對帶符號的數值或指定條件。",
+     "en": "Check the signed value or the stated condition."
+    },
+    {
+     "zh": "用計算或具體例子支持結論。",
+     "en": "Support your conclusion with a calculation or a concrete example."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-rational-number-line:extension:move-reflect-move",
+   "number": 16,
+   "lessonId": "g7-rational-number-line",
+   "chapter": "g7-1",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "P 由 −5 出發，向右移 2 格，關於 0 反射，再向左移 1 格。求最後坐標。\n$-(-5+2)-1$",
+    "en": "P starts at −5, moves 2 units right, reflects in 0, then moves 1 unit left. Find its final coordinate.\n$-(-5+2)-1$"
+   },
+   "answer": {
+    "zh": "結果是 2。",
+    "en": "The value is 2."
+   },
+   "steps": [
+    {
+     "zh": "向右移後：−5＋2＝−3。",
+     "en": "After moving right: −5 + 2 = −3."
+    },
+    {
+     "zh": "關於零反射後得到 3，再向左移一格得 2。",
+     "en": "Reflecting in zero gives 3; moving left once gives 2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "每次操作後寫一個新坐標。",
+     "en": "Record a new coordinate after each action."
+    },
+    {
+     "zh": "關於零反射就是取相反數。",
+     "en": "Reflection in zero means taking the opposite."
+    },
+    {
+     "zh": "三次操作後依次是 −3、3，再求最後結果。",
+     "en": "The three coordinates are −3, 3, then the final result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每一步都正確使用符號及運算次序規則。",
+     "en": "Apply the relevant sign and order rules to every operation."
+    },
+    {
+     "zh": "寫出中間計算，求得所列精確結果。",
+     "en": "Show an intermediate calculation and obtain the exact stated value."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "有理數：數軸、相反數與絕對值",
+    "en": "Rational numbers: position, opposites and absolute value"
+   },
+   "body": {
+    "zh": "用有向數量、數軸次序、相反數及到零的距離作核心鞏固。",
+    "en": "Use signed quantities, number-line order, opposite numbers and distance from zero in a fixed core-practice lesson."
+   },
+   "steps": [
+    {
+     "zh": "整數、分數、小數及正數大小比較。",
+     "en": "Whole numbers, fractions, decimals and comparing positive numbers."
+    }
+   ],
+   "notes": {
+    "zh": "七上・第一章 有理數\n以先備題判斷支援需要，投影示範及帶做，再讓學生紙筆練習。按需要選補練或延伸；此展示不保存學生答案。",
+    "en": "Year 7, upper volume · Chapter 1 · Rational numbers\nUse the prerequisite checks to choose support, project the worked and guided items, then let learners work on paper. Select supplements or extensions as needed. No learner answers are saved by this presentation."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按定義判斷，不只看符號外觀。",
+    "en": "Use the given definition rather than the appearance of the notation."
+   },
+   "questionId": "g7-rational-number-line:prior:zero-positive"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀清楚正方向的規定。",
+    "en": "Read the positive-direction convention first."
+   },
+   "questionId": "g7-rational-number-line:prior:signed-loss"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "把 −4 和 3 都向右移 2 格，比較移動前後兩點的距離。",
+    "en": "Move −4 and 3 two units right. Compare the distance before and after."
+   },
+   "steps": [
+    {
+     "zh": "由 3 − (−4) = 7 變成 5 − (−2) = 7。",
+     "en": "The distances are 3 − (−4) = 7 and 5 − (−2) = 7."
+    }
+   ],
+   "notes": {
+    "zh": "在數軸標出 −4 和 3，比較兩點距離與各自到零的距離。把兩點都向右移兩格，討論甚麼不變。",
+    "en": "Mark −4 and 3 on a number line. Compare their distance from each other with their distances from zero. Move both points two units right and ask what stays the same."
+   }
+  },
+  {
+   "title": {
+    "zh": "動手驗證",
+    "en": "Explore"
+   },
+   "body": {
+    "zh": "比較 4 和 −4 到零的距離。",
+    "en": "Compare distances to zero at 4 and −4."
+   },
+   "steps": [
+    {
+     "zh": "距離相同，方向相反。",
+     "en": "Equal distances, opposite directions."
+    }
+   ],
+   "notes": {
+    "zh": "正負號表示相對於零的方向；絕對值表示距離。零是有理數和整數，但既不是正數也不是負數。",
+    "en": "A sign describes direction relative to zero; absolute value describes distance. Zero is rational and an integer, but neither positive nor negative."
+   },
+   "interactive": {
+    "type": "graph",
+    "expr": "abs(x)",
+    "x": -4,
+    "probe": true,
+    "params": []
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "在零的位置把路程分開。",
+    "en": "Split the path at zero."
+   },
+   "questionId": "g7-rational-number-line:worked:distance-across-zero"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找出該數與 0 的位置。",
+    "en": "Locate the number relative to 0."
+   },
+   "questionId": "g7-rational-number-line:guided:absolute-negative"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用相反數的定義。",
+    "en": "Use the definition of opposite numbers."
+   },
+   "questionId": "g7-rational-number-line:independent:opposite-negative"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找出該數與 0 的位置。",
+    "en": "Locate the number relative to 0."
+   },
+   "questionId": "g7-rational-number-line:independent:absolute-nine"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "看位置，不只看數字的大小。",
+    "en": "Use position, not just the size of the digits."
+   },
+   "questionId": "g7-rational-number-line:independent:compare-negatives"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按定義判斷，不只看符號外觀。",
+    "en": "Use the given definition rather than the appearance of the notation."
+   },
+   "questionId": "g7-rational-number-line:independent:fraction-integer"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "兩點各自到原點的距離也不變。",
+    "en": "Each distance from zero also stays fixed."
+   },
+   "steps": [
+    {
+     "zh": "前一點由 4 變成 2，後一點由 3 變成 5。",
+     "en": "One distance changes from 4 to 2, the other from 3 to 5."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 前一點由 4 變成 2，後一點由 3 變成 5。\n使用相反數的定義。",
+    "en": "False · One distance changes from 4 to 2, the other from 3 to 5.\nUse the definition of opposite numbers."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 前一點由 4 變成 2，後一點由 3 變成 5。",
+      "en": "Check the conditions again. One distance changes from 4 to 2, the other from 3 to 5."
+     },
+     {
+      "zh": "判斷正確。 前一點由 4 變成 2，後一點由 3 變成 5。",
+      "en": "Correct. One distance changes from 4 to 2, the other from 3 to 5."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "每次只處理一次轉向。",
+    "en": "Do one reversal at a time."
+   },
+   "questionId": "g7-rational-number-line:exit:opposite-twice"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找出該數與 0 的位置。",
+    "en": "Locate the number relative to 0."
+   },
+   "questionId": "g7-rational-number-line:exit:absolute-zero"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用相反數的定義。",
+    "en": "Use the definition of opposite numbers."
+   },
+   "questionId": "g7-rational-number-line:supplement:opposite-positive"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找出該數與 0 的位置。",
+    "en": "Locate the number relative to 0."
+   },
+   "questionId": "g7-rational-number-line:supplement:absolute-decimal"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "路程不必經過零。",
+    "en": "The path does not need to pass through zero."
+   },
+   "questionId": "g7-rational-number-line:supplement:same-side-distance"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先通分。",
+    "en": "Use a common denominator."
+   },
+   "questionId": "g7-rational-number-line:supplement:compare-fractions"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按定義判斷，不只看符號外觀。",
+    "en": "Use the given definition rather than the appearance of the notation."
+   },
+   "questionId": "g7-rational-number-line:extension:absolute-sign-error"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "每次操作後寫一個新坐標。",
+    "en": "Record a new coordinate after each action."
+   },
+   "questionId": "g7-rational-number-line:extension:move-reflect-move"
+  }
+ ]
+}

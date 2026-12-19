@@ -1,0 +1,1162 @@
+{
+ "id": "g8-triangles-sides",
+ "chapter": "g8-11",
+ "kind": "pack",
+ "title": {
+  "zh": "三角形邊長、中線與高",
+  "en": "Triangle sides, medians and altitudes"
+ },
+ "path": "teaching/classroom-packs/g8-triangles-sides/",
+ "count": 16,
+ "summary": {
+  "zh": "鞏固三角形嚴格不等式、周長及相關線段的定義。",
+  "en": "Consolidate strict triangle inequalities, perimeter and the definitions of supporting segments."
+ },
+ "questions": [
+  {
+   "id": "g8-triangles-sides:worked:strict-inequality",
+   "number": 1,
+   "lessonId": "g8-triangles-sides",
+   "chapter": "g8-11",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "哪組長度可圍成不退化三角形？寫出最短兩邊的檢查。\nA. 4、6、9\nB. 2、3、5\nC. 1、4、6\nD. 0、4、4",
+    "en": "Which three lengths can form a nondegenerate triangle? Show the shortest-two-sides test.\nA. 4,6,9\nB. 2,3,5\nC. 1,4,6\nD. 0,4,4"
+   },
+   "answer": {
+    "zh": "A. 4、6、9",
+    "en": "A. 4,6,9"
+   },
+   "steps": [
+    {
+     "zh": "三條長度均須為正。",
+     "en": "All three lengths must be positive."
+    },
+    {
+     "zh": "4、6、9 的檢查是 4+6=10>9；若相等，線段只會排成一直線。",
+     "en": "For 4,6,9, the test is 4+6=10>9. Equality would place the segments on one line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "三條長度均須為正。",
+     "en": "All three lengths must be positive."
+    },
+    {
+     "zh": "4、6、9 的檢查是 4+6=10>9；若相等，線段只會排成一直線。",
+     "en": "For 4,6,9, the test is 4+6=10>9. Equality would place the segments on one line."
+    },
+    {
+     "zh": "核對：4、6、9",
+     "en": "Compare with: 4,6,9"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選出符合題目條件的敘述，並說明理由。",
+     "en": "Choose the statement justified by the stated conditions and explain why."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-sides:guided:median-model",
+   "number": 2,
+   "lessonId": "g8-triangles-sides",
+   "chapter": "g8-11",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "M 是 BC 的中點，BC=12 cm。說明 AM 為何是中線，並求 BM。\nBM=MC，因為___。\nAM 連接___與___；BM=___ cm。",
+    "en": "M is the midpoint of BC and BC=12 cm. Explain why AM is a median and find BM.\nBM=MC because ___.\nAM joins ___ to ___; BM=___ cm."
+   },
+   "answer": {
+    "zh": "AM 連接頂點 A 與中點 M；BM=6 cm。",
+    "en": "AM joins vertex A to the midpoint M; BM=6 cm."
+   },
+   "steps": [
+    {
+     "zh": "中線連接頂點與對邊中點。",
+     "en": "A median joins a vertex to the midpoint of its opposite side."
+    },
+    {
+     "zh": "BM=MC=BC/2=12/2=6 cm。",
+     "en": "BM=MC=BC/2=12/2=6 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "從定義出發，不靠線條看起來的斜度判斷。",
+     "en": "Start from the definition, not the apparent slope of the line."
+    },
+    {
+     "zh": "中線連接頂點與對邊中點。",
+     "en": "A median joins a vertex to the midpoint of its opposite side."
+    },
+    {
+     "zh": "AM 連接頂點 A 與中點 M；BM=6 cm。",
+     "en": "AM joins vertex A to the midpoint M; BM=6 cm."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "指出相關頂點、對邊及定義條件。",
+     "en": "Name the relevant vertex, opposite side and defining condition."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMTkwLDk4LjMzMzMzMzMzMzMzMzM0IDY1LjU1NTU1NTU1NTU1NTU2LDE5MS42NjY2NjY2NjY2NjY2NiAzMTQuNDQ0NDQ0NDQ0NDQ0NDYsMTkxLjY2NjY2NjY2NjY2NjY2IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjE5MCIgeTE9Ijk4LjMzMzMzMzMzMzMzMzM0IiB4Mj0iMTkwIiB5Mj0iMTkxLjY2NjY2NjY2NjY2NjY2IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjEyNy43Nzc3Nzc3Nzc3Nzc3NyIgeTE9IjE5Ni42NjY2NjY2NjY2NjY2NiIgeDI9IjEyNy43Nzc3Nzc3Nzc3Nzc3NyIgeTI9IjE4Ni42NjY2NjY2NjY2NjY2NiIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjUyLjIyMjIyMjIyMjIyMjIzIiB5MT0iMTk2LjY2NjY2NjY2NjY2NjY2IiB4Mj0iMjUyLjIyMjIyMjIyMjIyMjIzIiB5Mj0iMTg2LjY2NjY2NjY2NjY2NjY2IiBjbGFzcz0ibWFyayI+PC9saW5lPjxjaXJjbGUgY3g9IjE5MCIgY3k9Ijk4LjMzMzMzMzMzMzMzMzM0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNjUuNTU1NTU1NTU1NTU1NTYiIGN5PSIxOTEuNjY2NjY2NjY2NjY2NjYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTQuNDQ0NDQ0NDQ0NDQ0NDYiIGN5PSIxOTEuNjY2NjY2NjY2NjY2NjYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxOTEuNjY2NjY2NjY2NjY2NjYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxOTciIHk9IjkxLjMzMzMzMzMzMzMzMzM0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iNzIuNTU1NTU1NTU1NTU1NTYiIHk9IjE4NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMyMS40NDQ0NDQ0NDQ0NDQ0NiIgeT0iMTg0LjY2NjY2NjY2NjY2NjY2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxODQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIxOTAsOTguMzMzMzMzMzMzMzMzMzQgNjUuNTU1NTU1NTU1NTU1NTYsMTkxLjY2NjY2NjY2NjY2NjY2IDMxNC40NDQ0NDQ0NDQ0NDQ0NiwxOTEuNjY2NjY2NjY2NjY2NjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTkwIiB5MT0iOTguMzMzMzMzMzMzMzMzMzQiIHgyPSIxOTAiIHkyPSIxOTEuNjY2NjY2NjY2NjY2NjYiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTI3Ljc3Nzc3Nzc3Nzc3Nzc3IiB5MT0iMTk2LjY2NjY2NjY2NjY2NjY2IiB4Mj0iMTI3Ljc3Nzc3Nzc3Nzc3Nzc3IiB5Mj0iMTg2LjY2NjY2NjY2NjY2NjY2IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIyNTIuMjIyMjIyMjIyMjIyMjMiIHkxPSIxOTYuNjY2NjY2NjY2NjY2NjYiIHgyPSIyNTIuMjIyMjIyMjIyMjIyMjMiIHkyPSIxODYuNjY2NjY2NjY2NjY2NjYiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iOTguMzMzMzMzMzMzMzMzMzQiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI2NS41NTU1NTU1NTU1NTU1NiIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxNC40NDQ0NDQ0NDQ0NDQ0NiIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjE5NyIgeT0iOTEuMzMzMzMzMzMzMzMzMzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSI3Mi41NTU1NTU1NTU1NTU1NiIgeT0iMTg0LjY2NjY2NjY2NjY2NjY2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzIxLjQ0NDQ0NDQ0NDQ0NDQ2IiB5PSIxODQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjE4NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5NPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-triangles-sides:prior:positive-sides",
+   "number": 3,
+   "lessonId": "g8-triangles-sides",
+   "chapter": "g8-11",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "長度 0、5、5 欠缺哪個必要條件？\nA. 兩邊須相等。\nB. 邊長須為整數。\nC. 每邊長度均須為正。\nD. 周長須大於 20。",
+    "en": "Which requirement is missing from lengths 0,5,5?\nA. Two sides must be equal.\nB. The sides must be integers.\nC. Every side must have positive length.\nD. The perimeter must exceed 20."
+   },
+   "answer": {
+    "zh": "C. 每邊長度均須為正。",
+    "en": "C. Every side must have positive length."
+   },
+   "steps": [
+    {
+     "zh": "零長度會使兩個頂點重合。",
+     "en": "A side of length zero collapses two vertices."
+    },
+    {
+     "zh": "最短兩邊和亦只是 0+5=5，沒有大於 5。",
+     "en": "The shortest-side sum is also only 0+5=5, not greater than 5."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "零長度會使兩個頂點重合。",
+     "en": "A side of length zero collapses two vertices."
+    },
+    {
+     "zh": "最短兩邊和亦只是 0+5=5，沒有大於 5。",
+     "en": "The shortest-side sum is also only 0+5=5, not greater than 5."
+    },
+    {
+     "zh": "核對：每邊長度均須為正。",
+     "en": "Compare with: Every side must have positive length."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選出符合題目條件的敘述，並說明理由。",
+     "en": "Choose the statement justified by the stated conditions and explain why."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-sides:prior:perimeter",
+   "number": 4,
+   "lessonId": "g8-triangles-sides",
+   "chapter": "g8-11",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "三角形三邊為 5、5、8 cm。求周長。",
+    "en": "A triangle has sides 5,5,8 cm. Find its perimeter."
+   },
+   "answer": {
+    "zh": "18 cm。",
+    "en": "18 cm."
+   },
+   "steps": [
+    {
+     "zh": "把三邊長相加。",
+     "en": "Add all three side lengths."
+    },
+    {
+     "zh": "5+5+8=18 cm；5+5>8 亦確認可圍成三角形。",
+     "en": "5+5+8=18 cm; 5+5>8 also confirms feasibility."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-sides:independent:boundary-case",
+   "number": 5,
+   "lessonId": "g8-triangles-sides",
+   "chapter": "g8-11",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "長度 3、7、10 能否圍成三角形？\nA. 不能：3+7=10，必須是嚴格大於。\nB. 能：兩邊和等於第三邊。\nC. 能：所有長度均為正。\nD. 只有直角三角形才可以。",
+    "en": "Can lengths 3,7,10 form a triangle?\nA. No: 3+7=10, and the inequality must be strict.\nB. Yes: the two sides add to the third.\nC. Yes: all lengths are positive.\nD. Only if it is a right triangle."
+   },
+   "answer": {
+    "zh": "A. 不能：3+7=10，必須是嚴格大於。",
+    "en": "A. No: 3+7=10, and the inequality must be strict."
+   },
+   "steps": [
+    {
+     "zh": "比較較短兩邊和與最長邊。",
+     "en": "Compare the shorter-side sum with the longest side."
+    },
+    {
+     "zh": "3+7=10 只形成一直線，不是三角形。",
+     "en": "3+7=10 gives a straight configuration, not a triangle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較較短兩邊和與最長邊。",
+     "en": "Compare the shorter-side sum with the longest side."
+    },
+    {
+     "zh": "3+7=10 只形成一直線，不是三角形。",
+     "en": "3+7=10 gives a straight configuration, not a triangle."
+    },
+    {
+     "zh": "核對：不能：3+7=10，必須是嚴格大於。",
+     "en": "Compare with: No: 3+7=10, and the inequality must be strict."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選出符合題目條件的敘述，並說明理由。",
+     "en": "Choose the statement justified by the stated conditions and explain why."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-sides:independent:isosceles-perimeter",
+   "number": 6,
+   "lessonId": "g8-triangles-sides",
+   "chapter": "g8-11",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "等腰三角形兩腰各為 6 cm，底為 9 cm。求周長並檢查能否成立。",
+    "en": "An isosceles triangle has equal sides 6 cm and base 9 cm. Find its perimeter and check feasibility."
+   },
+   "answer": {
+    "zh": "21 cm。",
+    "en": "21 cm."
+   },
+   "steps": [
+    {
+     "zh": "三邊為 6、6、9，且 6+6>9。",
+     "en": "The sides are 6,6,9, with 6+6>9."
+    },
+    {
+     "zh": "周長為 6+6+9=21 cm。",
+     "en": "The perimeter is 6+6+9=21 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-sides:independent:median-half",
+   "number": 7,
+   "lessonId": "g8-triangles-sides",
+   "chapter": "g8-11",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "AM 是 △ABC 的中線，BC=15 cm。求 BM。",
+    "en": "AM is a median of △ABC and BC=15 cm. Find BM."
+   },
+   "answer": {
+    "zh": "7.5 cm。",
+    "en": "7.5 cm."
+   },
+   "steps": [
+    {
+     "zh": "中線終點 M 為中點，所以 BM=MC。",
+     "en": "The median ends at midpoint M, so BM=MC."
+    },
+    {
+     "zh": "BM=15/2=7.5 cm。",
+     "en": "BM=15/2=7.5 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMTkwLDk4LjMzMzMzMzMzMzMzMzM0IDY1LjU1NTU1NTU1NTU1NTU2LDE5MS42NjY2NjY2NjY2NjY2NiAzMTQuNDQ0NDQ0NDQ0NDQ0NDYsMTkxLjY2NjY2NjY2NjY2NjY2IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjE5MCIgeTE9Ijk4LjMzMzMzMzMzMzMzMzM0IiB4Mj0iMTkwIiB5Mj0iMTkxLjY2NjY2NjY2NjY2NjY2IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjEyNy43Nzc3Nzc3Nzc3Nzc3NyIgeTE9IjE5Ni42NjY2NjY2NjY2NjY2NiIgeDI9IjEyNy43Nzc3Nzc3Nzc3Nzc3NyIgeTI9IjE4Ni42NjY2NjY2NjY2NjY2NiIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjUyLjIyMjIyMjIyMjIyMjIzIiB5MT0iMTk2LjY2NjY2NjY2NjY2NjY2IiB4Mj0iMjUyLjIyMjIyMjIyMjIyMjIzIiB5Mj0iMTg2LjY2NjY2NjY2NjY2NjY2IiBjbGFzcz0ibWFyayI+PC9saW5lPjxjaXJjbGUgY3g9IjE5MCIgY3k9Ijk4LjMzMzMzMzMzMzMzMzM0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNjUuNTU1NTU1NTU1NTU1NTYiIGN5PSIxOTEuNjY2NjY2NjY2NjY2NjYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTQuNDQ0NDQ0NDQ0NDQ0NDYiIGN5PSIxOTEuNjY2NjY2NjY2NjY2NjYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxOTEuNjY2NjY2NjY2NjY2NjYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIxOTciIHk9IjkxLjMzMzMzMzMzMzMzMzM0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iNzIuNTU1NTU1NTU1NTU1NTYiIHk9IjE4NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMyMS40NDQ0NDQ0NDQ0NDQ0NiIgeT0iMTg0LjY2NjY2NjY2NjY2NjY2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxODQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIxOTAsOTguMzMzMzMzMzMzMzMzMzQgNjUuNTU1NTU1NTU1NTU1NTYsMTkxLjY2NjY2NjY2NjY2NjY2IDMxNC40NDQ0NDQ0NDQ0NDQ0NiwxOTEuNjY2NjY2NjY2NjY2NjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTkwIiB5MT0iOTguMzMzMzMzMzMzMzMzMzQiIHgyPSIxOTAiIHkyPSIxOTEuNjY2NjY2NjY2NjY2NjYiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTI3Ljc3Nzc3Nzc3Nzc3Nzc3IiB5MT0iMTk2LjY2NjY2NjY2NjY2NjY2IiB4Mj0iMTI3Ljc3Nzc3Nzc3Nzc3Nzc3IiB5Mj0iMTg2LjY2NjY2NjY2NjY2NjY2IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIyNTIuMjIyMjIyMjIyMjIyMjMiIHkxPSIxOTYuNjY2NjY2NjY2NjY2NjYiIHgyPSIyNTIuMjIyMjIyMjIyMjIyMjMiIHkyPSIxODYuNjY2NjY2NjY2NjY2NjYiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iOTguMzMzMzMzMzMzMzMzMzQiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI2NS41NTU1NTU1NTU1NTU1NiIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxNC40NDQ0NDQ0NDQ0NDQ0NiIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjE5NyIgeT0iOTEuMzMzMzMzMzMzMzMzMzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSI3Mi41NTU1NTU1NTU1NTU1NiIgeT0iMTg0LjY2NjY2NjY2NjY2NjY2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzIxLjQ0NDQ0NDQ0NDQ0NDQ2IiB5PSIxODQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjE4NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5NPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-triangles-sides:independent:obtuse-altitude",
+   "number": 8,
+   "lessonId": "g8-triangles-sides",
+   "chapter": "g8-11",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "H 在 BC 的延長線上，AH⊥BC。H 在線段 BC 外，AH 仍是 △ABC 的高嗎？說明。",
+    "en": "H lies on the line BC extended and AH⊥BC. Is AH an altitude of △ABC even though H is outside segment BC? Explain."
+   },
+   "answer": {
+    "zh": "是。高垂直於對邊所在直線，垂足不一定在線段上。",
+    "en": "Yes. An altitude meets the line containing the opposite side, not necessarily the segment itself."
+   },
+   "steps": [
+    {
+     "zh": "AH 由頂點 A 作出，且垂直於 BC 所在直線。",
+     "en": "AH starts at vertex A and is perpendicular to the line BC."
+    },
+    {
+     "zh": "這已符合高的定義；鈍角三角形的垂足可以在延長線上。",
+     "en": "Those are the defining conditions; H may lie on the extension in an obtuse triangle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "從定義出發，不靠線條看起來的斜度判斷。",
+     "en": "Start from the definition, not the apparent slope of the line."
+    },
+    {
+     "zh": "AH 由頂點 A 作出，且垂直於 BC 所在直線。",
+     "en": "AH starts at vertex A and is perpendicular to the line BC."
+    },
+    {
+     "zh": "是。高垂直於對邊所在直線，垂足不一定在線段上。",
+     "en": "Yes. An altitude meets the line containing the opposite side, not necessarily the segment itself."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "指出相關頂點、對邊及定義條件。",
+     "en": "Name the relevant vertex, opposite side and defining condition."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iNjcuNSw5Mi41IDEzNy41LDE5Ny41IDMxMi41LDE5Ny41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjEzNy41IiB5MT0iMTk3LjUiIHgyPSI2Ny41IiB5Mj0iMTk3LjUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iNjcuNSIgeTE9IjkyLjUiIHgyPSI2Ny41IiB5Mj0iMTk3LjUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48cGF0aCBkPSJNNjcuNSwxODYuNSBMNzguNSwxODYuNSBMNzguNSwxOTcuNSIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNjcuNSIgY3k9IjkyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMzcuNSIgY3k9IjE5Ny41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSIxOTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjY3LjUiIGN5PSIxOTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc0LjUiIHk9Ijg1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxNDQuNSIgeT0iMTkwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iMTkwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSI3NC41IiB5PSIxOTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5IPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2Ny41LDkyLjUgMTM3LjUsMTk3LjUgMzEyLjUsMTk3LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMTM3LjUiIHkxPSIxOTcuNSIgeDI9IjY3LjUiIHkyPSIxOTcuNSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxsaW5lIHgxPSI2Ny41IiB5MT0iOTIuNSIgeDI9IjY3LjUiIHkyPSIxOTcuNSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxwYXRoIGQ9Ik02Ny41LDE4Ni41IEw3OC41LDE4Ni41IEw3OC41LDE5Ny41IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iOTIuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEzNy41IiBjeT0iMTk3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjE5Ny41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNjcuNSIgY3k9IjE5Ny41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzQuNSIgeT0iODUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE0NC41IiB5PSIxOTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSIxOTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9Ijc0LjUiIHk9IjE5MC41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkg8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-triangles-sides:exit:strict-check",
+   "number": 9,
+   "lessonId": "g8-triangles-sides",
+   "chapter": "g8-11",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "4、4、8 cm 能否圍成三角形？寫一個決定性的計算。\nA. 不能，因為 4+4=8。\nB. 能，因為兩邊相等。\nC. 能，因為周長為 16。\nD. 只要最長邊是底就可以。",
+    "en": "Can 4,4,8 cm form a triangle? Give one decisive calculation.\nA. No, because 4+4=8.\nB. Yes, because two sides are equal.\nC. Yes, because its perimeter is 16.\nD. Only if the longest side is the base."
+   },
+   "answer": {
+    "zh": "A. 不能，因為 4+4=8。",
+    "en": "A. No, because 4+4=8."
+   },
+   "steps": [
+    {
+     "zh": "最短兩邊和須大於最長邊。",
+     "en": "The shortest two sides must sum to more than the longest."
+    },
+    {
+     "zh": "這裡是相等，三個頂點只會共線。",
+     "en": "Here equality holds, so the vertices would be collinear."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "最短兩邊和須大於最長邊。",
+     "en": "The shortest two sides must sum to more than the longest."
+    },
+    {
+     "zh": "這裡是相等，三個頂點只會共線。",
+     "en": "Here equality holds, so the vertices would be collinear."
+    },
+    {
+     "zh": "核對：不能，因為 4+4=8。",
+     "en": "Compare with: No, because 4+4=8."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選出符合題目條件的敘述，並說明理由。",
+     "en": "Choose the statement justified by the stated conditions and explain why."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-sides:exit:median-not-altitude",
+   "number": 10,
+   "lessonId": "g8-triangles-sides",
+   "chapter": "g8-11",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "中線 AM 的終點 M 為 BC 中點。單憑「中線」是否可推出 AM⊥BC？說明。",
+    "en": "A median AM is drawn with M the midpoint of BC. Does “median” alone mean AM⊥BC? Explain."
+   },
+   "answer": {
+    "zh": "不能。中點條件定義中線；垂直是額外條件。",
+    "en": "No. The midpoint condition defines a median; perpendicularity is an additional condition."
+   },
+   "steps": [
+    {
+     "zh": "中線規定終點的位置，沒有規定所成角。",
+     "en": "A median specifies where its endpoint lies, not the angle it makes."
+    },
+    {
+     "zh": "例如 A=(1,3)、B=(−4,0)、C=(4,0)、M=(0,0)，M 是中點，但 AM 不垂直 BC。",
+     "en": "For A=(1,3), B=(−4,0), C=(4,0), M=(0,0), M is the midpoint but AM is not perpendicular to BC."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "從定義出發，不靠線條看起來的斜度判斷。",
+     "en": "Start from the definition, not the apparent slope of the line."
+    },
+    {
+     "zh": "中線規定終點的位置，沒有規定所成角。",
+     "en": "A median specifies where its endpoint lies, not the angle it makes."
+    },
+    {
+     "zh": "不能。中點條件定義中線；垂直是額外條件。",
+     "en": "No. The midpoint condition defines a median; perpendicularity is an additional condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "指出相關頂點、對邊及定義條件。",
+     "en": "Name the relevant vertex, opposite side and defining condition."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMjIxLjExMTExMTExMTExMTExLDk4LjMzMzMzMzMzMzMzMzM0IDY1LjU1NTU1NTU1NTU1NTU2LDE5MS42NjY2NjY2NjY2NjY2NiAzMTQuNDQ0NDQ0NDQ0NDQ0NDYsMTkxLjY2NjY2NjY2NjY2NjY2IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjIyMS4xMTExMTExMTExMTExMSIgeTE9Ijk4LjMzMzMzMzMzMzMzMzM0IiB4Mj0iMTkwIiB5Mj0iMTkxLjY2NjY2NjY2NjY2NjY2IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjEyNy43Nzc3Nzc3Nzc3Nzc3NyIgeTE9IjE5Ni42NjY2NjY2NjY2NjY2NiIgeDI9IjEyNy43Nzc3Nzc3Nzc3Nzc3NyIgeTI9IjE4Ni42NjY2NjY2NjY2NjY2NiIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMjUyLjIyMjIyMjIyMjIyMjIzIiB5MT0iMTk2LjY2NjY2NjY2NjY2NjY2IiB4Mj0iMjUyLjIyMjIyMjIyMjIyMjIzIiB5Mj0iMTg2LjY2NjY2NjY2NjY2NjY2IiBjbGFzcz0ibWFyayI+PC9saW5lPjxjaXJjbGUgY3g9IjIyMS4xMTExMTExMTExMTExMSIgY3k9Ijk4LjMzMzMzMzMzMzMzMzM0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNjUuNTU1NTU1NTU1NTU1NTYiIGN5PSIxOTEuNjY2NjY2NjY2NjY2NjYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTQuNDQ0NDQ0NDQ0NDQ0NDYiIGN5PSIxOTEuNjY2NjY2NjY2NjY2NjYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxOTEuNjY2NjY2NjY2NjY2NjYiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSIyMjguMTExMTExMTExMTExMTEiIHk9IjkxLjMzMzMzMzMzMzMzMzM0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iNzIuNTU1NTU1NTU1NTU1NTYiIHk9IjE4NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMyMS40NDQ0NDQ0NDQ0NDQ0NiIgeT0iMTg0LjY2NjY2NjY2NjY2NjY2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkM8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxODQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIyMjEuMTExMTExMTExMTExMTEsOTguMzMzMzMzMzMzMzMzMzQgNjUuNTU1NTU1NTU1NTU1NTYsMTkxLjY2NjY2NjY2NjY2NjY2IDMxNC40NDQ0NDQ0NDQ0NDQ0NiwxOTEuNjY2NjY2NjY2NjY2NjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iMjIxLjExMTExMTExMTExMTExIiB5MT0iOTguMzMzMzMzMzMzMzMzMzQiIHgyPSIxOTAiIHkyPSIxOTEuNjY2NjY2NjY2NjY2NjYiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTI3Ljc3Nzc3Nzc3Nzc3Nzc3IiB5MT0iMTk2LjY2NjY2NjY2NjY2NjY2IiB4Mj0iMTI3Ljc3Nzc3Nzc3Nzc3Nzc3IiB5Mj0iMTg2LjY2NjY2NjY2NjY2NjY2IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIyNTIuMjIyMjIyMjIyMjIyMjMiIHkxPSIxOTYuNjY2NjY2NjY2NjY2NjYiIHgyPSIyNTIuMjIyMjIyMjIyMjIyMjMiIHkyPSIxODYuNjY2NjY2NjY2NjY2NjYiIGNsYXNzPSJtYXJrIj48L2xpbmU+PGNpcmNsZSBjeD0iMjIxLjExMTExMTExMTExMTExIiBjeT0iOTguMzMzMzMzMzMzMzMzMzQiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI2NS41NTU1NTU1NTU1NTU1NiIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMxNC40NDQ0NDQ0NDQ0NDQ0NiIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE5MS42NjY2NjY2NjY2NjY2NiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjIyOC4xMTExMTExMTExMTExMSIgeT0iOTEuMzMzMzMzMzMzMzMzMzQiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSI3Mi41NTU1NTU1NTU1NTU1NiIgeT0iMTg0LjY2NjY2NjY2NjY2NjY2IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMzIxLjQ0NDQ0NDQ0NDQ0NDQ2IiB5PSIxODQuNjY2NjY2NjY2NjY2NjYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjE4NC42NjY2NjY2NjY2NjY2NiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5NPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-triangles-sides:supplement:valid-candidate",
+   "number": 11,
+   "lessonId": "g8-triangles-sides",
+   "chapter": "g8-11",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "兩邊為 4 cm、9 cm。哪個選項的第三邊可圍成三角形？\nA. 13 cm\nB. 14 cm\nC. 8 cm\nD. 5 cm",
+    "en": "Two sides are 4 cm and 9 cm. Which offered third side makes a triangle?\nA. 13 cm\nB. 14 cm\nC. 8 cm\nD. 5 cm"
+   },
+   "answer": {
+    "zh": "C. 8 cm",
+    "en": "C. 8 cm"
+   },
+   "steps": [
+    {
+     "zh": "第三邊須大於 9−4=5，並小於 9+4=13。",
+     "en": "The third side must be greater than 9−4=5 and less than 9+4=13."
+    },
+    {
+     "zh": "只有 8 嚴格介乎兩界限之間。",
+     "en": "Only 8 is strictly between the limits."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "第三邊須大於 9−4=5，並小於 9+4=13。",
+     "en": "The third side must be greater than 9−4=5 and less than 9+4=13."
+    },
+    {
+     "zh": "只有 8 嚴格介乎兩界限之間。",
+     "en": "Only 8 is strictly between the limits."
+    },
+    {
+     "zh": "核對：8 cm",
+     "en": "Compare with: 8 cm"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選出符合題目條件的敘述，並說明理由。",
+     "en": "Choose the statement justified by the stated conditions and explain why."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-sides:supplement:decimal-perimeter",
+   "number": 12,
+   "lessonId": "g8-triangles-sides",
+   "chapter": "g8-11",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "三角形三邊為 2.5、3.5、4 cm。求周長。",
+    "en": "A triangle has sides 2.5,3.5,4 cm. Find its perimeter."
+   },
+   "answer": {
+    "zh": "10 cm。",
+    "en": "10 cm."
+   },
+   "steps": [
+    {
+     "zh": "所有長度為正，且 2.5+3.5>4。",
+     "en": "All lengths are positive and 2.5+3.5>4."
+    },
+    {
+     "zh": "2.5+3.5+4=10 cm。",
+     "en": "2.5+3.5+4=10 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-sides:supplement:median-even",
+   "number": 13,
+   "lessonId": "g8-triangles-sides",
+   "chapter": "g8-11",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "AM 是中線，BC=18 cm。求 CM。",
+    "en": "AM is a median and BC=18 cm. Find CM."
+   },
+   "answer": {
+    "zh": "9 cm。",
+    "en": "9 cm."
+   },
+   "steps": [
+    {
+     "zh": "M 是中點，所以 CM=BM=BC/2。",
+     "en": "M is the midpoint, so CM=BM=BC/2."
+    },
+    {
+     "zh": "CM=18/2=9 cm。",
+     "en": "CM=18/2=9 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-sides:supplement:altitude-identification",
+   "number": 14,
+   "lessonId": "g8-triangles-sides",
+   "chapter": "g8-11",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "圖中哪個已知條件令 AH 成為由 A 作出的高？",
+    "en": "In the diagram, which given condition makes AH an altitude from A?"
+   },
+   "answer": {
+    "zh": "H 在 BC 所在直線上，且 AH⊥BC。",
+    "en": "H lies on line BC and AH⊥BC."
+   },
+   "steps": [
+    {
+     "zh": "A 的對邊為 BC。",
+     "en": "The opposite side to A is BC."
+    },
+    {
+     "zh": "由 A 到 BC 所在直線的垂線段就是高。",
+     "en": "The perpendicular from A to the line BC is an altitude."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "從定義出發，不靠線條看起來的斜度判斷。",
+     "en": "Start from the definition, not the apparent slope of the line."
+    },
+    {
+     "zh": "A 的對邊為 BC。",
+     "en": "The opposite side to A is BC."
+    },
+    {
+     "zh": "H 在 BC 所在直線上，且 AH⊥BC。",
+     "en": "H lies on line BC and AH⊥BC."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "指出相關頂點、對邊及定義條件。",
+     "en": "Name the relevant vertex, opposite side and defining condition."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iNjcuNSw5Mi41IDEzNy41LDE5Ny41IDMxMi41LDE5Ny41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGxpbmUgeDE9IjY3LjUiIHkxPSI5Mi41IiB4Mj0iNjcuNSIgeTI9IjE5Ny41IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjEzNy41IiB5MT0iMTk3LjUiIHgyPSI2Ny41IiB5Mj0iMTk3LjUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48cGF0aCBkPSJNNjcuNSwxODYuNSBMNzguNSwxODYuNSBMNzguNSwxOTcuNSIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNjcuNSIgY3k9IjkyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxMzcuNSIgY3k9IjE5Ny41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSIxOTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjY3LjUiIGN5PSIxOTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc0LjUiIHk9Ijg1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIxNDQuNSIgeT0iMTkwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iMTkwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48dGV4dCB4PSI3NC41IiB5PSIxOTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5IPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSI2Ny41LDkyLjUgMTM3LjUsMTk3LjUgMzEyLjUsMTk3LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48bGluZSB4MT0iNjcuNSIgeTE9IjkyLjUiIHgyPSI2Ny41IiB5Mj0iMTk3LjUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTM3LjUiIHkxPSIxOTcuNSIgeDI9IjY3LjUiIHkyPSIxOTcuNSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxwYXRoIGQ9Ik02Ny41LDE4Ni41IEw3OC41LDE4Ni41IEw3OC41LDE5Ny41IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iOTIuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEzNy41IiBjeT0iMTk3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjE5Ny41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNjcuNSIgY3k9IjE5Ny41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzQuNSIgeT0iODUuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjE0NC41IiB5PSIxOTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSIxOTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjx0ZXh0IHg9Ijc0LjUiIHk9IjE5MC41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkg8L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-triangles-sides:extension:isosceles-choice",
+   "number": 15,
+   "lessonId": "g8-triangles-sides",
+   "chapter": "g8-11",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "等腰三角形已知兩邊為 4 cm、9 cm。哪種腰長選擇可成立？\nA. 兩種均可。\nB. 兩種均不可。\nC. 兩腰各 9 cm，底 4 cm。\nD. 兩腰各 4 cm，底 9 cm。",
+    "en": "An isosceles triangle has two stated side lengths 4 cm and 9 cm. Which equal-side choice is possible?\nA. Both choices are possible.\nB. Neither choice is possible.\nC. Equal sides 9 cm, base 4 cm.\nD. Equal sides 4 cm, base 9 cm."
+   },
+   "answer": {
+    "zh": "C. 兩腰各 9 cm，底 4 cm。",
+    "en": "C. Equal sides 9 cm, base 4 cm."
+   },
+   "steps": [
+    {
+     "zh": "若腰為 4，則 4+4<9，該情況不成立。",
+     "en": "If the equal sides are 4, then 4+4<9, so that case fails."
+    },
+    {
+     "zh": "若腰為 9，則 9+4>9，可形成三角形。",
+     "en": "If the equal sides are 9, then 9+4>9; the triangle exists."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "若腰為 4，則 4+4<9，該情況不成立。",
+     "en": "If the equal sides are 4, then 4+4<9, so that case fails."
+    },
+    {
+     "zh": "若腰為 9，則 9+4>9，可形成三角形。",
+     "en": "If the equal sides are 9, then 9+4>9; the triangle exists."
+    },
+    {
+     "zh": "核對：兩腰各 9 cm，底 4 cm。",
+     "en": "Compare with: Equal sides 9 cm, base 4 cm."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選出符合題目條件的敘述，並說明理由。",
+     "en": "Choose the statement justified by the stated conditions and explain why."
+    }
+   ]
+  },
+  {
+   "id": "g8-triangles-sides:extension:angle-bisector-not-median",
+   "number": 16,
+   "lessonId": "g8-triangles-sides",
+   "chapter": "g8-11",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "頂角平分線是否一定平分對邊？用圖中的不等邊三角形作檢查。\nA. 一定，這就是平分線定義。\nB. 任何正邊長三角形均一定成立。\nC. 只需看線條方向。\nD. 不一定；角相等本身不保證中點。",
+    "en": "Does a vertex angle bisector always bisect the opposite side? Test the shown unequal-side triangle.\nA. Yes, by the definition of bisector.\nB. Yes, for every triangle with positive sides.\nC. Only the drawing direction matters.\nD. No; angle equality alone does not give a midpoint."
+   },
+   "answer": {
+    "zh": "D. 不一定；角相等本身不保證中點。",
+    "en": "D. No; angle equality alone does not give a midpoint."
+   },
+   "steps": [
+    {
+     "zh": "角平分線平分角；中線平分邊。",
+     "en": "An angle bisector divides an angle, whereas a median divides a side."
+    },
+    {
+     "zh": "例如 A=(0,3)、B=(−4,0)、C=(3,0)，AB=5、AC=√18 不等，內角平分線與 BC 的交點不在其中點。",
+     "en": "In A=(0,3), B=(−4,0), C=(3,0), the side lengths AB=5 and AC=√18 differ; the internal bisector meets BC away from its midpoint."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "角平分線平分角；中線平分邊。",
+     "en": "An angle bisector divides an angle, whereas a median divides a side."
+    },
+    {
+     "zh": "例如 A=(0,3)、B=(−4,0)、C=(3,0)，AB=5、AC=√18 不等，內角平分線與 BC 的交點不在其中點。",
+     "en": "In A=(0,3), B=(−4,0), C=(3,0), the side lengths AB=5 and AC=√18 differ; the internal bisector meets BC away from its midpoint."
+    },
+    {
+     "zh": "核對：不一定；角相等本身不保證中點。",
+     "en": "Compare with: No; angle equality alone does not give a midpoint."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選出符合題目條件的敘述，並說明理由。",
+     "en": "Choose the statement justified by the stated conditions and explain why."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMjA3LjUsOTIuNSA2Ny41LDE5Ny41IDMxMi41LDE5Ny41IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIj48L3BvbHlnb24+PGNpcmNsZSBjeD0iMjA3LjUiIGN5PSI5Mi41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iNjcuNSIgY3k9IjE5Ny41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzEyLjUiIGN5PSIxOTcuNSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjIxNC41IiB5PSI4NS41IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iNzQuNSIgeT0iMTkwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIzMTkuNSIgeT0iMTkwLjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QzwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PHBvbHlnb24gcG9pbnRzPSIyMDcuNSw5Mi41IDY3LjUsMTk3LjUgMzEyLjUsMTk3LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjwvcG9seWdvbj48Y2lyY2xlIGN4PSIyMDcuNSIgY3k9IjkyLjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI2Ny41IiBjeT0iMTk3LjUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMTIuNSIgY3k9IjE5Ny41IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iMjE0LjUiIHk9Ijg1LjUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSI3NC41IiB5PSIxOTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjMxOS41IiB5PSIxOTAuNSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5DPC90ZXh0Pjwvc3ZnPg=="
+   }
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "三角形邊長、中線與高",
+    "en": "Triangle sides, medians and altitudes"
+   },
+   "body": {
+    "zh": "鞏固三角形嚴格不等式、周長及相關線段的定義。",
+    "en": "Consolidate strict triangle inequalities, perimeter and the definitions of supporting segments."
+   },
+   "steps": [
+    {
+     "zh": "正長度、周長、中點與垂直。",
+     "en": "Positive lengths, perimeter, midpoint and perpendicularity."
+    }
+   ],
+   "notes": {
+    "zh": "八上第十一章 三角形・第1–2課時\n按需要使用示範及帶做，再完成八題核心；補練及進階按程度選用。要求學生交代理由，並驗算原方程或展開核對。",
+    "en": "Year 8, upper · Chapter 11: triangles · lessons 1–2\nUse the worked model and guided attempt selectively, then the eight core questions. Keep further practice and extensions optional. Ask for a reason and an original-equation or expansion check."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "零長度會使兩個頂點重合。",
+    "en": "A side of length zero collapses two vertices."
+   },
+   "questionId": "g8-triangles-sides:prior:positive-sides"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-sides:prior:perimeter"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "把 2、3、5 的紙條圍起，再換成 2、3、4。哪組可成三角形？",
+    "en": "Try strips of lengths 2, 3, 5 and then 2, 3, 4. Which can form a triangle?"
+   },
+   "steps": [
+    {
+     "zh": "第一組剛好排成一線，第二組最短兩邊之和大於最長邊。",
+     "en": "The first lies flat. In the second, the shorter lengths sum to more than the longest."
+    }
+   ],
+   "notes": {
+    "zh": "試把長 2、3、5 的紙條圍起，再換成 2、3、4。為何等號情況圍不成三角形？",
+    "en": "Try three paper strips of lengths 2,3,5 and then 2,3,4. Why does equality fail to enclose a triangle?"
+   }
+  },
+  {
+   "title": {
+    "zh": "動手驗證",
+    "en": "Explore"
+   },
+   "body": {
+    "zh": "拖動一個頂點。記錄三邊和三角，再說明哪些條件能固定三角形的形狀和大小。",
+    "en": "Move a vertex. Record the sides and angles. Which measurements determine both shape and size?"
+   },
+   "steps": [
+    {
+     "zh": "三邊長能固定形狀和大小，三角的度數只能固定形狀。",
+     "en": "Three lengths fix shape and size. Three angles determine only shape."
+    }
+   ],
+   "notes": {
+    "zh": "較短兩邊的和須大於最長邊；中線平分對邊，高則垂直於對邊所在直線。",
+    "en": "Two shorter sides must total more than the longest; a median bisects the opposite side, while an altitude is perpendicular to its supporting line."
+   },
+   "interactive": {
+    "type": "triangle"
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "三條長度均須為正。",
+    "en": "All three lengths must be positive."
+   },
+   "questionId": "g8-triangles-sides:worked:strict-inequality"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "從定義出發，不靠線條看起來的斜度判斷。",
+    "en": "Start from the definition, not the apparent slope of the line."
+   },
+   "questionId": "g8-triangles-sides:guided:median-model"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較較短兩邊和與最長邊。",
+    "en": "Compare the shorter-side sum with the longest side."
+   },
+   "questionId": "g8-triangles-sides:independent:boundary-case"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-sides:independent:isosceles-perimeter"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-sides:independent:median-half"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "從定義出發，不靠線條看起來的斜度判斷。",
+    "en": "Start from the definition, not the apparent slope of the line."
+   },
+   "questionId": "g8-triangles-sides:independent:obtuse-altitude"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "給定邊長 2 和 3，第三邊 x 必須滿足 1 < x < 5。",
+    "en": "With sides 2 and 3, the third side x must satisfy 1 < x < 5."
+   },
+   "steps": [
+    {
+     "zh": "由 2 + x > 3 及 2 + 3 > x 得到兩個嚴格界。",
+     "en": "Use 2 + x > 3 and 2 + 3 > x to obtain both strict bounds."
+    }
+   ],
+   "notes": {
+    "zh": "成立 · 由 2 + x > 3 及 2 + 3 > x 得到兩個嚴格界。\n第三邊須大於 9−4=5，並小於 9+4=13。",
+    "en": "True · Use 2 + x > 3 and 2 + 3 > x to obtain both strict bounds.\nThe third side must be greater than 9−4=5 and less than 9+4=13."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "判斷正確。 由 2 + x > 3 及 2 + 3 > x 得到兩個嚴格界。",
+      "en": "Correct. Use 2 + x > 3 and 2 + 3 > x to obtain both strict bounds."
+     },
+     {
+      "zh": "再檢查條件。 由 2 + x > 3 及 2 + 3 > x 得到兩個嚴格界。",
+      "en": "Check the conditions again. Use 2 + x > 3 and 2 + 3 > x to obtain both strict bounds."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "最短兩邊和須大於最長邊。",
+    "en": "The shortest two sides must sum to more than the longest."
+   },
+   "questionId": "g8-triangles-sides:exit:strict-check"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "從定義出發，不靠線條看起來的斜度判斷。",
+    "en": "Start from the definition, not the apparent slope of the line."
+   },
+   "questionId": "g8-triangles-sides:exit:median-not-altitude"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "第三邊須大於 9−4=5，並小於 9+4=13。",
+    "en": "The third side must be greater than 9−4=5 and less than 9+4=13."
+   },
+   "questionId": "g8-triangles-sides:supplement:valid-candidate"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-sides:supplement:decimal-perimeter"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-triangles-sides:supplement:median-even"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "從定義出發，不靠線條看起來的斜度判斷。",
+    "en": "Start from the definition, not the apparent slope of the line."
+   },
+   "questionId": "g8-triangles-sides:supplement:altitude-identification"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "若腰為 4，則 4+4<9，該情況不成立。",
+    "en": "If the equal sides are 4, then 4+4<9, so that case fails."
+   },
+   "questionId": "g8-triangles-sides:extension:isosceles-choice"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "角平分線平分角；中線平分邊。",
+    "en": "An angle bisector divides an angle, whereas a median divides a side."
+   },
+   "questionId": "g8-triangles-sides:extension:angle-bisector-not-median"
+  }
+ ]
+}

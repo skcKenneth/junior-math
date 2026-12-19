@@ -1,0 +1,1194 @@
+{
+ "id": "g8-functions-representations",
+ "chapter": "g8-19",
+ "kind": "pack",
+ "title": {
+  "zh": "函數：輸入、範圍、列表與圖象",
+  "en": "Functions: inputs, domains, tables and graphs"
+ },
+ "path": "teaching/classroom-packs/g8-functions-representations/",
+ "count": 16,
+ "summary": {
+  "zh": "判斷函數關係，運用三種表示法，檢查數學與情境範圍。",
+  "en": "Decide whether a relation is a function, use three representations and check mathematical and contextual domains."
+ },
+ "questions": [
+  {
+   "id": "g8-functions-representations:worked:table-model",
+   "number": 1,
+   "lessonId": "g8-functions-representations",
+   "chapter": "g8-19",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "此表是否把 y 定為 x 的函數？按每個輸入說明。\nx  |  y\n-1  |  1\n0  |  0\n1  |  1\n2  |  4",
+    "en": "Does this table define y as a function of x? Explain using each input.\nx  |  y\n-1  |  1\n0  |  0\n1  |  1\n2  |  4"
+   },
+   "answer": {
+    "zh": "是；每個輸入恰有一個輸出，不同輸入可有相同輸出。",
+    "en": "Yes. Every input has exactly one output; different inputs may share an output."
+   },
+   "steps": [
+    {
+     "zh": "檢查重複輸入，不只檢查重複輸出。",
+     "en": "Check repeated inputs, not merely repeated outputs."
+    },
+    {
+     "zh": "沒有輸入對應互相衝突的輸出。",
+     "en": "No input has conflicting outputs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "每個數對依次表示輸入、輸出。",
+     "en": "Read each ordered pair as input, output."
+    },
+    {
+     "zh": "每個輸入須只有一個輸出。",
+     "en": "One output per input is required."
+    },
+    {
+     "zh": "輸出值可重複。",
+     "en": "Repeated output values are allowed."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-functions-representations:guided:water-domain",
+   "number": 2,
+   "lessonId": "g8-functions-representations",
+   "chapter": "g8-19",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "空水箱容量 60 L，每分鐘注入 3 L，注滿即停止。寫注水期間 V 與 t 的關係及時間範圍。\n注水期間 $V=\\square t$ L，t 的單位為分鐘。\n達容量時 $3t=60$，所以 $t=\\frac{60}{\\square}=\\square$ 分鐘。\n時間範圍：$0\\leq t\\leq\\square$；說明兩個端點。",
+    "en": "An initially empty 60 L tank fills at 3 L/min, stopping when full. Write V in terms of t while filling and state the time domain.\nDuring filling, $V=\\square t$ L, with t measured in minutes.\nAt capacity, $3t=60$, so $t=\\frac{60}{\\square}=\\square$ minutes.\nTime domain: $0\\leq t\\leq\\square$; explain both endpoints."
+   },
+   "answer": {
+    "zh": "$V=3t,\\quad0\\leq t\\leq20$。",
+    "en": "$V=3t,\\quad0\\leq t\\leq20$."
+   },
+   "steps": [
+    {
+     "zh": "水量＝速度×時間，60/3＝20 分鐘注滿。",
+     "en": "Volume=rate×time, and 60/3=20 minutes fills the tank."
+    },
+    {
+     "zh": "包括起初空箱及剛注滿的端點。",
+     "en": "Include the initially empty and just-full endpoints."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "水箱起初為空，水量是固定注水率乘時間，沒有原有水量項。",
+     "en": "The tank starts empty, so volume is the constant rate multiplied by time, with no initial-volume term."
+    },
+    {
+     "zh": "限制為 t≥0、3t≤60；容量決定何時停止注水。",
+     "en": "The restrictions are t≥0 and 3t≤60. The capacity determines when filling stops."
+    },
+    {
+     "zh": "用 60÷3 求時間上限；包括起初空箱及剛注滿的時刻。",
+     "en": "Calculate 60÷3 for the upper time limit. Include both the empty start and the just-full moment."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-functions-representations:prior:substitution",
+   "number": 3,
+   "lessonId": "g8-functions-representations",
+   "chapter": "g8-19",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "按所給關係，求 $x=3$ 時的 y。\n$y=2x+1$",
+    "en": "For the given relation, find y when $x=3$.\n$y=2x+1$"
+   },
+   "answer": {
+    "zh": "$y=7$",
+    "en": "$y=7$"
+   },
+   "steps": [
+    {
+     "zh": "把 $x=3$ 代入完整關係。",
+     "en": "Substitute $x=3$ into the complete relation."
+    },
+    {
+     "zh": "$2\\times(3)+(1)=7$。",
+     "en": "$2\\times(3)+(1)=7$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-functions-representations:prior:single-pair",
+   "number": 4,
+   "lessonId": "g8-functions-representations",
+   "chapter": "g8-19",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "此關係只有數對 $(2,-1)$；在指定輸入範圍 {2} 內是函數嗎？\nx  |  y\n2  |  -1",
+    "en": "The relation contains only the pair $(2,-1)$. On its stated input domain {2}, is it a function?\nx  |  y\n2  |  -1"
+   },
+   "answer": {
+    "zh": "是；每個輸入恰有一個輸出，不同輸入可有相同輸出。",
+    "en": "Yes. Every input has exactly one output; different inputs may share an output."
+   },
+   "steps": [
+    {
+     "zh": "檢查重複輸入，不只檢查重複輸出。",
+     "en": "Check repeated inputs, not merely repeated outputs."
+    },
+    {
+     "zh": "沒有輸入對應互相衝突的輸出。",
+     "en": "No input has conflicting outputs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "每個數對依次表示輸入、輸出。",
+     "en": "Read each ordered pair as input, output."
+    },
+    {
+     "zh": "每個輸入須只有一個輸出。",
+     "en": "One output per input is required."
+    },
+    {
+     "zh": "輸出值可重複。",
+     "en": "Repeated output values are allowed."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-functions-representations:independent:conflicting-input",
+   "number": 5,
+   "lessonId": "g8-functions-representations",
+   "chapter": "g8-19",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "此表是否把 y 定為 x 的函數？按每個輸入說明。\nx  |  y\n0  |  1\n0  |  2\n1  |  3",
+    "en": "Does this table define y as a function of x? Explain using each input.\nx  |  y\n0  |  1\n0  |  2\n1  |  3"
+   },
+   "answer": {
+    "zh": "否；至少一個輸入對應兩個不同輸出。",
+    "en": "No. At least one input is paired with two different outputs."
+   },
+   "steps": [
+    {
+     "zh": "檢查重複輸入，不只檢查重複輸出。",
+     "en": "Check repeated inputs, not merely repeated outputs."
+    },
+    {
+     "zh": "同一輸入對應互相衝突的輸出。",
+     "en": "The repeated input has conflicting outputs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "每個數對依次表示輸入、輸出。",
+     "en": "Read each ordered pair as input, output."
+    },
+    {
+     "zh": "每個輸入須只有一個輸出。",
+     "en": "One output per input is required."
+    },
+    {
+     "zh": "輸出值可重複。",
+     "en": "Repeated output values are allowed."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-functions-representations:independent:negative-input",
+   "number": 6,
+   "lessonId": "g8-functions-representations",
+   "chapter": "g8-19",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "按所給關係，求 $x=-1$ 時的 y。\n$y=3x-2$",
+    "en": "For the given relation, find y when $x=-1$.\n$y=3x-2$"
+   },
+   "answer": {
+    "zh": "$y=-5$",
+    "en": "$y=-5$"
+   },
+   "steps": [
+    {
+     "zh": "把 $x=-1$ 代入完整關係。",
+     "en": "Substitute $x=-1$ into the complete relation."
+    },
+    {
+     "zh": "$3\\times(-1)+(-2)=-5$。",
+     "en": "$3\\times(-1)+(-2)=-5$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-functions-representations:independent:read-axis-crossing",
+   "number": 7,
+   "lessonId": "g8-functions-representations",
+   "chapter": "g8-19",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "讀出圖象與 x 軸相交處的橫坐標，並代回關係檢查。",
+    "en": "Read the x-coordinate where the shown graph meets the x-axis. Check it in the relation."
+   },
+   "answer": {
+    "zh": "x＝2，因該處 y＝0。",
+    "en": "x=2, since y=0 there."
+   },
+   "steps": [
+    {
+     "zh": "在 x 軸上，輸出為零。",
+     "en": "At the x-axis the output is zero."
+    },
+    {
+     "zh": "0＝−x＋2，得 x＝2。",
+     "en": "0=−x+2 gives x=2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIyMiIgeDI9IjQwIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iNDAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+LTE8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iOTciIHkxPSIyMiIgeDI9Ijk3IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iOTciIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIxNTQiIHkxPSIyMiIgeDI9IjE1NCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjE1NCIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjIxMSIgeTE9IjIyIiB4Mj0iMjExIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMjExIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjI8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMjY4IiB5MT0iMjIiIHgyPSIyNjgiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIyNjgiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MzwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIzMjUiIHkxPSIyMiIgeDI9IjMyNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMyNSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj40PC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTkwIiB4Mj0iMzI1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjE5NSIgdGV4dC1hbmNob3I9ImVuZCI+LTI8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxNjIiIHgyPSIzMjUiIHkyPSIxNjIiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTY3IiB0ZXh0LWFuY2hvcj0iZW5kIj4tMTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjEzNCIgeDI9IjMyNSIgeTI9IjEzNCI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxMzkiIHRleHQtYW5jaG9yPSJlbmQiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxMDYiIHgyPSIzMjUiIHkyPSIxMDYiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTExIiB0ZXh0LWFuY2hvcj0iZW5kIj4xPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iNzgiIHgyPSIzMjUiIHkyPSI3OCI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSI4MyIgdGV4dC1hbmNob3I9ImVuZCI+MjwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjUwIiB4Mj0iMzI1IiB5Mj0iNTAiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iNTUiIHRleHQtYW5jaG9yPSJlbmQiPjM8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIyMiIgeDI9IjMyNSIgeTI9IjIyIj48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjI3IiB0ZXh0LWFuY2hvcj0iZW5kIj40PC90ZXh0PjwvZz48cmVjdCBjbGFzcz0iZ3JhcGgtZnJhbWUiIHg9IjQwIiB5PSIyMiIgd2lkdGg9IjI4NSIgaGVpZ2h0PSIxNjgiPjwvcmVjdD48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjQwIiB4Mj0iMzMzIiB5MT0iMTM0IiB5Mj0iMTM0Ij48L2xpbmU+PGxpbmUgY2xhc3M9ImdyYXBoLWF4aXMiIHgxPSI5NyIgeDI9Ijk3IiB5MT0iMTQiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMzUiIHk9IjIxMCI+eDwvdGV4dD48dGV4dCB4PSIxOCIgeT0iMTQiPnk8L3RleHQ+PGxpbmUgY2xhc3M9ImZ1bmN0aW9uLWxpbmUiIGRhdGEtbGluZS1pZD0iZiIgZGF0YS1rPSItMSIgZGF0YS1iPSIyIiB4MT0iNDAiIHkxPSI1MCIgeDI9IjMyNSIgeTI9IjE5MCI+PC9saW5lPjwvZz48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMjIiIHgyPSI0MCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjQwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0xPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9Ijk3IiB5MT0iMjIiIHgyPSI5NyIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9Ijk3IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMTU0IiB5MT0iMjIiIHgyPSIxNTQiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxNTQiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIyMTEiIHkxPSIyMiIgeDI9IjIxMSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjIxMSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjI2OCIgeTE9IjIyIiB4Mj0iMjY4IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMjY4IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjM8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMzI1IiB5MT0iMjIiIHgyPSIzMjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NDwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjE5MCIgeDI9IjMyNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxOTUiIHRleHQtYW5jaG9yPSJlbmQiPi0yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTYyIiB4Mj0iMzI1IiB5Mj0iMTYyIj48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjE2NyIgdGV4dC1hbmNob3I9ImVuZCI+LTE8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxMzQiIHgyPSIzMjUiIHkyPSIxMzQiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTM5IiB0ZXh0LWFuY2hvcj0iZW5kIj4wPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTA2IiB4Mj0iMzI1IiB5Mj0iMTA2Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjExMSIgdGV4dC1hbmNob3I9ImVuZCI+MTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9Ijc4IiB4Mj0iMzI1IiB5Mj0iNzgiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iODMiIHRleHQtYW5jaG9yPSJlbmQiPjI8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSI1MCIgeDI9IjMyNSIgeTI9IjUwIj48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjU1IiB0ZXh0LWFuY2hvcj0iZW5kIj4zPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMjIiIHgyPSIzMjUiIHkyPSIyMiI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIyNyIgdGV4dC1hbmNob3I9ImVuZCI+NDwvdGV4dD48L2c+PHJlY3QgY2xhc3M9ImdyYXBoLWZyYW1lIiB4PSI0MCIgeT0iMjIiIHdpZHRoPSIyODUiIGhlaWdodD0iMTY4Ij48L3JlY3Q+PGxpbmUgY2xhc3M9ImdyYXBoLWF4aXMiIHgxPSI0MCIgeDI9IjMzMyIgeTE9IjEzNCIgeTI9IjEzNCI+PC9saW5lPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iOTciIHgyPSI5NyIgeTE9IjE0IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzM1IiB5PSIyMTAiPng8L3RleHQ+PHRleHQgeD0iMTgiIHk9IjE0Ij55PC90ZXh0PjxsaW5lIGNsYXNzPSJmdW5jdGlvbi1saW5lIiBkYXRhLWxpbmUtaWQ9ImYiIGRhdGEtaz0iLTEiIGRhdGEtYj0iMiIgeDE9IjQwIiB5MT0iNTAiIHgyPSIzMjUiIHkyPSIxOTAiPjwvbGluZT48L2c+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-functions-representations:independent:formula-domain",
+   "number": 8,
+   "lessonId": "g8-functions-representations",
+   "chapter": "g8-19",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "寫出此關係必須排除的實數輸入。\n$y=\\frac{1}{x-2}$",
+    "en": "State the real input that must be excluded from this relation.\n$y=\\frac{1}{x-2}$"
+   },
+   "answer": {
+    "zh": "$x\\neq2$",
+    "en": "$x\\neq2$"
+   },
+   "steps": [
+    {
+     "zh": "分母不能為零。",
+     "en": "The denominator cannot be zero."
+    },
+    {
+     "zh": "x−2＝0 時 x＝2。",
+     "en": "x−2=0 at x=2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查原分母。",
+     "en": "Inspect the original denominator."
+    },
+    {
+     "zh": "解 x−2＝0。",
+     "en": "Solve x−2=0."
+    },
+    {
+     "zh": "排除該值。",
+     "en": "Exclude that value."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-functions-representations:exit:same-output-allowed",
+   "number": 9,
+   "lessonId": "g8-functions-representations",
+   "chapter": "g8-19",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "此表是否把 y 定為 x 的函數？按每個輸入說明。\nx  |  y\n1  |  5\n2  |  5\n3  |  5",
+    "en": "Does this table define y as a function of x? Explain using each input.\nx  |  y\n1  |  5\n2  |  5\n3  |  5"
+   },
+   "answer": {
+    "zh": "是；每個輸入恰有一個輸出，不同輸入可有相同輸出。",
+    "en": "Yes. Every input has exactly one output; different inputs may share an output."
+   },
+   "steps": [
+    {
+     "zh": "檢查重複輸入，不只檢查重複輸出。",
+     "en": "Check repeated inputs, not merely repeated outputs."
+    },
+    {
+     "zh": "沒有輸入對應互相衝突的輸出。",
+     "en": "No input has conflicting outputs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "每個數對依次表示輸入、輸出。",
+     "en": "Read each ordered pair as input, output."
+    },
+    {
+     "zh": "每個輸入須只有一個輸出。",
+     "en": "One output per input is required."
+    },
+    {
+     "zh": "輸出值可重複。",
+     "en": "Repeated output values are allowed."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-functions-representations:exit:ticket-count-domain",
+   "number": 10,
+   "lessonId": "g8-functions-representations",
+   "chapter": "g8-19",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "每張票 4 元，最多有 20 張。寫票數 n 的可能範圍及費用 C。",
+    "en": "A ticket costs 4 dollars. At most 20 tickets are available. State the possible ticket counts n and write the cost C."
+   },
+   "answer": {
+    "zh": "$C=4n,\\quad n\\in\\{0,1,\\ldots,20\\}$",
+    "en": "$C=4n,\\quad n\\in\\{0,1,\\ldots,20\\}$"
+   },
+   "steps": [
+    {
+     "zh": "張數是整數，包括不買。",
+     "en": "Counts are whole numbers, including buying none."
+    },
+    {
+     "zh": "最多 20 張；費用為張數乘 4。",
+     "en": "The maximum count is 20; multiply the count by 4."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-functions-representations:supplement:table-value",
+   "number": 11,
+   "lessonId": "g8-functions-representations",
+   "chapter": "g8-19",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "按所給關係，求 $x=0$ 時的 y。\n$y=2x-2$",
+    "en": "For the given relation, find y when $x=0$.\n$y=2x-2$"
+   },
+   "answer": {
+    "zh": "$y=-2$",
+    "en": "$y=-2$"
+   },
+   "steps": [
+    {
+     "zh": "把 $x=0$ 代入完整關係。",
+     "en": "Substitute $x=0$ into the complete relation."
+    },
+    {
+     "zh": "$2\\times(0)+(-2)=-2$。",
+     "en": "$2\\times(0)+(-2)=-2$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-functions-representations:supplement:constant-function",
+   "number": 12,
+   "lessonId": "g8-functions-representations",
+   "chapter": "g8-19",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "表中每個輸入的輸出均為 4。它是函數嗎？是常數函數嗎？\nx  |  y\n-1  |  4\n0  |  4\n1  |  4",
+    "en": "Every input in the table has output 4. Is this a function? Is it a constant function?\nx  |  y\n-1  |  4\n0  |  4\n1  |  4"
+   },
+   "answer": {
+    "zh": "兩者都是；y＝4 使每個輸入有唯一輸出。",
+    "en": "Yes to both: y=4 gives one output for every input."
+   },
+   "steps": [
+    {
+     "zh": "每個輸入的唯一輸出，不必與別的輸入不同。",
+     "en": "Unique outputs per input do not have to differ between inputs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-functions-representations:supplement:nonlinear-table",
+   "number": 13,
+   "lessonId": "g8-functions-representations",
+   "chapter": "g8-19",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "按 $y=x^{2}$ 補上 $x=-2,0,2$ 的輸出。兩個輸入可共用一個輸出嗎？",
+    "en": "For $y=x^{2}$, complete the outputs at $x=-2,0,2$. Is one output shared by two inputs allowed?"
+   },
+   "answer": {
+    "zh": "輸出為 4、0、4；可以，不同輸入可有相同輸出。",
+    "en": "Outputs 4,0,4; yes, repeated outputs are allowed."
+   },
+   "steps": [
+    {
+     "zh": "把每個帶符號輸入分別平方。",
+     "en": "Square each signed input separately."
+    },
+    {
+     "zh": "−2、2 都得 4，但沒有同一輸入的輸出衝突。",
+     "en": "Both −2 and 2 give 4, without creating conflicting outputs for one input."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把負號保留在被平方的輸入內。",
+     "en": "Keep the minus sign inside the squared input."
+    },
+    {
+     "zh": "計算（−2）²、0²、2²。",
+     "en": "Compute (−2)², 0² and 2²."
+    },
+    {
+     "zh": "檢查輸入，而非要求每個輸出不同。",
+     "en": "Compare inputs rather than requiring every output to differ."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-functions-representations:supplement:draw-given-line",
+   "number": 14,
+   "lessonId": "g8-functions-representations",
+   "chapter": "g8-19",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "在 $-2\\leq x\\leq2$ 內畫 $y=x+1$ 圖象，先列值表。",
+    "en": "Draw the graph of $y=x+1$ for $-2\\leq x\\leq2$. Make a value table first."
+   },
+   "answer": {
+    "zh": "可用（−2,−1）、（0,1）、（2,3），再在指定範圍連線。",
+    "en": "Use points (−2,−1),(0,1),(2,3), then join them on the stated domain."
+   },
+   "steps": [
+    {
+     "zh": "代入至少兩個不同輸入，標出數對。",
+     "en": "Substitute at least two distinct inputs and plot the ordered pairs."
+    },
+    {
+     "zh": "只在指定輸入區間連接共線點。",
+     "en": "Join the collinear points only over the stated input interval."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIyMiIgeDI9IjQwIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iNDAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+LTM8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iODcuNSIgeTE9IjIyIiB4Mj0iODcuNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9Ijg3LjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+LTI8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMTM1IiB5MT0iMjIiIHgyPSIxMzUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxMzUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+LTE8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMTgyLjUiIHkxPSIyMiIgeDI9IjE4Mi41IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMTgyLjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIyMzAiIHkxPSIyMiIgeDI9IjIzMCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjIzMCIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjI3Ny41IiB5MT0iMjIiIHgyPSIyNzcuNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjI3Ny41IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjI8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMzI1IiB5MT0iMjIiIHgyPSIzMjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MzwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjE5MCIgeDI9IjMyNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxOTUiIHRleHQtYW5jaG9yPSJlbmQiPi0zPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTQyIiB4Mj0iMzI1IiB5Mj0iMTQyIj48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjE0NyIgdGV4dC1hbmNob3I9ImVuZCI+LTE8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSI5NCIgeDI9IjMyNSIgeTI9Ijk0Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9Ijk5IiB0ZXh0LWFuY2hvcj0iZW5kIj4xPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iNDYiIHgyPSIzMjUiIHkyPSI0NiI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSI1MSIgdGV4dC1hbmNob3I9ImVuZCI+MzwvdGV4dD48L2c+PHJlY3QgY2xhc3M9ImdyYXBoLWZyYW1lIiB4PSI0MCIgeT0iMjIiIHdpZHRoPSIyODUiIGhlaWdodD0iMTY4Ij48L3JlY3Q+PGxpbmUgY2xhc3M9ImdyYXBoLWF4aXMiIHgxPSI0MCIgeDI9IjMzMyIgeTE9IjExOCIgeTI9IjExOCI+PC9saW5lPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iMTgyLjUiIHgyPSIxODIuNSIgeTE9IjE0IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzM1IiB5PSIyMTAiPng8L3RleHQ+PHRleHQgeD0iMTgiIHk9IjE0Ij55PC90ZXh0PjwvZz48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMjIiIHgyPSI0MCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjQwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0zPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9Ijg3LjUiIHkxPSIyMiIgeDI9Ijg3LjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSI4Ny41IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjEzNSIgeTE9IjIyIiB4Mj0iMTM1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMTM1IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0xPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjE4Mi41IiB5MT0iMjIiIHgyPSIxODIuNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjE4Mi41IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMjMwIiB5MT0iMjIiIHgyPSIyMzAiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIyMzAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIyNzcuNSIgeTE9IjIyIiB4Mj0iMjc3LjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIyNzcuNSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjMyNSIgeTE9IjIyIiB4Mj0iMzI1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzI1IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjM8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxOTAiIHgyPSIzMjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTk1IiB0ZXh0LWFuY2hvcj0iZW5kIj4tMzwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjE0MiIgeDI9IjMyNSIgeTI9IjE0MiI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxNDciIHRleHQtYW5jaG9yPSJlbmQiPi0xPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iOTQiIHgyPSIzMjUiIHkyPSI5NCI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSI5OSIgdGV4dC1hbmNob3I9ImVuZCI+MTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjQ2IiB4Mj0iMzI1IiB5Mj0iNDYiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iNTEiIHRleHQtYW5jaG9yPSJlbmQiPjM8L3RleHQ+PC9nPjxyZWN0IGNsYXNzPSJncmFwaC1mcmFtZSIgeD0iNDAiIHk9IjIyIiB3aWR0aD0iMjg1IiBoZWlnaHQ9IjE2OCI+PC9yZWN0PjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iNDAiIHgyPSIzMzMiIHkxPSIxMTgiIHkyPSIxMTgiPjwvbGluZT48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjE4Mi41IiB4Mj0iMTgyLjUiIHkxPSIxNCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMzNSIgeT0iMjEwIj54PC90ZXh0Pjx0ZXh0IHg9IjE4IiB5PSIxNCI+eTwvdGV4dD48L2c+PC9zdmc+"
+   },
+   "answerImage": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIyMiIgeDI9IjQwIiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iNDAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+LTM8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iODcuNSIgeTE9IjIyIiB4Mj0iODcuNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9Ijg3LjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+LTI8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMTM1IiB5MT0iMjIiIHgyPSIxMzUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIxMzUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+LTE8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMTgyLjUiIHkxPSIyMiIgeDI9IjE4Mi41IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMTgyLjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIyMzAiIHkxPSIyMiIgeDI9IjIzMCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjIzMCIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjI3Ny41IiB5MT0iMjIiIHgyPSIyNzcuNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjI3Ny41IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjI8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMzI1IiB5MT0iMjIiIHgyPSIzMjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMjUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MzwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjE5MCIgeDI9IjMyNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxOTUiIHRleHQtYW5jaG9yPSJlbmQiPi0zPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMTQyIiB4Mj0iMzI1IiB5Mj0iMTQyIj48L2xpbmU+PHRleHQgeD0iMzMiIHk9IjE0NyIgdGV4dC1hbmNob3I9ImVuZCI+LTE8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSI5NCIgeDI9IjMyNSIgeTI9Ijk0Ij48L2xpbmU+PHRleHQgeD0iMzMiIHk9Ijk5IiB0ZXh0LWFuY2hvcj0iZW5kIj4xPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iNDYiIHgyPSIzMjUiIHkyPSI0NiI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSI1MSIgdGV4dC1hbmNob3I9ImVuZCI+MzwvdGV4dD48L2c+PHJlY3QgY2xhc3M9ImdyYXBoLWZyYW1lIiB4PSI0MCIgeT0iMjIiIHdpZHRoPSIyODUiIGhlaWdodD0iMTY4Ij48L3JlY3Q+PGxpbmUgY2xhc3M9ImdyYXBoLWF4aXMiIHgxPSI0MCIgeDI9IjMzMyIgeTE9IjExOCIgeTI9IjExOCI+PC9saW5lPjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iMTgyLjUiIHgyPSIxODIuNSIgeTE9IjE0IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzM1IiB5PSIyMTAiPng8L3RleHQ+PHRleHQgeD0iMTgiIHk9IjE0Ij55PC90ZXh0PjxsaW5lIGNsYXNzPSJmdW5jdGlvbi1saW5lIHNvbHV0aW9uLWxheWVyIiBkYXRhLWxpbmUtaWQ9ImYiIGRhdGEtaz0iMSIgZGF0YS1iPSIxIiBkYXRhLXNvbHV0aW9uLWxheWVyPSJ0cnVlIiB4MT0iODcuNSIgeTE9IjE0MiIgeDI9IjI3Ny41IiB5Mj0iNDYiPjwvbGluZT48Y2lyY2xlIGRhdGEtbGluZS1lbmRwb2ludD0iZiIgZGF0YS14PSItMiIgZGF0YS15PSItMSIgZGF0YS1jbG9zZWQ9InRydWUiIGRhdGEtc29sdXRpb24tbGF5ZXI9InRydWUiIGN4PSI4Ny41IiBjeT0iMTQyIiByPSI0IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgZGF0YS1saW5lLWVuZHBvaW50PSJmIiBkYXRhLXg9IjIiIGRhdGEteT0iMyIgZGF0YS1jbG9zZWQ9InRydWUiIGRhdGEtc29sdXRpb24tbGF5ZXI9InRydWUiIGN4PSIyNzcuNSIgY3k9IjQ2IiByPSI0IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxnIGRhdGEtcG9pbnQ9IkIiIGRhdGEteD0iMCIgZGF0YS15PSIxIiBkYXRhLXNvbHV0aW9uLWxheWVyPSJ0cnVlIj48Y2lyY2xlIGN4PSIxODIuNSIgY3k9Ijk0IiByPSIzIj48L2NpcmNsZT48dGV4dCB4PSIxODkuNSIgeT0iODciPkI8L3RleHQ+PC9nPjwvZz48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iMjIiIHgyPSI0MCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjQwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0zPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9Ijg3LjUiIHkxPSIyMiIgeDI9Ijg3LjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSI4Ny41IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjEzNSIgeTE9IjIyIiB4Mj0iMTM1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMTM1IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi0xPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjE4Mi41IiB5MT0iMjIiIHgyPSIxODIuNSIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjE4Mi41IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iMjMwIiB5MT0iMjIiIHgyPSIyMzAiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIyMzAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSIyNzcuNSIgeTE9IjIyIiB4Mj0iMjc3LjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIyNzcuNSIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjMyNSIgeTE9IjIyIiB4Mj0iMzI1IiB5Mj0iMTkwIj48L2xpbmU+PHRleHQgeD0iMzI1IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjM8L3RleHQ+PC9nPjxnPjxsaW5lIGNsYXNzPSJncmlkIiB4MT0iNDAiIHkxPSIxOTAiIHgyPSIzMjUiIHkyPSIxOTAiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iMTk1IiB0ZXh0LWFuY2hvcj0iZW5kIj4tMzwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjE0MiIgeDI9IjMyNSIgeTI9IjE0MiI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSIxNDciIHRleHQtYW5jaG9yPSJlbmQiPi0xPC90ZXh0PjwvZz48Zz48bGluZSBjbGFzcz0iZ3JpZCIgeDE9IjQwIiB5MT0iOTQiIHgyPSIzMjUiIHkyPSI5NCI+PC9saW5lPjx0ZXh0IHg9IjMzIiB5PSI5OSIgdGV4dC1hbmNob3I9ImVuZCI+MTwvdGV4dD48L2c+PGc+PGxpbmUgY2xhc3M9ImdyaWQiIHgxPSI0MCIgeTE9IjQ2IiB4Mj0iMzI1IiB5Mj0iNDYiPjwvbGluZT48dGV4dCB4PSIzMyIgeT0iNTEiIHRleHQtYW5jaG9yPSJlbmQiPjM8L3RleHQ+PC9nPjxyZWN0IGNsYXNzPSJncmFwaC1mcmFtZSIgeD0iNDAiIHk9IjIyIiB3aWR0aD0iMjg1IiBoZWlnaHQ9IjE2OCI+PC9yZWN0PjxsaW5lIGNsYXNzPSJncmFwaC1heGlzIiB4MT0iNDAiIHgyPSIzMzMiIHkxPSIxMTgiIHkyPSIxMTgiPjwvbGluZT48bGluZSBjbGFzcz0iZ3JhcGgtYXhpcyIgeDE9IjE4Mi41IiB4Mj0iMTgyLjUiIHkxPSIxNCIgeTI9IjE5MCI+PC9saW5lPjx0ZXh0IHg9IjMzNSIgeT0iMjEwIj54PC90ZXh0Pjx0ZXh0IHg9IjE4IiB5PSIxNCI+eTwvdGV4dD48bGluZSBjbGFzcz0iZnVuY3Rpb24tbGluZSBzb2x1dGlvbi1sYXllciIgZGF0YS1saW5lLWlkPSJmIiBkYXRhLWs9IjEiIGRhdGEtYj0iMSIgZGF0YS1zb2x1dGlvbi1sYXllcj0idHJ1ZSIgeDE9Ijg3LjUiIHkxPSIxNDIiIHgyPSIyNzcuNSIgeTI9IjQ2Ij48L2xpbmU+PGNpcmNsZSBkYXRhLWxpbmUtZW5kcG9pbnQ9ImYiIGRhdGEteD0iLTIiIGRhdGEteT0iLTEiIGRhdGEtY2xvc2VkPSJ0cnVlIiBkYXRhLXNvbHV0aW9uLWxheWVyPSJ0cnVlIiBjeD0iODcuNSIgY3k9IjE0MiIgcj0iNCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGRhdGEtbGluZS1lbmRwb2ludD0iZiIgZGF0YS14PSIyIiBkYXRhLXk9IjMiIGRhdGEtY2xvc2VkPSJ0cnVlIiBkYXRhLXNvbHV0aW9uLWxheWVyPSJ0cnVlIiBjeD0iMjc3LjUiIGN5PSI0NiIgcj0iNCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48ZyBkYXRhLXBvaW50PSJCIiBkYXRhLXg9IjAiIGRhdGEteT0iMSIgZGF0YS1zb2x1dGlvbi1sYXllcj0idHJ1ZSI+PGNpcmNsZSBjeD0iMTgyLjUiIGN5PSI5NCIgcj0iMyI+PC9jaXJjbGU+PHRleHQgeD0iMTg5LjUiIHk9Ijg3Ij5CPC90ZXh0PjwvZz48L2c+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-functions-representations:extension:vertical-pairs",
+   "number": 15,
+   "lessonId": "g8-functions-representations",
+   "chapter": "g8-19",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "垂直線 $x=2$ 含表中各點。它能把 y 定為 x 的函數嗎？\nx  |  y\n2  |  -1\n2  |  1",
+    "en": "The vertical line $x=2$ contains the points shown. Does it define y as a function of x?\nx  |  y\n2  |  -1\n2  |  1"
+   },
+   "answer": {
+    "zh": "否；至少一個輸入對應兩個不同輸出。",
+    "en": "No. At least one input is paired with two different outputs."
+   },
+   "steps": [
+    {
+     "zh": "檢查重複輸入，不只檢查重複輸出。",
+     "en": "Check repeated inputs, not merely repeated outputs."
+    },
+    {
+     "zh": "同一輸入對應互相衝突的輸出。",
+     "en": "The repeated input has conflicting outputs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "每個數對依次表示輸入、輸出。",
+     "en": "Read each ordered pair as input, output."
+    },
+    {
+     "zh": "每個輸入須只有一個輸出。",
+     "en": "One output per input is required."
+    },
+    {
+     "zh": "輸出值可重複。",
+     "en": "Repeated output values are allowed."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  },
+  {
+   "id": "g8-functions-representations:extension:model-stops-when-full",
+   "number": 16,
+   "lessonId": "g8-functions-representations",
+   "chapter": "g8-19",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "60 L 水箱每分鐘注水 3 L，注滿即停止。學生以 V＝3t 在 t＝21 算出 63 L。說明為何不是有效的注水階段預測。",
+    "en": "The 60 L tank fills at 3 L/min and stops when full. A learner uses V=3t at t=21 to predict 63 L. Explain why the calculation does not give a valid filling-stage prediction."
+   },
+   "answer": {
+    "zh": "21 分鐘不在 0≤t≤20 內。代式算得 63，但停止注水後水箱只有 60 L。",
+    "en": "21 minutes is outside 0≤t≤20. The formula gives 63 algebraically, but the stopped tank holds 60 L."
+   },
+   "steps": [
+    {
+     "zh": "先求注滿時間 60/3＝20 分鐘。",
+     "en": "Find the fill time 60/3=20 minutes."
+    },
+    {
+     "zh": "V＝3t 只描述注水階段。",
+     "en": "The model V=3t describes the filling stage only."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+     "en": "Read the variables, axes and domain before using a formula."
+    },
+    {
+     "zh": "代入已知坐標，或辨認題目所求截距／共同值。",
+     "en": "Substitute known coordinates or identify the intercept or common value that the task requests."
+    },
+    {
+     "zh": "代回原關係檢查，並保留端點條件。",
+     "en": "Check the result in the original relation and retain any endpoint condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先使用所述條件，交代關係後才計算。",
+     "en": "Use the stated conditions and justify the relation before calculating."
+    },
+    {
+     "zh": "盡量寫精確答案，附上單位及取值限制。",
+     "en": "Give an exact answer where possible, with units and any domain restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "函數：輸入、範圍、列表與圖象",
+    "en": "Functions: inputs, domains, tables and graphs"
+   },
+   "body": {
+    "zh": "判斷函數關係，運用三種表示法，檢查數學與情境範圍。",
+    "en": "Decide whether a relation is a function, use three representations and check mathematical and contextual domains."
+   },
+   "steps": [
+    {
+     "zh": "坐標、代值及簡單不等式。",
+     "en": "Coordinates, substitution and simple inequalities."
+    }
+   ],
+   "notes": {
+    "zh": "八下第19章 一次函數・第25–29課時\n以兩題先備判斷支援需要；投影示範及帶做，再收集八題紙筆核心作答。補練及進階按需要選用，接受其他完整正確方法；本頁不保存學生紙筆答案。",
+    "en": "Year 8, lower volume · Chapter 19: Linear functions · lessons 25–29\nUse the two prerequisite checks to choose support. Project the worked and guided tasks, then collect the eight paper core questions. Follow-ups and extensions are optional; accept other complete valid methods. This page does not save learners’ paper answers."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-functions-representations:prior:substitution"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "每個數對依次表示輸入、輸出。",
+    "en": "Read each ordered pair as input, output."
+   },
+   "questionId": "g8-functions-representations:prior:single-pair"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "比較 {(−1,1),(0,0),(1,1)} 與 {(0,0),(0,1)}。哪組可表示 y 是 x 的函數？",
+    "en": "Compare {(−1,1),(0,0),(1,1)} and {(0,0),(0,1)}. Which defines y as a function of x?"
+   },
+   "steps": [
+    {
+     "zh": "第一組每個輸入只配一個輸出。第二組的 0 配兩個不同輸出。",
+     "en": "The first gives one output per input. The second gives two outputs to 0."
+    }
+   ],
+   "notes": {
+    "zh": "3分鐘：預測重複輸入或重複輸出會否令對應不成函數。 8分鐘：紙上比較三表 {−1→1,0→0,1→1}、{0→0,0→1}、{0→0,0→0,1→1}；再用每分鐘注水3 L、容量60 L的水箱，檢查0、20、21分鐘。 5分鐘：重複相同數對沒有增加另一輸出；同一輸入配不同輸出才破壞函數條件。說明注水模型只適用0≤t≤20，雖然代數式在其後仍可計算。 2分鐘：獨立舉出兩個不同輸入配同一輸出的函數例子，說明理由。",
+    "en": "3 min: Predict whether repeated inputs or repeated outputs prevent a relation from being a function. 8 min: On paper compare tables {−1→1,0→0,1→1}, {0→0,0→1}, and {0→0,0→0,1→1}. Then model a tank filled at 3 L/min up to 60 L; test times 0,20,21 minutes. 5 min: A repeated identical pair adds no second output; conflicting outputs for the same input do. Explain why the filling relation applies only for 0≤t≤20 even though its algebraic expression can be evaluated later. 2 min: Individually give a function with two distinct inputs sharing one output, and explain why it is valid."
+   }
+  },
+  {
+   "title": {
+    "zh": "動手驗證",
+    "en": "Explore"
+   },
+   "body": {
+    "zh": "有多個輸入能得到 1 嗎？",
+    "en": "Can more than one input yield 1?"
+   },
+   "steps": [
+    {
+     "zh": "1 和 −1 都可以，但每個輸入仍只配一個輸出。",
+     "en": "Both 1 and −1 work. Each input still has one output."
+    }
+   ],
+   "notes": {
+    "zh": "每個允許輸入有唯一輸出；不同輸入可以有相同輸出。情境範圍可能比解析式的實數範圍小。",
+    "en": "Every allowed input has one output. Different inputs can have the same output. A contextual domain may be smaller than the formula’s real domain."
+   },
+   "interactive": {
+    "type": "graph",
+    "expr": "x^2",
+    "x": 1,
+    "probe": true,
+    "params": []
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "每個數對依次表示輸入、輸出。",
+    "en": "Read each ordered pair as input, output."
+   },
+   "questionId": "g8-functions-representations:worked:table-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "水箱起初為空，水量是固定注水率乘時間，沒有原有水量項。",
+    "en": "The tank starts empty, so volume is the constant rate multiplied by time, with no initial-volume term."
+   },
+   "questionId": "g8-functions-representations:guided:water-domain"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "每個數對依次表示輸入、輸出。",
+    "en": "Read each ordered pair as input, output."
+   },
+   "questionId": "g8-functions-representations:independent:conflicting-input"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-functions-representations:independent:negative-input"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-functions-representations:independent:read-axis-crossing"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查原分母。",
+    "en": "Inspect the original denominator."
+   },
+   "questionId": "g8-functions-representations:independent:formula-domain"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "重複寫出同一個有序數對不會破壞函數關係。",
+    "en": "Repeating an identical ordered pair preserves the function."
+   },
+   "steps": [
+    {
+     "zh": "重複的數對並沒有為該輸入指定另一個輸出。",
+     "en": "An identical pair adds no new output for the given input."
+    }
+   ],
+   "notes": {
+    "zh": "成立 · 重複的數對並沒有為該輸入指定另一個輸出。\n先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "True · An identical pair adds no new output for the given input.\nRead the variables, axes and domain before using a formula."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "判斷正確。 重複的數對並沒有為該輸入指定另一個輸出。",
+      "en": "Correct. An identical pair adds no new output for the given input."
+     },
+     {
+      "zh": "再檢查條件。 重複的數對並沒有為該輸入指定另一個輸出。",
+      "en": "Check the conditions again. An identical pair adds no new output for the given input."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "每個數對依次表示輸入、輸出。",
+    "en": "Read each ordered pair as input, output."
+   },
+   "questionId": "g8-functions-representations:exit:same-output-allowed"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-functions-representations:exit:ticket-count-domain"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-functions-representations:supplement:table-value"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-functions-representations:supplement:constant-function"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把負號保留在被平方的輸入內。",
+    "en": "Keep the minus sign inside the squared input."
+   },
+   "questionId": "g8-functions-representations:supplement:nonlinear-table"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-functions-representations:supplement:draw-given-line"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "每個數對依次表示輸入、輸出。",
+    "en": "Read each ordered pair as input, output."
+   },
+   "questionId": "g8-functions-representations:extension:vertical-pairs"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先讀變量、坐標軸及取值範圍，再用公式。",
+    "en": "Read the variables, axes and domain before using a formula."
+   },
+   "questionId": "g8-functions-representations:extension:model-stops-when-full"
+  }
+ ]
+}

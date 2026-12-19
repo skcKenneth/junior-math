@@ -1,0 +1,1279 @@
+{
+ "id": "g8-products-division",
+ "chapter": "g8-14",
+ "kind": "pack",
+ "title": {
+  "zh": "乘法公式與整式除法",
+  "en": "Special products and polynomial division"
+ },
+ "path": "teaching/classroom-packs/g8-products-division/",
+ "count": 16,
+ "summary": {
+  "zh": "練習平方差、完全平方及逐項相除，並保留除式不為零的限制。",
+  "en": "Practise difference of squares, complete squares and every-term division while retaining nonzero divisors."
+ },
+ "questions": [
+  {
+   "id": "g8-products-division:worked:square-model",
+   "number": 1,
+   "lessonId": "g8-products-division",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(2x-3)^2$",
+    "en": "Simplify completely, showing the relevant rule.\n$(2x-3)^2$"
+   },
+   "answer": {
+    "zh": "4x²-12x+9。",
+    "en": "4x²-12x+9."
+   },
+   "steps": [
+    {
+     "zh": "用 (a±b)²=a²±2ab+b²，不可漏去中間項。",
+     "en": "Use (a±b)²=a²±2ab+b²; retain the middle term."
+    },
+    {
+     "zh": "$(2x-3)^2 = (2x)^2-2\\cdot (2x)\\cdot 3+3^2$。",
+     "en": "$(2x-3)^2 = (2x)^2-2\\cdot (2x)\\cdot 3+3^2$."
+    },
+    {
+     "zh": "合併同類項，得 4x²-12x+9。",
+     "en": "Collect like terms to obtain 4x²-12x+9."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用 (a±b)²=a²±2ab+b²，不可漏去中間項。",
+     "en": "Use (a±b)²=a²±2ab+b²; retain the middle term."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 4x²-12x+9；交代每一項的來源。",
+     "en": "The simplified form is 4x²-12x+9; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-products-division:guided:difference-fill",
+   "number": 2,
+   "lessonId": "g8-products-division",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(3x+2)(3x-2)$\n配對的兩項為 a=___、b=___。\na²−b²=___−___=___。",
+    "en": "Simplify completely, showing the relevant rule.\n$(3x+2)(3x-2)$\nThe matching terms are a=___ and b=___.\na²−b²=___−___=___."
+   },
+   "answer": {
+    "zh": "9x²-4。",
+    "en": "9x²-4."
+   },
+   "steps": [
+    {
+     "zh": "先辨認兩項，再用 (a+b)(a−b)=a²−b²。",
+     "en": "Use (a+b)(a−b)=a²−b², identifying both terms first."
+    },
+    {
+     "zh": "$(3x+2)(3x-2) = (3x)^2-2^2$。",
+     "en": "$(3x+2)(3x-2) = (3x)^2-2^2$."
+    },
+    {
+     "zh": "合併同類項，得 9x²-4。",
+     "en": "Collect like terms to obtain 9x²-4."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認兩項，再用 (a+b)(a−b)=a²−b²。",
+     "en": "Use (a+b)(a−b)=a²−b², identifying both terms first."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 9x²-4；交代每一項的來源。",
+     "en": "The simplified form is 9x²-4; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-products-division:prior:negative-square",
+   "number": 3,
+   "lessonId": "g8-products-division",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "計算 (−3)²，注意符號。\n$(-3)^2$",
+    "en": "Evaluate (−3)², including the sign.\n$(-3)^2$"
+   },
+   "answer": {
+    "zh": "9。",
+    "en": "9."
+   },
+   "steps": [
+    {
+     "zh": "負號在括號內，所以兩個因數均為−3。",
+     "en": "The negative sign is inside the brackets, so both factors are −3."
+    },
+    {
+     "zh": "(−3)(−3)=9。",
+     "en": "(−3)(−3)=9."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-products-division:prior:power-quotient",
+   "number": 4,
+   "lessonId": "g8-products-division",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "化簡；保留原除式限制 x≠0。\n$\\frac{x^5}{x^2}$",
+    "en": "Simplify; retain the original divisor restriction x≠0.\n$\\frac{x^5}{x^2}$"
+   },
+   "answer": {
+    "zh": "x³；x≠0。",
+    "en": "x³; x≠0."
+   },
+   "steps": [
+    {
+     "zh": "係數相除、同底數指數相減；多項式每項均須除以除式，且除式不可為零。",
+     "en": "Divide coefficients and subtract same-base exponents; divide every polynomial term. The divisor must be nonzero."
+    },
+    {
+     "zh": "$\\frac{x^5}{x^2} = x^{5-2}$。",
+     "en": "$\\frac{x^5}{x^2} = x^{5-2}$."
+    },
+    {
+     "zh": "合併同類項，得 x³。",
+     "en": "Collect like terms to obtain x³."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "係數相除、同底數指數相減；多項式每項均須除以除式，且除式不可為零。",
+     "en": "Divide coefficients and subtract same-base exponents; divide every polynomial term. The divisor must be nonzero."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 x³；交代每一項的來源。",
+     "en": "The simplified form is x³; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-products-division:independent:difference-five",
+   "number": 5,
+   "lessonId": "g8-products-division",
+   "chapter": "g8-14",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(x+5)(x-5)$",
+    "en": "Simplify completely, showing the relevant rule.\n$(x+5)(x-5)$"
+   },
+   "answer": {
+    "zh": "x²-25。",
+    "en": "x²-25."
+   },
+   "steps": [
+    {
+     "zh": "先辨認兩項，再用 (a+b)(a−b)=a²−b²。",
+     "en": "Use (a+b)(a−b)=a²−b², identifying both terms first."
+    },
+    {
+     "zh": "$(x+5)(x-5) = x^2-5^2$。",
+     "en": "$(x+5)(x-5) = x^2-5^2$."
+    },
+    {
+     "zh": "合併同類項，得 x²-25。",
+     "en": "Collect like terms to obtain x²-25."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認兩項，再用 (a+b)(a−b)=a²−b²。",
+     "en": "Use (a+b)(a−b)=a²−b², identifying both terms first."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 x²-25；交代每一項的來源。",
+     "en": "The simplified form is x²-25; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-products-division:independent:square-plus-four",
+   "number": 6,
+   "lessonId": "g8-products-division",
+   "chapter": "g8-14",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(x+4)^2$",
+    "en": "Simplify completely, showing the relevant rule.\n$(x+4)^2$"
+   },
+   "answer": {
+    "zh": "x²+8x+16。",
+    "en": "x²+8x+16."
+   },
+   "steps": [
+    {
+     "zh": "用 (a±b)²=a²±2ab+b²，不可漏去中間項。",
+     "en": "Use (a±b)²=a²±2ab+b²; retain the middle term."
+    },
+    {
+     "zh": "$(x+4)^2 = x^2+2\\cdot x\\cdot 4+4^2$。",
+     "en": "$(x+4)^2 = x^2+2\\cdot x\\cdot 4+4^2$."
+    },
+    {
+     "zh": "合併同類項，得 x²+8x+16。",
+     "en": "Collect like terms to obtain x²+8x+16."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用 (a±b)²=a²±2ab+b²，不可漏去中間項。",
+     "en": "Use (a±b)²=a²±2ab+b²; retain the middle term."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 x²+8x+16；交代每一項的來源。",
+     "en": "The simplified form is x²+8x+16; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-products-division:independent:zero-exponent",
+   "number": 7,
+   "lessonId": "g8-products-division",
+   "chapter": "g8-14",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "化簡；保留原除式限制 x≠0。\n$\\frac{x^3}{x^3}$",
+    "en": "Simplify; retain the original divisor restriction x≠0.\n$\\frac{x^3}{x^3}$"
+   },
+   "answer": {
+    "zh": "1；x≠0。",
+    "en": "1; x≠0."
+   },
+   "steps": [
+    {
+     "zh": "係數相除、同底數指數相減；多項式每項均須除以除式，且除式不可為零。",
+     "en": "Divide coefficients and subtract same-base exponents; divide every polynomial term. The divisor must be nonzero."
+    },
+    {
+     "zh": "$\\frac{x^3}{x^3} = x^{3-3}=x^0$。",
+     "en": "$\\frac{x^3}{x^3} = x^{3-3}=x^0$."
+    },
+    {
+     "zh": "合併同類項，得 1。",
+     "en": "Collect like terms to obtain 1."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "係數相除、同底數指數相減；多項式每項均須除以除式，且除式不可為零。",
+     "en": "Divide coefficients and subtract same-base exponents; divide every polynomial term. The divisor must be nonzero."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 1；交代每一項的來源。",
+     "en": "The simplified form is 1; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-products-division:independent:polynomial-division",
+   "number": 8,
+   "lessonId": "g8-products-division",
+   "chapter": "g8-14",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "化簡；保留原除式限制 x≠0。\n$\\frac{6x^3-9x^2}{3x}$",
+    "en": "Simplify; retain the original divisor restriction x≠0.\n$\\frac{6x^3-9x^2}{3x}$"
+   },
+   "answer": {
+    "zh": "2x²-3x；x≠0。",
+    "en": "2x²-3x; x≠0."
+   },
+   "steps": [
+    {
+     "zh": "係數相除、同底數指數相減；多項式每項均須除以除式，且除式不可為零。",
+     "en": "Divide coefficients and subtract same-base exponents; divide every polynomial term. The divisor must be nonzero."
+    },
+    {
+     "zh": "$\\frac{6x^3-9x^2}{3x} = \\frac{6x^3}{3x}-\\frac{9x^2}{3x}$。",
+     "en": "$\\frac{6x^3-9x^2}{3x} = \\frac{6x^3}{3x}-\\frac{9x^2}{3x}$."
+    },
+    {
+     "zh": "合併同類項，得 2x²-3x。",
+     "en": "Collect like terms to obtain 2x²-3x."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "係數相除、同底數指數相減；多項式每項均須除以除式，且除式不可為零。",
+     "en": "Divide coefficients and subtract same-base exponents; divide every polynomial term. The divisor must be nonzero."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 2x²-3x；交代每一項的來源。",
+     "en": "The simplified form is 2x²-3x; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-products-division:exit:square-minus-two",
+   "number": 9,
+   "lessonId": "g8-products-division",
+   "chapter": "g8-14",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(x-2)^2$",
+    "en": "Simplify completely, showing the relevant rule.\n$(x-2)^2$"
+   },
+   "answer": {
+    "zh": "x²-4x+4。",
+    "en": "x²-4x+4."
+   },
+   "steps": [
+    {
+     "zh": "用 (a±b)²=a²±2ab+b²，不可漏去中間項。",
+     "en": "Use (a±b)²=a²±2ab+b²; retain the middle term."
+    },
+    {
+     "zh": "$(x-2)^2 = x^2-2\\cdot x\\cdot 2+2^2$。",
+     "en": "$(x-2)^2 = x^2-2\\cdot x\\cdot 2+2^2$."
+    },
+    {
+     "zh": "合併同類項，得 x²-4x+4。",
+     "en": "Collect like terms to obtain x²-4x+4."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用 (a±b)²=a²±2ab+b²，不可漏去中間項。",
+     "en": "Use (a±b)²=a²±2ab+b²; retain the middle term."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 x²-4x+4；交代每一項的來源。",
+     "en": "The simplified form is x²-4x+4; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-products-division:exit:constant-division",
+   "number": 10,
+   "lessonId": "g8-products-division",
+   "chapter": "g8-14",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$\\frac{4x^2+8x}{4}$",
+    "en": "Simplify completely, showing the relevant rule.\n$\\frac{4x^2+8x}{4}$"
+   },
+   "answer": {
+    "zh": "x²+2x。",
+    "en": "x²+2x."
+   },
+   "steps": [
+    {
+     "zh": "係數相除、同底數指數相減；多項式每項均須除以除式，且除式不可為零。",
+     "en": "Divide coefficients and subtract same-base exponents; divide every polynomial term. The divisor must be nonzero."
+    },
+    {
+     "zh": "$\\frac{4x^2+8x}{4} = \\frac{4x^2}{4}+\\frac{8x}{4}$。",
+     "en": "$\\frac{4x^2+8x}{4} = \\frac{4x^2}{4}+\\frac{8x}{4}$."
+    },
+    {
+     "zh": "合併同類項，得 x²+2x。",
+     "en": "Collect like terms to obtain x²+2x."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "係數相除、同底數指數相減；多項式每項均須除以除式，且除式不可為零。",
+     "en": "Divide coefficients and subtract same-base exponents; divide every polynomial term. The divisor must be nonzero."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 x²+2x；交代每一項的來源。",
+     "en": "The simplified form is x²+2x; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-products-division:supplement:difference-six",
+   "number": 11,
+   "lessonId": "g8-products-division",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(x+6)(x-6)$",
+    "en": "Simplify completely, showing the relevant rule.\n$(x+6)(x-6)$"
+   },
+   "answer": {
+    "zh": "x²-36。",
+    "en": "x²-36."
+   },
+   "steps": [
+    {
+     "zh": "先辨認兩項，再用 (a+b)(a−b)=a²−b²。",
+     "en": "Use (a+b)(a−b)=a²−b², identifying both terms first."
+    },
+    {
+     "zh": "$(x+6)(x-6) = x^2-6^2$。",
+     "en": "$(x+6)(x-6) = x^2-6^2$."
+    },
+    {
+     "zh": "合併同類項，得 x²-36。",
+     "en": "Collect like terms to obtain x²-36."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認兩項，再用 (a+b)(a−b)=a²−b²。",
+     "en": "Use (a+b)(a−b)=a²−b², identifying both terms first."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 x²-36；交代每一項的來源。",
+     "en": "The simplified form is x²-36; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-products-division:supplement:square-three-x",
+   "number": 12,
+   "lessonId": "g8-products-division",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(3x+1)^2$",
+    "en": "Simplify completely, showing the relevant rule.\n$(3x+1)^2$"
+   },
+   "answer": {
+    "zh": "9x²+6x+1。",
+    "en": "9x²+6x+1."
+   },
+   "steps": [
+    {
+     "zh": "用 (a±b)²=a²±2ab+b²，不可漏去中間項。",
+     "en": "Use (a±b)²=a²±2ab+b²; retain the middle term."
+    },
+    {
+     "zh": "$(3x+1)^2 = (3x)^2+2\\cdot (3x)\\cdot 1+1^2$。",
+     "en": "$(3x+1)^2 = (3x)^2+2\\cdot (3x)\\cdot 1+1^2$."
+    },
+    {
+     "zh": "合併同類項，得 9x²+6x+1。",
+     "en": "Collect like terms to obtain 9x²+6x+1."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用 (a±b)²=a²±2ab+b²，不可漏去中間項。",
+     "en": "Use (a±b)²=a²±2ab+b²; retain the middle term."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 9x²+6x+1；交代每一項的來源。",
+     "en": "The simplified form is 9x²+6x+1; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-products-division:supplement:larger-quotient",
+   "number": 13,
+   "lessonId": "g8-products-division",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "化簡；保留原除式限制 x≠0。\n$\\frac{x^8}{x^5}$",
+    "en": "Simplify; retain the original divisor restriction x≠0.\n$\\frac{x^8}{x^5}$"
+   },
+   "answer": {
+    "zh": "x³；x≠0。",
+    "en": "x³; x≠0."
+   },
+   "steps": [
+    {
+     "zh": "係數相除、同底數指數相減；多項式每項均須除以除式，且除式不可為零。",
+     "en": "Divide coefficients and subtract same-base exponents; divide every polynomial term. The divisor must be nonzero."
+    },
+    {
+     "zh": "$\\frac{x^8}{x^5} = x^{8-5}$。",
+     "en": "$\\frac{x^8}{x^5} = x^{8-5}$."
+    },
+    {
+     "zh": "合併同類項，得 x³。",
+     "en": "Collect like terms to obtain x³."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "係數相除、同底數指數相減；多項式每項均須除以除式，且除式不可為零。",
+     "en": "Divide coefficients and subtract same-base exponents; divide every polynomial term. The divisor must be nonzero."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 x³；交代每一項的來源。",
+     "en": "The simplified form is x³; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-products-division:supplement:multivariate-division",
+   "number": 14,
+   "lessonId": "g8-products-division",
+   "chapter": "g8-14",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "化簡；保留原除式限制 x≠0、y≠0。\n$\\frac{-12x^3y^2}{3xy}$",
+    "en": "Simplify; retain the original divisor restriction x≠0, y≠0.\n$\\frac{-12x^3y^2}{3xy}$"
+   },
+   "answer": {
+    "zh": "-4x²y；x≠0、y≠0。",
+    "en": "-4x²y; x≠0, y≠0."
+   },
+   "steps": [
+    {
+     "zh": "係數相除、同底數指數相減；多項式每項均須除以除式，且除式不可為零。",
+     "en": "Divide coefficients and subtract same-base exponents; divide every polynomial term. The divisor must be nonzero."
+    },
+    {
+     "zh": "$\\frac{-12x^3y^2}{3xy} = (-12/3)x^{3-1}y^{2-1}$。",
+     "en": "$\\frac{-12x^3y^2}{3xy} = (-12/3)x^{3-1}y^{2-1}$."
+    },
+    {
+     "zh": "合併同類項，得 -4x²y。",
+     "en": "Collect like terms to obtain -4x²y."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "係數相除、同底數指數相減；多項式每項均須除以除式，且除式不可為零。",
+     "en": "Divide coefficients and subtract same-base exponents; divide every polynomial term. The divisor must be nonzero."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 -4x²y；交代每一項的來源。",
+     "en": "The simplified form is -4x²y; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-products-division:extension:difference-of-squares-of-binomials",
+   "number": 15,
+   "lessonId": "g8-products-division",
+   "chapter": "g8-14",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(x+3)^2-(x-3)^2$",
+    "en": "Simplify completely, showing the relevant rule.\n$(x+3)^2-(x-3)^2$"
+   },
+   "answer": {
+    "zh": "12x。",
+    "en": "12x."
+   },
+   "steps": [
+    {
+     "zh": "用 (a±b)²=a²±2ab+b²，不可漏去中間項。",
+     "en": "Use (a±b)²=a²±2ab+b²; retain the middle term."
+    },
+    {
+     "zh": "$(x+3)^2-(x-3)^2 = (x^2+6x+9)-(x^2-6x+9)$。",
+     "en": "$(x+3)^2-(x-3)^2 = (x^2+6x+9)-(x^2-6x+9)$."
+    },
+    {
+     "zh": "合併同類項，得 12x。",
+     "en": "Collect like terms to obtain 12x."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用 (a±b)²=a²±2ab+b²，不可漏去中間項。",
+     "en": "Use (a±b)²=a²±2ab+b²; retain the middle term."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 12x；交代每一項的來源。",
+     "en": "The simplified form is 12x; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  },
+  {
+   "id": "g8-products-division:extension:choose-identity",
+   "number": 16,
+   "lessonId": "g8-products-division",
+   "chapter": "g8-14",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "寫出所用法則，並完全化簡。\n$(2x-1)^2-(2x+1)(2x-1)$",
+    "en": "Simplify completely, showing the relevant rule.\n$(2x-1)^2-(2x+1)(2x-1)$"
+   },
+   "answer": {
+    "zh": "-4x+2。",
+    "en": "-4x+2."
+   },
+   "steps": [
+    {
+     "zh": "先辨認兩項，再用 (a+b)(a−b)=a²−b²。",
+     "en": "Use (a+b)(a−b)=a²−b², identifying both terms first."
+    },
+    {
+     "zh": "$(2x-1)^2-(2x+1)(2x-1) = (4x^2-4x+1)-(4x^2-1)$。",
+     "en": "$(2x-1)^2-(2x+1)(2x-1) = (4x^2-4x+1)-(4x^2-1)$."
+    },
+    {
+     "zh": "合併同類項，得 -4x+2。",
+     "en": "Collect like terms to obtain -4x+2."
+    },
+    {
+     "zh": "逐項核對正負號、係數及指數。",
+     "en": "Check the signs, coefficients and exponents in every term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認兩項，再用 (a+b)(a−b)=a²−b²。",
+     "en": "Use (a+b)(a−b)=a²−b², identifying both terms first."
+    },
+    {
+     "zh": "寫出一行中間步驟，不要略去乘積或正負號。",
+     "en": "Write one intermediate line without skipping products or signs."
+    },
+    {
+     "zh": "化簡結果是 -4x+2；交代每一項的來源。",
+     "en": "The simplified form is -4x+2; explain each term."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出法則及完整中間步驟。",
+     "en": "Show the rule and a complete intermediate line."
+    },
+    {
+     "zh": "答案為代數上等值的最簡式。",
+     "en": "Give an algebraically equivalent simplified expression."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "乘法公式與整式除法",
+    "en": "Special products and polynomial division"
+   },
+   "body": {
+    "zh": "練習平方差、完全平方及逐項相除，並保留除式不為零的限制。",
+    "en": "Practise difference of squares, complete squares and every-term division while retaining nonzero divisors."
+   },
+   "steps": [
+    {
+     "zh": "分配律、正整數指數、係數運算及同類項。",
+     "en": "Distribution, positive powers, coefficient arithmetic and like terms."
+    }
+   ],
+   "notes": {
+    "zh": "八上第十四章 整式的乘除與因式分解・第32–36課時\n按需要使用示範及帶做，再完成八題核心；補練及進階按程度選用。要求學生交代理由，並驗算原方程或展開核對。",
+    "en": "Year 8, upper · Chapter 14: polynomial operations and factorisation · lessons 32–36\nUse the worked model and guided attempt selectively, then the eight core questions. Keep further practice and extensions optional. Ask for a reason and an original-equation or expansion check."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-products-division:prior:negative-square"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "係數相除、同底數指數相減；多項式每項均須除以除式，且除式不可為零。",
+    "en": "Divide coefficients and subtract same-base exponents; divide every polynomial term. The divisor must be nonzero."
+   },
+   "questionId": "g8-products-division:prior:power-quotient"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "展開 $(x+2)^2$。中間的 4x 從何而來？",
+    "en": "Expand $(x+2)^2$. Where does the 4x term come from?"
+   },
+   "steps": [
+    {
+     "zh": "$(x+2)^2=x^2+4x+4$。交叉項是 2x 和 2x。",
+     "en": "$(x+2)^2=x^2+4x+4$. The two cross terms are 2x each."
+    }
+   ],
+   "notes": {
+    "zh": "先用乘法展開 (x+2)²，再套公式：4x 從哪裡來？",
+    "en": "Expand (x+2)² with multiplication before using the formula. Where does 4x come from?"
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用 (a±b)²=a²±2ab+b²，不可漏去中間項。",
+    "en": "Use (a±b)²=a²±2ab+b²; retain the middle term."
+   },
+   "questionId": "g8-products-division:worked:square-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認兩項，再用 (a+b)(a−b)=a²−b²。",
+    "en": "Use (a+b)(a−b)=a²−b², identifying both terms first."
+   },
+   "questionId": "g8-products-division:guided:difference-fill"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認兩項，再用 (a+b)(a−b)=a²−b²。",
+    "en": "Use (a+b)(a−b)=a²−b², identifying both terms first."
+   },
+   "questionId": "g8-products-division:independent:difference-five"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用 (a±b)²=a²±2ab+b²，不可漏去中間項。",
+    "en": "Use (a±b)²=a²±2ab+b²; retain the middle term."
+   },
+   "questionId": "g8-products-division:independent:square-plus-four"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "係數相除、同底數指數相減；多項式每項均須除以除式，且除式不可為零。",
+    "en": "Divide coefficients and subtract same-base exponents; divide every polynomial term. The divisor must be nonzero."
+   },
+   "questionId": "g8-products-division:independent:zero-exponent"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "係數相除、同底數指數相減；多項式每項均須除以除式，且除式不可為零。",
+    "en": "Divide coefficients and subtract same-base exponents; divide every polynomial term. The divisor must be nonzero."
+   },
+   "questionId": "g8-products-division:independent:polynomial-division"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "$(x+2)(x-2)$ 沒有一次項。",
+    "en": "$(x+2)(x-2)$ has no linear term."
+   },
+   "steps": [
+    {
+     "zh": "交叉項 2x 和 −2x 抵消，餘下 x² − 4。",
+     "en": "The terms 2x and −2x cancel, leaving x² − 4."
+    }
+   ],
+   "notes": {
+    "zh": "成立 · 交叉項 2x 和 −2x 抵消，餘下 x² − 4。\n先辨認兩項，再用 (a+b)(a−b)=a²−b²。",
+    "en": "True · The terms 2x and −2x cancel, leaving x² − 4.\nUse (a+b)(a−b)=a²−b², identifying both terms first."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "判斷正確。 交叉項 2x 和 −2x 抵消，餘下 x² − 4。",
+      "en": "Correct. The terms 2x and −2x cancel, leaving x² − 4."
+     },
+     {
+      "zh": "再檢查條件。 交叉項 2x 和 −2x 抵消，餘下 x² − 4。",
+      "en": "Check the conditions again. The terms 2x and −2x cancel, leaving x² − 4."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用 (a±b)²=a²±2ab+b²，不可漏去中間項。",
+    "en": "Use (a±b)²=a²±2ab+b²; retain the middle term."
+   },
+   "questionId": "g8-products-division:exit:square-minus-two"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "係數相除、同底數指數相減；多項式每項均須除以除式，且除式不可為零。",
+    "en": "Divide coefficients and subtract same-base exponents; divide every polynomial term. The divisor must be nonzero."
+   },
+   "questionId": "g8-products-division:exit:constant-division"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認兩項，再用 (a+b)(a−b)=a²−b²。",
+    "en": "Use (a+b)(a−b)=a²−b², identifying both terms first."
+   },
+   "questionId": "g8-products-division:supplement:difference-six"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用 (a±b)²=a²±2ab+b²，不可漏去中間項。",
+    "en": "Use (a±b)²=a²±2ab+b²; retain the middle term."
+   },
+   "questionId": "g8-products-division:supplement:square-three-x"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "係數相除、同底數指數相減；多項式每項均須除以除式，且除式不可為零。",
+    "en": "Divide coefficients and subtract same-base exponents; divide every polynomial term. The divisor must be nonzero."
+   },
+   "questionId": "g8-products-division:supplement:larger-quotient"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "係數相除、同底數指數相減；多項式每項均須除以除式，且除式不可為零。",
+    "en": "Divide coefficients and subtract same-base exponents; divide every polynomial term. The divisor must be nonzero."
+   },
+   "questionId": "g8-products-division:supplement:multivariate-division"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用 (a±b)²=a²±2ab+b²，不可漏去中間項。",
+    "en": "Use (a±b)²=a²±2ab+b²; retain the middle term."
+   },
+   "questionId": "g8-products-division:extension:difference-of-squares-of-binomials"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認兩項，再用 (a+b)(a−b)=a²−b²。",
+    "en": "Use (a+b)(a−b)=a²−b², identifying both terms first."
+   },
+   "questionId": "g8-products-division:extension:choose-identity"
+  }
+ ]
+}

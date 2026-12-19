@@ -1,0 +1,1351 @@
+{
+ "id": "g7-three-variable-systems",
+ "chapter": "g7-8",
+ "kind": "pack",
+ "title": {
+  "zh": "三元方程組：消元、求解與驗算",
+  "en": "Three-variable systems: eliminate, solve and check"
+ },
+ "path": "teaching/classroom-packs/g7-three-variable-systems/",
+ "count": 16,
+ "summary": {
+  "zh": "消去同一未知數得到二元方程組，再回代求三個值。",
+  "en": "Eliminate the same unknown to obtain a two-variable system, then back-substitute all three values."
+ },
+ "questions": [
+  {
+   "id": "g7-three-variable-systems:worked:three-variable-model",
+   "number": 1,
+   "lessonId": "g7-three-variable-systems",
+   "chapter": "g7-8",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "解方程組，寫出消元過程，並驗算每條原方程。\n$\\begin{cases}(1)x+(1)y+(1)z=9\\\\(1)x+(-1)y+(0)z=-1\\\\(0)x+(1)y+(-1)z=-1\\end{cases}$",
+    "en": "Solve the system. Show elimination and check every original equation.\n$\\begin{cases}(1)x+(1)y+(1)z=9\\\\(1)x+(-1)y+(0)z=-1\\\\(0)x+(1)y+(-1)z=-1\\end{cases}$"
+   },
+   "answer": {
+    "zh": "$x=2,\\quad y=3,\\quad z=4$。",
+    "en": "$x=2,\\quad y=3,\\quad z=4$."
+   },
+   "steps": [
+    {
+     "zh": "第 2 式減去第 1 式的 $1$ 倍，得 $(0)x+(-2)y+(-1)z=-10$。",
+     "en": "Equation 2 minus $1$ times equation 1 gives $(0)x+(-2)y+(-1)z=-10$."
+    },
+    {
+     "zh": "第 3 式減去第 2 式的 $\\frac{-1}{2}$ 倍，得 $(0)x+(0)y+(\\frac{-3}{2})z=-6$。",
+     "en": "Equation 3 minus $\\frac{-1}{2}$ times equation 2 gives $(0)x+(0)y+(\\frac{-3}{2})z=-6$."
+    },
+    {
+     "zh": "回代得 $z=4$。",
+     "en": "Back-substitute to obtain $z=4$."
+    },
+    {
+     "zh": "回代得 $y=3$。",
+     "en": "Back-substitute to obtain $y=3$."
+    },
+    {
+     "zh": "回代得 $x=2$。",
+     "en": "Back-substitute to obtain $x=2$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-three-variable-systems:guided:three-variable-guided",
+   "number": 2,
+   "lessonId": "g7-three-variable-systems",
+   "chapter": "g7-8",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "解方程組，寫出消元過程，並驗算每條原方程。\n$\\begin{cases}(1)x+(1)y+(1)z=6\\\\(1)x+(-1)y+(0)z=0\\\\(0)x+(1)y+(-1)z=0\\end{cases}$\n由 $x-y=0$ 寫 $y=\\square$。\n由 $y-z=0$ 寫 $z=y=\\square$。\n代入第一式：$x+x+x=6$，所以 $x=\\square$；求 y、z，驗算三式。",
+    "en": "Solve the system. Show elimination and check every original equation.\n$\\begin{cases}(1)x+(1)y+(1)z=6\\\\(1)x+(-1)y+(0)z=0\\\\(0)x+(1)y+(-1)z=0\\end{cases}$\nFrom $x-y=0$, write $y=\\square$.\nFrom $y-z=0$, write $z=y=\\square$.\nSubstitute in the first equation: $x+x+x=6$, so $x=\\square$; recover y,z and check all three."
+   },
+   "answer": {
+    "zh": "$x=2,\\quad y=2,\\quad z=2$。",
+    "en": "$x=2,\\quad y=2,\\quad z=2$."
+   },
+   "steps": [
+    {
+     "zh": "第 2 式減去第 1 式的 $1$ 倍，得 $(0)x+(-2)y+(-1)z=-6$。",
+     "en": "Equation 2 minus $1$ times equation 1 gives $(0)x+(-2)y+(-1)z=-6$."
+    },
+    {
+     "zh": "第 3 式減去第 2 式的 $\\frac{-1}{2}$ 倍，得 $(0)x+(0)y+(\\frac{-3}{2})z=-3$。",
+     "en": "Equation 3 minus $\\frac{-1}{2}$ times equation 2 gives $(0)x+(0)y+(\\frac{-3}{2})z=-3$."
+    },
+    {
+     "zh": "回代得 $z=2$。",
+     "en": "Back-substitute to obtain $z=2$."
+    },
+    {
+     "zh": "回代得 $y=2$。",
+     "en": "Back-substitute to obtain $y=2$."
+    },
+    {
+     "zh": "回代得 $x=2$。",
+     "en": "Back-substitute to obtain $x=2$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "第二、三式比較未知數的成對關係。",
+     "en": "The second and third equations compare pairs of unknowns."
+    },
+    {
+     "zh": "它們給 y＝x、z＝y，把所有未知數用 x 表示。",
+     "en": "They imply y=x and z=y; express every unknown using x."
+    },
+    {
+     "zh": "總和方程變為 3x＝6，一個值即可確定另外兩個。",
+     "en": "The sum equation becomes 3x=6; one value then determines the other two."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-three-variable-systems:prior:complete-triple",
+   "number": 3,
+   "lessonId": "g7-three-variable-systems",
+   "chapter": "g7-8",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "檢查 $x=1, y=2, z=3$ 是否為所示方程組的解，須核對每條方程。\n$\\begin{cases}(1)x+(1)y+(1)z=6\\\\(1)x+(-1)y+(0)z=-1\\\\(0)x+(1)y+(-1)z=-1\\end{cases}$\nA. 是，每條原方程都成立。\nB. 不是，只核對一條就足以否定。",
+    "en": "Does $x=1, y=2, z=3$ solve the displayed system? Check every equation.\n$\\begin{cases}(1)x+(1)y+(1)z=6\\\\(1)x+(-1)y+(0)z=-1\\\\(0)x+(1)y+(-1)z=-1\\end{cases}$\nA. Yes, every original equation holds.\nB. No, checking one equation is enough to reject it."
+   },
+   "answer": {
+    "zh": "A. 是，每條原方程都成立。",
+    "en": "A. Yes, every original equation holds."
+   },
+   "steps": [
+    {
+     "zh": "第 1 式左邊為 6，右邊為 6。",
+     "en": "Equation 1 gives left side 6 and right side 6."
+    },
+    {
+     "zh": "第 2 式左邊為 -1，右邊為 -1。",
+     "en": "Equation 2 gives left side -1 and right side -1."
+    },
+    {
+     "zh": "第 3 式左邊為 -1，右邊為 -1。",
+     "en": "Equation 3 gives left side -1 and right side -1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-three-variable-systems:prior:consistent-elimination",
+   "number": 4,
+   "lessonId": "g7-three-variable-systems",
+   "chapter": "g7-8",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "要把三條 x、y、z 方程化成二元方程組，兩條新方程應有甚麼共同特點？\nA. 都消去同一未知數，留下相同另外兩個。\nB. 一條消 x，另一條只消 y，合起來仍有三個未知數。\nC. 兩個右邊都必須為零。",
+    "en": "To reduce three equations in x,y,z to a two-variable system, what should the two derived equations have in common?\nA. They both eliminate the same unknown and retain the same other two.\nB. One eliminates x and the other only y, leaving three unknowns together.\nC. Their right sides must both be zero."
+   },
+   "answer": {
+    "zh": "A. 都消去同一未知數，留下相同另外兩個。",
+    "en": "A. They both eliminate the same unknown and retain the same other two."
+   },
+   "steps": [
+    {
+     "zh": "新的一對須只含同樣兩個未知數。",
+     "en": "The reduced pair must involve just two common unknowns."
+    },
+    {
+     "zh": "否則尚未化為二元方程組。",
+     "en": "Otherwise it is not yet a two-variable system."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-three-variable-systems:independent:three-positive",
+   "number": 5,
+   "lessonId": "g7-three-variable-systems",
+   "chapter": "g7-8",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解方程組，寫出消元過程，並驗算每條原方程。\n$\\begin{cases}(1)x+(1)y+(1)z=12\\\\(1)x+(-1)y+(0)z=2\\\\(0)x+(1)y+(-1)z=-1\\end{cases}$",
+    "en": "Solve the system. Show elimination and check every original equation.\n$\\begin{cases}(1)x+(1)y+(1)z=12\\\\(1)x+(-1)y+(0)z=2\\\\(0)x+(1)y+(-1)z=-1\\end{cases}$"
+   },
+   "answer": {
+    "zh": "$x=5,\\quad y=3,\\quad z=4$。",
+    "en": "$x=5,\\quad y=3,\\quad z=4$."
+   },
+   "steps": [
+    {
+     "zh": "第 2 式減去第 1 式的 $1$ 倍，得 $(0)x+(-2)y+(-1)z=-10$。",
+     "en": "Equation 2 minus $1$ times equation 1 gives $(0)x+(-2)y+(-1)z=-10$."
+    },
+    {
+     "zh": "第 3 式減去第 2 式的 $\\frac{-1}{2}$ 倍，得 $(0)x+(0)y+(\\frac{-3}{2})z=-6$。",
+     "en": "Equation 3 minus $\\frac{-1}{2}$ times equation 2 gives $(0)x+(0)y+(\\frac{-3}{2})z=-6$."
+    },
+    {
+     "zh": "回代得 $z=4$。",
+     "en": "Back-substitute to obtain $z=4$."
+    },
+    {
+     "zh": "回代得 $y=3$。",
+     "en": "Back-substitute to obtain $y=3$."
+    },
+    {
+     "zh": "回代得 $x=5$。",
+     "en": "Back-substitute to obtain $x=5$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-three-variable-systems:independent:different-coefficients",
+   "number": 6,
+   "lessonId": "g7-three-variable-systems",
+   "chapter": "g7-8",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解方程組，寫出消元過程，並驗算每條原方程。\n$\\begin{cases}(1)x+(1)y+(1)z=10\\\\(2)x+(-1)y+(0)z=-1\\\\(0)x+(1)y+(-1)z=2\\end{cases}$",
+    "en": "Solve the system. Show elimination and check every original equation.\n$\\begin{cases}(1)x+(1)y+(1)z=10\\\\(2)x+(-1)y+(0)z=-1\\\\(0)x+(1)y+(-1)z=2\\end{cases}$"
+   },
+   "answer": {
+    "zh": "$x=2,\\quad y=5,\\quad z=3$。",
+    "en": "$x=2,\\quad y=5,\\quad z=3$."
+   },
+   "steps": [
+    {
+     "zh": "第 2 式減去第 1 式的 $2$ 倍，得 $(0)x+(-3)y+(-2)z=-21$。",
+     "en": "Equation 2 minus $2$ times equation 1 gives $(0)x+(-3)y+(-2)z=-21$."
+    },
+    {
+     "zh": "第 3 式減去第 2 式的 $\\frac{-1}{3}$ 倍，得 $(0)x+(0)y+(\\frac{-5}{3})z=-5$。",
+     "en": "Equation 3 minus $\\frac{-1}{3}$ times equation 2 gives $(0)x+(0)y+(\\frac{-5}{3})z=-5$."
+    },
+    {
+     "zh": "回代得 $z=3$。",
+     "en": "Back-substitute to obtain $z=3$."
+    },
+    {
+     "zh": "回代得 $y=5$。",
+     "en": "Back-substitute to obtain $y=5$."
+    },
+    {
+     "zh": "回代得 $x=2$。",
+     "en": "Back-substitute to obtain $x=2$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-three-variable-systems:independent:pair-sums",
+   "number": 7,
+   "lessonId": "g7-three-variable-systems",
+   "chapter": "g7-8",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解方程組，寫出消元過程，並驗算每條原方程。\n$\\begin{cases}(1)x+(1)y+(0)z=5\\\\(0)x+(1)y+(1)z=7\\\\(1)x+(0)y+(1)z=6\\end{cases}$",
+    "en": "Solve the system. Show elimination and check every original equation.\n$\\begin{cases}(1)x+(1)y+(0)z=5\\\\(0)x+(1)y+(1)z=7\\\\(1)x+(0)y+(1)z=6\\end{cases}$"
+   },
+   "answer": {
+    "zh": "$x=2,\\quad y=3,\\quad z=4$。",
+    "en": "$x=2,\\quad y=3,\\quad z=4$."
+   },
+   "steps": [
+    {
+     "zh": "第 3 式減去第 1 式的 $1$ 倍，得 $(0)x+(-1)y+(1)z=1$。",
+     "en": "Equation 3 minus $1$ times equation 1 gives $(0)x+(-1)y+(1)z=1$."
+    },
+    {
+     "zh": "第 3 式減去第 2 式的 $-1$ 倍，得 $(0)x+(0)y+(2)z=8$。",
+     "en": "Equation 3 minus $-1$ times equation 2 gives $(0)x+(0)y+(2)z=8$."
+    },
+    {
+     "zh": "回代得 $z=4$。",
+     "en": "Back-substitute to obtain $z=4$."
+    },
+    {
+     "zh": "回代得 $y=3$。",
+     "en": "Back-substitute to obtain $y=3$."
+    },
+    {
+     "zh": "回代得 $x=2$。",
+     "en": "Back-substitute to obtain $x=2$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-three-variable-systems:independent:zero-is-allowed",
+   "number": 8,
+   "lessonId": "g7-three-variable-systems",
+   "chapter": "g7-8",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解方程組，寫出消元過程，並驗算每條原方程。\n$\\begin{cases}(1)x+(1)y+(1)z=3\\\\(1)x+(-1)y+(0)z=1\\\\(0)x+(1)y+(-1)z=1\\end{cases}$",
+    "en": "Solve the system. Show elimination and check every original equation.\n$\\begin{cases}(1)x+(1)y+(1)z=3\\\\(1)x+(-1)y+(0)z=1\\\\(0)x+(1)y+(-1)z=1\\end{cases}$"
+   },
+   "answer": {
+    "zh": "$x=2,\\quad y=1,\\quad z=0$。",
+    "en": "$x=2,\\quad y=1,\\quad z=0$."
+   },
+   "steps": [
+    {
+     "zh": "第 2 式減去第 1 式的 $1$ 倍，得 $(0)x+(-2)y+(-1)z=-2$。",
+     "en": "Equation 2 minus $1$ times equation 1 gives $(0)x+(-2)y+(-1)z=-2$."
+    },
+    {
+     "zh": "第 3 式減去第 2 式的 $\\frac{-1}{2}$ 倍，得 $(0)x+(0)y+(\\frac{-3}{2})z=0$。",
+     "en": "Equation 3 minus $\\frac{-1}{2}$ times equation 2 gives $(0)x+(0)y+(\\frac{-3}{2})z=0$."
+    },
+    {
+     "zh": "回代得 $z=0$。",
+     "en": "Back-substitute to obtain $z=0$."
+    },
+    {
+     "zh": "回代得 $y=1$。",
+     "en": "Back-substitute to obtain $y=1$."
+    },
+    {
+     "zh": "回代得 $x=2$。",
+     "en": "Back-substitute to obtain $x=2$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-three-variable-systems:exit:triple-check",
+   "number": 9,
+   "lessonId": "g7-three-variable-systems",
+   "chapter": "g7-8",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "檢查 $x=2, y=3, z=4$ 是否為所示方程組的解，須核對每條方程。\n$\\begin{cases}(1)x+(1)y+(1)z=9\\\\(1)x+(-1)y+(0)z=-1\\\\(0)x+(1)y+(-1)z=-1\\end{cases}$\nA. 是，每條原方程都成立。\nB. 不是，只核對一條就足以否定。",
+    "en": "Does $x=2, y=3, z=4$ solve the displayed system? Check every equation.\n$\\begin{cases}(1)x+(1)y+(1)z=9\\\\(1)x+(-1)y+(0)z=-1\\\\(0)x+(1)y+(-1)z=-1\\end{cases}$\nA. Yes, every original equation holds.\nB. No, checking one equation is enough to reject it."
+   },
+   "answer": {
+    "zh": "A. 是，每條原方程都成立。",
+    "en": "A. Yes, every original equation holds."
+   },
+   "steps": [
+    {
+     "zh": "第 1 式左邊為 9，右邊為 9。",
+     "en": "Equation 1 gives left side 9 and right side 9."
+    },
+    {
+     "zh": "第 2 式左邊為 -1，右邊為 -1。",
+     "en": "Equation 2 gives left side -1 and right side -1."
+    },
+    {
+     "zh": "第 3 式左邊為 -1，右邊為 -1。",
+     "en": "Equation 3 gives left side -1 and right side -1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-three-variable-systems:exit:finish-back-substitution",
+   "number": 10,
+   "lessonId": "g7-three-variable-systems",
+   "chapter": "g7-8",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "消元已得 y＝3、z＝4，原第一式為 x＋y＋z＝9。完成求解還要做甚麼？\nA. 求 x＝2，再驗算三條原方程。\nB. 停止；兩個值已足夠。\nC. 任選 x，不需檢查。",
+    "en": "After elimination gives y=3 and z=4, the original first equation is x+y+z=9. What remains to finish the solution?\nA. Find x=2, then check all three original equations.\nB. Stop; two values are enough.\nC. Choose any x without checking."
+   },
+   "answer": {
+    "zh": "A. 求 x＝2，再驗算三條原方程。",
+    "en": "A. Find x=2, then check all three original equations."
+   },
+   "steps": [
+    {
+     "zh": "把 3、4 代入 x＋y＋z＝9。",
+     "en": "Substitute 3 and 4 into x+y+z=9."
+    },
+    {
+     "zh": "x＝9−3−4＝2，再驗算完整三元解。",
+     "en": "x=9−3−4=2; verify the complete triple."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-three-variable-systems:supplement:retry-three",
+   "number": 11,
+   "lessonId": "g7-three-variable-systems",
+   "chapter": "g7-8",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解方程組，寫出消元過程，並驗算每條原方程。\n$\\begin{cases}(1)x+(1)y+(1)z=7\\\\(1)x+(-1)y+(0)z=2\\\\(0)x+(1)y+(-1)z=1\\end{cases}$",
+    "en": "Solve the system. Show elimination and check every original equation.\n$\\begin{cases}(1)x+(1)y+(1)z=7\\\\(1)x+(-1)y+(0)z=2\\\\(0)x+(1)y+(-1)z=1\\end{cases}$"
+   },
+   "answer": {
+    "zh": "$x=4,\\quad y=2,\\quad z=1$。",
+    "en": "$x=4,\\quad y=2,\\quad z=1$."
+   },
+   "steps": [
+    {
+     "zh": "第 2 式減去第 1 式的 $1$ 倍，得 $(0)x+(-2)y+(-1)z=-5$。",
+     "en": "Equation 2 minus $1$ times equation 1 gives $(0)x+(-2)y+(-1)z=-5$."
+    },
+    {
+     "zh": "第 3 式減去第 2 式的 $\\frac{-1}{2}$ 倍，得 $(0)x+(0)y+(\\frac{-3}{2})z=\\frac{-3}{2}$。",
+     "en": "Equation 3 minus $\\frac{-1}{2}$ times equation 2 gives $(0)x+(0)y+(\\frac{-3}{2})z=\\frac{-3}{2}$."
+    },
+    {
+     "zh": "回代得 $z=1$。",
+     "en": "Back-substitute to obtain $z=1$."
+    },
+    {
+     "zh": "回代得 $y=2$。",
+     "en": "Back-substitute to obtain $y=2$."
+    },
+    {
+     "zh": "回代得 $x=4$。",
+     "en": "Back-substitute to obtain $x=4$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-three-variable-systems:supplement:fraction-triple",
+   "number": 12,
+   "lessonId": "g7-three-variable-systems",
+   "chapter": "g7-8",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解方程組，寫出消元過程，並驗算每條原方程。\n$\\begin{cases}(1)x+(1)y+(1)z=3\\\\(2)x+(-1)y+(0)z=0\\\\(0)x+(1)y+(-1)z=\\frac{-1}{2}\\end{cases}$",
+    "en": "Solve the system. Show elimination and check every original equation.\n$\\begin{cases}(1)x+(1)y+(1)z=3\\\\(2)x+(-1)y+(0)z=0\\\\(0)x+(1)y+(-1)z=\\frac{-1}{2}\\end{cases}$"
+   },
+   "answer": {
+    "zh": "$x=\\frac{1}{2},\\quad y=1,\\quad z=\\frac{3}{2}$。",
+    "en": "$x=\\frac{1}{2},\\quad y=1,\\quad z=\\frac{3}{2}$."
+   },
+   "steps": [
+    {
+     "zh": "第 2 式減去第 1 式的 $2$ 倍，得 $(0)x+(-3)y+(-2)z=-6$。",
+     "en": "Equation 2 minus $2$ times equation 1 gives $(0)x+(-3)y+(-2)z=-6$."
+    },
+    {
+     "zh": "第 3 式減去第 2 式的 $\\frac{-1}{3}$ 倍，得 $(0)x+(0)y+(\\frac{-5}{3})z=\\frac{-5}{2}$。",
+     "en": "Equation 3 minus $\\frac{-1}{3}$ times equation 2 gives $(0)x+(0)y+(\\frac{-5}{3})z=\\frac{-5}{2}$."
+    },
+    {
+     "zh": "回代得 $z=\\frac{3}{2}$。",
+     "en": "Back-substitute to obtain $z=\\frac{3}{2}$."
+    },
+    {
+     "zh": "回代得 $y=1$。",
+     "en": "Back-substitute to obtain $y=1$."
+    },
+    {
+     "zh": "回代得 $x=\\frac{1}{2}$。",
+     "en": "Back-substitute to obtain $x=\\frac{1}{2}$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-three-variable-systems:supplement:all-variables-in-rows",
+   "number": 13,
+   "lessonId": "g7-three-variable-systems",
+   "chapter": "g7-8",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解方程組，寫出消元過程，並驗算每條原方程。\n$\\begin{cases}(2)x+(1)y+(-1)z=1\\\\(1)x+(-1)y+(1)z=2\\\\(1)x+(1)y+(1)z=6\\end{cases}$",
+    "en": "Solve the system. Show elimination and check every original equation.\n$\\begin{cases}(2)x+(1)y+(-1)z=1\\\\(1)x+(-1)y+(1)z=2\\\\(1)x+(1)y+(1)z=6\\end{cases}$"
+   },
+   "answer": {
+    "zh": "$x=1,\\quad y=2,\\quad z=3$。",
+    "en": "$x=1,\\quad y=2,\\quad z=3$."
+   },
+   "steps": [
+    {
+     "zh": "第 2 式減去第 1 式的 $\\frac{1}{2}$ 倍，得 $(0)x+(\\frac{-3}{2})y+(\\frac{3}{2})z=\\frac{3}{2}$。",
+     "en": "Equation 2 minus $\\frac{1}{2}$ times equation 1 gives $(0)x+(\\frac{-3}{2})y+(\\frac{3}{2})z=\\frac{3}{2}$."
+    },
+    {
+     "zh": "第 3 式減去第 1 式的 $\\frac{1}{2}$ 倍，得 $(0)x+(\\frac{1}{2})y+(\\frac{3}{2})z=\\frac{11}{2}$。",
+     "en": "Equation 3 minus $\\frac{1}{2}$ times equation 1 gives $(0)x+(\\frac{1}{2})y+(\\frac{3}{2})z=\\frac{11}{2}$."
+    },
+    {
+     "zh": "第 3 式減去第 2 式的 $\\frac{-1}{3}$ 倍，得 $(0)x+(0)y+(2)z=6$。",
+     "en": "Equation 3 minus $\\frac{-1}{3}$ times equation 2 gives $(0)x+(0)y+(2)z=6$."
+    },
+    {
+     "zh": "回代得 $z=3$。",
+     "en": "Back-substitute to obtain $z=3$."
+    },
+    {
+     "zh": "回代得 $y=2$。",
+     "en": "Back-substitute to obtain $y=2$."
+    },
+    {
+     "zh": "回代得 $x=1$。",
+     "en": "Back-substitute to obtain $x=1$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-three-variable-systems:supplement:ratio-triple",
+   "number": 14,
+   "lessonId": "g7-three-variable-systems",
+   "chapter": "g7-8",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解方程組，寫出消元過程，並驗算每條原方程。\n$\\begin{cases}(1)x+(-2)y+(0)z=0\\\\(0)x+(1)y+(-2)z=0\\\\(1)x+(1)y+(1)z=21\\end{cases}$",
+    "en": "Solve the system. Show elimination and check every original equation.\n$\\begin{cases}(1)x+(-2)y+(0)z=0\\\\(0)x+(1)y+(-2)z=0\\\\(1)x+(1)y+(1)z=21\\end{cases}$"
+   },
+   "answer": {
+    "zh": "$x=12,\\quad y=6,\\quad z=3$。",
+    "en": "$x=12,\\quad y=6,\\quad z=3$."
+   },
+   "steps": [
+    {
+     "zh": "第 3 式減去第 1 式的 $1$ 倍，得 $(0)x+(3)y+(1)z=21$。",
+     "en": "Equation 3 minus $1$ times equation 1 gives $(0)x+(3)y+(1)z=21$."
+    },
+    {
+     "zh": "第 3 式減去第 2 式的 $3$ 倍，得 $(0)x+(0)y+(7)z=21$。",
+     "en": "Equation 3 minus $3$ times equation 2 gives $(0)x+(0)y+(7)z=21$."
+    },
+    {
+     "zh": "回代得 $z=3$。",
+     "en": "Back-substitute to obtain $z=3$."
+    },
+    {
+     "zh": "回代得 $y=6$。",
+     "en": "Back-substitute to obtain $y=6$."
+    },
+    {
+     "zh": "回代得 $x=12$。",
+     "en": "Back-substitute to obtain $x=12$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-three-variable-systems:extension:three-ticket-model",
+   "number": 15,
+   "lessonId": "g7-three-variable-systems",
+   "chapter": "g7-8",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "三種票單價為 2、3、5 元，張數分別 x、y、z。共 9 張、收入 33 元，前兩種合共 5 張。列三元方程組求解並核對整數張數。",
+    "en": "Three ticket types cost 2,3,5 dollars. Their counts are x,y,z. Nine tickets cost 33 dollars, and the first two types total 5 tickets. Form and solve a three-variable system; check integer counts."
+   },
+   "answer": {
+    "zh": "$x=2,\\quad y=3,\\quad z=4$。",
+    "en": "$x=2,\\quad y=3,\\quad z=4$."
+   },
+   "steps": [
+    {
+     "zh": "張數給 $x+y+z=9$，收入給 $2x+3y+5z=33$，另有 $x+y=5$。",
+     "en": "Counts give $x+y+z=9$, revenue gives $2x+3y+5z=33$, and $x+y=5$."
+    },
+    {
+     "zh": "第 2 式減去第 1 式的 $2$ 倍，得 $(0)x+(1)y+(3)z=15$。",
+     "en": "Equation 2 minus $2$ times equation 1 gives $(0)x+(1)y+(3)z=15$."
+    },
+    {
+     "zh": "第 3 式減去第 1 式的 $1$ 倍，得 $(0)x+(0)y+(-1)z=-4$。",
+     "en": "Equation 3 minus $1$ times equation 1 gives $(0)x+(0)y+(-1)z=-4$."
+    },
+    {
+     "zh": "回代得 $z=4$。",
+     "en": "Back-substitute to obtain $z=4$."
+    },
+    {
+     "zh": "回代得 $y=3$。",
+     "en": "Back-substitute to obtain $y=3$."
+    },
+    {
+     "zh": "回代得 $x=2$。",
+     "en": "Back-substitute to obtain $x=2$."
+    },
+    {
+     "zh": "把完整解代回每條原方程，各左邊都等於原右邊。",
+     "en": "Substitute the complete tuple into every original equation; each left side equals its stated right side."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選一個未知數，從其餘方程消去它。",
+     "en": "Choose one unknown to eliminate from the other equations."
+    },
+    {
+     "zh": "倍乘一條方程時，每項及右邊都要乘。",
+     "en": "If you multiply an equation, multiply every term and its right side."
+    },
+    {
+     "zh": "一致地消去同一未知數，解較少未知數的方程組，再回代並驗算全部原式。",
+     "en": "Eliminate the same unknown consistently, solve the reduced system, then back-substitute and check all original equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-three-variable-systems:extension:three-equations-dependent",
+   "number": 16,
+   "lessonId": "g7-three-variable-systems",
+   "chapter": "g7-8",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "寫了三條方程，是否必定唯一確定三個值？描述此方程組的實數解。\n$\\begin{cases}(1)x+(1)y+(1)z=6\\\\(2)x+(2)y+(2)z=12\\\\(1)x+(-1)y+(0)z=0\\end{cases}$",
+    "en": "Do three written equations always determine three unique values? Describe the real solutions of this system.\n$\\begin{cases}(1)x+(1)y+(1)z=6\\\\(2)x+(2)y+(2)z=12\\\\(1)x+(-1)y+(0)z=0\\end{cases}$"
+   },
+   "answer": {
+    "zh": "$x=t,\\ y=t,\\ z=6-2t,\\ t\\in\\mathbb{R}$；無限多解。",
+    "en": "$x=t,\\ y=t,\\ z=6-2t,\\ t\\in\\mathbb{R}$; infinitely many."
+   },
+   "steps": [
+    {
+     "zh": "第二式是第一式兩倍，第三式給 x＝y。",
+     "en": "The second equation is twice the first. The third says x=y."
+    },
+    {
+     "zh": "令 x＝y＝t，得 z＝6−2t，各原式均成立。",
+     "en": "Put x=y=t; then z=6−2t and every original equation holds."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "三元方程組：消元、求解與驗算",
+    "en": "Three-variable systems: eliminate, solve and check"
+   },
+   "body": {
+    "zh": "消去同一未知數得到二元方程組，再回代求三個值。",
+    "en": "Eliminate the same unknown to obtain a two-variable system, then back-substitute all three values."
+   },
+   "steps": [
+    {
+     "zh": "能用代入或消元解二元方程組，並在全部原方程驗解。",
+     "en": "Use substitution/elimination with two unknowns and check a solution in every original equation."
+    }
+   ],
+   "notes": {
+    "zh": "七下第8章 二元一次方程組・正文第34–35課時\n按需要選示範與帶做。八題學生核心為先備、獨立及離堂題；補練與延伸按程度選用。",
+    "en": "Year 7 lower · Chapter 8 Simultaneous linear equations · text lessons 34–35\nUse the worked and guided tasks selectively. The eight core paper tasks are prerequisites, independent tasks and exits; further practice and extensions are optional."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-three-variable-systems:prior:complete-triple"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-three-variable-systems:prior:consistent-elimination"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "x + y + z = 9，x − y = −1，y − z = −1。以 y 表示另外兩個數。",
+    "en": "Given x + y + z = 9, x − y = −1 and y − z = −1, express x and z using y."
+   },
+   "steps": [
+    {
+     "zh": "x = y − 1，z = y + 1。代入得 3y = 9，三值是 2、3、4。",
+     "en": "x = y − 1 and z = y + 1. Substitution gives 3y = 9, hence 2, 3 and 4."
+    }
+   ],
+   "notes": {
+    "zh": "18 分鐘紙筆：用 x＋y＋z＝9、x−y＝−1、y−z＝−1，先預測三值次序（3 分）。兩組各選不同未知數，但在各自過程一致地消去它，形成二元方程組再求完整三元解（7 分）。比較並驗算三原式（4 分）。只把第一式總和由 9 改為 12，先預測再核對各值如何改變（3 分）。說明只求兩值為何未完成三元求解（1 分）。不聲稱已有三元互動引擎。",
+    "en": "18 minutes on paper: start with x+y+z=9, x−y=−1, y−z=−1. Predict the order of the three values (3 min). Two groups eliminate a different chosen unknown consistently, each producing a two-variable system and then the complete triple (7 min). Compare results and check all three original equations (4 min). Change only the first total from 9 to 12; predict and verify how every value changes (3 min). State why obtaining only two values does not complete a three-variable solution (1 min). No three-variable interactive engine is claimed."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-three-variable-systems:worked:three-variable-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "第二、三式比較未知數的成對關係。",
+    "en": "The second and third equations compare pairs of unknowns."
+   },
+   "questionId": "g7-three-variable-systems:guided:three-variable-guided"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-three-variable-systems:independent:three-positive"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-three-variable-systems:independent:different-coefficients"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-three-variable-systems:independent:pair-sums"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-three-variable-systems:independent:zero-is-allowed"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "只把總和改為 12，三個值各增加 1。",
+    "en": "Changing only the sum to 12 increases each value by 1."
+   },
+   "steps": [
+    {
+     "zh": "相鄰差不變，總和增加 3，所以平均數和每一個值都增加 1。",
+     "en": "The differences are fixed. Raising the sum by 3 raises the mean and each value by 1."
+    }
+   ],
+   "notes": {
+    "zh": "成立 · 相鄰差不變，總和增加 3，所以平均數和每一個值都增加 1。\n選一個未知數，從其餘方程消去它。",
+    "en": "True · The differences are fixed. Raising the sum by 3 raises the mean and each value by 1.\nChoose one unknown to eliminate from the other equations."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "判斷正確。 相鄰差不變，總和增加 3，所以平均數和每一個值都增加 1。",
+      "en": "Correct. The differences are fixed. Raising the sum by 3 raises the mean and each value by 1."
+     },
+     {
+      "zh": "再檢查條件。 相鄰差不變，總和增加 3，所以平均數和每一個值都增加 1。",
+      "en": "Check the conditions again. The differences are fixed. Raising the sum by 3 raises the mean and each value by 1."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-three-variable-systems:exit:triple-check"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-three-variable-systems:exit:finish-back-substitution"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-three-variable-systems:supplement:retry-three"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-three-variable-systems:supplement:fraction-triple"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-three-variable-systems:supplement:all-variables-in-rows"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-three-variable-systems:supplement:ratio-triple"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選一個未知數，從其餘方程消去它。",
+    "en": "Choose one unknown to eliminate from the other equations."
+   },
+   "questionId": "g7-three-variable-systems:extension:three-ticket-model"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-three-variable-systems:extension:three-equations-dependent"
+  }
+ ]
+}

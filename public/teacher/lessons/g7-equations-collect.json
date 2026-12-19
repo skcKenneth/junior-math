@@ -1,0 +1,1215 @@
+{
+ "id": "g7-equations-collect",
+ "chapter": "g7-3",
+ "kind": "pack",
+ "title": {
+  "zh": "一元一次方程：合併同類項",
+  "en": "Linear equations: collect like terms"
+ },
+ "path": "teaching/classroom-packs/g7-equations-collect/",
+ "count": 16,
+ "summary": {
+  "zh": "合併同一邊的字母項、處理負係數，再驗算解；40 分鐘投影與紙筆課堂。",
+  "en": "Collect variable terms on the same side, handle negative coefficients and check each solution. A 40-minute projection and paper lesson."
+ },
+ "questions": [
+  {
+   "id": "g7-equations-collect:worked:combine-positive",
+   "number": 1,
+   "lessonId": "g7-equations-collect",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "解方程 3x＋2x＝25，並說明合併同類項時相加的是甚麼。",
+    "en": "Solve 3x + 2x = 25. Explain what is added when like terms are collected."
+   },
+   "answer": {
+    "zh": "x＝5。",
+    "en": "x = 5."
+   },
+   "steps": [
+    {
+     "zh": "兩項是同類項：3x＋2x＝5x，相加的是係數。",
+     "en": "The terms are like terms: 3x + 2x = 5x. The coefficients are added."
+    },
+    {
+     "zh": "方程成為 5x＝25，兩邊同除以 5，得 x＝5。",
+     "en": "The equation becomes 5x = 25. Divide both sides by 5 to get x = 5."
+    },
+    {
+     "zh": "檢驗：3×5＋2×5＝15＋10＝25。",
+     "en": "Check: 3 × 5 + 2 × 5 = 15 + 10 = 25."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較兩項的字母。",
+     "en": "Compare the variables in the two terms."
+    },
+    {
+     "zh": "把 3 與 2 相加，保留 x。",
+     "en": "Add 3 and 2; keep x."
+    },
+    {
+     "zh": "合併後解 5x＝25。",
+     "en": "After collecting, solve 5x = 25."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-collect:guided:collect-then-subtract",
+   "number": 2,
+   "lessonId": "g7-equations-collect",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "解方程 7x−3x＋6＝22。先在紙上補完三行，再核對。\n7x−3x＝____ x，所以 ____ x＋6＝22。\n兩邊同減 6：____ x＝____。\n兩邊同除以 ____：x＝____，再代回檢驗。",
+    "en": "Solve 7x − 3x + 6 = 22. Complete the three lines on paper before checking.\n7x − 3x = ____ x, so ____ x + 6 = 22.\nSubtract 6 from both sides: ____ x = ____.\nDivide both sides by ____: x = ____. Then substitute."
+   },
+   "answer": {
+    "zh": "x＝4。",
+    "en": "x = 4."
+   },
+   "steps": [
+    {
+     "zh": "合併字母項：7x−3x＝4x，所以 4x＋6＝22。",
+     "en": "Collect the variable terms: 7x − 3x = 4x, so 4x + 6 = 22."
+    },
+    {
+     "zh": "兩邊同減 6，得 4x＝16；兩邊同除以 4，得 x＝4。",
+     "en": "Subtract 6 from both sides: 4x = 16. Divide both sides by 4: x = 4."
+    },
+    {
+     "zh": "檢驗：7×4−3×4＋6＝28−12＋6＝22。",
+     "en": "Check: 7 × 4 − 3 × 4 + 6 = 28 − 12 + 6 = 22."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "合併 7x 與 −3x，常數 6 另列。",
+     "en": "Collect 7x and −3x; leave the constant 6 separate."
+    },
+    {
+     "zh": "計算帶符號的係數：7−3＝4。",
+     "en": "Use the signed coefficients: 7 − 3 = 4."
+    },
+    {
+     "zh": "先同減 6，再同除以 4，解 4x＋6＝22。",
+     "en": "Solve 4x + 6 = 22 by subtracting 6, then dividing by 4."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-collect:prior:signed-coefficients",
+   "number": 3,
+   "lessonId": "g7-equations-collect",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "補上 3x−5x＝____ x，只寫係數。\n$3x-5x=\\underline{\\qquad}x$",
+    "en": "Complete 3x − 5x = ____ x. Write only the coefficient.\n$3x-5x=\\underline{\\qquad}x$"
+   },
+   "answer": {
+    "zh": "係數是 −2：3x−5x＝−2x。",
+    "en": "The coefficient is −2: 3x − 5x = −2x."
+   },
+   "steps": [
+    {
+     "zh": "帶符號的係數是 3 和 −5。",
+     "en": "The signed coefficients are 3 and −5."
+    },
+    {
+     "zh": "3＋（−5）＝−2，保留 x。",
+     "en": "3 + (−5) = −2; keep x."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把負號保留在 5x 前。",
+     "en": "Keep the minus sign with 5x."
+    },
+    {
+     "zh": "係數的計算是 3−5。",
+     "en": "The coefficient calculation is 3 − 5."
+    },
+    {
+     "zh": "5 大於 3，所以差是負數。",
+     "en": "The difference is negative because 5 is larger than 3."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "認出第二個帶符號的係數是 −5。",
+     "en": "Identify −5 as the second signed coefficient."
+    },
+    {
+     "zh": "填 −2，補完的式子保留字母。",
+     "en": "Give −2 and retain the variable in the completed expression."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-collect:prior:negative-coefficient",
+   "number": 4,
+   "lessonId": "g7-equations-collect",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "對於 −4x＝20，兩邊應同除以甚麼數，才能使 x 的係數成為 1？寫出解並檢驗。",
+    "en": "For −4x = 20, what should both sides be divided by to make the coefficient of x equal to 1? State the solution and check it."
+   },
+   "answer": {
+    "zh": "兩邊同除以 −4，不是 4，得 x＝−5；檢驗 −4×（−5）＝20。",
+    "en": "Divide both sides by −4, not 4. Then x = −5 and −4 × (−5) = 20."
+   },
+   "steps": [
+    {
+     "zh": "兩邊同除以 −4，得 x＝−5。",
+     "en": "Divide both sides by −4: x = −5."
+    },
+    {
+     "zh": "檢驗：−4×（−5）＝20。",
+     "en": "Check: −4 × (−5) = 20."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "x 的係數是 −4，不是 4。",
+     "en": "The coefficient of x is −4, not 4."
+    },
+    {
+     "zh": "兩邊同除以完整的帶符號係數。",
+     "en": "Divide both sides by the whole signed coefficient."
+    },
+    {
+     "zh": "正數除以負數，商是負數。",
+     "en": "A positive number divided by a negative number is negative."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-collect:independent:positive-sum",
+   "number": 5,
+   "lessonId": "g7-equations-collect",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解方程 4x＋3x＝42。",
+    "en": "Solve 4x + 3x = 42."
+   },
+   "answer": {
+    "zh": "x＝6。",
+    "en": "x = 6."
+   },
+   "steps": [
+    {
+     "zh": "合併同類項，得 7x＝42。",
+     "en": "Collect like terms: 7x = 42."
+    },
+    {
+     "zh": "兩邊同除以 7，得 x＝6。",
+     "en": "Divide both sides by 7: x = 6."
+    },
+    {
+     "zh": "檢驗：4×6＋3×6＝42。",
+     "en": "Check: 4 × 6 + 3 × 6 = 42."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩項的字母相同。",
+     "en": "The two terms have the same variable."
+    },
+    {
+     "zh": "把係數 4 和 3 相加。",
+     "en": "Add the coefficients 4 and 3."
+    },
+    {
+     "zh": "解 7x＝42。",
+     "en": "Solve 7x = 42."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-collect:independent:constant-negative",
+   "number": 6,
+   "lessonId": "g7-equations-collect",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解方程 9x−5x−3＝13。",
+    "en": "Solve 9x − 5x − 3 = 13."
+   },
+   "answer": {
+    "zh": "x＝4。",
+    "en": "x = 4."
+   },
+   "steps": [
+    {
+     "zh": "合併字母項，得 4x−3＝13。",
+     "en": "Collect the variable terms: 4x − 3 = 13."
+    },
+    {
+     "zh": "兩邊同加 3，得 4x＝16；同除以 4，得 x＝4。",
+     "en": "Add 3 to both sides: 4x = 16. Divide by 4: x = 4."
+    },
+    {
+     "zh": "檢驗：9×4−5×4−3＝13。",
+     "en": "Check: 9 × 4 − 5 × 4 − 3 = 13."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "不要把常數 −3 與含 x 的項合併。",
+     "en": "Do not combine the constant −3 with the x terms."
+    },
+    {
+     "zh": "9x−5x＝4x。",
+     "en": "9x − 5x = 4x."
+    },
+    {
+     "zh": "兩邊同加 3，消去左邊的 −3。",
+     "en": "Remove −3 by adding 3 to both sides."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-collect:independent:negative-solution",
+   "number": 7,
+   "lessonId": "g7-equations-collect",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解方程 2x−7x＝30。",
+    "en": "Solve 2x − 7x = 30."
+   },
+   "answer": {
+    "zh": "x＝-6。",
+    "en": "x = -6."
+   },
+   "steps": [
+    {
+     "zh": "2−7＝−5，所以 −5x＝30。",
+     "en": "2 − 7 = −5, so −5x = 30."
+    },
+    {
+     "zh": "兩邊同除以 −5，得 x＝−6。",
+     "en": "Divide both sides by −5: x = −6."
+    },
+    {
+     "zh": "檢驗：2×（−6）−7×（−6）＝−12＋42＝30。",
+     "en": "Check: 2 × (−6) − 7 × (−6) = −12 + 42 = 30."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留 2−7 的次序。",
+     "en": "Keep the order 2 − 7."
+    },
+    {
+     "zh": "合併後的係數是 −5。",
+     "en": "The combined coefficient is −5."
+    },
+    {
+     "zh": "計算 30 除以 −5。",
+     "en": "Divide 30 by −5."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-collect:independent:negative-terms-and-constant",
+   "number": 8,
+   "lessonId": "g7-equations-collect",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解方程 −6x＋x＋8＝−12。",
+    "en": "Solve −6x + x + 8 = −12."
+   },
+   "answer": {
+    "zh": "x＝4。",
+    "en": "x = 4."
+   },
+   "steps": [
+    {
+     "zh": "單獨的 x 的係數是 1：−6x＋x＝−5x。",
+     "en": "The coefficient of x alone is 1: −6x + x = −5x."
+    },
+    {
+     "zh": "−5x＋8＝−12；同減 8，得 −5x＝−20；同除以 −5，得 x＝4。",
+     "en": "−5x + 8 = −12. Subtract 8: −5x = −20. Divide by −5: x = 4."
+    },
+    {
+     "zh": "檢驗：−6×4＋4＋8＝−12。",
+     "en": "Check: −6 × 4 + 4 + 8 = −12."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先把 x 看成 1x。",
+     "en": "Write x as 1x before collecting."
+    },
+    {
+     "zh": "−6＋1＝−5。",
+     "en": "−6 + 1 = −5."
+    },
+    {
+     "zh": "合併後，兩邊同減 8。",
+     "en": "After collecting, subtract 8 from both sides."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-collect:exit:two-negative-terms",
+   "number": 9,
+   "lessonId": "g7-equations-collect",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "解方程 −3x−2x＝15，並代回檢驗。",
+    "en": "Solve −3x − 2x = 15. Include a substitution check."
+   },
+   "answer": {
+    "zh": "x＝-3。",
+    "en": "x = -3."
+   },
+   "steps": [
+    {
+     "zh": "−3x−2x＝−5x，所以 −5x＝15。",
+     "en": "−3x − 2x = −5x, so −5x = 15."
+    },
+    {
+     "zh": "兩邊同除以 −5，得 x＝−3。",
+     "en": "Divide both sides by −5: x = −3."
+    },
+    {
+     "zh": "檢驗：−3×（−3）−2×（−3）＝9＋6＝15。",
+     "en": "Check: −3 × (−3) − 2 × (−3) = 9 + 6 = 15."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩個帶符號的係數都是負數。",
+     "en": "Both signed coefficients are negative."
+    },
+    {
+     "zh": "把 −3 和 −2 相加。",
+     "en": "Add −3 and −2."
+    },
+    {
+     "zh": "把 15 除以合併後的係數 −5。",
+     "en": "Divide 15 by the combined coefficient −5."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-collect:exit:diagnose-sign",
+   "number": 10,
+   "lessonId": "g7-equations-collect",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "解 4x−7x＝18 時，學生寫成 3x＝18，得 x＝6。指出第一個錯誤、改正並驗算。",
+    "en": "For 4x − 7x = 18, a learner writes 3x = 18 and x = 6. Identify the first error, correct the solution and check it."
+   },
+   "answer": {
+    "zh": "4−7＝−3，不是 3。所以 −3x＝18，得 x＝−6；代回得 −24＋42＝18。",
+    "en": "4 − 7 = −3, not 3. Thus −3x = 18 and x = −6. Substitution gives −24 + 42 = 18."
+   },
+   "steps": [
+    {
+     "zh": "第一個錯誤是計算 4−7 時漏掉負號。",
+     "en": "The first error is losing the sign when calculating 4 − 7."
+    },
+    {
+     "zh": "改成 −3x＝18，兩邊同除以 −3，得 x＝−6。",
+     "en": "Correct it to −3x = 18, then divide both sides by −3: x = −6."
+    },
+    {
+     "zh": "檢驗原方程：4×（−6）−7×（−6）＝18。",
+     "en": "Check the original equation: 4 × (−6) − 7 × (−6) = 18."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先檢查 x＝6 之前的一行。",
+     "en": "Check the line before x = 6."
+    },
+    {
+     "zh": "4−7 是正數還是負數？",
+     "en": "Is 4 − 7 positive or negative?"
+    },
+    {
+     "zh": "用 −3 作係數，再檢驗所得的解。",
+     "en": "Use −3 as the coefficient and test the resulting solution."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "指出錯誤出在把 4x−7x 寫成 3x。",
+     "en": "Locate the error at 4x − 7x = 3x."
+    },
+    {
+     "zh": "改成 −3x，求得 x＝−6，並正確代回檢驗。",
+     "en": "Correct to −3x and x = −6, with a valid substitution check."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-collect:supplement:positive-coefficient-negative-rhs",
+   "number": 11,
+   "lessonId": "g7-equations-collect",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解方程 8x−2x＝−24。",
+    "en": "Solve 8x − 2x = −24."
+   },
+   "answer": {
+    "zh": "x＝-4。",
+    "en": "x = -4."
+   },
+   "steps": [
+    {
+     "zh": "合併得 6x＝−24。",
+     "en": "Collect: 6x = −24."
+    },
+    {
+     "zh": "兩邊同除以 6，得 x＝−4。",
+     "en": "Divide both sides by 6: x = −4."
+    },
+    {
+     "zh": "檢驗：8×（−4）−2×（−4）＝−24。",
+     "en": "Check: 8 × (−4) − 2 × (−4) = −24."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "計算帶符號的係數。",
+     "en": "Subtract the signed coefficients."
+    },
+    {
+     "zh": "8−2＝6。",
+     "en": "8 − 2 = 6."
+    },
+    {
+     "zh": "負數除以 6，商仍是負數。",
+     "en": "A negative number divided by 6 remains negative."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-collect:supplement:negative-coefficient-positive-constant",
+   "number": 12,
+   "lessonId": "g7-equations-collect",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解方程 5x−9x＋7＝27。",
+    "en": "Solve 5x − 9x + 7 = 27."
+   },
+   "answer": {
+    "zh": "x＝-5。",
+    "en": "x = -5."
+   },
+   "steps": [
+    {
+     "zh": "合併得 −4x＋7＝27。",
+     "en": "Collect: −4x + 7 = 27."
+    },
+    {
+     "zh": "同減 7，得 −4x＝20；同除以 −4，得 x＝−5。",
+     "en": "Subtract 7: −4x = 20. Divide by −4: x = −5."
+    },
+    {
+     "zh": "檢驗：5×（−5）−9×（−5）＋7＝27。",
+     "en": "Check: 5 × (−5) − 9 × (−5) + 7 = 27."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留符號，合併含 x 的項。",
+     "en": "Combine the x terms, keeping their signs."
+    },
+    {
+     "zh": "5−9＝−4。",
+     "en": "5 − 9 = −4."
+    },
+    {
+     "zh": "先消去 ＋7，再同除以 −4。",
+     "en": "First remove +7, then divide by −4."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-collect:supplement:all-negative-left",
+   "number": 13,
+   "lessonId": "g7-equations-collect",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解方程 −2x−5x−9＝12。",
+    "en": "Solve −2x − 5x − 9 = 12."
+   },
+   "answer": {
+    "zh": "x＝-3。",
+    "en": "x = -3."
+   },
+   "steps": [
+    {
+     "zh": "合併得 −7x−9＝12。",
+     "en": "Collect: −7x − 9 = 12."
+    },
+    {
+     "zh": "同加 9，得 −7x＝21；同除以 −7，得 x＝−3。",
+     "en": "Add 9: −7x = 21. Divide by −7: x = −3."
+    },
+    {
+     "zh": "檢驗：−2×（−3）−5×（−3）−9＝12。",
+     "en": "Check: −2 × (−3) − 5 × (−3) − 9 = 12."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "係數是 −2 和 −5。",
+     "en": "The coefficients are −2 and −5."
+    },
+    {
+     "zh": "它們的和是 −7。",
+     "en": "Their sum is −7."
+    },
+    {
+     "zh": "同除之前，先兩邊同加 9。",
+     "en": "Add 9 to both sides before dividing."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-collect:supplement:three-variable-terms",
+   "number": 14,
+   "lessonId": "g7-equations-collect",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解方程 10x−6x＋3x＝−14。",
+    "en": "Solve 10x − 6x + 3x = −14."
+   },
+   "answer": {
+    "zh": "x＝-2。",
+    "en": "x = -2."
+   },
+   "steps": [
+    {
+     "zh": "10−6＋3＝7，所以 7x＝−14。",
+     "en": "10 − 6 + 3 = 7, so 7x = −14."
+    },
+    {
+     "zh": "兩邊同除以 7，得 x＝−2。",
+     "en": "Divide both sides by 7: x = −2."
+    },
+    {
+     "zh": "檢驗：10×（−2）−6×（−2）＋3×（−2）＝−14。",
+     "en": "Check: 10 × (−2) − 6 × (−2) + 3 × (−2) = −14."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "三個字母項都是同類項。",
+     "en": "All three variable terms are like terms."
+    },
+    {
+     "zh": "按次序計算 10−6＋3。",
+     "en": "Calculate 10 − 6 + 3 in order."
+    },
+    {
+     "zh": "解 7x＝−14。",
+     "en": "Solve 7x = −14."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-collect:extension:unit-coefficient-after-collecting",
+   "number": 15,
+   "lessonId": "g7-equations-collect",
+   "chapter": "g7-3",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "解方程 12x−8x−3x−9＝0，說明合併字母項後為甚麼剩下 x。",
+    "en": "Solve 12x − 8x − 3x − 9 = 0. Explain why x remains after collecting the variable terms."
+   },
+   "answer": {
+    "zh": "x＝9。",
+    "en": "x = 9."
+   },
+   "steps": [
+    {
+     "zh": "12−8−3＝1，所以字母項合併為 1x，即 x。",
+     "en": "12 − 8 − 3 = 1, so the variable terms combine to 1x = x."
+    },
+    {
+     "zh": "x−9＝0；兩邊同加 9，得 x＝9。",
+     "en": "x − 9 = 0. Add 9 to both sides: x = 9."
+    },
+    {
+     "zh": "檢驗：12×9−8×9−3×9−9＝0。",
+     "en": "Check: 12 × 9 − 8 × 9 − 3 × 9 − 9 = 0."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "不要漏掉 −3x 的係數。",
+     "en": "Do not omit the coefficient of −3x."
+    },
+    {
+     "zh": "計算 12−8−3，不是 12−8＋3。",
+     "en": "Compute 12 − 8 − 3, not 12 − 8 + 3."
+    },
+    {
+     "zh": "係數是 1，再解 x−9＝0。",
+     "en": "The coefficient is 1; now solve x − 9 = 0."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-collect:extension:mixed-three-terms",
+   "number": 16,
+   "lessonId": "g7-equations-collect",
+   "chapter": "g7-3",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "解方程 −2x−4x＋3x＋17＝−1；按原來各項的次序代回檢驗。",
+    "en": "Solve −2x − 4x + 3x + 17 = −1. Check without changing the original order of the terms."
+   },
+   "answer": {
+    "zh": "x＝6。",
+    "en": "x = 6."
+   },
+   "steps": [
+    {
+     "zh": "−2−4＋3＝−3，所以 −3x＋17＝−1。",
+     "en": "−2 − 4 + 3 = −3, so −3x + 17 = −1."
+    },
+    {
+     "zh": "同減 17，得 −3x＝−18；同除以 −3，得 x＝6。",
+     "en": "Subtract 17: −3x = −18. Divide by −3: x = 6."
+    },
+    {
+     "zh": "檢驗：−2×6−4×6＋3×6＋17＝−12−24＋18＋17＝−1。",
+     "en": "Check: −2 × 6 − 4 × 6 + 3 × 6 + 17 = −12 − 24 + 18 + 17 = −1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "留意三個帶符號的字母係數。",
+     "en": "There are three signed variable coefficients."
+    },
+    {
+     "zh": "合併 −2、−4 和 ＋3。",
+     "en": "Combine −2, −4 and +3."
+    },
+    {
+     "zh": "兩邊同減 17 後，兩邊都是負數。",
+     "en": "After subtracting 17, both sides are negative."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "一元一次方程：合併同類項",
+    "en": "Linear equations: collect like terms"
+   },
+   "body": {
+    "zh": "合併同一邊的字母項、處理負係數，再驗算解；40 分鐘投影與紙筆課堂。",
+    "en": "Collect variable terms on the same side, handle negative coefficients and check each solution. A 40-minute projection and paper lesson."
+   },
+   "steps": [
+    {
+     "zh": "有理數加法、係數、同類項及等式的性質。",
+     "en": "Signed-number addition, the meaning of a coefficient, like terms and the equality rules."
+    }
+   ],
+   "notes": {
+    "zh": "七上第三章第二節\n讓正負號跟隨各項。先帶做，再獨立練習；要求學生在紙上寫合併後的方程及代回檢驗。本節不涉及去括號、去分母或方程組。",
+    "en": "Year 7, upper volume · Chapter 3 §3.2\nKeep the signs attached to the terms. Use the guided scaffold before independent work; ask learners to show the collected equation and a substitution check on paper. Brackets, denominator clearing and systems are outside this lesson."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把負號保留在 5x 前。",
+    "en": "Keep the minus sign with 5x."
+   },
+   "questionId": "g7-equations-collect:prior:signed-coefficients"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "x 的係數是 −4，不是 4。",
+    "en": "The coefficient of x is −4, not 4."
+   },
+   "questionId": "g7-equations-collect:prior:negative-coefficient"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "由 $3x-5x=10$ 求 x。先預測 x 的符號。",
+    "en": "Find x in $3x-5x=10$. Predict its sign first."
+   },
+   "steps": [
+    {
+     "zh": "提出 x，得 $(3-5)x=-2x=10$，所以 x = −5。",
+     "en": "Factor out x. Then $(3-5)x=-2x=10$, so x = −5."
+    }
+   ],
+   "notes": {
+    "zh": "投影 3x−5x＝10，先問合併後的係數，再求解。比較 3−5 與 5−3，把兩個候選解代回原方程。",
+    "en": "Project 3x − 5x = 10. Ask for the combined coefficient before solving. Compare 3 − 5 with 5 − 3 and test the two proposed solutions in the original equation."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較兩項的字母。",
+    "en": "Compare the variables in the two terms."
+   },
+   "questionId": "g7-equations-collect:worked:combine-positive"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "合併 7x 與 −3x，常數 6 另列。",
+    "en": "Collect 7x and −3x; leave the constant 6 separate."
+   },
+   "questionId": "g7-equations-collect:guided:collect-then-subtract"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩項的字母相同。",
+    "en": "The two terms have the same variable."
+   },
+   "questionId": "g7-equations-collect:independent:positive-sum"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "不要把常數 −3 與含 x 的項合併。",
+    "en": "Do not combine the constant −3 with the x terms."
+   },
+   "questionId": "g7-equations-collect:independent:constant-negative"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留 2−7 的次序。",
+    "en": "Keep the order 2 − 7."
+   },
+   "questionId": "g7-equations-collect:independent:negative-solution"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先把 x 看成 1x。",
+    "en": "Write x as 1x before collecting."
+   },
+   "questionId": "g7-equations-collect:independent:negative-terms-and-constant"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "把 x = 5 代回去，左邊是 −10。",
+    "en": "Substituting x = 5 gives −10 on the left."
+   },
+   "steps": [
+    {
+     "zh": "15 − 25 = −10。交換被減數和減數會改變符號。",
+     "en": "15 − 25 = −10. Reversing the subtraction changes the sign."
+    }
+   ],
+   "notes": {
+    "zh": "成立 · 15 − 25 = −10。交換被減數和減數會改變符號。\n計算帶符號的係數。",
+    "en": "True · 15 − 25 = −10. Reversing the subtraction changes the sign.\nSubtract the signed coefficients."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "判斷正確。 15 − 25 = −10。交換被減數和減數會改變符號。",
+      "en": "Correct. 15 − 25 = −10. Reversing the subtraction changes the sign."
+     },
+     {
+      "zh": "再檢查條件。 15 − 25 = −10。交換被減數和減數會改變符號。",
+      "en": "Check the conditions again. 15 − 25 = −10. Reversing the subtraction changes the sign."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩個帶符號的係數都是負數。",
+    "en": "Both signed coefficients are negative."
+   },
+   "questionId": "g7-equations-collect:exit:two-negative-terms"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先檢查 x＝6 之前的一行。",
+    "en": "Check the line before x = 6."
+   },
+   "questionId": "g7-equations-collect:exit:diagnose-sign"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "計算帶符號的係數。",
+    "en": "Subtract the signed coefficients."
+   },
+   "questionId": "g7-equations-collect:supplement:positive-coefficient-negative-rhs"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留符號，合併含 x 的項。",
+    "en": "Combine the x terms, keeping their signs."
+   },
+   "questionId": "g7-equations-collect:supplement:negative-coefficient-positive-constant"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "係數是 −2 和 −5。",
+    "en": "The coefficients are −2 and −5."
+   },
+   "questionId": "g7-equations-collect:supplement:all-negative-left"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "三個字母項都是同類項。",
+    "en": "All three variable terms are like terms."
+   },
+   "questionId": "g7-equations-collect:supplement:three-variable-terms"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "不要漏掉 −3x 的係數。",
+    "en": "Do not omit the coefficient of −3x."
+   },
+   "questionId": "g7-equations-collect:extension:unit-coefficient-after-collecting"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "留意三個帶符號的字母係數。",
+    "en": "There are three signed variable coefficients."
+   },
+   "questionId": "g7-equations-collect:extension:mixed-three-terms"
+  }
+ ]
+}

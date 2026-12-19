@@ -1,0 +1,1227 @@
+{
+ "id": "g7-equations-transpose",
+ "chapter": "g7-3",
+ "kind": "pack",
+ "title": {
+  "zh": "一元一次方程：移項與驗算",
+  "en": "Linear equations: transpose and verify"
+ },
+ "path": "teaching/classroom-packs/g7-equations-transpose/",
+ "count": 16,
+ "summary": {
+  "zh": "解兩邊含未知數的方程，解釋移項變號，再代回原方程；40 分鐘紙筆為主的課堂。",
+  "en": "Solve equations with variable terms on both sides, explain each sign change and verify in the original equation. A 40-minute paper-first lesson."
+ },
+ "questions": [
+  {
+   "id": "g7-equations-transpose:worked:variables-on-both-sides",
+   "number": 1,
+   "lessonId": "g7-equations-transpose",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "解方程 5x−7＝2x＋8，說明每次移項背後的運算。",
+    "en": "Solve 5x − 7 = 2x + 8. Explain the operation behind each transposition."
+   },
+   "answer": {
+    "zh": "x＝5。",
+    "en": "x = 5."
+   },
+   "steps": [
+    {
+     "zh": "兩邊同減 2x，得 3x−7＝8。",
+     "en": "Subtract 2x from both sides: 3x − 7 = 8."
+    },
+    {
+     "zh": "兩邊同加 7，得 3x＝15。移項簡寫為 5x−2x＝8＋7。",
+     "en": "Add 7 to both sides: 3x = 15. The short line is 5x − 2x = 8 + 7."
+    },
+    {
+     "zh": "兩邊同除以 3，得 x＝5。",
+     "en": "Divide both sides by 3: x = 5."
+    },
+    {
+     "zh": "檢驗：左邊 5×5−7＝18；右邊 2×5＋8＝18。",
+     "en": "Check: left side 5 × 5 − 7 = 18; right side 2 × 5 + 8 = 18."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先選一邊集中含未知數的項。",
+     "en": "Choose one side for the variable terms."
+    },
+    {
+     "zh": "兩邊同減 2x，消去右邊的 ＋2x。",
+     "en": "Remove +2x from the right by subtracting 2x on both sides."
+    },
+    {
+     "zh": "兩邊同加 7，消去左邊的 −7。",
+     "en": "Remove −7 from the left by adding 7 on both sides."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-transpose:guided:negative-coefficient-after-transposing",
+   "number": 2,
+   "lessonId": "g7-equations-transpose",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "把含未知數的項集中在左邊，解 4x＋9＝7x−6，補完每一行。\n兩邊同減 7x：____ x＋9＝−6。\n兩邊同減 9：____ x＝____。\n兩邊同除以 ____：x＝____。\n原方程左邊＝____；右邊＝____。",
+    "en": "Solve 4x + 9 = 7x − 6 by collecting the variable terms on the left. Complete each line.\nSubtract 7x on both sides: ____ x + 9 = −6.\nSubtract 9 on both sides: ____ x = ____.\nDivide both sides by ____: x = ____.\nOriginal left side = ____; original right side = ____."
+   },
+   "answer": {
+    "zh": "x＝5。",
+    "en": "x = 5."
+   },
+   "steps": [
+    {
+     "zh": "兩邊同減 7x，得 −3x＋9＝−6。",
+     "en": "Subtract 7x: −3x + 9 = −6."
+    },
+    {
+     "zh": "兩邊同減 9，得 −3x＝−15；同除以 −3，得 x＝5。",
+     "en": "Subtract 9: −3x = −15. Divide by −3: x = 5."
+    },
+    {
+     "zh": "檢驗：4×5＋9＝29，7×5−6＝29。",
+     "en": "Check: 4 × 5 + 9 = 29 and 7 × 5 − 6 = 29."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "4x−7x 的係數是負數。",
+     "en": "4x − 7x has a negative coefficient."
+    },
+    {
+     "zh": "移項簡寫為 4x−7x＝−6−9。",
+     "en": "The transposition line is 4x − 7x = −6 − 9."
+    },
+    {
+     "zh": "計算 −15 除以 −3。",
+     "en": "Divide −15 by −3."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-transpose:prior:undo-addition",
+   "number": 3,
+   "lessonId": "g7-equations-transpose",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "對於 x＋7＝2，甚麼運算能消去 ＋7 並保持兩邊相等？用它求出 x。",
+    "en": "For x + 7 = 2, which operation removes +7 while keeping both sides equal? Use it to find x."
+   },
+   "answer": {
+    "zh": "兩邊同減 7，得 x＝2−7＝−5。",
+    "en": "Subtract 7 from both sides, giving x = 2 − 7 = −5."
+   },
+   "steps": [
+    {
+     "zh": "兩邊同減 7：x＝2−7＝−5。",
+     "en": "Subtract 7 from both sides: x = 2 − 7 = −5."
+    },
+    {
+     "zh": "檢驗：−5＋7＝2。",
+     "en": "Check: −5 + 7 = 2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "消去 ＋7。",
+     "en": "Undo the +7."
+    },
+    {
+     "zh": "左邊和右邊都減 7。",
+     "en": "Subtract 7 on the left and on the right."
+    },
+    {
+     "zh": "計算 2−7。",
+     "en": "Calculate 2 − 7."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-transpose:prior:undo-negative-coefficient",
+   "number": 4,
+   "lessonId": "g7-equations-transpose",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "解方程 −3x＝12，並檢查解的正負號。",
+    "en": "Solve −3x = 12 and check the sign of your solution."
+   },
+   "answer": {
+    "zh": "x＝-4。",
+    "en": "x = -4."
+   },
+   "steps": [
+    {
+     "zh": "兩邊同除以 −3，得 x＝−4。",
+     "en": "Divide both sides by −3: x = −4."
+    },
+    {
+     "zh": "檢驗：−3×（−4）＝12。",
+     "en": "Check: −3 × (−4) = 12."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用 −3 作除數，保留它的負號。",
+     "en": "Use −3 as the divisor, including its sign."
+    },
+    {
+     "zh": "正數除以負數，商是負數。",
+     "en": "A positive number divided by a negative number is negative."
+    },
+    {
+     "zh": "檢查 −3 與答案的乘積。",
+     "en": "Check the product of −3 and your answer."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-transpose:independent:positive-variable-difference",
+   "number": 5,
+   "lessonId": "g7-equations-transpose",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解方程 6x−5＝3x＋10。",
+    "en": "Solve 6x − 5 = 3x + 10."
+   },
+   "answer": {
+    "zh": "x＝5。",
+    "en": "x = 5."
+   },
+   "steps": [
+    {
+     "zh": "兩邊同減 3x、同加 5：6x−3x＝10＋5。",
+     "en": "Subtract 3x and add 5 on both sides: 6x − 3x = 10 + 5."
+    },
+    {
+     "zh": "3x＝15，所以 x＝5。",
+     "en": "3x = 15, so x = 5."
+    },
+    {
+     "zh": "檢驗：6×5−5＝25，3×5＋10＝25。",
+     "en": "Check: 6 × 5 − 5 = 25 and 3 × 5 + 10 = 25."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把含未知數的項集中一邊，常數項集中另一邊。",
+     "en": "Keep variable terms on one side and constants on the other."
+    },
+    {
+     "zh": "＋3x 移到左邊成為 −3x；−5 移到右邊成為 ＋5。",
+     "en": "Moving +3x to the left gives −3x; moving −5 to the right gives +5."
+    },
+    {
+     "zh": "解 3x＝15。",
+     "en": "Solve 3x = 15."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-transpose:independent:negative-variable-difference",
+   "number": 6,
+   "lessonId": "g7-equations-transpose",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解方程 2x＋11＝5x−7。",
+    "en": "Solve 2x + 11 = 5x − 7."
+   },
+   "answer": {
+    "zh": "x＝6。",
+    "en": "x = 6."
+   },
+   "steps": [
+    {
+     "zh": "兩邊同減 5x、同減 11：2x−5x＝−7−11。",
+     "en": "Subtract 5x and 11 on both sides: 2x − 5x = −7 − 11."
+    },
+    {
+     "zh": "−3x＝−18；同除以 −3，得 x＝6。",
+     "en": "−3x = −18. Divide by −3: x = 6."
+    },
+    {
+     "zh": "檢驗：2×6＋11＝23，5×6−7＝23。",
+     "en": "Check: 2 × 6 + 11 = 23 and 5 × 6 − 7 = 23."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "即使係數成為負數，也可以把含 x 的項集中左邊。",
+     "en": "Collecting x terms on the left is valid even if the coefficient becomes negative."
+    },
+    {
+     "zh": "2−5＝−3；−7−11＝−18。",
+     "en": "2 − 5 = −3; −7 − 11 = −18."
+    },
+    {
+     "zh": "兩邊同除以 −3。",
+     "en": "Divide both sides by −3."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-transpose:independent:negative-leading-term",
+   "number": 7,
+   "lessonId": "g7-equations-transpose",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解方程 −4x＋3＝x−12。",
+    "en": "Solve −4x + 3 = x − 12."
+   },
+   "answer": {
+    "zh": "x＝3。",
+    "en": "x = 3."
+   },
+   "steps": [
+    {
+     "zh": "兩邊同減 x、同減 3：−4x−x＝−12−3。",
+     "en": "Subtract x and 3 on both sides: −4x − x = −12 − 3."
+    },
+    {
+     "zh": "−5x＝−15；同除以 −5，得 x＝3。",
+     "en": "−5x = −15. Divide by −5: x = 3."
+    },
+    {
+     "zh": "檢驗：−4×3＋3＝−9，3−12＝−9。",
+     "en": "Check: −4 × 3 + 3 = −9 and 3 − 12 = −9."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "右邊 x 的係數是 1。",
+     "en": "The coefficient of x on the right is 1."
+    },
+    {
+     "zh": "−4x−x＝−5x。",
+     "en": "−4x − x = −5x."
+    },
+    {
+     "zh": "同除之前，先計算 −12−3。",
+     "en": "Subtract 3 from −12 before dividing."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-transpose:independent:constant-before-variable",
+   "number": 8,
+   "lessonId": "g7-equations-transpose",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "解方程 7−2x＝3x＋22。",
+    "en": "Solve 7 − 2x = 3x + 22."
+   },
+   "answer": {
+    "zh": "x＝-3。",
+    "en": "x = -3."
+   },
+   "steps": [
+    {
+     "zh": "兩邊同減 3x、同減 7：−2x−3x＝22−7。",
+     "en": "Subtract 3x and 7 on both sides: −2x − 3x = 22 − 7."
+    },
+    {
+     "zh": "−5x＝15；同除以 −5，得 x＝−3。",
+     "en": "−5x = 15. Divide by −5: x = −3."
+    },
+    {
+     "zh": "檢驗：7−2×（−3）＝13，3×（−3）＋22＝13。",
+     "en": "Check: 7 − 2 × (−3) = 13 and 3 × (−3) + 22 = 13."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把 7−2x 看成常數項 7 和字母項 −2x。",
+     "en": "Read 7 − 2x as a constant term 7 and a variable term −2x."
+    },
+    {
+     "zh": "移項後，左邊字母項的係數是 −2−3。",
+     "en": "The left variable coefficient after transposition is −2 − 3."
+    },
+    {
+     "zh": "右邊是 22−7＝15。",
+     "en": "The right side is 22 − 7 = 15."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-transpose:exit:negative-solution-both-sides",
+   "number": 9,
+   "lessonId": "g7-equations-transpose",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "解方程 8x＋1＝5x−14，並代回原方程驗算。",
+    "en": "Solve 8x + 1 = 5x − 14 and verify in the original equation."
+   },
+   "answer": {
+    "zh": "x＝-5。",
+    "en": "x = -5."
+   },
+   "steps": [
+    {
+     "zh": "兩邊同減 5x、同減 1，得 3x＝−15。",
+     "en": "Subtract 5x and 1 on both sides: 3x = −15."
+    },
+    {
+     "zh": "同除以 3，得 x＝−5。",
+     "en": "Divide by 3: x = −5."
+    },
+    {
+     "zh": "檢驗：8×（−5）＋1＝−39，5×（−5）−14＝−39。",
+     "en": "Check: 8 × (−5) + 1 = −39 and 5 × (−5) − 14 = −39."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把 ＋5x 移到左邊，把 ＋1 移到右邊。",
+     "en": "Move +5x to the left and +1 to the right."
+    },
+    {
+     "zh": "8x−5x＝−14−1。",
+     "en": "8x − 5x = −14 − 1."
+    },
+    {
+     "zh": "本題係數為正、右邊為負，所以解是負數。",
+     "en": "A positive coefficient with a negative right side gives a negative solution here."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-transpose:exit:verify-candidate",
+   "number": 10,
+   "lessonId": "g7-equations-transpose",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "學生說 x＝7 是 3x−4＝x＋10 的解。分別計算原方程兩邊驗證，判斷說法是否正確。",
+    "en": "A learner claims x = 7 solves 3x − 4 = x + 10. Verify by calculating both original sides. Is the claim correct?"
+   },
+   "answer": {
+    "zh": "正確。x＝7 時，左邊 3×7−4＝17，右邊 7＋10＝17，兩邊相等。",
+    "en": "Yes. At x = 7, the left side is 3 × 7 − 4 = 17 and the right side is 7 + 10 = 17."
+   },
+   "steps": [
+    {
+     "zh": "使用原方程，保留兩邊的常數項。",
+     "en": "Use the original equation, including both constants."
+    },
+    {
+     "zh": "左邊：3×7−4＝17；右邊：7＋10＝17。",
+     "en": "Left side: 3 × 7 − 4 = 17. Right side: 7 + 10 = 17."
+    },
+    {
+     "zh": "兩邊相等，所以 x＝7 是方程的解。",
+     "en": "The two sides are equal, so x = 7 is a solution."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "驗算要代入，不只是重複答案。",
+     "en": "Verification means substitution, not just repeating the final answer."
+    },
+    {
+     "zh": "分別計算 3×7−4 與 7＋10。",
+     "en": "Calculate 3 × 7 − 4 and 7 + 10 separately."
+    },
+    {
+     "zh": "先比較兩個結果，再下判斷。",
+     "en": "Compare the two results before deciding."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "算出原方程兩邊都是 17。",
+     "en": "Calculate both original sides as 17."
+    },
+    {
+     "zh": "由兩邊相等，判定 x＝7 是解。",
+     "en": "Conclude that the equality holds at x = 7."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-transpose:supplement:move-positive-constant",
+   "number": 11,
+   "lessonId": "g7-equations-transpose",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解方程 9x＋4＝5x−12。",
+    "en": "Solve 9x + 4 = 5x − 12."
+   },
+   "answer": {
+    "zh": "x＝-4。",
+    "en": "x = -4."
+   },
+   "steps": [
+    {
+     "zh": "兩邊同減 5x、同減 4，得 4x＝−16。",
+     "en": "Subtract 5x and 4 on both sides: 4x = −16."
+    },
+    {
+     "zh": "同除以 4，得 x＝−4。",
+     "en": "Divide by 4: x = −4."
+    },
+    {
+     "zh": "檢驗：9×（−4）＋4＝−32，5×（−4）−12＝−32。",
+     "en": "Check: 9 × (−4) + 4 = −32 and 5 × (−4) − 12 = −32."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "＋4 跨過等號移到右邊後，不保留原來的正號。",
+     "en": "Do not retain +4 on the right after moving it across the equality sign."
+    },
+    {
+     "zh": "9x−5x＝−12−4。",
+     "en": "9x − 5x = −12 − 4."
+    },
+    {
+     "zh": "解 4x＝−16。",
+     "en": "Solve 4x = −16."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-transpose:supplement:move-negative-constant",
+   "number": 12,
+   "lessonId": "g7-equations-transpose",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解方程 −2x−9＝4x＋3。",
+    "en": "Solve −2x − 9 = 4x + 3."
+   },
+   "answer": {
+    "zh": "x＝-2。",
+    "en": "x = -2."
+   },
+   "steps": [
+    {
+     "zh": "兩邊同減 4x、同加 9，得 −6x＝12。",
+     "en": "Subtract 4x and add 9 on both sides: −6x = 12."
+    },
+    {
+     "zh": "同除以 −6，得 x＝−2。",
+     "en": "Divide by −6: x = −2."
+    },
+    {
+     "zh": "檢驗：−2×（−2）−9＝−5，4×（−2）＋3＝−5。",
+     "en": "Check: −2 × (−2) − 9 = −5 and 4 × (−2) + 3 = −5."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "−9 移到右邊，對應兩邊同加 9。",
+     "en": "Moving −9 to the right corresponds to adding 9 on both sides."
+    },
+    {
+     "zh": "−2x−4x＝3＋9。",
+     "en": "−2x − 4x = 3 + 9."
+    },
+    {
+     "zh": "計算 12 除以 −6。",
+     "en": "Divide 12 by −6."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-transpose:supplement:constant-first-negative-term",
+   "number": 13,
+   "lessonId": "g7-equations-transpose",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解方程 12−5x＝2x−9。",
+    "en": "Solve 12 − 5x = 2x − 9."
+   },
+   "answer": {
+    "zh": "x＝3。",
+    "en": "x = 3."
+   },
+   "steps": [
+    {
+     "zh": "兩邊同減 2x、同減 12，得 −7x＝−21。",
+     "en": "Subtract 2x and 12 on both sides: −7x = −21."
+    },
+    {
+     "zh": "同除以 −7，得 x＝3。",
+     "en": "Divide by −7: x = 3."
+    },
+    {
+     "zh": "檢驗：12−5×3＝−3，2×3−9＝−3。",
+     "en": "Check: 12 − 5 × 3 = −3 and 2 × 3 − 9 = −3."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "左邊的字母項是 −5x。",
+     "en": "The variable term on the left is −5x."
+    },
+    {
+     "zh": "−5x−2x＝−9−12。",
+     "en": "−5x − 2x = −9 − 12."
+    },
+    {
+     "zh": "−7x 和 −21 都有負號，兩邊同除以 −7。",
+     "en": "Both −7x and −21 contain a negative sign; divide by −7."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-transpose:supplement:negative-variable-on-right",
+   "number": 14,
+   "lessonId": "g7-equations-transpose",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "解方程 6x−11＝−3x＋7。",
+    "en": "Solve 6x − 11 = −3x + 7."
+   },
+   "answer": {
+    "zh": "x＝2。",
+    "en": "x = 2."
+   },
+   "steps": [
+    {
+     "zh": "兩邊同加 3x、同加 11，得 9x＝18。",
+     "en": "Add 3x and 11 on both sides: 9x = 18."
+    },
+    {
+     "zh": "同除以 9，得 x＝2。",
+     "en": "Divide by 9: x = 2."
+    },
+    {
+     "zh": "檢驗：6×2−11＝1，−3×2＋7＝1。",
+     "en": "Check: 6 × 2 − 11 = 1 and −3 × 2 + 7 = 1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩邊同加 3x，消去右邊的 −3x。",
+     "en": "Remove −3x from the right by adding 3x on both sides."
+    },
+    {
+     "zh": "6x＋3x＝7＋11。",
+     "en": "6x + 3x = 7 + 11."
+    },
+    {
+     "zh": "解 9x＝18。",
+     "en": "Solve 9x = 18."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-transpose:extension:collect-both-sides-before-transposing",
+   "number": 15,
+   "lessonId": "g7-equations-transpose",
+   "chapter": "g7-3",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "解方程 2x＋3x−8＝7x−4x＋6；先分別合併兩邊的同類項，再移項。",
+    "en": "Solve 2x + 3x − 8 = 7x − 4x + 6. Collect like terms on each side before transposing."
+   },
+   "answer": {
+    "zh": "x＝7。",
+    "en": "x = 7."
+   },
+   "steps": [
+    {
+     "zh": "分別合併兩邊同類項，得 5x−8＝3x＋6。",
+     "en": "Collect on each side: 5x − 8 = 3x + 6."
+    },
+    {
+     "zh": "兩邊同減 3x、同加 8，得 2x＝14。",
+     "en": "Subtract 3x and add 8 on both sides: 2x = 14."
+    },
+    {
+     "zh": "同除以 2，得 x＝7。",
+     "en": "Divide by 2: x = 7."
+    },
+    {
+     "zh": "檢驗：2×7＋3×7−8＝27，7×7−4×7＋6＝27。",
+     "en": "Check: 2 × 7 + 3 × 7 − 8 = 27 and 7 × 7 − 4 × 7 + 6 = 27."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "在同一邊合併，沒有把項移過等號。",
+     "en": "Collecting on the same side does not move terms across the equality sign."
+    },
+    {
+     "zh": "左邊的係數是 5，右邊的係數是 3。",
+     "en": "The left coefficient is 5 and the right coefficient is 3."
+    },
+    {
+     "zh": "兩邊同做運算，解 5x−8＝3x＋6。",
+     "en": "Solve 5x − 8 = 3x + 6 using the same operation on both sides."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "只合併同類項，並保持等式兩邊相等。",
+     "en": "Combine only like terms and keep both sides equal."
+    },
+    {
+     "zh": "求出所列數值，並代回原方程檢驗。",
+     "en": "Find the stated value and check it in the original equation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-transpose:extension:diagnose-transposition",
+   "number": 16,
+   "lessonId": "g7-equations-transpose",
+   "chapter": "g7-3",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "解 6x−7＝2x＋9 時，學生寫 6x−2x＝9−7，接着寫 4x＝2。解釋第一個錯誤，並正確求解。",
+    "en": "For 6x − 7 = 2x + 9, a learner writes 6x − 2x = 9 − 7 and then 4x = 2. Explain the first error and solve correctly."
+   },
+   "answer": {
+    "zh": "−7 移到右邊應成為 ＋7，對應兩邊同加 7。所以 4x＝16，得 x＝4；原方程兩邊都是 17。",
+    "en": "Moving −7 to the right requires +7, corresponding to adding 7 on both sides. Thus 4x = 16 and x = 4; both original sides equal 17."
+   },
+   "steps": [
+    {
+     "zh": "錯誤的一行把 −7 移過等號後仍寫成 −7。",
+     "en": "The wrong line keeps −7 after it crosses the equality sign."
+    },
+    {
+     "zh": "兩邊同減 2x、同加 7：6x−2x＝9＋7。",
+     "en": "Subtract 2x and add 7 on both sides: 6x − 2x = 9 + 7."
+    },
+    {
+     "zh": "4x＝16，所以 x＝4。",
+     "en": "4x = 16, so x = 4."
+    },
+    {
+     "zh": "檢驗：6×4−7＝17，2×4＋9＝17。",
+     "en": "Check: 6 × 4 − 7 = 17 and 2 × 4 + 9 = 17."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查由左邊移到右邊的常數項。",
+     "en": "Inspect the constant moved from the left to the right."
+    },
+    {
+     "zh": "甚麼運算能消去左邊的 −7？",
+     "en": "Which operation removes −7 from the left?"
+    },
+    {
+     "zh": "兩邊同加 7，所以右邊是 9＋7。",
+     "en": "Add 7 on both sides, giving 9 + 7 on the right."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "指出移項後常數的符號錯誤，並解釋兩邊同加 7。",
+     "en": "Identify the incorrect sign of the transposed constant and explain adding 7 on both sides."
+    },
+    {
+     "zh": "求得 x＝4，並算出原方程兩邊都是 17。",
+     "en": "Obtain x = 4 and check both original sides as 17."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "一元一次方程：移項與驗算",
+    "en": "Linear equations: transpose and verify"
+   },
+   "body": {
+    "zh": "解兩邊含未知數的方程，解釋移項變號，再代回原方程；40 分鐘紙筆為主的課堂。",
+    "en": "Solve equations with variable terms on both sides, explain each sign change and verify in the original equation. A 40-minute paper-first lesson."
+   },
+   "steps": [
+    {
+     "zh": "合併同類項、有理數運算及等式兩邊同做運算。",
+     "en": "Collecting like terms, signed-number operations and applying the same operation to both sides of an equality."
+    }
+   ],
+   "notes": {
+    "zh": "七上第三章第二節\n接受移項之前，先問等式兩邊做了甚麼。接受不同但正確的運算次序。必須代回原方程，不只檢查最後一行。本節不加入去括號、去分母或方程組。",
+    "en": "Year 7, upper volume · Chapter 3 §3.2\nAsk what was done to both sides before accepting a transposition line. Accept different valid orders. Verify using the original equation, not only the last simplified line. Do not introduce bracket removal, denominator clearing or systems."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "消去 ＋7。",
+    "en": "Undo the +7."
+   },
+   "questionId": "g7-equations-transpose:prior:undo-addition"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用 −3 作除數，保留它的負號。",
+    "en": "Use −3 as the divisor, including its sign."
+   },
+   "questionId": "g7-equations-transpose:prior:undo-negative-coefficient"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "解 $5x-7=2x+8$。先消去哪個未知數項？",
+    "en": "Solve $5x-7=2x+8$. Which x term would you eliminate first?"
+   },
+   "steps": [
+    {
+     "zh": "兩邊減 2x，再加 7，得 3x = 15，所以 x = 5。",
+     "en": "Subtract 2x, then add 7 to both sides. This gives 3x = 15, hence x = 5."
+    }
+   ],
+   "notes": {
+    "zh": "投影 5x−7＝2x＋8，讓全班說出兩邊同減 2x、再同加 7，比較完整運算與移項簡寫。",
+    "en": "Project 5x − 7 = 2x + 8. Ask the class to describe subtracting 2x on both sides, then adding 7 on both sides. Compare the full operations with the shorter transposition line."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先選一邊集中含未知數的項。",
+    "en": "Choose one side for the variable terms."
+   },
+   "questionId": "g7-equations-transpose:worked:variables-on-both-sides"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "4x−7x 的係數是負數。",
+    "en": "4x − 7x has a negative coefficient."
+   },
+   "questionId": "g7-equations-transpose:guided:negative-coefficient-after-transposing"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把含未知數的項集中一邊，常數項集中另一邊。",
+    "en": "Keep variable terms on one side and constants on the other."
+   },
+   "questionId": "g7-equations-transpose:independent:positive-variable-difference"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "即使係數成為負數，也可以把含 x 的項集中左邊。",
+    "en": "Collecting x terms on the left is valid even if the coefficient becomes negative."
+   },
+   "questionId": "g7-equations-transpose:independent:negative-variable-difference"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "右邊 x 的係數是 1。",
+    "en": "The coefficient of x on the right is 1."
+   },
+   "questionId": "g7-equations-transpose:independent:negative-leading-term"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把 7−2x 看成常數項 7 和字母項 −2x。",
+    "en": "Read 7 − 2x as a constant term 7 and a variable term −2x."
+   },
+   "questionId": "g7-equations-transpose:independent:constant-before-variable"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "先減 5x 也可得到同一解。",
+    "en": "Subtracting 5x first leads to the same solution."
+   },
+   "steps": [
+    {
+     "zh": "兩邊再減 8，得 −15 = −3x。代回原式兩邊都是 18。",
+     "en": "Subtract 8 from both sides to obtain −15 = −3x. The original sides both equal 18."
+    }
+   ],
+   "notes": {
+    "zh": "成立 · 兩邊再減 8，得 −15 = −3x。代回原式兩邊都是 18。\n＋4 跨過等號移到右邊後，不保留原來的正號。",
+    "en": "True · Subtract 8 from both sides to obtain −15 = −3x. The original sides both equal 18.\nDo not retain +4 on the right after moving it across the equality sign."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "判斷正確。 兩邊再減 8，得 −15 = −3x。代回原式兩邊都是 18。",
+      "en": "Correct. Subtract 8 from both sides to obtain −15 = −3x. The original sides both equal 18."
+     },
+     {
+      "zh": "再檢查條件。 兩邊再減 8，得 −15 = −3x。代回原式兩邊都是 18。",
+      "en": "Check the conditions again. Subtract 8 from both sides to obtain −15 = −3x. The original sides both equal 18."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把 ＋5x 移到左邊，把 ＋1 移到右邊。",
+    "en": "Move +5x to the left and +1 to the right."
+   },
+   "questionId": "g7-equations-transpose:exit:negative-solution-both-sides"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "驗算要代入，不只是重複答案。",
+    "en": "Verification means substitution, not just repeating the final answer."
+   },
+   "questionId": "g7-equations-transpose:exit:verify-candidate"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "＋4 跨過等號移到右邊後，不保留原來的正號。",
+    "en": "Do not retain +4 on the right after moving it across the equality sign."
+   },
+   "questionId": "g7-equations-transpose:supplement:move-positive-constant"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "−9 移到右邊，對應兩邊同加 9。",
+    "en": "Moving −9 to the right corresponds to adding 9 on both sides."
+   },
+   "questionId": "g7-equations-transpose:supplement:move-negative-constant"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "左邊的字母項是 −5x。",
+    "en": "The variable term on the left is −5x."
+   },
+   "questionId": "g7-equations-transpose:supplement:constant-first-negative-term"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩邊同加 3x，消去右邊的 −3x。",
+    "en": "Remove −3x from the right by adding 3x on both sides."
+   },
+   "questionId": "g7-equations-transpose:supplement:negative-variable-on-right"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "在同一邊合併，沒有把項移過等號。",
+    "en": "Collecting on the same side does not move terms across the equality sign."
+   },
+   "questionId": "g7-equations-transpose:extension:collect-both-sides-before-transposing"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查由左邊移到右邊的常數項。",
+    "en": "Inspect the constant moved from the left to the right."
+   },
+   "questionId": "g7-equations-transpose:extension:diagnose-transposition"
+  }
+ ]
+}

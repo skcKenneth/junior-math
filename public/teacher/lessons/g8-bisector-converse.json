@@ -1,0 +1,1223 @@
+{
+ "id": "g8-bisector-converse",
+ "chapter": "g8-12",
+ "kind": "pack",
+ "title": {
+  "zh": "角平分線：逆命題與應用",
+  "en": "Angle bisectors: the converse and applications"
+ },
+ "path": "teaching/classroom-packs/g8-bisector-converse/",
+ "count": 16,
+ "summary": {
+  "zh": "分清正逆兩個方向，完成 HL 證明，再把等距用於角度及周長問題。",
+  "en": "Separate the two directions, construct an HL proof, and use equal distances in angle and perimeter problems."
+ },
+ "questions": [
+  {
+   "id": "g8-bisector-converse:worked:hl-model",
+   "number": 1,
+   "lessonId": "g8-bisector-converse",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "P 在 ∠AOB 內，PM⊥OA、PN⊥OB，且 PM=PN。證明 OP 平分 ∠AOB。",
+    "en": "P is inside ∠AOB. PM⊥OA, PN⊥OB and PM=PN. Prove that OP bisects ∠AOB."
+   },
+   "answer": {
+    "zh": "兩個直角三角形由 HL 全等，故頂點兩角相等，OP 為內角平分線。",
+    "en": "The right triangles are congruent by HL, so the vertex angles match and OP is the internal bisector."
+   },
+   "steps": [
+    {
+     "zh": "由兩個垂直條件，△OPM 和 △OPN 均為直角三角形。",
+     "en": "The perpendicular conditions make △OPM and △OPN right triangles."
+    },
+    {
+     "zh": "OP=OP 為公共斜邊，而 PM=PN 是已知。",
+     "en": "OP=OP is the common hypotenuse, and PM=PN is given."
+    },
+    {
+     "zh": "所以 △OPM≅△OPN（HL）。",
+     "en": "Thus △OPM≅△OPN by HL."
+    },
+    {
+     "zh": "由對應角相等，得 ∠MOP=∠PON。",
+     "en": "Corresponding angles give ∠MOP=∠PON."
+    },
+    {
+     "zh": "因為 P 在角內，所以 OP 是該角的內角平分線。",
+     "en": "Since P is inside the angle, OP is its internal bisector."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出兩個直角及其對邊 OP。",
+     "en": "Identify the right angle in each triangle and the opposite side OP."
+    },
+    {
+     "zh": "HL 使用公共斜邊 OP 及已知等長直角邊 PM、PN。",
+     "en": "For HL, use common hypotenuse OP and the given equal legs PM, PN."
+    },
+    {
+     "zh": "全等推出 O 點等角；仍要保留 P 在角內的條件。",
+     "en": "Congruence gives equal angles at O; retain the condition that P is inside the angle."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出兩個直角三角形並指出公共斜邊。",
+     "en": "State both right triangles and identify the common hypotenuse."
+    },
+    {
+     "zh": "使用已知等直角邊及 HL。",
+     "en": "Use the given equal legs and HL."
+    },
+    {
+     "zh": "推出頂點等角，並保留角內條件。",
+     "en": "Deduce equal vertex angles and retain the interior condition."
+    },
+    {
+     "zh": "其他證法若條件完整、推論有據，亦接受。",
+     "en": "Accept another complete proof if every condition and deduction is justified."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE4My45OTQ4MzQ3NDI5MTE2MiIgeTE9IjExOS41MjE5MzcyNzI4MDQ1NiIgeDI9IjE3NC44Nzg5NjcxNzQwMjEyOCIgeTI9IjEyMy42MzMwMTQ4MDM4NzI3NSIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMTc0Ljg3ODk2NzE3NDAyMTI4IiB5MT0iMTY2LjM2Njk4NTE5NjEyNzI1IiB4Mj0iMTgzLjk5NDgzNDc0MjkxMTYyIiB5Mj0iMTcwLjQ3ODA2MjcyNzE5NTQ0IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNTguODQ2MzQ3NTkxMTUzNTUsMTAyLjY3NzEzNzM2MDg1MjMzIEwxNjMuMzY4NTMyODc1MzI4NTUsMTEyLjcwNDU5MTY4NjYzMTY5IEwxNzMuMzk1OTg3MjAxMTA3OSwxMDguMTgyNDA2NDAyNDU2NjgiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNTguODQ2MzQ3NTkxMTUzNTUsMTg3LjMyMjg2MjYzOTE0NzY3IEwxNjMuMzY4NTMyODc1MzI4NTUsMTc3LjI5NTQwODMxMzM2ODMgTDE3My4zOTU5ODcyMDExMDc5LDE4MS44MTc1OTM1OTc1NDMzMiIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNjUiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjI2MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iOTguMTU0OTUyMDc2Njc3MzIiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9IjE5MS44NDUwNDc5MjMzMjI2OCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjcyIiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TzwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjIzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyNTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5QPC90ZXh0Pjx0ZXh0IHg9IjE3NS44NzM4MDE5MTY5MzI5IiB5PSI5MS4xNTQ5NTIwNzY2NzczMiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5NPC90ZXh0Pjx0ZXh0IHg9IjE3NS44NzM4MDE5MTY5MzI5IiB5PSIxODQuODQ1MDQ3OTIzMzIyNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TjwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48bGluZSB4MT0iMTgzLjk5NDgzNDc0MjkxMTYyIiB5MT0iMTE5LjUyMTkzNzI3MjgwNDU2IiB4Mj0iMTc0Ljg3ODk2NzE3NDAyMTI4IiB5Mj0iMTIzLjYzMzAxNDgwMzg3Mjc1IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxNzQuODc4OTY3MTc0MDIxMjgiIHkxPSIxNjYuMzY2OTg1MTk2MTI3MjUiIHgyPSIxODMuOTk0ODM0NzQyOTExNjIiIHkyPSIxNzAuNDc4MDYyNzI3MTk1NDQiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-bisector-converse:guided:hl-fill",
+   "number": 2,
+   "lessonId": "g8-bisector-converse",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "P 在 ∠AOB 內，PM⊥OA、PN⊥OB，且 PM=PN。完成 HL 證明，不可先假設 O 點兩角相等。\n兩個直角分別在___和___。\n斜邊 ___=___；直角邊 ___=___ 是已知。\n△OPM≅△OPN（___），所以 ∠___=∠___。\n因為 P 在___，所以 OP 為___角平分線。",
+    "en": "P is inside ∠AOB, PM⊥OA, PN⊥OB and PM=PN. Complete the HL proof without assuming any equal angles at O.\nThe two right angles are at ___ and ___.\nHypotenuse ___=___; leg ___=___ is given.\n△OPM≅△OPN by ___, so ∠___=∠___.\nBecause P is ___, OP is the ___ bisector."
+   },
+   "answer": {
+    "zh": "OP 是公共斜邊；PM=PN 是等直角邊；由 HL 得 ∠MOP=∠PON，所以 OP 為內角平分線。",
+    "en": "OP is the common hypotenuse; PM=PN are equal legs; HL gives ∠MOP=∠PON, hence the internal bisector."
+   },
+   "steps": [
+    {
+     "zh": "由兩個垂直條件，△OPM 和 △OPN 均為直角三角形。",
+     "en": "The perpendicular conditions make △OPM and △OPN right triangles."
+    },
+    {
+     "zh": "OP=OP 為公共斜邊，而 PM=PN 是已知。",
+     "en": "OP=OP is the common hypotenuse, and PM=PN is given."
+    },
+    {
+     "zh": "所以 △OPM≅△OPN（HL）。",
+     "en": "Thus △OPM≅△OPN by HL."
+    },
+    {
+     "zh": "由對應角相等，得 ∠MOP=∠PON。",
+     "en": "Corresponding angles give ∠MOP=∠PON."
+    },
+    {
+     "zh": "因為 P 在角內，所以 OP 是該角的內角平分線。",
+     "en": "Since P is inside the angle, OP is its internal bisector."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出兩個直角及其對邊 OP。",
+     "en": "Identify the right angle in each triangle and the opposite side OP."
+    },
+    {
+     "zh": "HL 使用公共斜邊 OP 及已知等長直角邊 PM、PN。",
+     "en": "For HL, use common hypotenuse OP and the given equal legs PM, PN."
+    },
+    {
+     "zh": "全等推出 O 點等角；仍要保留 P 在角內的條件。",
+     "en": "Congruence gives equal angles at O; retain the condition that P is inside the angle."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出兩個直角三角形並指出公共斜邊。",
+     "en": "State both right triangles and identify the common hypotenuse."
+    },
+    {
+     "zh": "使用已知等直角邊及 HL。",
+     "en": "Use the given equal legs and HL."
+    },
+    {
+     "zh": "推出頂點等角，並保留角內條件。",
+     "en": "Deduce equal vertex angles and retain the interior condition."
+    },
+    {
+     "zh": "其他證法若條件完整、推論有據，亦接受。",
+     "en": "Accept another complete proof if every condition and deduction is justified."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE4My45OTQ4MzQ3NDI5MTE2MiIgeTE9IjExOS41MjE5MzcyNzI4MDQ1NiIgeDI9IjE3NC44Nzg5NjcxNzQwMjEyOCIgeTI9IjEyMy42MzMwMTQ4MDM4NzI3NSIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMTc0Ljg3ODk2NzE3NDAyMTI4IiB5MT0iMTY2LjM2Njk4NTE5NjEyNzI1IiB4Mj0iMTgzLjk5NDgzNDc0MjkxMTYyIiB5Mj0iMTcwLjQ3ODA2MjcyNzE5NTQ0IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNTguODQ2MzQ3NTkxMTUzNTUsMTAyLjY3NzEzNzM2MDg1MjMzIEwxNjMuMzY4NTMyODc1MzI4NTUsMTEyLjcwNDU5MTY4NjYzMTY5IEwxNzMuMzk1OTg3MjAxMTA3OSwxMDguMTgyNDA2NDAyNDU2NjgiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNTguODQ2MzQ3NTkxMTUzNTUsMTg3LjMyMjg2MjYzOTE0NzY3IEwxNjMuMzY4NTMyODc1MzI4NTUsMTc3LjI5NTQwODMxMzM2ODMgTDE3My4zOTU5ODcyMDExMDc5LDE4MS44MTc1OTM1OTc1NDMzMiIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNjUiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjI2MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iOTguMTU0OTUyMDc2Njc3MzIiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9IjE5MS44NDUwNDc5MjMzMjI2OCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjcyIiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TzwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjIzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyNTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5QPC90ZXh0Pjx0ZXh0IHg9IjE3NS44NzM4MDE5MTY5MzI5IiB5PSI5MS4xNTQ5NTIwNzY2NzczMiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5NPC90ZXh0Pjx0ZXh0IHg9IjE3NS44NzM4MDE5MTY5MzI5IiB5PSIxODQuODQ1MDQ3OTIzMzIyNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TjwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48bGluZSB4MT0iMTgzLjk5NDgzNDc0MjkxMTYyIiB5MT0iMTE5LjUyMTkzNzI3MjgwNDU2IiB4Mj0iMTc0Ljg3ODk2NzE3NDAyMTI4IiB5Mj0iMTIzLjYzMzAxNDgwMzg3Mjc1IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxNzQuODc4OTY3MTc0MDIxMjgiIHkxPSIxNjYuMzY2OTg1MTk2MTI3MjUiIHgyPSIxODMuOTk0ODM0NzQyOTExNjIiIHkyPSIxNzAuNDc4MDYyNzI3MTk1NDQiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-bisector-converse:prior:hypotenuse",
+   "number": 3,
+   "lessonId": "g8-bisector-converse",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "PM⊥OA，且 M 在 OA 上。△OPM 的斜邊是哪一條？\nA. OM\nB. 任何一邊都可叫斜邊。\nC. OP\nD. PM",
+    "en": "PM⊥OA and M lies on OA. Which side is the hypotenuse of △OPM?\nA. OM\nB. Any side can be called the hypotenuse.\nC. OP\nD. PM"
+   },
+   "answer": {
+    "zh": "C. OP，因為它是 M 點直角的對邊。",
+    "en": "C. OP, because it is opposite the right angle at M."
+   },
+   "steps": [
+    {
+     "zh": "PM⊥OM，所以直角在 M。",
+     "en": "PM⊥OM gives a right angle at M."
+    },
+    {
+     "zh": "M 的對邊是 OP。",
+     "en": "The side opposite M is OP."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找直角。",
+     "en": "Locate the right angle first."
+    },
+    {
+     "zh": "斜邊不連接直角頂點。",
+     "en": "The hypotenuse does not touch the right-angle vertex."
+    },
+    {
+     "zh": "直角在 M，因此斜邊是 OP。",
+     "en": "The right angle is at M, so its opposite side is OP."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "由直角對邊的位置指出 OP。",
+     "en": "Identify OP by its position opposite the right angle."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE4My45OTQ4MzQ3NDI5MTE2MiIgeTE9IjExOS41MjE5MzcyNzI4MDQ1NiIgeDI9IjE3NC44Nzg5NjcxNzQwMjEyOCIgeTI9IjEyMy42MzMwMTQ4MDM4NzI3NSIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMTc0Ljg3ODk2NzE3NDAyMTI4IiB5MT0iMTY2LjM2Njk4NTE5NjEyNzI1IiB4Mj0iMTgzLjk5NDgzNDc0MjkxMTYyIiB5Mj0iMTcwLjQ3ODA2MjcyNzE5NTQ0IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNTguODQ2MzQ3NTkxMTUzNTUsMTAyLjY3NzEzNzM2MDg1MjMzIEwxNjMuMzY4NTMyODc1MzI4NTUsMTEyLjcwNDU5MTY4NjYzMTY5IEwxNzMuMzk1OTg3MjAxMTA3OSwxMDguMTgyNDA2NDAyNDU2NjgiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNTguODQ2MzQ3NTkxMTUzNTUsMTg3LjMyMjg2MjYzOTE0NzY3IEwxNjMuMzY4NTMyODc1MzI4NTUsMTc3LjI5NTQwODMxMzM2ODMgTDE3My4zOTU5ODcyMDExMDc5LDE4MS44MTc1OTM1OTc1NDMzMiIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNjUiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjI2MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iOTguMTU0OTUyMDc2Njc3MzIiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9IjE5MS44NDUwNDc5MjMzMjI2OCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjcyIiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TzwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjIzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyNTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5QPC90ZXh0Pjx0ZXh0IHg9IjE3NS44NzM4MDE5MTY5MzI5IiB5PSI5MS4xNTQ5NTIwNzY2NzczMiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5NPC90ZXh0Pjx0ZXh0IHg9IjE3NS44NzM4MDE5MTY5MzI5IiB5PSIxODQuODQ1MDQ3OTIzMzIyNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TjwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48bGluZSB4MT0iMTgzLjk5NDgzNDc0MjkxMTYyIiB5MT0iMTE5LjUyMTkzNzI3MjgwNDU2IiB4Mj0iMTc0Ljg3ODk2NzE3NDAyMTI4IiB5Mj0iMTIzLjYzMzAxNDgwMzg3Mjc1IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxNzQuODc4OTY3MTc0MDIxMjgiIHkxPSIxNjYuMzY2OTg1MTk2MTI3MjUiIHgyPSIxODMuOTk0ODM0NzQyOTExNjIiIHkyPSIxNzAuNDc4MDYyNzI3MTk1NDQiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-bisector-converse:prior:direction",
+   "number": 4,
+   "lessonId": "g8-bisector-converse",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "「內角平分線上的點到兩邊垂直距離相等」的逆命題是哪一句？\nA. 每個角內點到兩邊的距離都相等。\nB. 角邊上的點都是頂點。\nC. 兩個等角的邊長一定相等。\nD. 角內點到兩邊的垂直距離相等，則在內角平分線上。",
+    "en": "Which statement is the converse of “a point on the internal bisector has equal perpendicular distances to the sides”?\nA. Every interior point has equal distances to the sides.\nB. A point on a side is the angle vertex.\nC. Two equal angles always have equal side lengths.\nD. An interior point with equal perpendicular distances lies on the internal bisector."
+   },
+   "answer": {
+    "zh": "D. 第一句，並保留角內及垂直距離條件。",
+    "en": "D. The first statement, retaining the interior and perpendicular-distance conditions."
+   },
+   "steps": [
+    {
+     "zh": "把原命題的前提與結論交換。",
+     "en": "Exchange the original premise and conclusion."
+    },
+    {
+     "zh": "保留適用範圍：P 必須在角內。",
+     "en": "Keep the domain restriction: P must be inside the angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認正向命題的已知。",
+     "en": "Identify what was given in the forward statement."
+    },
+    {
+     "zh": "逆命題把等距改作已知。",
+     "en": "Equal distances become the given facts in the converse."
+    },
+    {
+     "zh": "逆命題推出角內點在平分線上。",
+     "en": "The converse concludes that the interior point lies on the bisector."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "交換推論方向而沒有刪去必要條件。",
+     "en": "Reverse the logical direction without deleting necessary conditions."
+    }
+   ]
+  },
+  {
+   "id": "g8-bisector-converse:independent:converse-half-angle",
+   "number": 5,
+   "lessonId": "g8-bisector-converse",
+   "chapter": "g8-12",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "P 在 ∠AOB=86° 內，PM⊥OA、PN⊥OB，且 PM=PN=4 cm。求 ∠AOP，並說明為何可把角度除以二。",
+    "en": "P is inside ∠AOB=86°. PM⊥OA, PN⊥OB and PM=PN=4 cm. Find ∠AOP and give the reason for halving."
+   },
+   "answer": {
+    "zh": "43°；先由逆命題得到 OP 平分該角。",
+    "en": "43°: the converse first proves that OP bisects the angle."
+   },
+   "steps": [
+    {
+     "zh": "由垂直等距及角內條件，得 OP 是內角平分線。",
+     "en": "The equal perpendicular distances and interior condition give the internal bisector."
+    },
+    {
+     "zh": "因此 ∠AOP=86°÷2=43°。",
+     "en": "Thus ∠AOP=86°÷2=43°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "題目未直接給出 OP 是平分線。",
+     "en": "You have not been given that OP is a bisector."
+    },
+    {
+     "zh": "先由垂直等距推出平分線。",
+     "en": "Use equal perpendicular distances to establish the bisector first."
+    },
+    {
+     "zh": "之後才把 86° 除以二。",
+     "en": "After that, halve 86°."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先寫逆命題的理由，再計算半角。",
+     "en": "State the converse before the numerical halving."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE4My45OTQ4MzQ3NDI5MTE2MiIgeTE9IjExOS41MjE5MzcyNzI4MDQ1NiIgeDI9IjE3NC44Nzg5NjcxNzQwMjEyOCIgeTI9IjEyMy42MzMwMTQ4MDM4NzI3NSIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMTc0Ljg3ODk2NzE3NDAyMTI4IiB5MT0iMTY2LjM2Njk4NTE5NjEyNzI1IiB4Mj0iMTgzLjk5NDgzNDc0MjkxMTYyIiB5Mj0iMTcwLjQ3ODA2MjcyNzE5NTQ0IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNTguODQ2MzQ3NTkxMTUzNTUsMTAyLjY3NzEzNzM2MDg1MjMzIEwxNjMuMzY4NTMyODc1MzI4NTUsMTEyLjcwNDU5MTY4NjYzMTY5IEwxNzMuMzk1OTg3MjAxMTA3OSwxMDguMTgyNDA2NDAyNDU2NjgiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNTguODQ2MzQ3NTkxMTUzNTUsMTg3LjMyMjg2MjYzOTE0NzY3IEwxNjMuMzY4NTMyODc1MzI4NTUsMTc3LjI5NTQwODMxMzM2ODMgTDE3My4zOTU5ODcyMDExMDc5LDE4MS44MTc1OTM1OTc1NDMzMiIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNjUiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjI2MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iOTguMTU0OTUyMDc2Njc3MzIiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9IjE5MS44NDUwNDc5MjMzMjI2OCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjcyIiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TzwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjIzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyNTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5QPC90ZXh0Pjx0ZXh0IHg9IjE3NS44NzM4MDE5MTY5MzI5IiB5PSI5MS4xNTQ5NTIwNzY2NzczMiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5NPC90ZXh0Pjx0ZXh0IHg9IjE3NS44NzM4MDE5MTY5MzI5IiB5PSIxODQuODQ1MDQ3OTIzMzIyNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TjwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48bGluZSB4MT0iMTgzLjk5NDgzNDc0MjkxMTYyIiB5MT0iMTE5LjUyMTkzNzI3MjgwNDU2IiB4Mj0iMTc0Ljg3ODk2NzE3NDAyMTI4IiB5Mj0iMTIzLjYzMzAxNDgwMzg3Mjc1IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxNzQuODc4OTY3MTc0MDIxMjgiIHkxPSIxNjYuMzY2OTg1MTk2MTI3MjUiIHgyPSIxODMuOTk0ODM0NzQyOTExNjIiIHkyPSIxNzAuNDc4MDYyNzI3MTk1NDQiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-bisector-converse:independent:converse-whole-angle",
+   "number": 6,
+   "lessonId": "g8-bisector-converse",
+   "chapter": "g8-12",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "P 在 ∠AOB 內，PM⊥OA、PN⊥OB，且 PM=PN。若 ∠MOP=28°，求 ∠AOB。",
+    "en": "P is inside ∠AOB. PM⊥OA, PN⊥OB and PM=PN. If ∠MOP=28°, find ∠AOB."
+   },
+   "answer": {
+    "zh": "∠AOB=56°。",
+    "en": "∠AOB=56°."
+   },
+   "steps": [
+    {
+     "zh": "由逆命題得 ∠MOP=∠PON。",
+     "en": "The converse gives ∠MOP=∠PON."
+    },
+    {
+     "zh": "整角為 28°+28°=56°。",
+     "en": "The whole angle is 28°+28°=56°."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用逆命題找 O 點另一個角。",
+     "en": "Use the converse to find the other angle at O."
+    },
+    {
+     "zh": "兩部分角度相等。",
+     "en": "The two parts are equal."
+    },
+    {
+     "zh": "把兩個 28° 相加。",
+     "en": "Add two copies of 28°."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明兩角相等，再正確求和。",
+     "en": "Justify equal angles and sum them correctly."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE4My45OTQ4MzQ3NDI5MTE2MiIgeTE9IjExOS41MjE5MzcyNzI4MDQ1NiIgeDI9IjE3NC44Nzg5NjcxNzQwMjEyOCIgeTI9IjEyMy42MzMwMTQ4MDM4NzI3NSIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMTc0Ljg3ODk2NzE3NDAyMTI4IiB5MT0iMTY2LjM2Njk4NTE5NjEyNzI1IiB4Mj0iMTgzLjk5NDgzNDc0MjkxMTYyIiB5Mj0iMTcwLjQ3ODA2MjcyNzE5NTQ0IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNTguODQ2MzQ3NTkxMTUzNTUsMTAyLjY3NzEzNzM2MDg1MjMzIEwxNjMuMzY4NTMyODc1MzI4NTUsMTEyLjcwNDU5MTY4NjYzMTY5IEwxNzMuMzk1OTg3MjAxMTA3OSwxMDguMTgyNDA2NDAyNDU2NjgiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNTguODQ2MzQ3NTkxMTUzNTUsMTg3LjMyMjg2MjYzOTE0NzY3IEwxNjMuMzY4NTMyODc1MzI4NTUsMTc3LjI5NTQwODMxMzM2ODMgTDE3My4zOTU5ODcyMDExMDc5LDE4MS44MTc1OTM1OTc1NDMzMiIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNjUiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjI2MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iOTguMTU0OTUyMDc2Njc3MzIiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9IjE5MS44NDUwNDc5MjMzMjI2OCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjcyIiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TzwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjIzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyNTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5QPC90ZXh0Pjx0ZXh0IHg9IjE3NS44NzM4MDE5MTY5MzI5IiB5PSI5MS4xNTQ5NTIwNzY2NzczMiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5NPC90ZXh0Pjx0ZXh0IHg9IjE3NS44NzM4MDE5MTY5MzI5IiB5PSIxODQuODQ1MDQ3OTIzMzIyNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TjwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48bGluZSB4MT0iMTgzLjk5NDgzNDc0MjkxMTYyIiB5MT0iMTE5LjUyMTkzNzI3MjgwNDU2IiB4Mj0iMTc0Ljg3ODk2NzE3NDAyMTI4IiB5Mj0iMTIzLjYzMzAxNDgwMzg3Mjc1IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxNzQuODc4OTY3MTc0MDIxMjgiIHkxPSIxNjYuMzY2OTg1MTk2MTI3MjUiIHgyPSIxODMuOTk0ODM0NzQyOTExNjIiIHkyPSIxNzAuNDc4MDYyNzI3MTk1NDQiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-bisector-converse:independent:interior-required",
+   "number": 7,
+   "lessonId": "g8-bisector-converse",
+   "chapter": "g8-12",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "P 到 OA、OB 所在兩相交直線的距離相等，但未說明 P 在 ∠AOB 內。能否推出 P 在這個角的內角平分線上？\nA. 可以，因為相交直線一定垂直。\nB. 沒有點可有兩個相等距離。\nC. 不一定；這個結論需要角內條件。\nD. 可以，不需任何位置條件。",
+    "en": "Distances to the two intersecting lines containing OA and OB are equal, but P is not stated to be inside ∠AOB. Can we conclude that P lies on this angle’s internal bisector?\nA. Yes, because all intersecting lines are perpendicular.\nB. No point can have two equal distances.\nC. Not necessarily; the interior condition is needed for that conclusion.\nD. Yes, with no position condition."
+   },
+   "answer": {
+    "zh": "C. 不一定；到兩條完整直線等距的點，也可能在另一條平分線上。",
+    "en": "C. Not necessarily. Equal distances to two full lines also occur on the other bisector."
+   },
+   "steps": [
+    {
+     "zh": "所求結論涉及指定的內角。",
+     "en": "The proposed conclusion concerns a particular internal angle."
+    },
+    {
+     "zh": "角外的等距點未必在該角的內角平分線上。",
+     "en": "An equidistant point outside that angle need not lie on its internal bisector."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "核對定理寫明的適用範圍。",
+     "en": "Check the domain written in the theorem."
+    },
+    {
+     "zh": "兩條完整相交直線形成多個角。",
+     "en": "Two intersecting full lines form several angles."
+    },
+    {
+     "zh": "使用這個逆命題時，要保留「P 在 ∠AOB 內」。",
+     "en": "Retain “P is inside ∠AOB” when using the stated converse."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明角內限制的作用。",
+     "en": "Explain the role of the interior restriction."
+    }
+   ]
+  },
+  {
+   "id": "g8-bisector-converse:independent:renamed-hl",
+   "number": 8,
+   "lessonId": "g8-bisector-converse",
+   "chapter": "g8-12",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "X 在 ∠AVB 內，XH⊥VA、XK⊥VB，且 XH=XK。證明 VX 是內角平分線。",
+    "en": "X is inside ∠AVB. XH⊥VA, XK⊥VB and XH=XK. Prove that VX is the internal angle bisector."
+   },
+   "answer": {
+    "zh": "△VXH≅△VXK（HL），由 V 點對應等角得 VX 是內角平分線。",
+    "en": "△VXH≅△VXK by HL; their equal angles at V make VX the internal bisector."
+   },
+   "steps": [
+    {
+     "zh": "由兩個垂直條件，△VXH 和 △VXK 均為直角三角形。",
+     "en": "The perpendicular conditions make △VXH and △VXK right triangles."
+    },
+    {
+     "zh": "VX=VX 為公共斜邊，而 XH=XK 是已知。",
+     "en": "VX=VX is the common hypotenuse, and XH=XK is given."
+    },
+    {
+     "zh": "所以 △VXH≅△VXK（HL）。",
+     "en": "Thus △VXH≅△VXK by HL."
+    },
+    {
+     "zh": "由對應角相等，得 ∠HVX=∠XVK。",
+     "en": "Corresponding angles give ∠HVX=∠XVK."
+    },
+    {
+     "zh": "因為 X 在角內，所以 VX 是該角的內角平分線。",
+     "en": "Since X is inside the angle, VX is its internal bisector."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出兩個直角及其對邊 VX。",
+     "en": "Identify the right angle in each triangle and the opposite side VX."
+    },
+    {
+     "zh": "HL 使用公共斜邊 VX 及已知等長直角邊 XH、XK。",
+     "en": "For HL, use common hypotenuse VX and the given equal legs XH, XK."
+    },
+    {
+     "zh": "全等推出 V 點等角；仍要保留 X 在角內的條件。",
+     "en": "Congruence gives equal angles at V; retain the condition that X is inside the angle."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出兩個直角三角形並指出公共斜邊。",
+     "en": "State both right triangles and identify the common hypotenuse."
+    },
+    {
+     "zh": "使用已知等直角邊及 HL。",
+     "en": "Use the given equal legs and HL."
+    },
+    {
+     "zh": "推出頂點等角，並保留角內條件。",
+     "en": "Deduce equal vertex angles and retain the interior condition."
+    },
+    {
+     "zh": "其他證法若條件完整、推論有據，亦接受。",
+     "en": "Accept another complete proof if every condition and deduction is justified."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI3MS4xMTc5MzU0NjMxMDU4MSIgeTE9IjE4My42MjcxMjQyOTY4Njg0MyIgeDI9IjI3OC4xMDAzOTI3NjUyNTEiIHkyPSItNC41NDM3MDg2NDI2ODU4MTQiPjwvbGluZT48bGluZSB4MT0iNzEuMTE3OTM1NDYzMTA1ODEiIHkxPSIxODMuNjI3MTI0Mjk2ODY4NDMiIHgyPSIzNDkuMTc0MzAxNDcxNDg4OTUiIHkyPSIyMTQuMTk5MjkwMTA1MTk5NSI+PC9saW5lPjxsaW5lIHgxPSI3MS4xMTc5MzU0NjMxMDU4MSIgeTE9IjE4My42MjcxMjQyOTY4Njg0MyIgeDI9IjE5MCIgeTI9IjE0NSIgY2xhc3M9ImF1eGlsaWFyeSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNTUuNDMxODc1NzM3OTQxMyIgeTI9IjEwNi45NzYwNjYxNTA1NjQzOCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE4NC4zODM3MDc1NTkxNzI0MiIgeTI9IjE5Ni4wODA2NDIzMTc4MzM5MyIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE3Ni40MTU1OTQwODQzNjI1IiB5MT0iMTIyLjYyNDYyMDUzOTE5NDQyIiB4Mj0iMTY5LjAxNjI4MTY1MzU3ODgiIHkyPSIxMjkuMzUxNDQ1NjExMzY5OTciIGNsYXNzPSJtYXJrIj48L2xpbmU+PGxpbmUgeDE9IjE4Mi4yMjE4MDQ3NDE5MDEyOCIgeTE9IjE2OS45OTM4NjY2MjAwODc3NyIgeDI9IjE5Mi4xNjE5MDI4MTcyNzExNCIgeTI9IjE3MS4wODY3NzU2OTc3NDYyIiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNDcuMjkyNjMyMDY0MDc5MiwxMTQuMzc1NTczNzI5OTU3NDcgTDE1NC42OTIxMzk2NDM0NzIzLDEyMi41MTQ4MTc0MDM4MTk1NiBMMTYyLjgzMTM4MzMxNzMzNDQsMTE1LjExNTMwOTgyNDQyNjQ4IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTczLjQ0OTU5OTY3NjI2NTU2LDE5NC44Nzg0NDIzMzI0MDk2NiBMMTc0LjY1MTc5OTY2MTY4OTg0LDE4My45NDQzMzQ0NDk1MDI4IEwxODUuNTg1OTA3NTQ0NTk2NywxODUuMTQ2NTM0NDM0OTI3MDgiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjcxLjExNzkzNTQ2MzEwNTgxIiBjeT0iMTgzLjYyNzEyNDI5Njg2ODQzIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjc4LjEwMDM5Mjc2NTI1MSIgY3k9Ii00LjU0MzcwODY0MjY4NTgxNCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjM0OS4xNzQzMDE0NzE0ODg5NSIgY3k9IjIxNC4xOTkyOTAxMDUxOTk1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTU1LjQzMTg3NTczNzk0MTMiIGN5PSIxMDYuOTc2MDY2MTUwNTY0MzgiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxODQuMzgzNzA3NTU5MTcyNDIiIGN5PSIxOTYuMDgwNjQyMzE3ODMzOTMiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3OC4xMTc5MzU0NjMxMDU4MSIgeT0iMTc2LjYyNzEyNDI5Njg2ODQzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlY8L3RleHQ+PHRleHQgeD0iMjg1LjEwMDM5Mjc2NTI1MSIgeT0iLTExLjU0MzcwODY0MjY4NTgxNCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjM1Ni4xNzQzMDE0NzE0ODg5NSIgeT0iMjA3LjE5OTI5MDEwNTE5OTUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5YPC90ZXh0Pjx0ZXh0IHg9IjE2Mi40MzE4NzU3Mzc5NDEzIiB5PSI5OS45NzYwNjYxNTA1NjQzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5IPC90ZXh0Pjx0ZXh0IHg9IjE5MS4zODM3MDc1NTkxNzI0MiIgeT0iMTg5LjA4MDY0MjMxNzgzMzkzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPks8L3RleHQ+PC9zdmc+",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjcxLjExNzkzNTQ2MzEwNTgxIiB5MT0iMTgzLjYyNzEyNDI5Njg2ODQzIiB4Mj0iMjc4LjEwMDM5Mjc2NTI1MSIgeTI9Ii00LjU0MzcwODY0MjY4NTgxNCI+PC9saW5lPjxsaW5lIHgxPSI3MS4xMTc5MzU0NjMxMDU4MSIgeTE9IjE4My42MjcxMjQyOTY4Njg0MyIgeDI9IjM0OS4xNzQzMDE0NzE0ODg5NSIgeTI9IjIxNC4xOTkyOTAxMDUxOTk1Ij48L2xpbmU+PGxpbmUgeDE9IjcxLjExNzkzNTQ2MzEwNTgxIiB5MT0iMTgzLjYyNzEyNDI5Njg2ODQzIiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE1NS40MzE4NzU3Mzc5NDEzIiB5Mj0iMTA2Ljk3NjA2NjE1MDU2NDM4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTg0LjM4MzcwNzU1OTE3MjQyIiB5Mj0iMTk2LjA4MDY0MjMxNzgzMzkzIiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48bGluZSB4MT0iMTc2LjQxNTU5NDA4NDM2MjUiIHkxPSIxMjIuNjI0NjIwNTM5MTk0NDIiIHgyPSIxNjkuMDE2MjgxNjUzNTc4OCIgeTI9IjEyOS4zNTE0NDU2MTEzNjk5NyIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMTgyLjIyMTgwNDc0MTkwMTI4IiB5MT0iMTY5Ljk5Mzg2NjYyMDA4Nzc3IiB4Mj0iMTkyLjE2MTkwMjgxNzI3MTE0IiB5Mj0iMTcxLjA4Njc3NTY5Nzc0NjIiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTE0Ny4yOTI2MzIwNjQwNzkyLDExNC4zNzU1NzM3Mjk5NTc0NyBMMTU0LjY5MjEzOTY0MzQ3MjMsMTIyLjUxNDgxNzQwMzgxOTU2IEwxNjIuODMxMzgzMzE3MzM0NCwxMTUuMTE1MzA5ODI0NDI2NDgiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNzMuNDQ5NTk5Njc2MjY1NTYsMTk0Ljg3ODQ0MjMzMjQwOTY2IEwxNzQuNjUxNzk5NjYxNjg5ODQsMTgzLjk0NDMzNDQ0OTUwMjggTDE4NS41ODU5MDc1NDQ1OTY3LDE4NS4xNDY1MzQ0MzQ5MjcwOCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNzEuMTE3OTM1NDYzMTA1ODEiIGN5PSIxODMuNjI3MTI0Mjk2ODY4NDMiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyNzguMTAwMzkyNzY1MjUxIiBjeT0iLTQuNTQzNzA4NjQyNjg1ODE0IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzQ5LjE3NDMwMTQ3MTQ4ODk1IiBjeT0iMjE0LjE5OTI5MDEwNTE5OTUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNTUuNDMxODc1NzM3OTQxMyIgY3k9IjEwNi45NzYwNjYxNTA1NjQzOCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE4NC4zODM3MDc1NTkxNzI0MiIgY3k9IjE5Ni4wODA2NDIzMTc4MzM5MyIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9Ijc4LjExNzkzNTQ2MzEwNTgxIiB5PSIxNzYuNjI3MTI0Mjk2ODY4NDMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+VjwvdGV4dD48dGV4dCB4PSIyODUuMTAwMzkyNzY1MjUxIiB5PSItMTEuNTQzNzA4NjQyNjg1ODE0IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMzU2LjE3NDMwMTQ3MTQ4ODk1IiB5PSIyMDcuMTk5MjkwMTA1MTk5NSIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlg8L3RleHQ+PHRleHQgeD0iMTYyLjQzMTg3NTczNzk0MTMiIHk9Ijk5Ljk3NjA2NjE1MDU2NDM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkg8L3RleHQ+PHRleHQgeD0iMTkxLjM4MzcwNzU1OTE3MjQyIiB5PSIxODkuMDgwNjQyMzE3ODMzOTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+SzwvdGV4dD48L3N2Zz4="
+   }
+  },
+  {
+   "id": "g8-bisector-converse:exit:missing-perpendicular",
+   "number": 9,
+   "lessonId": "g8-bisector-converse",
+   "chapter": "g8-12",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "P 在 ∠AOB 內，M 在 OA 上，N 在 OB 上，且 PM=PN，但沒有垂直條件。這是否足以證明 OP 是平分線？",
+    "en": "P is inside ∠AOB. M lies on OA, N lies on OB and PM=PN. No perpendicular conditions are given. Is this enough to prove that OP is the bisector?"
+   },
+   "answer": {
+    "zh": "不足夠；PM、PN 未必表示到兩邊的垂直距離。",
+    "en": "No. PM and PN need not be the perpendicular distances to the sides."
+   },
+   "steps": [
+    {
+     "zh": "逆命題比較的是距離，即垂線段長。",
+     "en": "The converse compares distances, meaning perpendicular lengths."
+    },
+    {
+     "zh": "任意連到兩邊的等長線段，並不保證這個前提。",
+     "en": "Equal arbitrary segments ending on the sides do not supply that premise."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "核對距離的定義。",
+     "en": "Check the definition of distance."
+    },
+    {
+     "zh": "M、N 在邊上，不會使線段自動垂直。",
+     "en": "M and N being on the sides does not make the segments perpendicular."
+    },
+    {
+     "zh": "欠缺 PM⊥OA 及 PN⊥OB。",
+     "en": "The missing facts are PM⊥OA and PN⊥OB."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "指出不能推出，並說明欠缺兩個垂直條件。",
+     "en": "Reject the inference and name the missing perpendicular facts."
+    }
+   ]
+  },
+  {
+   "id": "g8-bisector-converse:exit:choose-converse",
+   "number": 10,
+   "lessonId": "g8-bisector-converse",
+   "chapter": "g8-12",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "P 在角內，且到兩邊的垂直距離相等。哪個結果直接告訴我們 P 位於哪裡？\nA. 只用三組等角，毋須邊長資料。\nB. 角平分線性質的逆命題。\nC. 先假設 OP 平分該角，再用正向性質。\nD. 只用三角形周長公式。",
+    "en": "P is inside the angle and its two perpendicular distances are equal. Which result directly tells us where P lies?\nA. Equality of all three angles, without side data.\nB. The converse of the angle-bisector property.\nC. The forward property, starting by assuming OP bisects the angle.\nD. The triangle perimeter formula alone."
+   },
+   "answer": {
+    "zh": "B. 由逆命題得 P 在內角平分線上。",
+    "en": "B. The converse places P on the internal angle bisector."
+   },
+   "steps": [
+    {
+     "zh": "垂直等距是已知。",
+     "en": "Equal perpendicular distances are the given facts."
+    },
+    {
+     "zh": "所求是平分線位置，因此使用逆命題。",
+     "en": "The desired conclusion is the bisector, so use the converse."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知與目標。",
+     "en": "Separate given facts from the target."
+    },
+    {
+     "zh": "本題目標不是長度。",
+     "en": "The target is not a length here."
+    },
+    {
+     "zh": "由逆命題，垂直等距推出內角平分線。",
+     "en": "Equal distances imply the interior bisector by the converse."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選取與已知資料相配的推論方向。",
+     "en": "Choose the direction that matches the given facts."
+    }
+   ]
+  },
+  {
+   "id": "g8-bisector-converse:supplement:perimeter-small",
+   "number": 11,
+   "lessonId": "g8-bisector-converse",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "P 在內角平分線上，PM⊥OA、PN⊥OB。PM=3 cm，△OPM 周長為 12 cm。求 OP+ON。",
+    "en": "P lies on the internal bisector, PM⊥OA and PN⊥OB. PM=3 cm and △OPM has perimeter 12 cm. Find OP+ON."
+   },
+   "answer": {
+    "zh": "OP+ON=9 cm。",
+    "en": "OP+ON=9 cm."
+   },
+   "steps": [
+    {
+     "zh": "兩個直角三角形全等，故 OM=ON。",
+     "en": "The right triangles are congruent, giving OM=ON."
+    },
+    {
+     "zh": "OP+ON=OP+OM=12−3=9 cm。",
+     "en": "OP+ON=OP+OM=12−3=9 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出與 ON 對應的一邊。",
+     "en": "Find the corresponding pair involving ON."
+    },
+    {
+     "zh": "OM=ON，因此從周長減去 PM。",
+     "en": "OM=ON, so subtract PM from the perimeter."
+    },
+    {
+     "zh": "計算 12−3。",
+     "en": "Compute 12−3."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用 OM=ON，並減去已知直角邊。",
+     "en": "Use OM=ON and subtract the given leg."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTcuODE3MTIzMjQ4MDA1MTUsMTMwLjIwMDEyMDg4ODE1NDU0IEEzNiwzNiAwIDAsMSAxMDEsMTQ1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTEwNywxNDUgQTQyLDQyIDAgMCwxIDEwMy4yODY2NDM3ODkzMzkzNCwxNjIuMjY2NTI1NjMwNDg2MzciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDEwMi42NzcxMzczNjA4NTIzMyBMMTYzLjM2ODUzMjg3NTMyODU1LDExMi43MDQ1OTE2ODY2MzE2OSBMMTczLjM5NTk4NzIwMTEwNzksMTA4LjE4MjQwNjQwMjQ1NjY4IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDE4Ny4zMjI4NjI2MzkxNDc2NyBMMTYzLjM2ODUzMjg3NTMyODU1LDE3Ny4yOTU0MDgzMTMzNjgzIEwxNzMuMzk1OTg3MjAxMTA3OSwxODEuODE3NTkzNTk3NTQzMzIiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik05Ny44MTcxMjMyNDgwMDUxNSwxMzAuMjAwMTIwODg4MTU0NTQgQTM2LDM2IDAgMCwxIDEwMSwxNDUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTA3LDE0NSBBNDIsNDIgMCAwLDEgMTAzLjI4NjY0Mzc4OTMzOTM0LDE2Mi4yNjY1MjU2MzA0ODYzNyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIyNjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9Ijk4LjE1NDk1MjA3NjY3NzMyIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSIxOTEuODQ1MDQ3OTIzMzIyNjgiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iOTEuMTU0OTUyMDc2Njc3MzIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iMTg0Ljg0NTA0NzkyMzMyMjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk48L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-bisector-converse:supplement:perimeter-large",
+   "number": 12,
+   "lessonId": "g8-bisector-converse",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "P 在內角平分線上，PM⊥OA、PN⊥OB。PM=9 cm，△OPM 周長為 36 cm。求 OP+ON。",
+    "en": "P lies on the internal bisector, PM⊥OA and PN⊥OB. PM=9 cm and △OPM has perimeter 36 cm. Find OP+ON."
+   },
+   "answer": {
+    "zh": "OP+ON=27 cm。",
+    "en": "OP+ON=27 cm."
+   },
+   "steps": [
+    {
+     "zh": "由全等得 OM=ON。",
+     "en": "Congruence gives OM=ON."
+    },
+    {
+     "zh": "所求兩邊和為 36−9=27 cm。",
+     "en": "The two requested sides total 36−9=27 cm."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "周長包括 OP、OM、PM。",
+     "en": "The perimeter contains OP, OM and PM."
+    },
+    {
+     "zh": "把 ON 換成 OM。",
+     "en": "Replace ON by OM."
+    },
+    {
+     "zh": "從 36 減去 PM=9。",
+     "en": "Subtract PM=9 from 36."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "找對對應邊並求正確總和。",
+     "en": "Identify the correct corresponding side and total."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNOTcuODE3MTIzMjQ4MDA1MTUsMTMwLjIwMDEyMDg4ODE1NDU0IEEzNiwzNiAwIDAsMSAxMDEsMTQ1IiBjbGFzcz0iY29uc3RydWN0aW9uIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTEwNywxNDUgQTQyLDQyIDAgMCwxIDEwMy4yODY2NDM3ODkzMzkzNCwxNjIuMjY2NTI1NjMwNDg2MzciIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg==",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDEwMi42NzcxMzczNjA4NTIzMyBMMTYzLjM2ODUzMjg3NTMyODU1LDExMi43MDQ1OTE2ODY2MzE2OSBMMTczLjM5NTk4NzIwMTEwNzksMTA4LjE4MjQwNjQwMjQ1NjY4IiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTU4Ljg0NjM0NzU5MTE1MzU1LDE4Ny4zMjI4NjI2MzkxNDc2NyBMMTYzLjM2ODUzMjg3NTMyODU1LDE3Ny4yOTU0MDgzMTMzNjgzIEwxNzMuMzk1OTg3MjAxMTA3OSwxODEuODE3NTkzNTk3NTQzMzIiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik05Ny44MTcxMjMyNDgwMDUxNSwxMzAuMjAwMTIwODg4MTU0NTQgQTM2LDM2IDAgMCwxIDEwMSwxNDUiIGNsYXNzPSJjb25zdHJ1Y3Rpb24iIGZpbGw9Im5vbmUiPjwvcGF0aD48cGF0aCBkPSJNMTA3LDE0NSBBNDIsNDIgMCAwLDEgMTAzLjI4NjY0Mzc4OTMzOTM0LDE2Mi4yNjY1MjU2MzA0ODYzNyIgY2xhc3M9ImNvbnN0cnVjdGlvbiIgZmlsbD0ibm9uZSI+PC9wYXRoPjxjaXJjbGUgY3g9IjY1IiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMzAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIyNjAiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9Ijk4LjE1NDk1MjA3NjY3NzMyIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSIxOTEuODQ1MDQ3OTIzMzIyNjgiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48dGV4dCB4PSI3MiIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk88L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyMyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5BPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjUzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkI8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+UDwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iOTEuMTU0OTUyMDc2Njc3MzIiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TTwvdGV4dD48dGV4dCB4PSIxNzUuODczODAxOTE2OTMyOSIgeT0iMTg0Ljg0NTA0NzkyMzMyMjY4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk48L3RleHQ+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g8-bisector-converse:supplement:equal-legs-not-op",
+   "number": 13,
+   "lessonId": "g8-bisector-converse",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "P 在角內，PM⊥OA、PN⊥OB，且 PM=PN=5 cm。哪個結論可直接推出？\nA. OP 平分該角；單憑 5 cm 不能決定 OP 的長。\nB. OP=5 cm。\nC. 整個角一定為 90°。\nD. M=N。",
+    "en": "P is inside the angle, PM⊥OA, PN⊥OB and PM=PN=5 cm. Which conclusion follows directly?\nA. OP bisects the angle; its length is not determined by 5 cm alone.\nB. OP=5 cm.\nC. The whole angle must be 90°.\nD. M=N."
+   },
+   "answer": {
+    "zh": "A. 第一項；逆命題決定方向，但單一距離不能決定 OP 的長。",
+    "en": "A. The first conclusion: the converse determines the direction, not OP’s length from one distance alone."
+   },
+   "steps": [
+    {
+     "zh": "垂直等距符合逆命題。",
+     "en": "Equal perpendicular distances satisfy the converse."
+    },
+    {
+     "zh": "不同角度可有相同垂直距離，卻有不同 OP 長度。",
+     "en": "Different angle openings can have that same perpendicular distance but different OP lengths."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清斜邊與垂直直角邊。",
+     "en": "Distinguish the hypotenuse from a perpendicular leg."
+    },
+    {
+     "zh": "定理推出的是角平分線。",
+     "en": "The theorem concludes an angle bisector."
+    },
+    {
+     "zh": "題目沒有提供角度大小或 OP 長度。",
+     "en": "No angle size or OP length has been supplied."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "指出平分線結論，不憑空加上長度或角度。",
+     "en": "State the bisector conclusion without inventing a length or angle."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i5bm+5L2V56S65oSP5ZyW77yb6Zmk5L2c5ZyW5Lu75YuZ5aSW77yM5ZyW5b2i5LiN5oyJ5q+U5L6L44CCIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQo8L3N0eWxlPjx0aXRsZT7lub7kvZXnpLrmhI/lnJbvvJvpmaTkvZzlnJbku7vli5nlpJbvvIzlnJblvaLkuI3mjInmr5TkvovjgII8L3RpdGxlPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMyMCIgeTI9IjMwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMjYwIj48L2xpbmU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMTkwIiB5Mj0iMTQ1IiBjbGFzcz0iYXV4aWxpYXJ5Ij48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iOTguMTU0OTUyMDc2Njc3MzIiIGNsYXNzPSJkaXN0YW5jZSI+PC9saW5lPjxsaW5lIHgxPSIxOTAiIHkxPSIxNDUiIHgyPSIxNjguODczODAxOTE2OTMyOSIgeTI9IjE5MS44NDUwNDc5MjMzMjI2OCIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE4My45OTQ4MzQ3NDI5MTE2MiIgeTE9IjExOS41MjE5MzcyNzI4MDQ1NiIgeDI9IjE3NC44Nzg5NjcxNzQwMjEyOCIgeTI9IjEyMy42MzMwMTQ4MDM4NzI3NSIgY2xhc3M9Im1hcmsiPjwvbGluZT48bGluZSB4MT0iMTc0Ljg3ODk2NzE3NDAyMTI4IiB5MT0iMTY2LjM2Njk4NTE5NjEyNzI1IiB4Mj0iMTgzLjk5NDgzNDc0MjkxMTYyIiB5Mj0iMTcwLjQ3ODA2MjcyNzE5NTQ0IiBjbGFzcz0ibWFyayI+PC9saW5lPjxwYXRoIGQ9Ik0xNTguODQ2MzQ3NTkxMTUzNTUsMTAyLjY3NzEzNzM2MDg1MjMzIEwxNjMuMzY4NTMyODc1MzI4NTUsMTEyLjcwNDU5MTY4NjYzMTY5IEwxNzMuMzk1OTg3MjAxMTA3OSwxMDguMTgyNDA2NDAyNDU2NjgiIGNsYXNzPSJyaWdodCIgZmlsbD0ibm9uZSI+PC9wYXRoPjxwYXRoIGQ9Ik0xNTguODQ2MzQ3NTkxMTUzNTUsMTg3LjMyMjg2MjYzOTE0NzY3IEwxNjMuMzY4NTMyODc1MzI4NTUsMTc3LjI5NTQwODMxMzM2ODMgTDE3My4zOTU5ODcyMDExMDc5LDE4MS44MTc1OTM1OTc1NDMzMiIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PGNpcmNsZSBjeD0iNjUiIGN5PSIxNDUiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjI2MCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iOTguMTU0OTUyMDc2Njc3MzIiIHI9IjIuOCIgZmlsbD0iY3VycmVudENvbG9yIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNjguODczODAxOTE2OTMyOSIgY3k9IjE5MS44NDUwNDc5MjMzMjI2OCIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjx0ZXh0IHg9IjcyIiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TzwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjIzIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPkE8L3RleHQ+PHRleHQgeD0iMzI3IiB5PSIyNTMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QjwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5QPC90ZXh0Pjx0ZXh0IHg9IjE3NS44NzM4MDE5MTY5MzI5IiB5PSI5MS4xNTQ5NTIwNzY2NzczMiIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5NPC90ZXh0Pjx0ZXh0IHg9IjE3NS44NzM4MDE5MTY5MzI5IiB5PSIxODQuODQ1MDQ3OTIzMzIyNjgiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+TjwvdGV4dD48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSItMTUgLTE1IDQxMCAzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48c3R5bGU+CnN2Z3tmb250LWZhbWlseTpBcmlhbCxzeXN0ZW0tdWksc2Fucy1zZXJpZjtjb2xvcjojMTczZTNhO2JhY2tncm91bmQ6d2hpdGV9CmxpbmUscGF0aHtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyfQouYXV4aWxpYXJ5e3N0cm9rZTojNzE4NDc4O3N0cm9rZS1kYXNoYXJyYXk6NSA0fQouYXhpc3tzdHJva2U6I2EyNWMzMTtzdHJva2UtZGFzaGFycmF5OjggNDtzdHJva2Utd2lkdGg6Mi4zfQouZGlzdGFuY2V7c3Ryb2tlOiMyODU0M2Q7c3Ryb2tlLXdpZHRoOjIuNX0KLnNsYW50ZWR7c3Ryb2tlOiNhMjZjNDM7c3Ryb2tlLWRhc2hhcnJheTozIDR9Ci5jb25zdHJ1Y3Rpb257c3Ryb2tlOiM4YjhkODU7c3Ryb2tlLXdpZHRoOjEuMn0KLnJpZ2h0e3N0cm9rZS13aWR0aDoxLjV9Ci5ncmlke3N0cm9rZTojY2JkOGNlO3N0cm9rZS13aWR0aDouN30KZWxsaXBzZXtzdHJva2U6Y3VycmVudENvbG9yO3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0KPC9zdHlsZT48dGl0bGU+R2VvbWV0cnkgZGlhZ3JhbTsgbm90IGRyYXduIHRvIHNjYWxlIGV4Y2VwdCBmb3IgY29uc3RydWN0aW9uIHRhc2tzLjwvdGl0bGU+PGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMzIwIiB5Mj0iMzAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIzMjAiIHkyPSIyNjAiPjwvbGluZT48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxOTAiIHkyPSIxNDUiIGNsYXNzPSJhdXhpbGlhcnkiPjwvbGluZT48bGluZSB4MT0iMTkwIiB5MT0iMTQ1IiB4Mj0iMTY4Ljg3MzgwMTkxNjkzMjkiIHkyPSI5OC4xNTQ5NTIwNzY2NzczMiIgY2xhc3M9ImRpc3RhbmNlIj48L2xpbmU+PGxpbmUgeDE9IjE5MCIgeTE9IjE0NSIgeDI9IjE2OC44NzM4MDE5MTY5MzI5IiB5Mj0iMTkxLjg0NTA0NzkyMzMyMjY4IiBjbGFzcz0iZGlzdGFuY2UiPjwvbGluZT48bGluZSB4MT0iMTgzLjk5NDgzNDc0MjkxMTYyIiB5MT0iMTE5LjUyMTkzNzI3MjgwNDU2IiB4Mj0iMTc0Ljg3ODk2NzE3NDAyMTI4IiB5Mj0iMTIzLjYzMzAxNDgwMzg3Mjc1IiBjbGFzcz0ibWFyayI+PC9saW5lPjxsaW5lIHgxPSIxNzQuODc4OTY3MTc0MDIxMjgiIHkxPSIxNjYuMzY2OTg1MTk2MTI3MjUiIHgyPSIxODMuOTk0ODM0NzQyOTExNjIiIHkyPSIxNzAuNDc4MDYyNzI3MTk1NDQiIGNsYXNzPSJtYXJrIj48L2xpbmU+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxMDIuNjc3MTM3MzYwODUyMzMgTDE2My4zNjg1MzI4NzUzMjg1NSwxMTIuNzA0NTkxNjg2NjMxNjkgTDE3My4zOTU5ODcyMDExMDc5LDEwOC4xODI0MDY0MDI0NTY2OCIgY2xhc3M9InJpZ2h0IiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTTE1OC44NDYzNDc1OTExNTM1NSwxODcuMzIyODYyNjM5MTQ3NjcgTDE2My4zNjg1MzI4NzUzMjg1NSwxNzcuMjk1NDA4MzEzMzY4MyBMMTczLjM5NTk4NzIwMTEwNzksMTgxLjgxNzU5MzU5NzU0MzMyIiBjbGFzcz0icmlnaHQiIGZpbGw9Im5vbmUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2NSIgY3k9IjE0NSIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjYwIiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTQ1IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMTY4Ljg3MzgwMTkxNjkzMjkiIGN5PSI5OC4xNTQ5NTIwNzY2NzczMiIgcj0iMi44IiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE2OC44NzM4MDE5MTY5MzI5IiBjeT0iMTkxLjg0NTA0NzkyMzMyMjY4IiByPSIyLjgiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9jaXJjbGU+PHRleHQgeD0iNzIiIHk9IjEzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5PPC90ZXh0Pjx0ZXh0IHg9IjMyNyIgeT0iMjMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9ImN1cnJlbnRDb2xvciI+QTwvdGV4dD48dGV4dCB4PSIzMjciIHk9IjI1MyIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5CPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTM4IiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPlA8L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjkxLjE1NDk1MjA3NjY3NzMyIiBmb250LXNpemU9IjE4IiBmaWxsPSJjdXJyZW50Q29sb3IiPk08L3RleHQ+PHRleHQgeD0iMTc1Ljg3MzgwMTkxNjkzMjkiIHk9IjE4NC44NDUwNDc5MjMzMjI2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iY3VycmVudENvbG9yIj5OPC90ZXh0Pjwvc3ZnPg=="
+   }
+  },
+  {
+   "id": "g8-bisector-converse:supplement:different-given-goal",
+   "number": 14,
+   "lessonId": "g8-bisector-converse",
+   "chapter": "g8-12",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "完成兩句：正向「已知___，證明垂直距離相等」；逆向「已知___，證明內角平分線」。須包括位置及垂直條件。",
+    "en": "Complete two sentences: forward direction, given ___, prove equal perpendicular distances; converse, given ___, prove the internal bisector. Include all position and perpendicular conditions."
+   },
+   "answer": {
+    "zh": "正向：角內點在平分線上，並作兩邊垂足；逆向：角內點到兩邊垂直距離相等。",
+    "en": "Forward: an interior point on the bisector, with perpendicular feet. Converse: an interior point with equal perpendicular distances to the sides."
+   },
+   "steps": [
+    {
+     "zh": "正向證明用平分線給出頂點等角。",
+     "en": "In the forward proof, the bisector gives equal vertex angles."
+    },
+    {
+     "zh": "逆向證明用等直角邊及公共斜邊作 HL。",
+     "en": "In the converse, equal legs and the common hypotenuse give HL."
+    },
+    {
+     "zh": "逆向須保留「角內」及「垂直距離」。",
+     "en": "Keep “inside” and “perpendicular distance” in the converse."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先問證明開始前已知甚麼。",
+     "en": "Ask what is known before any proof begins."
+    },
+    {
+     "zh": "平分線與等距的角色交換。",
+     "en": "The roles of bisector and equal distances exchange."
+    },
+    {
+     "zh": "把適用範圍及垂直事實清楚寫出。",
+     "en": "Write the necessary domain and perpendicular facts explicitly."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出兩個方向，沒有循環假設。",
+     "en": "Give both directions without circular assumptions."
+    }
+   ]
+  },
+  {
+   "id": "g8-bisector-converse:extension:third-bisector",
+   "number": 15,
+   "lessonId": "g8-bisector-converse",
+   "chapter": "g8-12",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "I 在 △ABC 內，並在 A、B 的內角平分線上。D、E、F 分別是 I 到 AB、AC、BC 的垂足。證明 I 亦在 C 的內角平分線上。",
+    "en": "I is inside △ABC and lies on the internal bisectors at A and B. Let D,E,F be its perpendicular feet on AB,AC,BC respectively. Prove that I also lies on the internal bisector at C."
+   },
+   "answer": {
+    "zh": "ID=IE、ID=IF，故 IE=IF；由 C 角內的逆命題，I 在 C 的平分線上。",
+    "en": "ID=IE and ID=IF, hence IE=IF. The interior converse at C places I on C’s bisector."
+   },
+   "steps": [
+    {
+     "zh": "A 角的平分線性質給出 ID=IE。",
+     "en": "The bisector at A gives ID=IE."
+    },
+    {
+     "zh": "B 角的平分線性質給出 ID=IF。",
+     "en": "The bisector at B gives ID=IF."
+    },
+    {
+     "zh": "所以 IE=IF，這是到 CA、CB 的垂直距離。",
+     "en": "Therefore IE=IF. These are perpendicular distances to CA and CB."
+    },
+    {
+     "zh": "I 在 ∠ACB 內，因此由逆命題得第三條平分線。",
+     "en": "I is inside ∠ACB, so its converse gives the third bisector."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出兩條涉及到 AB 距離的等式。",
+     "en": "Write two equalities involving the distance to AB."
+    },
+    {
+     "zh": "ID 把 IE 和 IF 連起來。",
+     "en": "ID links IE and IF."
+    },
+    {
+     "zh": "以 IE=IF 配合 C 角內條件使用逆命題。",
+     "en": "Use IE=IF with the interior condition at C."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用兩次正向性質，再配合角內條件使用逆命題。",
+     "en": "Use both forward properties and the final converse with the interior condition."
+    },
+    {
+     "zh": "其他證法若條件完整、推論有據，亦接受。",
+     "en": "Accept another complete proof if every condition and deduction is justified."
+    }
+   ]
+  },
+  {
+   "id": "g8-bisector-converse:extension:vertex-degeneracy",
+   "number": 16,
+   "lessonId": "g8-bisector-converse",
+   "chapter": "g8-12",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "有人令 P=O，得到兩個零距離，便想用 HL 定義射線 OP 為角平分線。說明這個證明設定為何不成立。",
+    "en": "Someone puts P=O, obtains two zero distances, and tries to use HL to define the ray OP as an angle bisector. Explain why this proof setup fails."
+   },
+   "answer": {
+    "zh": "O、P 不是兩個不同的點，不能這樣確定射線 OP；兩個所謂三角形亦退化。定理的角內點設定不包括頂點。",
+    "en": "OP is not a ray determined by two distinct points, and both supposed triangles are degenerate. The theorem’s interior-point setup excludes the vertex."
+   },
+   "steps": [
+    {
+     "zh": "射線 OP 要求 P≠O。",
+     "en": "A ray OP requires P≠O."
+    },
+    {
+     "zh": "P=O 時沒有可用 HL 的非退化直角三角形。",
+     "en": "With P=O there are no nondegenerate right triangles for HL."
+    },
+    {
+     "zh": "須按題目保留角內點的假設。",
+     "en": "Use the interior-point hypothesis as stated."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩個重合點能否這樣確定射線？",
+     "en": "Can two identical points determine a ray?"
+    },
+    {
+     "zh": "檢查兩個三角形是否有正面積。",
+     "en": "Check whether the two triangles have positive area."
+    },
+    {
+     "zh": "頂點不是開角內部的點。",
+     "en": "The vertex is not an interior point of the open angle."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "指出射線不能如此確定，以及三角形退化兩個問題。",
+     "en": "Identify both the undefined ray and degenerate-triangle problems."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "角平分線：逆命題與應用",
+    "en": "Angle bisectors: the converse and applications"
+   },
+   "body": {
+    "zh": "分清正逆兩個方向，完成 HL 證明，再把等距用於角度及周長問題。",
+    "en": "Separate the two directions, construct an HL proof, and use equal distances in angle and perimeter problems."
+   },
+   "steps": [
+    {
+     "zh": "先備：正向性質、直角三角形的斜邊與直角邊、HL 及角內點的意思。",
+     "en": "The forward property, right-triangle hypotenuse and leg, HL, and the meaning of a point inside an angle."
+    }
+   ],
+   "notes": {
+    "zh": "八上全等三角形・角平分線\n示範以 OP 為斜邊的 HL，再讓學生把已知與待證分開標記。每個證明均清楚保留角內及垂直條件。",
+    "en": "Year 8, upper volume · congruent triangles · angle bisectors\nModel HL with OP as the hypotenuse, then ask pupils to label given and required facts separately. Make the interior and perpendicular conditions visible in each proof."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找直角。",
+    "en": "Locate the right angle first."
+   },
+   "questionId": "g8-bisector-converse:prior:hypotenuse"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認正向命題的已知。",
+    "en": "Identify what was given in the forward statement."
+   },
+   "questionId": "g8-bisector-converse:prior:direction"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "P 在角內，PM、PN 分別垂直兩邊且等長。OP 必平分該角嗎？",
+    "en": "P lies inside an angle. Perpendiculars PM and PN to its sides are equal. Does OP bisect the angle?"
+   },
+   "steps": [
+    {
+     "zh": "兩個直角三角形共用斜邊 OP，並有一對對應直角邊相等。由 HL 得兩角相等。",
+     "en": "Two right triangles share hypotenuse OP and have one equal pair of legs. HL gives equal angles."
+    }
+   ],
+   "notes": {
+    "zh": "先不標出角相等。若兩條垂線段等長，可用哪兩個三角形及哪些已知邊找出平分線？",
+    "en": "Hide the angle-equality marks. If the perpendicular lengths match, which triangles and which given sides can locate the bisector?"
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出兩個直角及其對邊 OP。",
+    "en": "Identify the right angle in each triangle and the opposite side OP."
+   },
+   "questionId": "g8-bisector-converse:worked:hl-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出兩個直角及其對邊 OP。",
+    "en": "Identify the right angle in each triangle and the opposite side OP."
+   },
+   "questionId": "g8-bisector-converse:guided:hl-fill"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "題目未直接給出 OP 是平分線。",
+    "en": "You have not been given that OP is a bisector."
+   },
+   "questionId": "g8-bisector-converse:independent:converse-half-angle"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用逆命題找 O 點另一個角。",
+    "en": "Use the converse to find the other angle at O."
+   },
+   "questionId": "g8-bisector-converse:independent:converse-whole-angle"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "核對定理寫明的適用範圍。",
+    "en": "Check the domain written in the theorem."
+   },
+   "questionId": "g8-bisector-converse:independent:interior-required"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出兩個直角及其對邊 VX。",
+    "en": "Identify the right angle in each triangle and the opposite side VX."
+   },
+   "questionId": "g8-bisector-converse:independent:renamed-hl"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "若只知 M、N 在兩邊且 PM = PN，結論仍成立。",
+    "en": "PM = PN suffices for arbitrary M and N on the sides."
+   },
+   "steps": [
+    {
+     "zh": "用兩條正坐標軸作角的兩邊。取 P(2,1)、M(4,0)、N(0,2)，PM = PN = √5，但 P 不在平分線 y = x 上。",
+     "en": "Use the positive axes. With P(2,1), M(4,0), N(0,2), PM = PN = √5 but P lies off the bisector y = x."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 用兩條正坐標軸作角的兩邊。取 P(2,1)、M(4,0)、N(0,2)，PM = PN = √5，但 P 不在平分線 y = x 上。\n找出與 ON 對應的一邊。",
+    "en": "False · Use the positive axes. With P(2,1), M(4,0), N(0,2), PM = PN = √5 but P lies off the bisector y = x.\nFind the corresponding pair involving ON."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 用兩條正坐標軸作角的兩邊。取 P(2,1)、M(4,0)、N(0,2)，PM = PN = √5，但 P 不在平分線 y = x 上。",
+      "en": "Check the conditions again. Use the positive axes. With P(2,1), M(4,0), N(0,2), PM = PN = √5 but P lies off the bisector y = x."
+     },
+     {
+      "zh": "判斷正確。 用兩條正坐標軸作角的兩邊。取 P(2,1)、M(4,0)、N(0,2)，PM = PN = √5，但 P 不在平分線 y = x 上。",
+      "en": "Correct. Use the positive axes. With P(2,1), M(4,0), N(0,2), PM = PN = √5 but P lies off the bisector y = x."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "核對距離的定義。",
+    "en": "Check the definition of distance."
+   },
+   "questionId": "g8-bisector-converse:exit:missing-perpendicular"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知與目標。",
+    "en": "Separate given facts from the target."
+   },
+   "questionId": "g8-bisector-converse:exit:choose-converse"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出與 ON 對應的一邊。",
+    "en": "Find the corresponding pair involving ON."
+   },
+   "questionId": "g8-bisector-converse:supplement:perimeter-small"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "周長包括 OP、OM、PM。",
+    "en": "The perimeter contains OP, OM and PM."
+   },
+   "questionId": "g8-bisector-converse:supplement:perimeter-large"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清斜邊與垂直直角邊。",
+    "en": "Distinguish the hypotenuse from a perpendicular leg."
+   },
+   "questionId": "g8-bisector-converse:supplement:equal-legs-not-op"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先問證明開始前已知甚麼。",
+    "en": "Ask what is known before any proof begins."
+   },
+   "questionId": "g8-bisector-converse:supplement:different-given-goal"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出兩條涉及到 AB 距離的等式。",
+    "en": "Write two equalities involving the distance to AB."
+   },
+   "questionId": "g8-bisector-converse:extension:third-bisector"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩個重合點能否這樣確定射線？",
+    "en": "Can two identical points determine a ray?"
+   },
+   "questionId": "g8-bisector-converse:extension:vertex-degeneracy"
+  }
+ ]
+}

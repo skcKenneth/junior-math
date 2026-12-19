@@ -1,0 +1,1187 @@
+{
+ "id": "g7-statistical-surveys",
+ "chapter": "g7-10",
+ "kind": "pack",
+ "title": {
+  "zh": "統計調查：樣本、比例與結論",
+  "en": "Statistical surveys: samples, proportions and claims"
+ },
+ "path": "teaching/classroom-packs/g7-statistical-surveys/",
+ "count": 16,
+ "summary": {
+  "zh": "選擇合理調查方法、讀取比例，並交代樣本估計的限制。",
+  "en": "Choose a defensible survey method, read proportions and state the limits of sample-based estimates."
+ },
+ "questions": [
+  {
+   "id": "g7-statistical-surveys:worked:population-sample-model",
+   "number": 1,
+   "lessonId": "g7-statistical-surveys",
+   "chapter": "g7-10",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "學校有 400 名學生，從完整學生名單隨機選 40 人調查上學方式。指出總體、個體、樣本及樣本容量。",
+    "en": "A school has 400 pupils. To study how they travel to school, randomly select 40 names from the complete pupil list and survey them. Identify the population, individual, sample and sample size."
+   },
+   "answer": {
+    "zh": "總體：400 名學生的上學方式資料；個體：每名學生的上學方式資料；樣本：所選 40 人的資料；樣本容量：40。",
+    "en": "Population: all 400 pupils’ travel information; individual: one pupil’s travel information; sample: the 40 selected pupils’ travel information; sample size: 40."
+   },
+   "steps": [
+    {
+     "zh": "目標是全校學生的資料，不只是所選 40 人。",
+     "en": "The target is information about every pupil, not only the 40 selected."
+    },
+    {
+     "zh": "樣本是所選觀察資料的集合，容量是觀察數量。",
+     "en": "The sample contains the selected observations; its size counts observations."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認目標總體及實際選人方法。",
+     "en": "Identify the target population and the exact way participants are selected."
+    },
+    {
+     "zh": "想想哪些人沒有機會或有不同機會被選。",
+     "en": "Ask who has no chance or a different chance of selection."
+    },
+    {
+     "zh": "分清合理抽樣設計與保證一次樣本完全準確。",
+     "en": "Distinguish a sound sampling design from a guarantee that one realised sample is exact."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-statistical-surveys:guided:sector-model",
+   "number": 2,
+   "lessonId": "g7-statistical-surveys",
+   "chapter": "g7-10",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "40 人調查中，步行 12 人、單車 8 人、巴士 20 人。求步行部分扇形的圓心角。\n步行比例：$\\frac{12}{40}=\\frac{3}{\\square}$。\n圓心角：$\\frac{12}{40}\\times360^{\\circ}=\\square^{\\circ}$。\n核對：步行人數不到全組一半，所以角度應小於 ____°。\n類別  |  頻數\n步行  |  12\n單車  |  8\n巴士  |  20",
+    "en": "In a survey of 40 pupils, 12 walk, 8 cycle and 20 take a bus. Find the walking sector’s central angle.\nWalking proportion: $\\frac{12}{40}=\\frac{3}{\\square}$.\nCentral angle: $\\frac{12}{40}\\times360^{\\circ}=\\square^{\\circ}$.\nCheck: the walking part is less than half the group, so its angle must be less than ____°.\nCategory  |  Frequency\nWalk  |  12\nCycle  |  8\nBus  |  20"
+   },
+   "answer": {
+    "zh": "$108$ °。",
+    "en": "$108$ °."
+   },
+   "steps": [
+    {
+     "zh": "所給類別把每次觀察恰好記錄一次。",
+     "en": "The given categories account for every observation exactly once."
+    },
+    {
+     "zh": "用 $\\frac{12}{40}$ 乘全圓的 360°。",
+     "en": "Use $\\frac{12}{40}$ of the full 360° circle."
+    },
+    {
+     "zh": "所求為 $108$。",
+     "en": "The requested result is $108$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "步行 12 人，總數為 12＋8＋20＝40。",
+     "en": "The walking count is 12; the total is 12+8+20=40."
+    },
+    {
+     "zh": "全圓代表全部 40 人，角度為 360°。",
+     "en": "A complete circle represents all 40 pupils and has 360°."
+    },
+    {
+     "zh": "用 12/40 乘 360，不能直接用人數 12 乘 360。",
+     "en": "Multiply 12/40 by 360; do not multiply the count 12 directly by 360."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-statistical-surveys:prior:percent-check",
+   "number": 3,
+   "lessonId": "g7-statistical-surveys",
+   "chapter": "g7-10",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "40 次觀察中有 8 次屬 A，A 佔百分之幾？",
+    "en": "8 of 40 observations are category A. What percentage is A?"
+   },
+   "answer": {
+    "zh": "$20$ %。",
+    "en": "$20$ %."
+   },
+   "steps": [
+    {
+     "zh": "所給類別把每次觀察恰好記錄一次。",
+     "en": "The given categories account for every observation exactly once."
+    },
+    {
+     "zh": "用 $\\frac{8}{40}$ 乘 100% 表示百分率。",
+     "en": "Use $\\frac{8}{40}$ ×100% to express a percentage."
+    },
+    {
+     "zh": "所求為 $20$。",
+     "en": "The requested result is $20$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-statistical-surveys:prior:total-check",
+   "number": 4,
+   "lessonId": "g7-statistical-surveys",
+   "chapter": "g7-10",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "頻數表三類互不重疊，頻數為 12、18、10，且每人恰記一次。求總人數。",
+    "en": "A frequency table has mutually exclusive counts 12,18,10 and covers everyone once. Find the total."
+   },
+   "answer": {
+    "zh": "$40$。",
+    "en": "$40$."
+   },
+   "steps": [
+    {
+     "zh": "所給類別把每次觀察恰好記錄一次。",
+     "en": "The given categories account for every observation exactly once."
+    },
+    {
+     "zh": "把互斥類別的頻數相加：$12+18+10$。",
+     "en": "Add the mutually exclusive category counts: $12+18+10$."
+    },
+    {
+     "zh": "所求為 $40$。",
+     "en": "The requested result is $40$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-statistical-surveys:independent:biased-club",
+   "number": 5,
+   "lessonId": "g7-statistical-surveys",
+   "chapter": "g7-10",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "要估計全校運動偏好，同學只訪問運動學會成員。指出選樣問題，提出較合理方法。",
+    "en": "To estimate the whole school’s sports preference, a learner interviews only members of the sports club. Explain a selection problem and propose a better method."
+   },
+   "answer": {
+    "zh": "學會可能過度代表愛運動者。應從全校完整名單隨機選人；隨機樣本仍可能波動。",
+    "en": "The club may overrepresent sports enthusiasts. Randomly select from the complete school list; a random sample can still fluctuate."
+   },
+   "steps": [
+    {
+     "zh": "原設計下非會員沒有被訪問機會。",
+     "en": "Nonmembers have no chance of inclusion in the proposed design."
+    },
+    {
+     "zh": "改用完整抽樣名單及相等機會，而非只訪自願者或會員。",
+     "en": "Use a complete frame and equal selection chances instead of voluntary or club-only selection."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認目標總體及實際選人方法。",
+     "en": "Identify the target population and the exact way participants are selected."
+    },
+    {
+     "zh": "想想哪些人沒有機會或有不同機會被選。",
+     "en": "Ask who has no chance or a different chance of selection."
+    },
+    {
+     "zh": "分清合理抽樣設計與保證一次樣本完全準確。",
+     "en": "Distinguish a sound sampling design from a guarantee that one realised sample is exact."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-statistical-surveys:independent:relative-frequency",
+   "number": 6,
+   "lessonId": "g7-statistical-surveys",
+   "chapter": "g7-10",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "調查三個互斥類別頻數為 15、9、6，求第一類頻率。",
+    "en": "A survey has counts 15,9,6 for three exclusive categories. Find the first category’s relative frequency."
+   },
+   "answer": {
+    "zh": "$\\frac{1}{2}$。",
+    "en": "$\\frac{1}{2}$."
+   },
+   "steps": [
+    {
+     "zh": "所給類別把每次觀察恰好記錄一次。",
+     "en": "The given categories account for every observation exactly once."
+    },
+    {
+     "zh": "用 $\\frac{15}{30}$ 表示頻率。",
+     "en": "Use $\\frac{15}{30}$ as the relative frequency."
+    },
+    {
+     "zh": "所求為 $\\frac{1}{2}$。",
+     "en": "The requested result is $\\frac{1}{2}$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-statistical-surveys:independent:estimate-population",
+   "number": 7,
+   "lessonId": "g7-statistical-surveys",
+   "chapter": "g7-10",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "全校 600 人，隨機抽取 80 人，其中步行 24 人。估計全校步行人數，並標明是估計。",
+    "en": "A random sample of 80 out of 600 pupils contains 24 walkers. Estimate the school’s walker count and label it as an estimate."
+   },
+   "answer": {
+    "zh": "估計 $180$ 人。",
+    "en": "Estimated $180$ pupils."
+   },
+   "steps": [
+    {
+     "zh": "所給類別把每次觀察恰好記錄一次。",
+     "en": "The given categories account for every observation exactly once."
+    },
+    {
+     "zh": "用 $\\frac{24}{80}$ 乘指定總體數量得到估計。",
+     "en": "Use $\\frac{24}{80}$ of the stated population to obtain an estimate."
+    },
+    {
+     "zh": "所求為 $180$，這是估計，不是全面調查的確數。",
+     "en": "The requested result is $180$; this is an estimate, not a census count."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-statistical-surveys:independent:choose-time-chart",
+   "number": 8,
+   "lessonId": "g7-statistical-surveys",
+   "chapter": "g7-10",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "哪種圖最適合表示同一地點一週每天氣溫的變化？\nA. 沒有日期的直方圖。\nB. 按日期排列的折線圖。\nC. 把氣溫當作整體部分的扇形圖。",
+    "en": "Which chart best shows how the same place’s daily temperature changes over one week?\nA. A histogram without dates.\nB. A line chart with ordered dates.\nC. A sector chart treating temperatures as parts of one total."
+   },
+   "answer": {
+    "zh": "B. 按日期排列的折線圖。",
+    "en": "B. A line chart with ordered dates."
+   },
+   "steps": [
+    {
+     "zh": "問題關注有次序的時間變化。",
+     "en": "The question asks for change over ordered time."
+    },
+    {
+     "zh": "折線圖連接連續日期，氣溫並非整體的各部分。",
+     "en": "A line chart connects successive dates; temperatures are not parts of a total."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-statistical-surveys:exit:individual-not-size",
+   "number": 9,
+   "lessonId": "g7-statistical-surveys",
+   "chapter": "g7-10",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "研究學生身高，從 800 人學校抽取 100 人。此調查的一個個體是甚麼？",
+    "en": "To study pupil heights, 100 pupils are sampled from a school of 800. What is one individual in this investigation?"
+   },
+   "answer": {
+    "zh": "一名學生的身高資料，不是數字 100。",
+    "en": "One pupil’s height observation, not the number 100."
+   },
+   "steps": [
+    {
+     "zh": "研究的變量是身高。",
+     "en": "The variable being investigated is height."
+    },
+    {
+     "zh": "100 是樣本容量，一個個體資料是某一學生的身高。",
+     "en": "100 is sample size; one individual observation is one pupil’s height."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認目標總體及實際選人方法。",
+     "en": "Identify the target population and the exact way participants are selected."
+    },
+    {
+     "zh": "想想哪些人沒有機會或有不同機會被選。",
+     "en": "Ask who has no chance or a different chance of selection."
+    },
+    {
+     "zh": "分清合理抽樣設計與保證一次樣本完全準確。",
+     "en": "Distinguish a sound sampling design from a guarantee that one realised sample is exact."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-statistical-surveys:exit:estimate-not-census",
+   "number": 10,
+   "lessonId": "g7-statistical-surveys",
+   "chapter": "g7-10",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "樣本顯示全校 1000 人中約 30% 偏好 A，估計為 300 人。真實人數必須是 300 嗎？說明。",
+    "en": "A sample suggests 30% prefer A in a school of 1000, giving an estimate of 300. Must the true count equal 300? Explain."
+   },
+   "answer": {
+    "zh": "不必，樣本估計可與總體實際數量不同。",
+    "en": "No. A sample estimate can differ from the population count."
+   },
+   "steps": [
+    {
+     "zh": "估計依樣本比例。",
+     "en": "The estimate uses the sample proportion."
+    },
+    {
+     "zh": "單靠該估計不能排除真實人數如 320。",
+     "en": "A possible true count such as 320 is not ruled out by that estimate alone."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認目標總體及實際選人方法。",
+     "en": "Identify the target population and the exact way participants are selected."
+    },
+    {
+     "zh": "想想哪些人沒有機會或有不同機會被選。",
+     "en": "Ask who has no chance or a different chance of selection."
+    },
+    {
+     "zh": "分清合理抽樣設計與保證一次樣本完全準確。",
+     "en": "Distinguish a sound sampling design from a guarantee that one realised sample is exact."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-statistical-surveys:supplement:sector-retry",
+   "number": 11,
+   "lessonId": "g7-statistical-surveys",
+   "chapter": "g7-10",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "A＝6、B＝9、C＝15，涵蓋全組，求 A 扇形圓心角。",
+    "en": "Counts A=6,B=9,C=15 cover the whole group. Find A’s central angle."
+   },
+   "answer": {
+    "zh": "$72$ °。",
+    "en": "$72$ °."
+   },
+   "steps": [
+    {
+     "zh": "所給類別把每次觀察恰好記錄一次。",
+     "en": "The given categories account for every observation exactly once."
+    },
+    {
+     "zh": "用 $\\frac{6}{30}$ 乘全圓的 360°。",
+     "en": "Use $\\frac{6}{30}$ of the full 360° circle."
+    },
+    {
+     "zh": "所求為 $72$。",
+     "en": "The requested result is $72$."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ],
+   "image": {
+    "zh": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaMieaJgOaomeWdkOaomei7uOWPiuW3suefpeizh+aWmeS9nOetlCI+PHN0eWxlPgpzdmd7Zm9udC1mYW1pbHk6QXJpYWwsc3lzdGVtLXVpLHNhbnMtc2VyaWY7Y29sb3I6IzE3M2UzYTtiYWNrZ3JvdW5kOndoaXRlfQpsaW5lLHBhdGh7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6Mn0KLmF1eGlsaWFyeXtzdHJva2U6IzcxODQ3ODtzdHJva2UtZGFzaGFycmF5OjUgNH0KLmF4aXN7c3Ryb2tlOiNhMjVjMzE7c3Ryb2tlLWRhc2hhcnJheTo4IDQ7c3Ryb2tlLXdpZHRoOjIuM30KLmRpc3RhbmNle3N0cm9rZTojMjg1NDNkO3N0cm9rZS13aWR0aDoyLjV9Ci5zbGFudGVke3N0cm9rZTojYTI2YzQzO3N0cm9rZS1kYXNoYXJyYXk6MyA0fQouY29uc3RydWN0aW9ue3N0cm9rZTojOGI4ZDg1O3N0cm9rZS13aWR0aDoxLjJ9Ci5yaWdodHtzdHJva2Utd2lkdGg6MS41fQouZ3JpZHtzdHJva2U6I2NiZDhjZTtzdHJva2Utd2lkdGg6Ljd9CmVsbGlwc2V7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MjtmaWxsOm5vbmV9CgpsaW5lLHBhdGgscmVjdCxjaXJjbGV7c3Ryb2tlOmN1cnJlbnRDb2xvcjtzdHJva2Utd2lkdGg6MS42fQp0ZXh0e2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfQouZ3JhcGgtZnJhbWV7ZmlsbDpub25lO3N0cm9rZTojOWNhZjlmfQouZ3JhcGgtYXhpc3tzdHJva2Utd2lkdGg6MS44fQouZnVuY3Rpb24tbGluZSwuaW50ZXJ2YWwtc2VnbWVudHtzdHJva2Utd2lkdGg6M30KLnNvbHV0aW9uLWxheWVye3N0cm9rZS1kYXNoYXJyYXk6NiAzfQouY2hhcnQtZmlsbHtmaWxsOiNjNmQ4Y2F9Ci5zaGFkZS0xe2ZpbGw6I2VkZjFlN30KLnNoYWRlLTJ7ZmlsbDojYTBiYWE3fQouc2hhZGUtM3tmaWxsOndoaXRlfQo8L3N0eWxlPjxnPjxwYXRoIGQ9Ik0xMzAgMTE1IEwxMzAgMzUgQTgwIDgwIDAgMCAxIDIwNi4wODQ1MjEzMDM2MTIzIDkwLjI3ODY0MDQ1MDAwNDIgWiIgY2xhc3M9ImNoYXJ0LWZpbGwgc2hhZGUtMCIgZGF0YS1mcmVxdWVuY3k9IjYiIGRhdGEtc2VjdG9yLWFuZ2xlPSI3MiI+PC9wYXRoPjxwYXRoIGQ9Ik0xMzAgMTE1IEwyMDYuMDg0NTIxMzAzNjEyMyA5MC4yNzg2NDA0NTAwMDQyIEE4MCA4MCAwIDAgMSAxMzAgMTk1IFoiIGNsYXNzPSJjaGFydC1maWxsIHNoYWRlLTEiIGRhdGEtZnJlcXVlbmN5PSI5IiBkYXRhLXNlY3Rvci1hbmdsZT0iMTA4Ij48L3BhdGg+PHBhdGggZD0iTTEzMCAxMTUgTDEzMCAxOTUgQTgwIDgwIDAgMCAxIDEyOS45OTk5OTk5OTk5OTk5NyAzNSBaIiBjbGFzcz0iY2hhcnQtZmlsbCBzaGFkZS0yIiBkYXRhLWZyZXF1ZW5jeT0iMTUiIGRhdGEtc2VjdG9yLWFuZ2xlPSIxODAiPjwvcGF0aD48dGV4dCB4PSIyMjUiIHk9IjYwIj5BOiA2PC90ZXh0Pjx0ZXh0IHg9IjIyNSIgeT0iODUiPkI6IDk8L3RleHQ+PHRleHQgeD0iMjI1IiB5PSIxMTAiPkM6IDE1PC90ZXh0PjwvZz48L3N2Zz4=",
+    "en": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSB0aGUgbGFiZWxsZWQgYXhlcyBhbmQgZ2l2ZW4gaW5mb3JtYXRpb24iPjxzdHlsZT4Kc3Zne2ZvbnQtZmFtaWx5OkFyaWFsLHN5c3RlbS11aSxzYW5zLXNlcmlmO2NvbG9yOiMxNzNlM2E7YmFja2dyb3VuZDp3aGl0ZX0KbGluZSxwYXRoe3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjJ9Ci5hdXhpbGlhcnl7c3Ryb2tlOiM3MTg0Nzg7c3Ryb2tlLWRhc2hhcnJheTo1IDR9Ci5heGlze3N0cm9rZTojYTI1YzMxO3N0cm9rZS1kYXNoYXJyYXk6OCA0O3N0cm9rZS13aWR0aDoyLjN9Ci5kaXN0YW5jZXtzdHJva2U6IzI4NTQzZDtzdHJva2Utd2lkdGg6Mi41fQouc2xhbnRlZHtzdHJva2U6I2EyNmM0MztzdHJva2UtZGFzaGFycmF5OjMgNH0KLmNvbnN0cnVjdGlvbntzdHJva2U6IzhiOGQ4NTtzdHJva2Utd2lkdGg6MS4yfQoucmlnaHR7c3Ryb2tlLXdpZHRoOjEuNX0KLmdyaWR7c3Ryb2tlOiNjYmQ4Y2U7c3Ryb2tlLXdpZHRoOi43fQplbGxpcHNle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjI7ZmlsbDpub25lfQoKbGluZSxwYXRoLHJlY3QsY2lyY2xle3N0cm9rZTpjdXJyZW50Q29sb3I7c3Ryb2tlLXdpZHRoOjEuNn0KdGV4dHtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX0KLmdyYXBoLWZyYW1le2ZpbGw6bm9uZTtzdHJva2U6IzljYWY5Zn0KLmdyYXBoLWF4aXN7c3Ryb2tlLXdpZHRoOjEuOH0KLmZ1bmN0aW9uLWxpbmUsLmludGVydmFsLXNlZ21lbnR7c3Ryb2tlLXdpZHRoOjN9Ci5zb2x1dGlvbi1sYXllcntzdHJva2UtZGFzaGFycmF5OjYgM30KLmNoYXJ0LWZpbGx7ZmlsbDojYzZkOGNhfQouc2hhZGUtMXtmaWxsOiNlZGYxZTd9Ci5zaGFkZS0ye2ZpbGw6I2EwYmFhN30KLnNoYWRlLTN7ZmlsbDp3aGl0ZX0KPC9zdHlsZT48Zz48cGF0aCBkPSJNMTMwIDExNSBMMTMwIDM1IEE4MCA4MCAwIDAgMSAyMDYuMDg0NTIxMzAzNjEyMyA5MC4yNzg2NDA0NTAwMDQyIFoiIGNsYXNzPSJjaGFydC1maWxsIHNoYWRlLTAiIGRhdGEtZnJlcXVlbmN5PSI2IiBkYXRhLXNlY3Rvci1hbmdsZT0iNzIiPjwvcGF0aD48cGF0aCBkPSJNMTMwIDExNSBMMjA2LjA4NDUyMTMwMzYxMjMgOTAuMjc4NjQwNDUwMDA0MiBBODAgODAgMCAwIDEgMTMwIDE5NSBaIiBjbGFzcz0iY2hhcnQtZmlsbCBzaGFkZS0xIiBkYXRhLWZyZXF1ZW5jeT0iOSIgZGF0YS1zZWN0b3ItYW5nbGU9IjEwOCI+PC9wYXRoPjxwYXRoIGQ9Ik0xMzAgMTE1IEwxMzAgMTk1IEE4MCA4MCAwIDAgMSAxMjkuOTk5OTk5OTk5OTk5OTcgMzUgWiIgY2xhc3M9ImNoYXJ0LWZpbGwgc2hhZGUtMiIgZGF0YS1mcmVxdWVuY3k9IjE1IiBkYXRhLXNlY3Rvci1hbmdsZT0iMTgwIj48L3BhdGg+PHRleHQgeD0iMjI1IiB5PSI2MCI+QTogNjwvdGV4dD48dGV4dCB4PSIyMjUiIHk9Ijg1Ij5COiA5PC90ZXh0Pjx0ZXh0IHg9IjIyNSIgeT0iMTEwIj5DOiAxNTwvdGV4dD48L2c+PC9zdmc+"
+   }
+  },
+  {
+   "id": "g7-statistical-surveys:supplement:missing-count",
+   "number": 12,
+   "lessonId": "g7-statistical-surveys",
+   "chapter": "g7-10",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "頻數表共 50 次觀察，已知兩類頻數 12、18，求另一類缺失頻數。",
+    "en": "A table totals 50 observations; known counts are 12 and 18, with one missing category. Find the missing count."
+   },
+   "answer": {
+    "zh": "$20$。",
+    "en": "$20$."
+   },
+   "steps": [
+    {
+     "zh": "用總數減去已知頻數。",
+     "en": "Subtract known counts from the total."
+    },
+    {
+     "zh": "50−12−18＝20。",
+     "en": "50−12−18=20."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-statistical-surveys:supplement:destructive-test",
+   "number": 13,
+   "lessonId": "g7-statistical-surveys",
+   "chapter": "g7-10",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "測試燈泡壽命會耗盡燈泡。工廠應把每個待售燈泡都用盡來估計壽命嗎？提出合適方法。",
+    "en": "Testing the lifetime of a bulb destroys it. Should a factory test every saleable bulb to estimate lifetime? Give a suitable method."
+   },
+   "answer": {
+    "zh": "應用合理抽取的樣本，破壞性全面測試會令全部受測燈泡不能出售。",
+    "en": "Use a properly selected sample; a destructive census would leave no tested bulbs saleable."
+   },
+   "steps": [
+    {
+     "zh": "考慮全面調查的目的及代價。",
+     "en": "Consider the purpose and cost of a census."
+    },
+    {
+     "zh": "應在整批產品隨機抽取，避免只取方便的一箱。",
+     "en": "Random selection across the production batch is preferable to selecting only one convenient box."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認目標總體及實際選人方法。",
+     "en": "Identify the target population and the exact way participants are selected."
+    },
+    {
+     "zh": "想想哪些人沒有機會或有不同機會被選。",
+     "en": "Ask who has no chance or a different chance of selection."
+    },
+    {
+     "zh": "分清合理抽樣設計與保證一次樣本完全準確。",
+     "en": "Distinguish a sound sampling design from a guarantee that one realised sample is exact."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-statistical-surveys:supplement:truncated-axis",
+   "number": 14,
+   "lessonId": "g7-statistical-surveys",
+   "chapter": "g7-10",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "兩比例為 40%、50%，圖的縱軸由 39% 起，使可見柱高為 1、11。這是否表示第二比例是第一比例 11 倍？",
+    "en": "Two percentages are 40% and 50%. A chart begins its vertical axis at 39%, making visible bar heights 1 and 11. Does this mean the second percentage is eleven times the first?"
+   },
+   "answer": {
+    "zh": "不是。實際比例是 50/40＝5/4，截斷起點誇大視覺差距。",
+    "en": "No. The real ratio is 50/40=5/4, and the truncated baseline exaggerates the visual difference."
+   },
+   "steps": [
+    {
+     "zh": "可見柱高是高於 39 的部分，不是完整比例。",
+     "en": "The visible heights are distances above 39, not the complete percentages."
+    },
+    {
+     "zh": "計比例時應用原數值。",
+     "en": "Use the original values when forming a ratio."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認目標總體及實際選人方法。",
+     "en": "Identify the target population and the exact way participants are selected."
+    },
+    {
+     "zh": "想想哪些人沒有機會或有不同機會被選。",
+     "en": "Ask who has no chance or a different chance of selection."
+    },
+    {
+     "zh": "分清合理抽樣設計與保證一次樣本完全準確。",
+     "en": "Distinguish a sound sampling design from a guarantee that one realised sample is exact."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-statistical-surveys:extension:proportional-sample",
+   "number": 15,
+   "lessonId": "g7-statistical-surveys",
+   "chapter": "g7-10",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "三年齡組總體人數比為 3:4:3，按比例抽 100 人，再在各組隨機選人。每組抽多少人？只按比例分配就能消除全部偏差嗎？",
+    "en": "Three age groups have population ratio 3:4:3. Choose a sample of 100 proportionally, then randomly within each group. How many from each? Does proportional allocation alone eliminate every possible bias?"
+   },
+   "answer": {
+    "zh": "30、40、30；不能，組內選人及不回覆仍可能造成偏差。",
+    "en": "30,40,30; no. Selection and nonresponse within each group still matter."
+   },
+   "steps": [
+    {
+     "zh": "比例共 10 份，每份 10 人。",
+     "en": "The ratio totals 10 parts, so each part is 10 people."
+    },
+    {
+     "zh": "分配 30、40、30，再按各組完整名單清楚地隨機選人。",
+     "en": "Allocate 30,40,30; use a clear random mechanism within each complete group list."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清已知資料與所求。",
+     "en": "Separate the given information from what you must find."
+    },
+    {
+     "zh": "計算前先寫適用定義或關係。",
+     "en": "Write the relevant definition or relation before calculating."
+    },
+    {
+     "zh": "用全部原條件核對，保留單位及端點條件。",
+     "en": "Check the result against every original condition, including units and endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  },
+  {
+   "id": "g7-statistical-surveys:extension:sampling-variation",
+   "number": 16,
+   "lessonId": "g7-statistical-surveys",
+   "chapter": "g7-10",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "模擬總體有 1000 人，其中 500 人選 A。兩個各 40 人隨機樣本分別有 19、21 人選 A，是否必定有一組抽錯？說明。",
+    "en": "A synthetic population has 1000 members, 500 choosing A. Two random samples of 40 contain 19 and 21 A choices. Must one sample have been selected incorrectly? Explain."
+   },
+   "answer": {
+    "zh": "不是，兩者都是在總體比例 1/2 附近可能出現的隨機結果；波動本身不是選樣有偏的證明。",
+    "en": "No. Both are feasible random outcomes around the population proportion 1/2; variation alone is not proof of biased selection."
+   },
+   "steps": [
+    {
+     "zh": "總體各有 500 人選 A、不選 A，兩個頻數都可能。",
+     "en": "Each count is possible given 500 A and 500 non-A members."
+    },
+    {
+     "zh": "重複抽樣可有波動，選樣方法須另外檢視。",
+     "en": "Repeat samples can vary; inspect the selection mechanism separately."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認目標總體及實際選人方法。",
+     "en": "Identify the target population and the exact way participants are selected."
+    },
+    {
+     "zh": "想想哪些人沒有機會或有不同機會被選。",
+     "en": "Ask who has no chance or a different chance of selection."
+    },
+    {
+     "zh": "分清合理抽樣設計與保證一次樣本完全準確。",
+     "en": "Distinguish a sound sampling design from a guarantee that one realised sample is exact."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用已知條件，寫出有根據的中間步驟。",
+     "en": "Use the given conditions and show a justified intermediate step."
+    },
+    {
+     "zh": "準確寫出所求，並核對結果。",
+     "en": "State and check the requested result accurately."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "統計調查：樣本、比例與結論",
+    "en": "Statistical surveys: samples, proportions and claims"
+   },
+   "body": {
+    "zh": "選擇合理調查方法、讀取比例，並交代樣本估計的限制。",
+    "en": "Choose a defensible survey method, read proportions and state the limits of sample-based estimates."
+   },
+   "steps": [
+    {
+     "zh": "讀頻數表，計分數、百分率及全圓 360 度的一部分。",
+     "en": "Read a frequency table and calculate fractions, percentages and a part of 360 degrees."
+    }
+   ],
+   "notes": {
+    "zh": "七下第10章 數據的收集、整理與描述・正文第45–47課時\n按需要選示範與帶做。八題學生核心為先備、獨立及離堂題；補練與延伸按程度選用。",
+    "en": "Year 7 lower · Chapter 10 Collecting, organising and displaying data · text lessons 45–47\nUse the worked and guided tasks selectively. The eight core paper tasks are prerequisites, independent tasks and exits; further practice and extensions are optional."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-statistical-surveys:prior:percent-check"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-statistical-surveys:prior:total-check"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "200 人中有 100 人選 A。抽 20 人時，訪問同一個學會與全校隨機抽樣有何分別？",
+    "en": "100 of 200 students choose A. How does asking 20 club members differ from drawing 20 students at random?"
+   },
+   "steps": [
+    {
+     "zh": "只訪學會可能漏掉不同意見。全校隨機抽樣仍會有波動。",
+     "en": "A club may miss other views. A school-wide random sample can still fluctuate."
+    }
+   ],
+   "notes": {
+    "zh": "18 分鐘 sampling 探究，明示為 200 人、50% 選 A 的模擬總體：預測全體隨機與只訪學會的差別（3 分）。保持樣本 20、種子 2026，比較兩種選人方法，記實際顯示頻數而非預設數字（5 分）。選人方法不變，把種子改為 2027，再比較全體隨機 40 人與學會全部 40 人（6 分）。分清抽樣波動與選樣偏差，說明訪問完整偏向學會仍不等於全校（4 分）。",
+    "en": "18 minutes using sampling, explicitly a synthetic population of 200 with 50% choosing A: predict random versus club-only results (3 min). Keep sample size 20 and seed 2026; compare the two selection mechanisms, recording the actual displayed counts rather than assuming them (5 min). Hold mechanism fixed and change seed to 2027, then compare a random sample of 40 with all 40 club members (6 min). Explain sampling fluctuation versus selection bias: surveying the whole biased club does not turn it into the whole school (4 min)."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認目標總體及實際選人方法。",
+    "en": "Identify the target population and the exact way participants are selected."
+   },
+   "questionId": "g7-statistical-surveys:worked:population-sample-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "步行 12 人，總數為 12＋8＋20＝40。",
+    "en": "The walking count is 12; the total is 12+8+20=40."
+   },
+   "questionId": "g7-statistical-surveys:guided:sector-model"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認目標總體及實際選人方法。",
+    "en": "Identify the target population and the exact way participants are selected."
+   },
+   "questionId": "g7-statistical-surveys:independent:biased-club"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-statistical-surveys:independent:relative-frequency"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-statistical-surveys:independent:estimate-population"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-statistical-surveys:independent:choose-time-chart"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "把同一學會的 40 人全問遍便能消除選樣偏差。",
+    "en": "Asking all 40 club members eliminates selection bias for the school."
+   },
+   "steps": [
+    {
+     "zh": "學會以外的人仍然沒有機會入選。",
+     "en": "Students outside the club still have no chance of selection."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 學會以外的人仍然沒有機會入選。\n分清已知資料與所求。",
+    "en": "False · Students outside the club still have no chance of selection.\nSeparate the given information from what you must find."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 學會以外的人仍然沒有機會入選。",
+      "en": "Check the conditions again. Students outside the club still have no chance of selection."
+     },
+     {
+      "zh": "判斷正確。 學會以外的人仍然沒有機會入選。",
+      "en": "Correct. Students outside the club still have no chance of selection."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認目標總體及實際選人方法。",
+    "en": "Identify the target population and the exact way participants are selected."
+   },
+   "questionId": "g7-statistical-surveys:exit:individual-not-size"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認目標總體及實際選人方法。",
+    "en": "Identify the target population and the exact way participants are selected."
+   },
+   "questionId": "g7-statistical-surveys:exit:estimate-not-census"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-statistical-surveys:supplement:sector-retry"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-statistical-surveys:supplement:missing-count"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認目標總體及實際選人方法。",
+    "en": "Identify the target population and the exact way participants are selected."
+   },
+   "questionId": "g7-statistical-surveys:supplement:destructive-test"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認目標總體及實際選人方法。",
+    "en": "Identify the target population and the exact way participants are selected."
+   },
+   "questionId": "g7-statistical-surveys:supplement:truncated-axis"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清已知資料與所求。",
+    "en": "Separate the given information from what you must find."
+   },
+   "questionId": "g7-statistical-surveys:extension:proportional-sample"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認目標總體及實際選人方法。",
+    "en": "Identify the target population and the exact way participants are selected."
+   },
+   "questionId": "g7-statistical-surveys:extension:sampling-variation"
+  }
+ ]
+}

@@ -1,0 +1,1155 @@
+{
+ "id": "g7-equations-meaning",
+ "chapter": "g7-3",
+ "kind": "pack",
+ "title": {
+  "zh": "方程：意義、解與等式性質",
+  "en": "Equations: meaning, solutions and equal operations"
+ },
+ "path": "teaching/classroom-packs/g7-equations-meaning/",
+ "count": 16,
+ "summary": {
+  "zh": "分清代數式與含未知數的方程，檢驗解，並解釋等式兩邊的運算。",
+  "en": "Distinguish an expression from an equation in an unknown, test a solution and explain operations on both sides."
+ },
+ "questions": [
+  {
+   "id": "g7-equations-meaning:worked:verify-four",
+   "number": 1,
+   "lessonId": "g7-equations-meaning",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "x＝4 是下列方程的解嗎？分別計算原方程兩邊作說明。\n$3x+2=14$",
+    "en": "Is x = 4 a solution of the equation? Calculate both original sides to justify your answer.\n$3x+2=14$"
+   },
+   "answer": {
+    "zh": "是。左邊 3×4＋2＝14，右邊是 14。",
+    "en": "Yes. The left side is 3 × 4 + 2 = 14 and the right side is 14."
+   },
+   "steps": [
+    {
+     "zh": "把候選值代入完整左邊。",
+     "en": "Substitute the proposed value into the entire left side."
+    },
+    {
+     "zh": "兩邊都是 14，所以等式成立。",
+     "en": "Both sides equal 14, so the equality holds."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用原方程檢驗解。",
+     "en": "A solution is tested in the original equation."
+    },
+    {
+     "zh": "不要漏掉 ＋2。",
+     "en": "Do not omit the +2."
+    },
+    {
+     "zh": "比較 14 與 14。",
+     "en": "Compare 14 with 14."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-meaning:guided:write-price-model",
+   "number": 2,
+   "lessonId": "g7-equations-meaning",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "三本同價簿加一次 2 元包裝費，共 17 元。設每本簿 x 元，列方程並求 x。\n簿本費用＝____；總額方程：____＝17。\n同減 2 後：____ x＝____。\nx＝____ 元；檢驗：____。",
+    "en": "Three identical notebooks and a single 2-dollar packing fee cost 17 dollars. Let x be the price of one notebook. Write an equation and find x.\nNotebook cost = ____; total equation: ____ = 17.\nAfter subtracting 2: ____ x = ____.\nx = ____ dollars; check: ____."
+   },
+   "answer": {
+    "zh": "3x＋2＝17，得 x＝5 元。",
+    "en": "3x + 2 = 17; x = 5 dollars."
+   },
+   "steps": [
+    {
+     "zh": "三本費用是 3x，固定費只加一次：3x＋2＝17。",
+     "en": "The repeated cost is 3x; add the fixed fee once: 3x + 2 = 17."
+    },
+    {
+     "zh": "兩邊同減 2，得 3x＝15；同除以 3，得 x＝5。",
+     "en": "Subtract 2 from both sides: 3x = 15. Divide by 3: x = 5."
+    },
+    {
+     "zh": "檢驗：3×5＋2＝17。",
+     "en": "Check: 3 × 5 + 2 = 17."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先說明未知量及單位。",
+     "en": "Name the unknown and its unit."
+    },
+    {
+     "zh": "分開三本價錢與一次固定費。",
+     "en": "Separate the three prices from the single fee."
+    },
+    {
+     "zh": "先把等式兩邊都減去 2 元固定費。",
+     "en": "Remove the 2-dollar fee from both sides first."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-meaning:prior:expression-not-equation",
+   "number": 3,
+   "lessonId": "g7-equations-meaning",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "單獨的 2x＋3 是含未知數的方程嗎？指出缺少的部分。",
+    "en": "Is 2x + 3, by itself, an equation in an unknown? Identify the missing feature."
+   },
+   "answer": {
+    "zh": "不是。它是代數式，沒有等號連接兩邊。",
+    "en": "No. It is an expression; there is no equality sign joining two sides."
+   },
+   "steps": [
+    {
+     "zh": "式子有字母 x。",
+     "en": "The letter x is present."
+    },
+    {
+     "zh": "方程還需要等式，本題沒有等號。",
+     "en": "An equation also requires an equality, which is absent here."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按定義判斷，不只看符號外觀。",
+     "en": "Use the given definition rather than the appearance of the notation."
+    },
+    {
+     "zh": "核對帶符號的數值或指定條件。",
+     "en": "Check the signed value or the stated condition."
+    },
+    {
+     "zh": "用計算或具體例子支持結論。",
+     "en": "Support your conclusion with a calculation or a concrete example."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-meaning:prior:equality-without-unknown",
+   "number": 4,
+   "lessonId": "g7-equations-meaning",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "按本課「含未知數的等式」定義，7＋5＝12 是方程嗎？說明理由。",
+    "en": "Is 7 + 5 = 12 an equation containing an unknown, as required by this lesson’s definition? Explain."
+   },
+   "answer": {
+    "zh": "它是成立的等式，但沒有未知數，所以不符合本課方程的定義。",
+    "en": "It is a true equality, but it contains no unknown, so it is not an equation in an unknown in this lesson."
+   },
+   "steps": [
+    {
+     "zh": "式子有等號，且兩邊相等。",
+     "en": "The equality sign is present and the two sides agree."
+    },
+    {
+     "zh": "式子沒有未知量。",
+     "en": "No unknown quantity appears."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按定義判斷，不只看符號外觀。",
+     "en": "Use the given definition rather than the appearance of the notation."
+    },
+    {
+     "zh": "核對帶符號的數值或指定條件。",
+     "en": "Check the signed value or the stated condition."
+    },
+    {
+     "zh": "用計算或具體例子支持結論。",
+     "en": "Support your conclusion with a calculation or a concrete example."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-meaning:independent:solve-and-test",
+   "number": 5,
+   "lessonId": "g7-equations-meaning",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "求解，再代回檢驗。\n$2x-3=7$",
+    "en": "Solve, then verify by substitution.\n$2x-3=7$"
+   },
+   "answer": {
+    "zh": "x＝5。",
+    "en": "x = 5."
+   },
+   "steps": [
+    {
+     "zh": "兩邊同加 3，得 2x＝10。",
+     "en": "Add 3 on both sides: 2x = 10."
+    },
+    {
+     "zh": "同除以 2，得 x＝5；檢驗 2×5−3＝7。",
+     "en": "Divide by 2: x = 5; check 2 × 5 − 3 = 7."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩邊同做運算，消去 −3。",
+     "en": "Remove the −3 using the same operation on both sides."
+    },
+    {
+     "zh": "應同加 3，不是減 3。",
+     "en": "Add 3, not subtract 3."
+    },
+    {
+     "zh": "然後同除以 2。",
+     "en": "Then divide by 2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-meaning:independent:subtract-both",
+   "number": 6,
+   "lessonId": "g7-equations-meaning",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "由 x＋6＝10 出發，學生兩邊同減 6，寫成 x＝4。有沒有保留相同的解？說明理由。",
+    "en": "From x + 6 = 10, a learner subtracts 6 from both sides and writes x = 4. Does this preserve the solutions? Explain."
+   },
+   "answer": {
+    "zh": "有。兩邊同減一個數，而且兩個方程的解都是 x＝4。",
+    "en": "Yes. Both sides have the same subtraction, and both equations have solution x = 4."
+   },
+   "steps": [
+    {
+     "zh": "（x＋6）−6＝10−6。",
+     "en": "(x + 6) − 6 = 10 − 6."
+    },
+    {
+     "zh": "化簡得 x＝4。",
+     "en": "Simplifying gives x = 4."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按定義判斷，不只看符號外觀。",
+     "en": "Use the given definition rather than the appearance of the notation."
+    },
+    {
+     "zh": "核對帶符號的數值或指定條件。",
+     "en": "Check the signed value or the stated condition."
+    },
+    {
+     "zh": "用計算或具體例子支持結論。",
+     "en": "Support your conclusion with a calculation or a concrete example."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-meaning:independent:multiply-both",
+   "number": 7,
+   "lessonId": "g7-equations-meaning",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "由 x/3＝4 出發，學生兩邊同乘 3，得 x＝12。兩個方程等價嗎？",
+    "en": "From x/3 = 4, a learner multiplies both sides by 3 and obtains x = 12. Is this equivalent?"
+   },
+   "answer": {
+    "zh": "等價。兩邊同乘非零數 3，保留解 x＝12。",
+    "en": "Yes. Multiplication by the same nonzero number 3 preserves the solution x = 12."
+   },
+   "steps": [
+    {
+     "zh": "把完整左邊及右邊都乘 3。",
+     "en": "Multiply the complete left and right sides by 3."
+    },
+    {
+     "zh": "左邊成為 x，右邊成為 12。",
+     "en": "The left becomes x and the right becomes 12."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按定義判斷，不只看符號外觀。",
+     "en": "Use the given definition rather than the appearance of the notation."
+    },
+    {
+     "zh": "核對帶符號的數值或指定條件。",
+     "en": "Check the signed value or the stated condition."
+    },
+    {
+     "zh": "用計算或具體例子支持結論。",
+     "en": "Support your conclusion with a calculation or a concrete example."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-meaning:independent:one-sided-subtraction",
+   "number": 8,
+   "lessonId": "g7-equations-meaning",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "由 x＋3＝8 出發，學生只在左邊減 3，寫成 x＝8。解釋為何沒有保留原方程。",
+    "en": "From x + 3 = 8, a learner subtracts 3 only on the left and writes x = 8. Explain why this does not preserve the equation."
+   },
+   "answer": {
+    "zh": "右邊也必須減 3，正確應是 x＝5。x＝8 時，原方程左邊是 11，不是 8。",
+    "en": "The right side must also lose 3. The correct result is x = 5. At x = 8, the original left side is 11, not 8."
+   },
+   "steps": [
+    {
+     "zh": "合法運算是（x＋3）−3＝8−3。",
+     "en": "The valid operation is (x + 3) − 3 = 8 − 3."
+    },
+    {
+     "zh": "得 x＝5；候選值 x＝8 不符合原方程。",
+     "en": "It gives x = 5. The proposed x = 8 fails the original equation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按定義判斷，不只看符號外觀。",
+     "en": "Use the given definition rather than the appearance of the notation."
+    },
+    {
+     "zh": "核對帶符號的數值或指定條件。",
+     "en": "Check the signed value or the stated condition."
+    },
+    {
+     "zh": "用計算或具體例子支持結論。",
+     "en": "Support your conclusion with a calculation or a concrete example."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-meaning:exit:number-plus-seven",
+   "number": 9,
+   "lessonId": "g7-equations-meaning",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "一個數加 7 等於 19。設該數為 x，列方程並求出該數。",
+    "en": "A number plus 7 equals 19. Let the number be x, write an equation and find it."
+   },
+   "answer": {
+    "zh": "x＋7＝19，所以 x＝12。",
+    "en": "x + 7 = 19, so x = 12."
+   },
+   "steps": [
+    {
+     "zh": "按句意列式：x＋7＝19。",
+     "en": "Translate the sentence directly: x + 7 = 19."
+    },
+    {
+     "zh": "兩邊同減 7，得 x＝12；檢驗 12＋7＝19。",
+     "en": "Subtract 7 on both sides: x = 12. Check 12 + 7 = 19."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用 x 代表原數。",
+     "en": "Use x for the original number."
+    },
+    {
+     "zh": "等式比較的是 x＋7 與 19。",
+     "en": "The equality compares x + 7 with 19."
+    },
+    {
+     "zh": "兩邊同減 7，消去 ＋7。",
+     "en": "Undo +7 by subtracting 7 on both sides."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-meaning:exit:verify-negative",
+   "number": 10,
+   "lessonId": "g7-equations-meaning",
+   "chapter": "g7-3",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "驗證 x＝−2 是否為下列方程的解，寫出原方程兩邊的值。\n$4x+1=-7$",
+    "en": "Verify whether x = −2 solves the equation. Show the original left and right sides.\n$4x+1=-7$"
+   },
+   "answer": {
+    "zh": "是：4×（−2）＋1＝−7，與右邊相等。",
+    "en": "Yes: 4 × (−2) + 1 = −7, equal to the right side."
+   },
+   "steps": [
+    {
+     "zh": "保留符號代入 −2：4×（−2）＋1。",
+     "en": "Substitute −2 with its sign: 4 × (−2) + 1."
+    },
+    {
+     "zh": "左邊是 −8＋1＝−7。",
+     "en": "The left side is −8 + 1 = −7."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "代入完整的候選值 −2。",
+     "en": "Use the entire proposed value −2."
+    },
+    {
+     "zh": "4×（−2）＝−8。",
+     "en": "The product 4 × (−2) is −8."
+    },
+    {
+     "zh": "把 −7 與原方程右邊比較。",
+     "en": "Compare −7 with the original right side."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以原方程為準，每項運算都作用於等式兩邊。",
+     "en": "Use the original equality and apply each operation to both sides."
+    },
+    {
+     "zh": "求出解，並代回原方程或情境檢查。",
+     "en": "Obtain the solution and check it in the original equation or situation."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-meaning:supplement:recognise-unknown-equation",
+   "number": 11,
+   "lessonId": "g7-equations-meaning",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "5x＋2＝17 符合本課方程的定義嗎？指出兩項必要特徵。",
+    "en": "Does 5x + 2 = 17 fit the definition of an equation in an unknown? Identify both required features."
+   },
+   "answer": {
+    "zh": "符合；它有等號及未知數 x。",
+    "en": "Yes. It has an equality sign and an unknown x."
+   },
+   "steps": [
+    {
+     "zh": "等號連接兩邊式子。",
+     "en": "The equality sign joins two expressions."
+    },
+    {
+     "zh": "左邊有未知數 x。",
+     "en": "The left side contains unknown x."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按定義判斷，不只看符號外觀。",
+     "en": "Use the given definition rather than the appearance of the notation."
+    },
+    {
+     "zh": "核對帶符號的數值或指定條件。",
+     "en": "Check the signed value or the stated condition."
+    },
+    {
+     "zh": "用計算或具體例子支持結論。",
+     "en": "Support your conclusion with a calculation or a concrete example."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-meaning:supplement:add-both",
+   "number": 12,
+   "lessonId": "g7-equations-meaning",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "由 x−4＝9 出發，兩邊同加 4，得 x＝13。結果等價嗎？",
+    "en": "From x − 4 = 9, add 4 to both sides. Is the result x = 13 equivalent?"
+   },
+   "answer": {
+    "zh": "等價；兩邊同加 4，消去左邊的 −4，右邊成為 13。",
+    "en": "Yes. The same addition removes −4 from the left and gives 13 on the right."
+   },
+   "steps": [
+    {
+     "zh": "（x−4）＋4＝9＋4。",
+     "en": "(x − 4) + 4 = 9 + 4."
+    },
+    {
+     "zh": "兩個方程的解都是 x＝13。",
+     "en": "Both equations have solution x = 13."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按定義判斷，不只看符號外觀。",
+     "en": "Use the given definition rather than the appearance of the notation."
+    },
+    {
+     "zh": "核對帶符號的數值或指定條件。",
+     "en": "Check the signed value or the stated condition."
+    },
+    {
+     "zh": "用計算或具體例子支持結論。",
+     "en": "Support your conclusion with a calculation or a concrete example."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-meaning:supplement:divide-negative-both",
+   "number": 13,
+   "lessonId": "g7-equations-meaning",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "由 −2x＝10 出發，兩邊同除以 −2，解釋為何與 x＝−5 等價。",
+    "en": "From −2x = 10, divide both sides by −2. Explain why x = −5 is equivalent."
+   },
+   "answer": {
+    "zh": "−2 不是零；兩邊整體同除以 −2，得相同解 x＝−5。",
+    "en": "−2 is nonzero. Dividing both complete sides by −2 gives x = −5 with the same solution."
+   },
+   "steps": [
+    {
+     "zh": "左邊係數成為 1。",
+     "en": "The left coefficient becomes 1."
+    },
+    {
+     "zh": "10÷（−2）＝−5，代回原式得 10。",
+     "en": "10 ÷ (−2) = −5; substitution gives 10."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按定義判斷，不只看符號外觀。",
+     "en": "Use the given definition rather than the appearance of the notation."
+    },
+    {
+     "zh": "核對帶符號的數值或指定條件。",
+     "en": "Check the signed value or the stated condition."
+    },
+    {
+     "zh": "用計算或具體例子支持結論。",
+     "en": "Support your conclusion with a calculation or a concrete example."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-meaning:supplement:multiply-zero-loses-solutions",
+   "number": 14,
+   "lessonId": "g7-equations-meaning",
+   "chapter": "g7-3",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "把 x＝3 兩邊乘 0，得到 0＝0。兩個方程的解是否相同？用具體數值檢查。",
+    "en": "Multiplying x = 3 by 0 gives 0 = 0. Do these two equations have the same solutions? Give a concrete test value."
+   },
+   "answer": {
+    "zh": "不同。例如 x＝4 符合 0＝0，卻不符合 x＝3；乘零會失去原來限制。",
+    "en": "No. For example, x = 4 satisfies 0 = 0 but not x = 3. Multiplying by zero loses the original restriction."
+   },
+   "steps": [
+    {
+     "zh": "原方程只容許 x＝3。",
+     "en": "The original equation allows only x = 3."
+    },
+    {
+     "zh": "新等式對所有 x 都成立，包括 4。",
+     "en": "The new identity is true for every x, including 4."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按定義判斷，不只看符號外觀。",
+     "en": "Use the given definition rather than the appearance of the notation."
+    },
+    {
+     "zh": "核對帶符號的數值或指定條件。",
+     "en": "Check the signed value or the stated condition."
+    },
+    {
+     "zh": "用計算或具體例子支持結論。",
+     "en": "Support your conclusion with a calculation or a concrete example."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確寫出適用定義或條件。",
+     "en": "State the applicable definition or condition accurately."
+    },
+    {
+     "zh": "用已知數值、檢查或具體反例支持結論。",
+     "en": "Support the conclusion with the given numbers, a check or a concrete counterexample."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-meaning:extension:all-solutions",
+   "number": 15,
+   "lessonId": "g7-equations-meaning",
+   "chapter": "g7-3",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "每個實數 x 都符合 x＋x＝2x 嗎？解釋時不要只試一個數。",
+    "en": "Does every real value of x solve x + x = 2x? Explain without choosing just one test value."
+   },
+   "answer": {
+    "zh": "是；合併相同的項後，對每個實數 x 都有 2x＝2x。",
+    "en": "Yes. Combining the identical terms gives 2x = 2x for every real x."
+   },
+   "steps": [
+    {
+     "zh": "按合併同類項規則，左邊是 2x。",
+     "en": "The left side is 2x by the definition of adding like terms."
+    },
+    {
+     "zh": "兩邊對每個實數值都是同一個式子。",
+     "en": "Both sides are the same expression for every real value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用字母形式化簡左邊。",
+     "en": "Simplify the left side symbolically."
+    },
+    {
+     "zh": "比較 2x 與 2x。",
+     "en": "Compare 2x with 2x."
+    },
+    {
+     "zh": "沒有留下對實數 x 的限制。",
+     "en": "No restriction on a real x remains."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "說明兩式對所有實數都相等，不只作數值試驗。",
+     "en": "Explain equality of the two expressions for every real value, not just a numerical trial."
+    }
+   ]
+  },
+  {
+   "id": "g7-equations-meaning:extension:no-solutions",
+   "number": 16,
+   "lessonId": "g7-equations-meaning",
+   "chapter": "g7-3",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "2x＋1＝2x＋4 有解嗎？等式兩邊同作減法，再說明。",
+    "en": "Can 2x + 1 = 2x + 4 have a solution? Apply the same subtraction on both sides and explain."
+   },
+   "answer": {
+    "zh": "無解；兩邊同減 2x 後，會要求 1＝4。",
+    "en": "No solution: subtracting 2x on both sides would require 1 = 4."
+   },
+   "steps": [
+    {
+     "zh": "兩邊同減 2x。",
+     "en": "Subtract 2x on both sides."
+    },
+    {
+     "zh": "不論選哪個 x，都不能令 1＝4 成立。",
+     "en": "The false statement 1 = 4 cannot be repaired by choosing x."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩邊未知數的係數相同。",
+     "en": "The variable coefficients are identical."
+    },
+    {
+     "zh": "兩邊都減去 2x。",
+     "en": "Remove 2x from both sides."
+    },
+    {
+     "zh": "比較餘下常數 1 與 4。",
+     "en": "Inspect the remaining constants 1 and 4."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "推出矛盾並判定無解。",
+     "en": "Derive the contradiction and conclude no solution."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "方程：意義、解與等式性質",
+    "en": "Equations: meaning, solutions and equal operations"
+   },
+   "body": {
+    "zh": "分清代數式與含未知數的方程，檢驗解，並解釋等式兩邊的運算。",
+    "en": "Distinguish an expression from an equation in an unknown, test a solution and explain operations on both sides."
+   },
+   "steps": [
+    {
+     "zh": "有理數運算、代值及等號的意義。",
+     "en": "Signed arithmetic, substitution and the meaning of an equality sign."
+    }
+   ],
+   "notes": {
+    "zh": "七上・第三章 一元一次方程\n以先備題判斷支援需要，投影示範及帶做，再讓學生紙筆練習。按需要選補練或延伸；此展示不保存學生答案。",
+    "en": "Year 7, upper volume · Chapter 3 · Linear equations\nUse the prerequisite checks to choose support, project the worked and guided items, then let learners work on paper. Select supplements or extensions as needed. No learner answers are saved by this presentation."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按定義判斷，不只看符號外觀。",
+    "en": "Use the given definition rather than the appearance of the notation."
+   },
+   "questionId": "g7-equations-meaning:prior:expression-not-equation"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按定義判斷，不只看符號外觀。",
+    "en": "Use the given definition rather than the appearance of the notation."
+   },
+   "questionId": "g7-equations-meaning:prior:equality-without-unknown"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "x = 4 滿足 $3x+2=14$。只把左邊加 1 呢？",
+    "en": "x = 4 satisfies $3x+2=14$. What if only the left side increases by 1?"
+   },
+   "steps": [
+    {
+     "zh": "原式兩邊都是 14，改後左邊是 15。",
+     "en": "Both sides were 14. The left side is now 15."
+    }
+   ],
+   "notes": {
+    "zh": "把 x＝4 代入 3x＋2＝14，再只改一邊，觀察同一數值是否仍為新方程的解。",
+    "en": "Test x = 4 in 3x + 2 = 14. Then change only one side and ask whether the same value still solves the new equation."
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用原方程檢驗解。",
+    "en": "A solution is tested in the original equation."
+   },
+   "questionId": "g7-equations-meaning:worked:verify-four"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先說明未知量及單位。",
+    "en": "Name the unknown and its unit."
+   },
+   "questionId": "g7-equations-meaning:guided:write-price-model"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩邊同做運算，消去 −3。",
+    "en": "Remove the −3 using the same operation on both sides."
+   },
+   "questionId": "g7-equations-meaning:independent:solve-and-test"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按定義判斷，不只看符號外觀。",
+    "en": "Use the given definition rather than the appearance of the notation."
+   },
+   "questionId": "g7-equations-meaning:independent:subtract-both"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按定義判斷，不只看符號外觀。",
+    "en": "Use the given definition rather than the appearance of the notation."
+   },
+   "questionId": "g7-equations-meaning:independent:multiply-both"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按定義判斷，不只看符號外觀。",
+    "en": "Use the given definition rather than the appearance of the notation."
+   },
+   "questionId": "g7-equations-meaning:independent:one-sided-subtraction"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "把原方程兩邊同乘 0 能保持完全相同的解。",
+    "en": "Multiplying both sides by 0 preserves exactly the same solutions."
+   },
+   "steps": [
+    {
+     "zh": "變成 0 = 0，所有 x 都成立，失去原本的限制。",
+     "en": "The equation becomes 0 = 0 and every x works. The original restriction is lost."
+    }
+   ],
+   "notes": {
+    "zh": "不成立 · 變成 0 = 0，所有 x 都成立，失去原本的限制。\n按定義判斷，不只看符號外觀。",
+    "en": "False · The equation becomes 0 = 0 and every x works. The original restriction is lost.\nUse the given definition rather than the appearance of the notation."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 變成 0 = 0，所有 x 都成立，失去原本的限制。",
+      "en": "Check the conditions again. The equation becomes 0 = 0 and every x works. The original restriction is lost."
+     },
+     {
+      "zh": "判斷正確。 變成 0 = 0，所有 x 都成立，失去原本的限制。",
+      "en": "Correct. The equation becomes 0 = 0 and every x works. The original restriction is lost."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用 x 代表原數。",
+    "en": "Use x for the original number."
+   },
+   "questionId": "g7-equations-meaning:exit:number-plus-seven"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "代入完整的候選值 −2。",
+    "en": "Use the entire proposed value −2."
+   },
+   "questionId": "g7-equations-meaning:exit:verify-negative"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按定義判斷，不只看符號外觀。",
+    "en": "Use the given definition rather than the appearance of the notation."
+   },
+   "questionId": "g7-equations-meaning:supplement:recognise-unknown-equation"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按定義判斷，不只看符號外觀。",
+    "en": "Use the given definition rather than the appearance of the notation."
+   },
+   "questionId": "g7-equations-meaning:supplement:add-both"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按定義判斷，不只看符號外觀。",
+    "en": "Use the given definition rather than the appearance of the notation."
+   },
+   "questionId": "g7-equations-meaning:supplement:divide-negative-both"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按定義判斷，不只看符號外觀。",
+    "en": "Use the given definition rather than the appearance of the notation."
+   },
+   "questionId": "g7-equations-meaning:supplement:multiply-zero-loses-solutions"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用字母形式化簡左邊。",
+    "en": "Simplify the left side symbolically."
+   },
+   "questionId": "g7-equations-meaning:extension:all-solutions"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩邊未知數的係數相同。",
+    "en": "The variable coefficients are identical."
+   },
+   "questionId": "g7-equations-meaning:extension:no-solutions"
+  }
+ ]
+}

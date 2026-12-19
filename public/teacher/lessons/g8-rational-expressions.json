@@ -1,0 +1,1299 @@
+{
+ "id": "g8-rational-expressions",
+ "chapter": "g8-15",
+ "kind": "pack",
+ "title": {
+  "zh": "分式：意義、取值限制與約分",
+  "en": "Rational expressions: meaning, domain and cancellation"
+ },
+ "path": "teaching/classroom-packs/g8-rational-expressions/",
+ "count": 16,
+ "summary": {
+  "zh": "分清分子為零與分母為零，約分後仍保留原限制。",
+  "en": "Separate zero numerators from zero denominators and retain restrictions after cancellation."
+ },
+ "questions": [
+  {
+   "id": "g8-rational-expressions:worked:factor-cancel-model",
+   "number": 1,
+   "lessonId": "g8-rational-expressions",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "worked",
+   "stem": {
+    "zh": "化簡，並保留原式的所有取值限制。\n$\\frac{x^2-9}{x-3}$",
+    "en": "Simplify and retain every restriction from the original expression.\n$\\frac{x^2-9}{x-3}$"
+   },
+   "answer": {
+    "zh": "x+3；x≠3。",
+    "en": "x+3; x≠3."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠3。",
+     "en": "First record x≠3 from the original denominators and any divisor."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "(x²-9)/(x-3) = ((x-3)(x+3))/(x-3)。",
+     "en": "(x²-9)/(x-3) = ((x-3)(x+3))/(x-3)."
+    },
+    {
+     "zh": "所以為 x+3，仍須保留 x≠3。",
+     "en": "Therefore x+3, with x≠3 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "化簡式為 x+3；保留 x≠3。",
+     "en": "The simplified expression is x+3; keep x≠3."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-expressions:guided:common-factor-fill",
+   "number": 2,
+   "lessonId": "g8-rational-expressions",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "guided",
+   "stem": {
+    "zh": "化簡，並保留原式的所有取值限制。\n$\\frac{2x^2+4x}{2x}$\n原式限制：x≠___。\n分子分解成2x(___)；約去因式___，不是加減項。",
+    "en": "Simplify and retain every restriction from the original expression.\n$\\frac{2x^2+4x}{2x}$\nOriginal restriction: x≠___.\nFactor the numerator as 2x(___); cancel the factor ___, not added terms."
+   },
+   "answer": {
+    "zh": "x+2；x≠0。",
+    "en": "x+2; x≠0."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠0。",
+     "en": "First record x≠0 from the original denominators and any divisor."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "(2x²+4x)/(2x) = (2x(x+2))/(2x)。",
+     "en": "(2x²+4x)/(2x) = (2x(x+2))/(2x)."
+    },
+    {
+     "zh": "所以為 x+2，仍須保留 x≠0。",
+     "en": "Therefore x+2, with x≠0 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "化簡式為 x+2；保留 x≠0。",
+     "en": "The simplified expression is x+2; keep x≠0."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-expressions:prior:fraction-definition",
+   "number": 3,
+   "lessonId": "g8-rational-expressions",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "哪個式子的分母含有字母？\n$\\frac{1}{x+2}$\nA. x²\nB. x+1\nC. 1/(x+2)\nD. x/3",
+    "en": "Which displayed expression has a variable in its denominator?\n$\\frac{1}{x+2}$\nA. x²\nB. x+1\nC. 1/(x+2)\nD. x/3"
+   },
+   "answer": {
+    "zh": "C. 1/(x+2)",
+    "en": "C. 1/(x+2)"
+   },
+   "steps": [
+    {
+     "zh": "檢查原式的分母。",
+     "en": "Inspect the denominator of the original expression."
+    },
+    {
+     "zh": "只有1/(x+2)的分母含字母，且須排除x=−2。",
+     "en": "Only 1/(x+2) has a variable denominator; it excludes x=−2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查原式的分母。",
+     "en": "Inspect the denominator of the original expression."
+    },
+    {
+     "zh": "只有1/(x+2)的分母含字母，且須排除x=−2。",
+     "en": "Only 1/(x+2) has a variable denominator; it excludes x=−2."
+    },
+    {
+     "zh": "核對：1/(x+2)",
+     "en": "Compare with: 1/(x+2)"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選出符合題目條件的敘述，並說明理由。",
+     "en": "Choose the statement justified by the stated conditions and explain why."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-expressions:prior:allowed-value",
+   "number": 4,
+   "lessonId": "g8-rational-expressions",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "prior",
+   "stem": {
+    "zh": "x=3時，求1/(x−2)的值，先檢查分母。\n$1/(3-2)$",
+    "en": "Evaluate 1/(x−2) at x=3. Check the denominator first.\n$1/(3-2)$"
+   },
+   "answer": {
+    "zh": "1。",
+    "en": "1."
+   },
+   "steps": [
+    {
+     "zh": "分母為3−2=1，不為零。",
+     "en": "The denominator is 3−2=1, which is nonzero."
+    },
+    {
+     "zh": "分式值為1/1=1。",
+     "en": "The value is 1/1=1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認已知量及所求量。",
+     "en": "Identify the known quantities and the required quantity."
+    },
+    {
+     "zh": "計算前先寫出適用的等量關係。",
+     "en": "Write the relevant equality before calculating."
+    },
+    {
+     "zh": "小心代入，保留正負號與單位，最後核對結果。",
+     "en": "Substitute carefully, retain signs and units, and check the result."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用題目所述關係並列出計算。",
+     "en": "Use the stated relationship and show the calculation."
+    },
+    {
+     "zh": "按題意寫出答案及單位。",
+     "en": "State the result with its unit where appropriate."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-expressions:independent:linear-domain",
+   "number": 5,
+   "lessonId": "g8-rational-expressions",
+   "chapter": "g8-15",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "寫取值限制。這個分式可否約分？\n$\\frac{x+1}{x-4}$",
+    "en": "State the domain restriction. Does the fraction simplify by cancellation?\n$\\frac{x+1}{x-4}$"
+   },
+   "answer": {
+    "zh": "(x+1)/(x-4)；x≠4。",
+    "en": "(x+1)/(x-4); x≠4."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠4。",
+     "en": "First record x≠4 from the original denominators and any divisor."
+    },
+    {
+     "zh": "沒有公因式可約去；解x−4=0得禁值。",
+     "en": "No common factor cancels; solve x−4=0 to find the excluded value."
+    },
+    {
+     "zh": "(x+1)/(x-4) = (x+1)/(x-4)。",
+     "en": "(x+1)/(x-4) = (x+1)/(x-4)."
+    },
+    {
+     "zh": "所以為 (x+1)/(x-4)，仍須保留 x≠4。",
+     "en": "Therefore (x+1)/(x-4), with x≠4 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "沒有公因式可約去；解x−4=0得禁值。",
+     "en": "No common factor cancels; solve x−4=0 to find the excluded value."
+    },
+    {
+     "zh": "化簡式為 (x+1)/(x-4)；保留 x≠4。",
+     "en": "The simplified expression is (x+1)/(x-4); keep x≠4."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-expressions:independent:zero-value",
+   "number": 6,
+   "lessonId": "g8-rational-expressions",
+   "chapter": "g8-15",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "x取何值時(x−5)/(x+1)等於零？檢查原式有意義。\n$\\frac{x-5}{x+1}=0$",
+    "en": "For which x is (x−5)/(x+1) equal to zero? Check that the expression is defined.\n$\\frac{x-5}{x+1}=0$"
+   },
+   "answer": {
+    "zh": "x=5。",
+    "en": "x=5."
+   },
+   "steps": [
+    {
+     "zh": "分式為零須分子為零、分母不為零。",
+     "en": "A fraction is zero when the numerator is zero and the denominator is nonzero."
+    },
+    {
+     "zh": "x−5=0得x=5；代入分母為6≠0。",
+     "en": "x−5=0 gives x=5. At x=5, the denominator is 6≠0."
+    },
+    {
+     "zh": "原分式為0/6=0，所以x=5可用。",
+     "en": "The original fraction is 0/6=0, so x=5 is allowed."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出原分母的禁值。",
+     "en": "Start with the forbidden values from the original denominators."
+    },
+    {
+     "zh": "每一項均乘最簡公分母，包括沒有分母的整數項。",
+     "en": "Multiply every term by the least common denominator, including standalone terms."
+    },
+    {
+     "zh": "候選值必須令原方程有意義，且兩邊相等，才是解。",
+     "en": "A candidate is a solution only when the original equation is defined and both sides agree."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出完整的去分母方程。",
+     "en": "Show a complete equation after clearing denominators."
+    },
+    {
+     "zh": "檢查原分母及原等式。",
+     "en": "Check original denominators and the original equality."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-expressions:independent:difference-cancel",
+   "number": 7,
+   "lessonId": "g8-rational-expressions",
+   "chapter": "g8-15",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "化簡，並保留原式的所有取值限制。\n$\\frac{x^2-16}{x+4}$",
+    "en": "Simplify and retain every restriction from the original expression.\n$\\frac{x^2-16}{x+4}$"
+   },
+   "answer": {
+    "zh": "x-4；x≠-4。",
+    "en": "x-4; x≠-4."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠-4。",
+     "en": "First record x≠-4 from the original denominators and any divisor."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "(x²-16)/(x+4) = ((x-4)(x+4))/(x+4)。",
+     "en": "(x²-16)/(x+4) = ((x-4)(x+4))/(x+4)."
+    },
+    {
+     "zh": "所以為 x-4，仍須保留 x≠-4。",
+     "en": "Therefore x-4, with x≠-4 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "化簡式為 x-4；保留 x≠-4。",
+     "en": "The simplified expression is x-4; keep x≠-4."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-expressions:independent:common-x",
+   "number": 8,
+   "lessonId": "g8-rational-expressions",
+   "chapter": "g8-15",
+   "level": "standard",
+   "role": "independent",
+   "stem": {
+    "zh": "化簡，並保留原式的所有取值限制。\n$\\frac{x^2+3x}{x}$",
+    "en": "Simplify and retain every restriction from the original expression.\n$\\frac{x^2+3x}{x}$"
+   },
+   "answer": {
+    "zh": "x+3；x≠0。",
+    "en": "x+3; x≠0."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠0。",
+     "en": "First record x≠0 from the original denominators and any divisor."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "(x²+3x)/(x) = (x(x+3))/(x)。",
+     "en": "(x²+3x)/(x) = (x(x+3))/(x)."
+    },
+    {
+     "zh": "所以為 x+3，仍須保留 x≠0。",
+     "en": "Therefore x+3, with x≠0 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "化簡式為 x+3；保留 x≠0。",
+     "en": "The simplified expression is x+3; keep x≠0."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-expressions:exit:cancelled-hole",
+   "number": 9,
+   "lessonId": "g8-rational-expressions",
+   "chapter": "g8-15",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "化簡(x−2)/(x−2)。化簡後可否使用x=2？寫原限制。\n$\\frac{x-2}{x-2}$",
+    "en": "Simplify (x−2)/(x−2). Does the simplified value permit x=2? State the original restriction.\n$\\frac{x-2}{x-2}$"
+   },
+   "answer": {
+    "zh": "1；x≠2。",
+    "en": "1; x≠2."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠2。",
+     "en": "First record x≠2 from the original denominators and any divisor."
+    },
+    {
+     "zh": "公因式不為零時才可約去；x=2時原式為0/0。",
+     "en": "The common factor cancels only when it is nonzero; at x=2 the original expression is 0/0."
+    },
+    {
+     "zh": "(x-2)/(x-2) = 1。",
+     "en": "(x-2)/(x-2) = 1."
+    },
+    {
+     "zh": "所以為 1，仍須保留 x≠2。",
+     "en": "Therefore 1, with x≠2 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "公因式不為零時才可約去；x=2時原式為0/0。",
+     "en": "The common factor cancels only when it is nonzero; at x=2 the original expression is 0/0."
+    },
+    {
+     "zh": "化簡式為 1；保留 x≠2。",
+     "en": "The simplified expression is 1; keep x≠2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-expressions:exit:terms-not-factors",
+   "number": 10,
+   "lessonId": "g8-rational-expressions",
+   "chapter": "g8-15",
+   "level": "standard",
+   "role": "exit",
+   "stem": {
+    "zh": "化簡，並保留原式的所有取值限制。\n$\\frac{x+2}{x}$",
+    "en": "Simplify and retain every restriction from the original expression.\n$\\frac{x+2}{x}$"
+   },
+   "answer": {
+    "zh": "1+(2)/(x)；x≠0。",
+    "en": "1+(2)/(x); x≠0."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠0。",
+     "en": "First record x≠0 from the original denominators and any divisor."
+    },
+    {
+     "zh": "可把分子各項分別除以x；x不是整個分子x+2的因式。",
+     "en": "Split the division over numerator terms; x is not a factor of the entire numerator x+2."
+    },
+    {
+     "zh": "(x+2)/(x) = (x)/(x)+(2)/(x)。",
+     "en": "(x+2)/(x) = (x)/(x)+(2)/(x)."
+    },
+    {
+     "zh": "所以為 1+(2)/(x)，仍須保留 x≠0。",
+     "en": "Therefore 1+(2)/(x), with x≠0 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "可把分子各項分別除以x；x不是整個分子x+2的因式。",
+     "en": "Split the division over numerator terms; x is not a factor of the entire numerator x+2."
+    },
+    {
+     "zh": "化簡式為 1+(2)/(x)；保留 x≠0。",
+     "en": "The simplified expression is 1+(2)/(x); keep x≠0."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-expressions:supplement:constant-result",
+   "number": 11,
+   "lessonId": "g8-rational-expressions",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "化簡，並保留原式的所有取值限制。\n$\\frac{3x}{6x}$",
+    "en": "Simplify and retain every restriction from the original expression.\n$\\frac{3x}{6x}$"
+   },
+   "answer": {
+    "zh": "(1)/(2)；x≠0。",
+    "en": "(1)/(2); x≠0."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠0。",
+     "en": "First record x≠0 from the original denominators and any divisor."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "(3x)/(6x) = (3)/(6)。",
+     "en": "(3x)/(6x) = (3)/(6)."
+    },
+    {
+     "zh": "所以為 (1)/(2)，仍須保留 x≠0。",
+     "en": "Therefore (1)/(2), with x≠0 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "化簡式為 (1)/(2)；保留 x≠0。",
+     "en": "The simplified expression is (1)/(2); keep x≠0."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-expressions:supplement:unit-difference",
+   "number": 12,
+   "lessonId": "g8-rational-expressions",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "化簡，並保留原式的所有取值限制。\n$\\frac{x^2-1}{x-1}$",
+    "en": "Simplify and retain every restriction from the original expression.\n$\\frac{x^2-1}{x-1}$"
+   },
+   "answer": {
+    "zh": "x+1；x≠1。",
+    "en": "x+1; x≠1."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠1。",
+     "en": "First record x≠1 from the original denominators and any divisor."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "(x²-1)/(x-1) = ((x-1)(x+1))/(x-1)。",
+     "en": "(x²-1)/(x-1) = ((x-1)(x+1))/(x-1)."
+    },
+    {
+     "zh": "所以為 x+1，仍須保留 x≠1。",
+     "en": "Therefore x+1, with x≠1 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "化簡式為 x+1；保留 x≠1。",
+     "en": "The simplified expression is x+1; keep x≠1."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-expressions:supplement:cancel-linear-factor",
+   "number": 13,
+   "lessonId": "g8-rational-expressions",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "化簡，並保留原式的所有取值限制。\n$\\frac{x^2+2x}{x+2}$",
+    "en": "Simplify and retain every restriction from the original expression.\n$\\frac{x^2+2x}{x+2}$"
+   },
+   "answer": {
+    "zh": "x；x≠-2。",
+    "en": "x; x≠-2."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠-2。",
+     "en": "First record x≠-2 from the original denominators and any divisor."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "(x²+2x)/(x+2) = (x(x+2))/(x+2)。",
+     "en": "(x²+2x)/(x+2) = (x(x+2))/(x+2)."
+    },
+    {
+     "zh": "所以為 x，仍須保留 x≠-2。",
+     "en": "Therefore x, with x≠-2 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "化簡式為 x；保留 x≠-2。",
+     "en": "The simplified expression is x; keep x≠-2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-expressions:supplement:irreducible-linear",
+   "number": 14,
+   "lessonId": "g8-rational-expressions",
+   "chapter": "g8-15",
+   "level": "foundation",
+   "role": "supplement",
+   "stem": {
+    "zh": "化簡，並保留原式的所有取值限制。\n$\\frac{x-1}{x+1}$",
+    "en": "Simplify and retain every restriction from the original expression.\n$\\frac{x-1}{x+1}$"
+   },
+   "answer": {
+    "zh": "(x-1)/(x+1)；x≠-1。",
+    "en": "(x-1)/(x+1); x≠-1."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠-1。",
+     "en": "First record x≠-1 from the original denominators and any divisor."
+    },
+    {
+     "zh": "分子、分母沒有共同的非常數因式；保留x≠−1。",
+     "en": "The numerator and denominator have no common nonconstant factor. Keep x≠−1."
+    },
+    {
+     "zh": "(x-1)/(x+1) = (x-1)/(x+1)。",
+     "en": "(x-1)/(x+1) = (x-1)/(x+1)."
+    },
+    {
+     "zh": "所以為 (x-1)/(x+1)，仍須保留 x≠-1。",
+     "en": "Therefore (x-1)/(x+1), with x≠-1 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "分子、分母沒有共同的非常數因式；保留x≠−1。",
+     "en": "The numerator and denominator have no common nonconstant factor. Keep x≠−1."
+    },
+    {
+     "zh": "化簡式為 (x-1)/(x+1)；保留 x≠-1。",
+     "en": "The simplified expression is (x-1)/(x+1); keep x≠-1."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-expressions:extension:same-form-different-domain",
+   "number": 15,
+   "lessonId": "g8-rational-expressions",
+   "chapter": "g8-15",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "約分後公式為x+2。說明為何在所有實數取值上，它不等同原式。\n$\\frac{x^2-4}{x-2}$",
+    "en": "After cancellation the formula is x+2. Explain why it is not the same original expression on ALL real inputs.\n$\\frac{x^2-4}{x-2}$"
+   },
+   "answer": {
+    "zh": "x≠2時相同；原式在2無意義，但不設限制的多項式在2的值為4。",
+    "en": "They agree for x≠2. The original is undefined at 2, while the unrestricted polynomial has value 4."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠2。",
+     "en": "First record x≠2 from the original denominators and any divisor."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "(x²-4)/(x-2) = ((x-2)(x+2))/(x-2)。",
+     "en": "(x²-4)/(x-2) = ((x-2)(x+2))/(x-2)."
+    },
+    {
+     "zh": "所以為 x+2，仍須保留 x≠2。",
+     "en": "Therefore x+2, with x≠2 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "化簡式為 x+2；保留 x≠2。",
+     "en": "The simplified expression is x+2; keep x≠2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  },
+  {
+   "id": "g8-rational-expressions:extension:retain-one",
+   "number": 16,
+   "lessonId": "g8-rational-expressions",
+   "chapter": "g8-15",
+   "level": "extension",
+   "role": "extension",
+   "stem": {
+    "zh": "化簡，並說明最終公式只是x，為何x=1仍屬禁值。\n$\\frac{x^2-x}{x-1}$",
+    "en": "Simplify, and explain why x=1 remains forbidden even though the final formula is just x.\n$\\frac{x^2-x}{x-1}$"
+   },
+   "answer": {
+    "zh": "x；x≠1。",
+    "en": "x; x≠1."
+   },
+   "steps": [
+    {
+     "zh": "先由原分母及除式記錄 x≠1。",
+     "en": "First record x≠1 from the original denominators and any divisor."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "(x²-x)/(x-1) = (x(x-1))/(x-1)。",
+     "en": "(x²-x)/(x-1) = (x(x-1))/(x-1)."
+    },
+    {
+     "zh": "所以為 x，仍須保留 x≠1。",
+     "en": "Therefore x, with x≠1 still required."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找使原分母或除式為零的取值。",
+     "en": "Find values that make an original denominator or a divisor zero."
+    },
+    {
+     "zh": "先因式分解，再約去公因式；不可把加減項直接約去。",
+     "en": "Factor first, then cancel common factors; never cancel separate added terms."
+    },
+    {
+     "zh": "化簡式為 x；保留 x≠1。",
+     "en": "The simplified expression is x; keep x≠1."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用因式約分或正確通分。",
+     "en": "Use factor cancellation or a correct common denominator."
+    },
+    {
+     "zh": "保留所有原限制，包括除式不為零。",
+     "en": "Retain all original restrictions, including a nonzero divisor."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "分式：意義、取值限制與約分",
+    "en": "Rational expressions: meaning, domain and cancellation"
+   },
+   "body": {
+    "zh": "分清分子為零與分母為零，約分後仍保留原限制。",
+    "en": "Separate zero numerators from zero denominators and retain restrictions after cancellation."
+   },
+   "steps": [
+    {
+     "zh": "分數、簡單一元一次方程及因式分解。",
+     "en": "Fractions, linear equations and factorisation."
+    }
+   ],
+   "notes": {
+    "zh": "八上第十五章 分式・第40–41課時\n按需要使用示範及帶做，再完成八題核心；補練及進階按程度選用。要求學生交代理由，並驗算原方程或展開核對。",
+    "en": "Year 8, upper · Chapter 15: rational expressions · lessons 40–41\nUse the worked model and guided attempt selectively, then the eight core questions. Keep further practice and extensions optional. Ask for a reason and an original-equation or expansion check."
+   }
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 3",
+    "en": "Warm-up · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查原式的分母。",
+    "en": "Inspect the denominator of the original expression."
+   },
+   "questionId": "g8-rational-expressions:prior:fraction-definition"
+  },
+  {
+   "title": {
+    "zh": "先備檢查 · 4",
+    "en": "Warm-up · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認已知量及所求量。",
+    "en": "Identify the known quantities and the required quantity."
+   },
+   "questionId": "g8-rational-expressions:prior:allowed-value"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "比較 $(x^2-9)/(x-3)$ 與 x + 3，分別代入 2 和 3。",
+    "en": "Compare $(x^2-9)/(x-3)$ with x + 3 at 2 and 3."
+   },
+   "steps": [
+    {
+     "zh": "代 2 都得 5。代 3 時前者無定義，後者得 6。",
+     "en": "Both give 5 at 2. At 3 the fraction is undefined and the linear expression gives 6."
+    }
+   ],
+   "notes": {
+    "zh": "比較 (x²−9)/(x−3) 與 x+3 在數個允許取值的結果，再檢查 x=3：為何仍須保留限制？",
+    "en": "Compare (x²−9)/(x−3) and x+3 at several allowed inputs, then inspect x=3. Why is the restriction still needed?"
+   }
+  },
+  {
+   "title": {
+    "zh": "動手驗證",
+    "en": "Explore"
+   },
+   "body": {
+    "zh": "試 2、2.9 和 3。圖像的外觀足以判定所有可取值嗎？",
+    "en": "Test 2, 2.9 and 3. Does the plot establish every permitted input?"
+   },
+   "steps": [
+    {
+     "zh": "畫面可能看似連續，但原分母排除了 x = 3。",
+     "en": "The line may appear continuous, but the original denominator rules out 3."
+    }
+   ],
+   "notes": {
+    "zh": "分式的分母不可為零；只能約去因式，不能約去加減項；約分不會令禁值重新變得可用。",
+    "en": "A rational expression is defined only when its denominator is nonzero. Cancel factors, not terms; cancelling a factor never restores a forbidden input."
+   },
+   "interactive": {
+    "type": "graph",
+    "expr": "(x^2-9)/(x-3)",
+    "x": 2,
+    "probe": true,
+    "params": [],
+    "marks": [
+     {
+      "x": "3",
+      "y": "6",
+      "open": true,
+      "color": 2,
+      "label": ""
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "示範 · 1",
+    "en": "Worked example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-expressions:worked:factor-cancel-model"
+  },
+  {
+   "title": {
+    "zh": "一起試 · 2",
+    "en": "Guided attempt · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-expressions:guided:common-factor-fill"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 5",
+    "en": "Your turn · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-expressions:independent:linear-domain"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 6",
+    "en": "Your turn · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出原分母的禁值。",
+    "en": "Start with the forbidden values from the original denominators."
+   },
+   "questionId": "g8-rational-expressions:independent:zero-value"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 7",
+    "en": "Your turn · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-expressions:independent:difference-cancel"
+  },
+  {
+   "title": {
+    "zh": "獨立練習 · 8",
+    "en": "Your turn · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-expressions:independent:common-x"
+  },
+  {
+   "title": {
+    "zh": "這句話成立嗎？",
+    "en": "Does the claim hold?"
+   },
+   "body": {
+    "zh": "約分後仍要寫 x ≠ 3。",
+    "en": "The restriction x ≠ 3 survives cancellation."
+   },
+   "steps": [
+    {
+     "zh": "只有非零因式才可以約去。",
+     "en": "Only a nonzero factor may be cancelled."
+    }
+   ],
+   "notes": {
+    "zh": "成立 · 只有非零因式才可以約去。\n先找使原分母或除式為零的取值。",
+    "en": "True · Only a nonzero factor may be cancelled.\nFind values that make an original denominator or a divisor zero."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "判斷正確。 只有非零因式才可以約去。",
+      "en": "Correct. Only a nonzero factor may be cancelled."
+     },
+     {
+      "zh": "再檢查條件。 只有非零因式才可以約去。",
+      "en": "Check the conditions again. Only a nonzero factor may be cancelled."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 9",
+    "en": "Exit check · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-expressions:exit:cancelled-hole"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 10",
+    "en": "Exit check · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-expressions:exit:terms-not-factors"
+  },
+  {
+   "title": {
+    "zh": "補練 · 11",
+    "en": "Follow-up · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-expressions:supplement:constant-result"
+  },
+  {
+   "title": {
+    "zh": "補練 · 12",
+    "en": "Follow-up · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-expressions:supplement:unit-difference"
+  },
+  {
+   "title": {
+    "zh": "補練 · 13",
+    "en": "Follow-up · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-expressions:supplement:cancel-linear-factor"
+  },
+  {
+   "title": {
+    "zh": "補練 · 14",
+    "en": "Follow-up · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-expressions:supplement:irreducible-linear"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 15",
+    "en": "Challenge · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-expressions:extension:same-form-different-domain"
+  },
+  {
+   "title": {
+    "zh": "延伸 · 16",
+    "en": "Challenge · 16"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找使原分母或除式為零的取值。",
+    "en": "Find values that make an original denominator or a divisor zero."
+   },
+   "questionId": "g8-rational-expressions:extension:retain-one"
+  }
+ ]
+}
