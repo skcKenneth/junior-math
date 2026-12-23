@@ -1,0 +1,37 @@
+#pack-filters:not([hidden]) {
+  display:grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr) minmax(0,1.8fr) auto;
+  align-items:end;
+  gap:1rem;
+  padding:1rem 0;
+  border-top:1px solid #c6d1c8;
+}
+#pack-filters label {display:grid;gap:.35rem;min-width:0;font-weight:600}
+#pack-filters :is(input,select) {
+  box-sizing:border-box;
+  width:100%;min-width:0;
+  min-height:46px;
+  border:1px solid #899c92;
+  border-radius:5px;
+  background:Canvas;
+  color:CanvasText;
+  font:inherit;font-size:1rem;font-weight:400;padding:.45rem .6rem;
+}
+#pack-filters button {min-height:46px; margin:0;cursor:pointer;justify-content:center}
+#classroom-choose + p {display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+#classroom-choose + p a {margin:0}
+.pack-summary {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+#pack-count {font-weight:600}
+#lesson-packs [hidden] {display:none!important}
+#lesson-packs .classroom-card {display:flex;flex-direction:column;align-items:stretch}
+#lesson-packs .pack-actions {display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .85rem;margin-top:auto;padding-top:.7rem;border-top:1px solid #c6d1c8}
+#lesson-packs .pack-actions a {display:inline-flex;align-items:center;min-height:44px;line-height:1.4;font-size:.94rem;text-underline-offset:.22em}
+#lesson-packs .pack-actions a:first-child {font-weight:700}
+#other-activities {margin-top:2rem;scroll-margin-top:var(--reader-header-offset,7rem)}
+@media(max-width:740px) {
+ #pack-filters:not([hidden]) {grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem}
+ #pack-filters label {grid-column:span 2}
+ #pack-filters label:nth-child(3) {grid-column:span 3}
+ #pack-filters button {padding:.5rem .25rem}
+ #classroom-choose + p a {width:100%;justify-content:center}
+}
